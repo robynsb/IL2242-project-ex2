@@ -1,0 +1,27 @@
+Starting Monte Carlo Sampling...
+
+Current time: Sat Nov 22 12:08:40 2025 
+
+Variation: All
+Sampling Method: Low-Discrepancy Sequence
+Seed: 
+
+MonteCarlo.2
+Number of points completed: 100
+Number of simulation errors: 0
+MonteCarlo.2 completed. 
+Current time: Sat Nov 22 12:09:03 2025 
+Monte Carlo Sampling yield summary:
+Number of spec values are in this yield data: 2
+DC_AC_MC	Nominal - 
+	Poles:	Yield	0%
+		Min 0	Max 0	Mean 0	Number of errors 0
+DC_AC_MC	Nominal - 
+	Zeros:	Yield	0%
+		Min 0	Max 0	Mean 0	Number of errors 0
+
+DC_AC_MC
+	Overall Yield	0%	Number of points passed	0	Total number of points	0
+
+Estimated yield = 0% (0/0), 0 errors
+Estimated yield (No opregions) = 0% (0/0)

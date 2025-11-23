@@ -1,11 +1,11 @@
 // Generated for: spectre
-// Generated on: Nov 21 06:01:56 2025
+// Generated on: Nov 22 10:25:05 2025
 // Design library name: LAB4
 // Design cell name: Shunt_bias1
 // Design view name: schematic
 simulator lang=spectre
 global 0
-parameters IS=1
+parameters IS_DC=0 IS=1
 include "/opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/config.scs" section=default
 include "/opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/param.scs" section=3s
 include "/opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/bip.scs" section=tm
@@ -41,19 +41,23 @@ C1 (VG 0) capacitor c=2p
 C0 (VOUT 0) capacitor c=100f
 R2 (0 VG) resistor r=100k
 R0 (VG VOUT) resistor r=1M
-I7 (0 VG) isource mag=IS type=sine
+I7 (0 VG) isource dc=IS_DC mag=IS type=sine
 simulatorOptions options psfversion="1.4.0" reltol=1e-3 vabstol=1e-6 \
     iabstol=1e-12 temp=27 tnom=27 scalem=1.0 scale=1.0 gmin=1e-12 rforce=1 \
     maxnotes=5 maxwarns=5 digits=5 cols=80 pivrel=1e-3 \
     sensfile="../psf/sens.output" checklimitdest=psf 
 dcOp dc write="spectre.dc" maxiters=150 maxsteps=10000 annotate=status
 dcOpInfo info what=oppoint where=rawfile
+dc dc param=IS_DC start=-2u stop=2u step=50n oppoint=rawfile maxiters=150 \
+    maxsteps=10000 annotate=status
 ac ac start=0.01 stop=100M dec=30 annotate=status 
 pz ( VOUT ) pz iprobe=I7 freq=1 
+noise ( VOUT ) noise start=0.01 stop=100M dec=30 iprobe=I7 annotate=status 
 modelParameter info what=models where=rawfile
 element info what=inst where=rawfile
 outputParameter info what=output where=rawfile
 designParamVals info what=parameters where=rawfile
 primitives info what=primitives where=rawfile
 subckts info what=subckts where=rawfile
+save VOUT 
 saveOptions options save=allpub

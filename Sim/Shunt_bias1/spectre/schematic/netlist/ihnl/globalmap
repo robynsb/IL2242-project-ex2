@@ -7,4 +7,5 @@ gnd! 0
 $endnet
 $param
 IS IS
+IS_DC IS_DC
 $endparam

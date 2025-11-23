@@ -1,0 +1,10 @@
+CADENCE IHNL11140
+$model
+LAB4/Shunt_bias9_current_mirror/schematic Shunt_bias9_current_mirror
+$endmodel
+$net
+gnd! 0
+$endnet
+$param
+IS IS
+$endparam

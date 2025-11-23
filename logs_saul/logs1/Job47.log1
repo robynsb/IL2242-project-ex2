@@ -1,0 +1,94 @@
+*Info*    Exporting services from client ... 
+
+*Info*    Client has finished starting ... 
+
+
+
+*Info*    Configuring the session ...
+
+	Library      = LAB4
+	Cell         = final_amp_tb
+	View         = schematic
+	Simulator    = spectre
+	State Path   = $AXL_SETUPDB_DIR/test_states
+	State Name   = TRANSIENT_DC_AC:1_state_Interactive.25
+	Results DB   = /home/saul/projects/FIL3601/LAB4/final_amp_tb/adexl_1/results/data/Interactive.25.rdb
+	Results Dir  = /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl_1/results/data/Interactive.25/1/TRANSIENT
+	Results Loc  = /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl_1/results/data
+	Project Dir  = /home/saul/projects/FIL3601/Sim
+	Setup DB loc = /home/saul/projects/FIL3601/LAB4/final_amp_tb/adexl_1
+	File Encoding = 0
+
+
+
+*Info*    The auto suspension is disabled.
+
+
+
+
+
+
+*Info*    Run start for Point ID (6 1) on testbench [ TRANSIENT ].
+
+Resetting statistical vars
+
+*Info*    Setting parameter values ...
+
+Setting var IS = "1"
+Setting var IS_AMP = "0"
+Setting var IS_FREQ = "1M"
+Setting var IS_PULSE = "0"
+Setting var VDD = "1.8"
+Setting var VDD_PULSE = "10m"
+Setting var temperature = "27"
+Setting temp(T) = 27
+
+*Info*    Netlist Directory =
+          /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl_1/results/data/Interactive.25/1/TRANSIENT/netlist
+
+
+*Info*    Data Directory    =
+          /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl_1/results/data/Interactive.25/1/TRANSIENT
+
+
+*Info*    Creating Netlist for Point ID (6 1)
+
+generate netlist...
+function ansCdlCompPrim redefined
+function ansCdlCompPrim redefined
+Begin Incremental Netlisting Nov 22 19:22:24 2025
+End netlisting Nov 22 19:22:24 2025
+
+	The netlist is up to date.
+	Time taken to compare the design with netlist:   0.0s
+      ...successful.
+compose simulator input file...
+      ...successful.
+
+*Info*    Running simulation on testbench [ TRANSIENT ] for Point ID
+          (6 1).
+
+Delete psf data in /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl_1/results/data/Interactive.25/1/TRANSIENT/psf.
+compose simulator input file...
+      ...successful.
+start simulator if needed...
+      ...successful.
+simulate...
+To view the simulator output, right-click on the test name, result 
+name, or any value in the "Results" tab of the Outputs section and 
+choose "Output Log" menu option.
+INFO (ADE-3071): Simulation completed successfully.
+reading simulation data...
+      ...successful.
+*Info*    Client has finished evaluating ... 
+
+
+*Info*    Run complete for Point ID (6 1) on testbench [ TRANSIENT ].
+
+
+
+
+
+Simulation design variables differ from those on the cellView,
+they have been saved in the file "/tmp/saved-design-variables".
+To save future changes, copy variables to cellView before exiting.

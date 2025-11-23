@@ -1,11 +1,11 @@
 HEADER
 "PSFversion" "1.00"
 "Log Generator" "drlLog rev. 1.0"
-"Log Time Stamp" "Fri Nov 21 06:02:50 2025"
+"Log Time Stamp" "Sun Nov 23 14:51:47 2025"
 "psfversion" "1.4.0"
 "simulator" "spectre"
 "version" "24.1.0.288.isr5"
-"date" "6:02:50 AM, Fri Nov 21, 2025"
+"date" "2:51:47 PM, Sun Nov 23, 2025"
 "design" "// Generated for: spectre"
 "signalNameType" "spectre"
 "simMode" "APS"
@@ -44,6 +44,17 @@ VALUE
 "data_type" "struct"
 )
 
+"dc-dc" "analysisInst" (
+"dc"
+"dc.dc"
+"PSF"
+""
+("IS_DC")
+"DC Analysis `dc': IS_DC = (-2e-06 -> 2e-06)"
+) PROP(
+"data_type" "scalar"
+)
+
 "ac-ac" "analysisInst" (
 "ac"
 "ac.ac"
@@ -64,6 +75,17 @@ VALUE
 "PZ Analysis `pz'"
 ) PROP(
 "data_type" "struct"
+)
+
+"noise-noise" "analysisInst" (
+"noise"
+"noise.noise"
+"PSF"
+""
+("freq")
+"Noise Analysis `noise': freq = (10 mHz -> 100 MHz)"
+) PROP(
+"data_type" "swept_struct"
 )
 
 "modelParameter-info" "analysisInst" (

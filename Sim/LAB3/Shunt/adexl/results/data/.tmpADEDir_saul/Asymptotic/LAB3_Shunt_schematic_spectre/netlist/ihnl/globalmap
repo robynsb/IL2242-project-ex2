@@ -8,19 +8,19 @@ gnd! 0
 $endnet
 $param
 cgs2 cgs2
-cgb2 cgb2
 cgs1 cgs1
+cgb2 cgb2
 gm1 gm1
 temperature temperature
 IT IT
-gm gm
 cds2 cds2
+gm gm
 IS IS
-rds2 rds2
 cdb1 cdb1
+rds2 rds2
 cgd1 cgd1
-cdb2 cdb2
 cgb1 cgb1
+cdb2 cdb2
 cgd2 cgd2
 rds1 rds1
 cds1 cds1

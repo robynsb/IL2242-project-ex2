@@ -1,11 +1,11 @@
 HEADER
 "PSFversion" "1.00"
 "Log Generator" "drlLog rev. 1.0"
-"Log Time Stamp" "Fri Nov 21 12:25:58 2025"
+"Log Time Stamp" "Sat Nov 22 20:37:33 2025"
 "psfversion" "1.4.0"
 "simulator" "spectre"
 "version" "24.1.0.288.isr5"
-"date" "12:25:58 PM, Fri Nov 21, 2025"
+"date" "8:37:33 PM, Sat Nov 22, 2025"
 "design" "// Generated for: spectre"
 "signalNameType" "spectre"
 "simMode" "APS"
@@ -75,6 +75,17 @@ VALUE
 "Noise Analysis `noise': freq = (10 mHz -> 100 MHz)"
 ) PROP(
 "data_type" "swept_struct"
+)
+
+"xf-xf" "analysisInst" (
+"xf"
+"xf.xf"
+"PSF"
+""
+("freq")
+"Transfer Function Analysis `xf': freq = (10 mHz -> 100 MHz)"
+) PROP(
+"data_type" "swept_scalar"
 )
 
 "modelParameter-info" "analysisInst" (

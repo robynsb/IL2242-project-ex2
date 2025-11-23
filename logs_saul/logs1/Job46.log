@@ -1,14 +1,14 @@
-\# Program start time:     UTC 2025.11.13 09:30:56.909
-\# Local time: UTC (UTC+00:00) 2025.11.13 09:30:56.909
+\# Program start time:     UTC 2025.11.22 11:57:19.015
+\# Local time: UTC (UTC+00:00) 2025.11.22 11:57:19.015
 \o Program:		@(#)$CDS: virtuoso version 6.1.8-64b 09/03/2024 19:11 (sjfhw316) $
 \o Hierarchy:		/opt/tools/cadence/installs/IC618/tools.lnx86/dfII/
 \o Sub version:		sub-version  IC6.1.8-64b.500.36  (64-bit addresses)
-\# Command line:	/opt/tools/cadence/installs/IC618/tools.lnx86/dfII/bin/64bit/virtuoso -noautostart -mpssession virtuosoEOpt-9Os2NgYalkzc2608K_92532 -mpshost 58099@edatools -davinciService DaVinciService_92732_1762954251 -log /home/saul/projects/FIL3601/logs_saul/logs1/Job46.log -licenseLockFileName /home/saul/projects/FIL3601/.tmp_saul/.edatools_92732 -interactiveA -interactiveE -interactiveRTT -nostdin -nographE -axlChildIdFlag 46
+\# Command line:	/opt/tools/cadence/installs/IC618/tools.lnx86/dfII/bin/64bit/virtuoso -noautostart -mpssession virtuosoEK3yeJ1ADV3mOO3R8K3TRI_29620 -mpshost 46465@edatools -davinciService DaVinciService_29821_1763806995 -log /home/saul/projects/FIL3601/logs_saul/logs1/Job46.log -licenseLockFileName /home/saul/projects/FIL3601/.tmp_saul/.edatools_29821 -interactiveA -interactiveE -interactiveRTT -nostdin -nographE -axlChildIdFlag 46
 \# Host name (type):	edatools (x86_64)
 \# Operating system:	Linux 6.10.14-linuxkit #1 SMP PREEMPT_DYNAMIC Tue Oct 14 07:34:37 UTC 2025
 \# Linux /etc/issue:	\S
 \# Linux /etc/issue:	Kernel \r on an \m
-\# X display name (WxH):	:1720 (1024x868)
+\# X display name (WxH):	:2870 (1024x868)
 \# Available geometry:			TL(0:0) BR(1023:867)
 \# X server:			The X.Org Foundation
 \# Depth of Visual (Root):	24 (24)
@@ -18,11 +18,11 @@
 \# 			current id 0x0, current max 0x1ffffa (2097146)
 \# Max data seg size:	     unlimited
 \# Max process size:	     unlimited
-\# Initial sbrk value:	      1,506 MB
-\# Available memory:	     21,644 MB
+\# Initial sbrk value:	      1,139 MB
+\# Available memory:	     19,628 MB
 \# System memory:	     28,093 MB
-\# Maximum memory size:	     26,708 MB
-\# Max mem available:	     21,764 MB
+\# Maximum memory size:	     27,074 MB
+\# Max mem available:	     19,748 MB
 \# Initial memory used:	        120 MB
 \#        process size:	      1,677 MB
 \# Thread usage limits (effective/default):	maxthreads 4294967295/4294967295 maxload 16.00/16.00
@@ -30,8 +30,8 @@
 \# Window Manager:	other
 \# User Name:		saul
 \o Working Directory:	edatools:/home/saul/projects/FIL3601
-\# Process Id:		36874
-\# Container Id:	EOpt-9Os2NgYalkzc2608K
+\# Process Id:		65057
+\# Container Id:	EK3yeJ1ADV3mOO3R8K3TRI
 \o 
 \o COPYRIGHT (C) 1992-2024  CADENCE DESIGN SYSTEMS INC.  ALL RIGHTS RESERVED.
 \o           (C) 1992-2024  UNIX SYSTEMS Laboratories INC.,
@@ -68,7 +68,6 @@
 \o Loading caa.cxt 
 \o Loading amps.cxt 
 \o Loading adexlCore.cxt 
-\# Memory report: using         234 MB, process size 1,916 MB at UTC 2025.11.13 09:30:59.072
 \o Loading adexl.cxt 
 \o *Info*    Exporting services from client ... 
 \o 
@@ -76,12 +75,13 @@
 \o Loading cpf.cxt 
 \o Loading cli.cxt 
 \o Loading lp.cxt 
-\o INFO (ELI-00302) Connecting to parent process (session=virtuosoEOpt-9Os2NgYalkzc2608K_92532, host=58099@edatools). Connection mode is ICRP. Total timeout is 180 seconds. Connection timeout is 90 seconds.
+\o INFO (ELI-00302) Connecting to parent process (session=virtuosoEK3yeJ1ADV3mOO3R8K3TRI_29620, host=46465@edatools). Connection mode is ICRP. Total timeout is 180 seconds. Connection timeout is 90 seconds.
 \o INFO (ELI-00303) Step 1: Connecting to parent. Time spent is 0 seconds.
-\o INFO (ELI-00304) The registration of the child 36874 within 90 seconds is being processed...
+\o INFO (ELI-00304) The registration of the child 65057 within 90 seconds is being processed...
 \o INFO (ELI-00305) The result of registration is true. Time spent is 0 seconds.
 \o INFO (ELI-00308) The connection has ended. Result is true. Total time spent is 0 seconds.
-\# [09:30:56.512441] Configured Lic search path (22.01-s002): 3000@lic08.ug.kth.se
+\# [11:57:19.512449] Configured Lic search path (22.01-s002): 3000@lic08.ug.kth.se
+\# Memory report: using         273 MB, process size 1,960 MB at UTC 2025.11.22 11:57:23.457
 \o Loading .cdsinit for the XH018 X-Fab XKit.
 \o     LOAD xh018_1143 SPECIFIC CALL-BACK ROUTINES
 \o     LOAD ALL AVAILABLE P-CELL FUNCTIONS
@@ -103,7 +103,6 @@
 \o     GDSII OBJECT MAPPING FILE = "./.xkit/setup/xh018/cadence/PDK/TECH_XH018_1143/strmOutObjects.map"
 \o Use model setup from PDK...
 \o Loading spectrei.cxt 
-\# Memory report: using         343 MB, process size 2,030 MB at UTC 2025.11.13 09:31:00.115
 \o Loading devCheck.cxt 
 \o Loading relXpert.cxt 
 \o Loading vdsil.cxt 
@@ -124,7 +123,8 @@
 \w *WARNING* could not load font "-*-courier-medium-r-*-*-12-*", using font "fixed"
 \# Loading perfDiag...
 \# (PerfDiag): Set GDB path to environment variable 'gdbPath' (gdb).
-\# Performance Diagnostic tool is installed. You can access PerfDiag from CIW Tools or use the shell command 'cdsPerfDiag -p 36874' to open it when Virtuoso freezes.
+\# Memory report: using         377 MB, process size 2,067 MB at UTC 2025.11.22 11:57:25.126
+\# Performance Diagnostic tool is installed. You can access PerfDiag from CIW Tools or use the shell command 'cdsPerfDiag -p 65057' to open it when Virtuoso freezes.
 \# (PerfDiag): Use backtrace from GLIBC.
 \w *WARNING* _perfPstackCheck: Cannot find pstack/gstack. Please setup PATH environment variable to pstack/gstack executable.
 \o Loading vqp.cxt 
@@ -134,17 +134,17 @@
 \o *Info*    Configuring the session ...
 \o 
 \o Loading simui.cxt 
-\o 	Library      = LAB3
-\o 	Cell         = Shunt
+\o 	Library      = LAB4
+\o 	Cell         = final_amp_tb
 \o 	View         = schematic
 \o 	Simulator    = spectre
 \o 	State Path   = $AXL_SETUPDB_DIR/test_states
-\o 	State Name   = LoopGain_Af:1_state_Interactive.46
-\o 	Results DB   = /home/saul/projects/FIL3601/LAB3/Shunt/adexl/results/data/Interactive.46.rdb
-\o 	Results Dir  = /home/saul/projects/FIL3601/Sim/LAB3/Shunt/adexl/results/data/Interactive.46/1/LoopGain
-\o 	Results Loc  = /home/saul/projects/FIL3601/Sim/LAB3/Shunt/adexl/results/data
+\o 	State Name   = DC_AC_none_Interactive.28
+\o 	Results DB   = /home/saul/projects/FIL3601/LAB4/final_amp_tb/adexl/results/data/Interactive.28.rdb
+\o 	Results Dir  = /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/Interactive.28/73/DC_AC
+\o 	Results Loc  = /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data
 \o 	Project Dir  = /home/saul/projects/FIL3601/Sim
-\o 	Setup DB loc = /home/saul/projects/FIL3601/LAB3/Shunt/adexl
+\o 	Setup DB loc = /home/saul/projects/FIL3601/LAB4/final_amp_tb/adexl
 \o 	File Encoding = 0
 \o 
 \o 
@@ -170,66 +170,51 @@
 \o 
 \o 
 \o 
-\o *Info*    Run start for Point ID (8 1) on testbench [ LoopGain ].
+\o *Info*    Run start for Point ID (9 76) on testbench [ DC_AC ].
 \o 
 \o Resetting statistical vars
 \o 
 \o *Info*    Setting parameter values ...
 \o 
-\o Setting var IS = "0"
-\o Setting var IT = "1"
-\o Setting var cdb1 = "160f"
-\o Setting var cdb2 = "36.3f"
-\o Setting var cds1 = "46.01f"
-\o Setting var cds2 = "0"
-\o Setting var cgb1 = "160.37f"
-\o Setting var cgb2 = "36.3f"
-\o Setting var cgd1 = "26.40f"
-\o Setting var cgd2 = "25.6f"
-\o Setting var cgs1 = "112.78f"
-\o Setting var cgs2 = "28.61f"
-\o Setting var gm = "0.227m"
-\o Setting var gm1 = "0"
-\o Setting var gm2 = "0.2291m"
-\o Setting var rds1 = "23893065.17"
-\o Setting var rds2 = "200823"
-\o Setting var temperature = "27"
-\o Setting temp(T) = 27
+\o Setting var IS = "1"
+\o Setting var IS_AMP = "0.7u"
+\o Setting var IS_FREQ = "1M"
+\o Setting var IS_PULSE = "0"
+\o Setting var VDD = "1.98"
+\o Setting var VDD_PULSE = "0"
+\o Setting var temperature = "-40"
+\o Setting temp(T) = -40
 \o 
 \o *Info*    Netlist Directory =
-\o           /home/saul/projects/FIL3601/Sim/LAB3/Shunt/adexl/results/data/Interactive.46/1/LoopGain/netlist
+\o           /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/Interactive.28/76/DC_AC/netlist
 \o 
 \o 
 \o *Info*    Data Directory    =
-\o           /home/saul/projects/FIL3601/Sim/LAB3/Shunt/adexl/results/data/Interactive.46/1/LoopGain
+\o           /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/Interactive.28/76/DC_AC
 \o 
 \o 
-\o *Info*    Creating Netlist for Point ID (8 1)
+\o *Info*    Creating Netlist for Point ID (9 76)
 \o 
 \o generate netlist...
 \o Loading hnlInit.cxt 
 \o Loading seCore.cxt 
 \o function ansCdlCompPrim redefined
 \o function ansCdlCompPrim redefined
-\# [09:31:02.500329] Periodic Lic check successful
-\# [09:31:02.500330] Feature usage summary:
-\o Begin Incremental Netlisting Nov 13 09:31:02 2025
-\o Loading json.cxt 
-\o End netlisting Nov 13 09:31:02 2025
+\# [11:57:26.332569] Periodic Lic check successful
+\# [11:57:26.332570] Feature usage summary:
+\o Begin Incremental Netlisting Nov 22 11:57:26 2025
+\o End netlisting Nov 22 11:57:26 2025
 \o 
-\o Netlisting Statistics:
-\o 	Number of components:   10
-\o 
-\o 	Elapsed time:          0.0s
-\o Errors: 0	Warnings: 0
+\o 	The netlist is up to date.
+\o 	Time taken to compare the design with netlist:   0.0s
 \o       ...successful.
 \o compose simulator input file...
 \o       ...successful.
 \o 
-\o *Info*    Running simulation on testbench [ LoopGain ] for Point ID
-\o           (8 1).
+\o *Info*    Running simulation on testbench [ DC_AC ] for Point ID (9
+\o           76).
 \o 
-\o Delete psf data in /home/saul/projects/FIL3601/Sim/LAB3/Shunt/adexl/results/data/Interactive.46/1/LoopGain/psf.
+\o Delete psf data in /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/Interactive.28/76/DC_AC/psf.
 \o compose simulator input file...
 \o       ...successful.
 \o start simulator if needed...
@@ -238,28 +223,1843 @@
 \o To view the simulator output, right-click on the test name, result 
 \o name, or any value in the "Results" tab of the Outputs section and 
 \o choose "Output Log" menu option.
-\# Memory report: using         458 MB, process size 2,262 MB at UTC 2025.11.13 09:31:04.151
 \o Loading paraplot.cxt 
+\# Available memory:         18,284 MB at UTC 2025.11.22 11:57:29.810
+\# Memory report: Maximum memory size now 18,734 MB at UTC 2025.11.22 11:57:29.810
+\# Thread usage report: 22 active threads, active load 1.40 at UTC 2025.11.22 11:57:29.810
+\o *Info*    Current simulation for points ((9 76)).
+\o *Info*    (ADE-3072): Simulation stopped because you selected the
+\o           'Stop Simulation' command in ADE.
+\o 
+\o INFO (ADE-3067): Errors encountered during simulation. For more information, right-click
+\o         on a test name in the 'Results' tab of the Outputs pane and choose 'Output Log'
+\o         to view the simulation run log.
+\o *Info*    Client has finished evaluating ... 
+\o 
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/Interactive.28/76/DC_AC. Use results() for a list of available results.
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/Interactive.28/76/DC_AC. Use results() for a list of available results.
+\e *Error* 
+\e  Error in locating poles-zeros. Ensure that poles and zeros exist in this simualtion data.
+\e 
+\o ERROR (ADE-2709): Evaluation of output 'Zeros' returned 'nil' for point:'76' test:'DC_AC'
+\o 	Expression:'pzFrequencyAndRealFilter(getData("zeros" ?result "pz"))'.
+\o Ensure that the definition of output is correct.
+\o 
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/Interactive.28/76/DC_AC. Use results() for a list of available results.
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/Interactive.28/76/DC_AC. Use results() for a list of available results.
+\e *Error* 
+\e  Error in locating poles-zeros. Ensure that poles and zeros exist in this simualtion data.
+\e 
+\o ERROR (ADE-2709): Evaluation of output 'Poles' returned 'nil' for point:'76' test:'DC_AC'
+\o 	Expression:'pzFrequencyAndRealFilter(getData("poles" ?result "pz"))'.
+\o Ensure that the definition of output is correct.
+\o 
+\o 
+\o *Info*    Run complete for Point ID (9 76) on testbench [ DC_AC ].
+\o 
+\o 
+\o 
+\o 
+\o 
+\o Simulation design variables differ from those on the cellView,
+\o they have been saved in the file "/tmp/saved-design-variables".
+\o To save future changes, copy variables to cellView before exiting.
+\o 
+\o 
+\o *Info*    Configuring the session ...
+\o 
+\o 	Library      = LAB4
+\o 	Cell         = final_amp_tb
+\o 	View         = schematic
+\o 	Simulator    = spectre
+\o 	State Path   = $AXL_SETUPDB_DIR/test_states
+\o 	State Name   = DC_AC_none_Interactive.29
+\o 	Results DB   = /home/saul/projects/FIL3601/LAB4/final_amp_tb/adexl/results/data/Interactive.29.rdb
+\o 	Results Dir  = /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/Interactive.29/1/DC_AC
+\o 	Results Loc  = /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data
+\o 	Project Dir  = /home/saul/projects/FIL3601/Sim
+\o 	Setup DB loc = /home/saul/projects/FIL3601/LAB4/final_amp_tb/adexl
+\o 	File Encoding = 0
+\o 
+\o 
+\o 
+\o *Info*    The auto suspension is disabled.
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o *Info*    Run start for Point ID (10 2) on testbench [ DC_AC ].
+\o 
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var IS = "1"
+\o Setting var IS_AMP = "0.7u"
+\o Setting var IS_FREQ = "1M"
+\o Setting var IS_PULSE = "0"
+\o Setting var VDD = "1.62"
+\o Setting var VDD_PULSE = "0"
+\o Setting var temperature = "-40"
+\o Setting temp(T) = -40
+\o 
+\o *Info*    Netlist Directory =
+\o           /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/Interactive.29/2/DC_AC/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/Interactive.29/2/DC_AC
+\o 
+\o 
+\o *Info*    Creating Netlist for Point ID (10 2)
+\o 
+\o generate netlist...
+\o function ansCdlCompPrim redefined
+\o function ansCdlCompPrim redefined
+\o Begin Incremental Netlisting Nov 22 11:57:41 2025
+\o End netlisting Nov 22 11:57:41 2025
+\o 
+\o 	The netlist is up to date.
+\o 	Time taken to compare the design with netlist:   0.0s
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o 
+\o *Info*    Running simulation on testbench [ DC_AC ] for Point ID (10
+\o           2).
+\o 
+\o Delete psf data in /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/Interactive.29/2/DC_AC/psf.
+\o compose simulator input file...
+\o       ...successful.
+\o start simulator if needed...
+\o       ...successful.
+\o simulate...
+\o To view the simulator output, right-click on the test name, result 
+\o name, or any value in the "Results" tab of the Outputs section and 
+\o choose "Output Log" menu option.
+\o INFO (ADE-3071): Simulation completed successfully.
+\o reading simulation data...
+\o       ...successful.
+\o *Info*    Client has finished evaluating ... 
+\o 
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/Interactive.29/2/DC_AC. Use results() for a list of available results.
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/Interactive.29/2/DC_AC. Use results() for a list of available results.
+\e *Error* 
+\e  Error in locating poles-zeros. Ensure that poles and zeros exist in this simualtion data.
+\e 
+\o ERROR (ADE-2709): Evaluation of output 'Zeros' returned 'nil' for point:'2' test:'DC_AC'
+\o 	Expression:'pzFrequencyAndRealFilter(getData("zeros" ?result "pz"))'.
+\o Ensure that the definition of output is correct.
+\o 
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/Interactive.29/2/DC_AC. Use results() for a list of available results.
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/Interactive.29/2/DC_AC. Use results() for a list of available results.
+\e *Error* 
+\e  Error in locating poles-zeros. Ensure that poles and zeros exist in this simualtion data.
+\e 
+\o ERROR (ADE-2709): Evaluation of output 'Poles' returned 'nil' for point:'2' test:'DC_AC'
+\o 	Expression:'pzFrequencyAndRealFilter(getData("poles" ?result "pz"))'.
+\o Ensure that the definition of output is correct.
+\o 
+\o 
+\o *Info*    Run complete for Point ID (10 2) on testbench [ DC_AC ].
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o *Info*    Run start for Point ID (10 10) on testbench [ DC_AC ].
+\o 
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o 
+\o *Info*    Netlist Directory =
+\o           /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/Interactive.29/10/DC_AC/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/Interactive.29/10/DC_AC
+\o 
+\o 
+\o *Info*    Creating Netlist for Point ID (10 10)
+\o 
+\o generate netlist...
+\o function ansCdlCompPrim redefined
+\o function ansCdlCompPrim redefined
+\o Begin Incremental Netlisting Nov 22 11:57:46 2025
+\o End netlisting Nov 22 11:57:46 2025
+\o 
+\o 	The netlist is up to date.
+\o 	Time taken to compare the design with netlist:   0.0s
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o 
+\o *Info*    Running simulation on testbench [ DC_AC ] for Point ID (10
+\o           10).
+\o 
+\o Delete psf data in /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/Interactive.29/10/DC_AC/psf.
+\o compose simulator input file...
+\o       ...successful.
+\o start simulator if needed...
+\o       ...successful.
+\o simulate...
+\o To view the simulator output, right-click on the test name, result 
+\o name, or any value in the "Results" tab of the Outputs section and 
+\o choose "Output Log" menu option.
+\o INFO (ADE-3071): Simulation completed successfully.
+\o reading simulation data...
+\o       ...successful.
+\o *Info*    Client has finished evaluating ... 
+\o 
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/Interactive.29/10/DC_AC. Use results() for a list of available results.
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/Interactive.29/10/DC_AC. Use results() for a list of available results.
+\e *Error* 
+\e  Error in locating poles-zeros. Ensure that poles and zeros exist in this simualtion data.
+\e 
+\o ERROR (ADE-2709): Evaluation of output 'Zeros' returned 'nil' for point:'10' test:'DC_AC'
+\o 	Expression:'pzFrequencyAndRealFilter(getData("zeros" ?result "pz"))'.
+\o Ensure that the definition of output is correct.
+\o 
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/Interactive.29/10/DC_AC. Use results() for a list of available results.
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/Interactive.29/10/DC_AC. Use results() for a list of available results.
+\e *Error* 
+\e  Error in locating poles-zeros. Ensure that poles and zeros exist in this simualtion data.
+\e 
+\o ERROR (ADE-2709): Evaluation of output 'Poles' returned 'nil' for point:'10' test:'DC_AC'
+\o 	Expression:'pzFrequencyAndRealFilter(getData("poles" ?result "pz"))'.
+\o Ensure that the definition of output is correct.
+\o 
+\o 
+\o *Info*    Run complete for Point ID (10 10) on testbench [ DC_AC ].
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o *Info*    Run start for Point ID (10 17) on testbench [ DC_AC ].
+\o 
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var VDD = "1.98"
+\o Setting var temperature = "85"
+\o Setting temp(T) = 85
+\o 
+\o *Info*    Netlist Directory =
+\o           /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/Interactive.29/17/DC_AC/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/Interactive.29/17/DC_AC
+\o 
+\o 
+\o *Info*    Creating Netlist for Point ID (10 17)
+\o 
+\o generate netlist...
+\o function ansCdlCompPrim redefined
+\o function ansCdlCompPrim redefined
+\o Begin Incremental Netlisting Nov 22 11:57:50 2025
+\o End netlisting Nov 22 11:57:50 2025
+\o 
+\o 	The netlist is up to date.
+\o 	Time taken to compare the design with netlist:   0.0s
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o 
+\o *Info*    Running simulation on testbench [ DC_AC ] for Point ID (10
+\o           17).
+\o 
+\o Delete psf data in /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/Interactive.29/17/DC_AC/psf.
+\o compose simulator input file...
+\o       ...successful.
+\o start simulator if needed...
+\o       ...successful.
+\o simulate...
+\o To view the simulator output, right-click on the test name, result 
+\o name, or any value in the "Results" tab of the Outputs section and 
+\o choose "Output Log" menu option.
+\o INFO (ADE-3071): Simulation completed successfully.
+\o reading simulation data...
+\o       ...successful.
+\o *Info*    Client has finished evaluating ... 
+\o 
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/Interactive.29/17/DC_AC. Use results() for a list of available results.
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/Interactive.29/17/DC_AC. Use results() for a list of available results.
+\e *Error* 
+\e  Error in locating poles-zeros. Ensure that poles and zeros exist in this simualtion data.
+\e 
+\o ERROR (ADE-2709): Evaluation of output 'Zeros' returned 'nil' for point:'17' test:'DC_AC'
+\o 	Expression:'pzFrequencyAndRealFilter(getData("zeros" ?result "pz"))'.
+\o Ensure that the definition of output is correct.
+\o 
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/Interactive.29/17/DC_AC. Use results() for a list of available results.
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/Interactive.29/17/DC_AC. Use results() for a list of available results.
+\e *Error* 
+\e  Error in locating poles-zeros. Ensure that poles and zeros exist in this simualtion data.
+\e 
+\o ERROR (ADE-2709): Evaluation of output 'Poles' returned 'nil' for point:'17' test:'DC_AC'
+\o 	Expression:'pzFrequencyAndRealFilter(getData("poles" ?result "pz"))'.
+\o Ensure that the definition of output is correct.
+\o 
+\o 
+\o *Info*    Run complete for Point ID (10 17) on testbench [ DC_AC ].
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o *Info*    Run start for Point ID (10 30) on testbench [ DC_AC ].
+\o 
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var VDD = "1.62"
+\o Setting var temperature = "-40"
+\o Setting temp(T) = -40
+\o 
+\o *Info*    Netlist Directory =
+\o           /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/Interactive.29/30/DC_AC/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/Interactive.29/30/DC_AC
+\o 
+\o 
+\o *Info*    Creating Netlist for Point ID (10 30)
+\o 
+\o generate netlist...
+\o function ansCdlCompPrim redefined
+\o function ansCdlCompPrim redefined
+\o Begin Incremental Netlisting Nov 22 11:57:55 2025
+\o End netlisting Nov 22 11:57:55 2025
+\o 
+\o 	The netlist is up to date.
+\o 	Time taken to compare the design with netlist:   0.0s
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o 
+\o *Info*    Running simulation on testbench [ DC_AC ] for Point ID (10
+\o           30).
+\o 
+\o Delete psf data in /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/Interactive.29/30/DC_AC/psf.
+\o compose simulator input file...
+\o       ...successful.
+\o start simulator if needed...
+\o       ...successful.
+\o simulate...
+\o To view the simulator output, right-click on the test name, result 
+\o name, or any value in the "Results" tab of the Outputs section and 
+\o choose "Output Log" menu option.
+\# Memory report: Maximum memory size now 18,269 MB at UTC 2025.11.22 11:57:59.460
+\o INFO (ADE-3071): Simulation completed successfully.
+\o reading simulation data...
+\o       ...successful.
+\o *Info*    Client has finished evaluating ... 
+\o 
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/Interactive.29/30/DC_AC. Use results() for a list of available results.
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/Interactive.29/30/DC_AC. Use results() for a list of available results.
+\e *Error* 
+\e  Error in locating poles-zeros. Ensure that poles and zeros exist in this simualtion data.
+\e 
+\o ERROR (ADE-2709): Evaluation of output 'Zeros' returned 'nil' for point:'30' test:'DC_AC'
+\o 	Expression:'pzFrequencyAndRealFilter(getData("zeros" ?result "pz"))'.
+\o Ensure that the definition of output is correct.
+\o 
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/Interactive.29/30/DC_AC. Use results() for a list of available results.
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/Interactive.29/30/DC_AC. Use results() for a list of available results.
+\e *Error* 
+\e  Error in locating poles-zeros. Ensure that poles and zeros exist in this simualtion data.
+\e 
+\o ERROR (ADE-2709): Evaluation of output 'Poles' returned 'nil' for point:'30' test:'DC_AC'
+\o 	Expression:'pzFrequencyAndRealFilter(getData("poles" ?result "pz"))'.
+\o Ensure that the definition of output is correct.
+\o 
+\o 
+\o *Info*    Run complete for Point ID (10 30) on testbench [ DC_AC ].
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o *Info*    Run start for Point ID (10 37) on testbench [ DC_AC ].
+\o 
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var VDD = "1.98"
+\o Setting var temperature = "85"
+\o Setting temp(T) = 85
+\o 
+\o *Info*    Netlist Directory =
+\o           /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/Interactive.29/37/DC_AC/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/Interactive.29/37/DC_AC
+\o 
+\o 
+\o *Info*    Creating Netlist for Point ID (10 37)
+\o 
+\o generate netlist...
+\o function ansCdlCompPrim redefined
+\o function ansCdlCompPrim redefined
+\o Begin Incremental Netlisting Nov 22 11:58:00 2025
+\o End netlisting Nov 22 11:58:00 2025
+\o 
+\o 	The netlist is up to date.
+\o 	Time taken to compare the design with netlist:   0.0s
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o 
+\o *Info*    Running simulation on testbench [ DC_AC ] for Point ID (10
+\o           37).
+\o 
+\o Delete psf data in /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/Interactive.29/37/DC_AC/psf.
+\o compose simulator input file...
+\o       ...successful.
+\o start simulator if needed...
+\o       ...successful.
+\o simulate...
+\o To view the simulator output, right-click on the test name, result 
+\o name, or any value in the "Results" tab of the Outputs section and 
+\o choose "Output Log" menu option.
+\o INFO (ADE-3071): Simulation completed successfully.
+\o reading simulation data...
+\o       ...successful.
+\o *Info*    Client has finished evaluating ... 
+\o 
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/Interactive.29/37/DC_AC. Use results() for a list of available results.
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/Interactive.29/37/DC_AC. Use results() for a list of available results.
+\e *Error* 
+\e  Error in locating poles-zeros. Ensure that poles and zeros exist in this simualtion data.
+\e 
+\o ERROR (ADE-2709): Evaluation of output 'Zeros' returned 'nil' for point:'37' test:'DC_AC'
+\o 	Expression:'pzFrequencyAndRealFilter(getData("zeros" ?result "pz"))'.
+\o Ensure that the definition of output is correct.
+\o 
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/Interactive.29/37/DC_AC. Use results() for a list of available results.
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/Interactive.29/37/DC_AC. Use results() for a list of available results.
+\e *Error* 
+\e  Error in locating poles-zeros. Ensure that poles and zeros exist in this simualtion data.
+\e 
+\o ERROR (ADE-2709): Evaluation of output 'Poles' returned 'nil' for point:'37' test:'DC_AC'
+\o 	Expression:'pzFrequencyAndRealFilter(getData("poles" ?result "pz"))'.
+\o Ensure that the definition of output is correct.
+\o 
+\o 
+\o *Info*    Run complete for Point ID (10 37) on testbench [ DC_AC ].
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o *Info*    Run start for Point ID (10 43) on testbench [ DC_AC ].
+\o 
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var VDD = "1.62"
+\o 
+\o *Info*    Netlist Directory =
+\o           /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/Interactive.29/43/DC_AC/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/Interactive.29/43/DC_AC
+\o 
+\o 
+\o *Info*    Creating Netlist for Point ID (10 43)
+\o 
+\o generate netlist...
+\o function ansCdlCompPrim redefined
+\o function ansCdlCompPrim redefined
+\o Begin Incremental Netlisting Nov 22 11:58:04 2025
+\o End netlisting Nov 22 11:58:04 2025
+\o 
+\o 	The netlist is up to date.
+\o 	Time taken to compare the design with netlist:   0.0s
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o 
+\o *Info*    Running simulation on testbench [ DC_AC ] for Point ID (10
+\o           43).
+\o 
+\o Delete psf data in /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/Interactive.29/43/DC_AC/psf.
+\o compose simulator input file...
+\o       ...successful.
+\o start simulator if needed...
+\o       ...successful.
+\o simulate...
+\o To view the simulator output, right-click on the test name, result 
+\o name, or any value in the "Results" tab of the Outputs section and 
+\o choose "Output Log" menu option.
+\o INFO (ADE-3071): Simulation completed successfully.
+\o reading simulation data...
+\o       ...successful.
+\o *Info*    Client has finished evaluating ... 
+\o 
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/Interactive.29/43/DC_AC. Use results() for a list of available results.
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/Interactive.29/43/DC_AC. Use results() for a list of available results.
+\e *Error* 
+\e  Error in locating poles-zeros. Ensure that poles and zeros exist in this simualtion data.
+\e 
+\o ERROR (ADE-2709): Evaluation of output 'Zeros' returned 'nil' for point:'43' test:'DC_AC'
+\o 	Expression:'pzFrequencyAndRealFilter(getData("zeros" ?result "pz"))'.
+\o Ensure that the definition of output is correct.
+\o 
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/Interactive.29/43/DC_AC. Use results() for a list of available results.
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/Interactive.29/43/DC_AC. Use results() for a list of available results.
+\e *Error* 
+\e  Error in locating poles-zeros. Ensure that poles and zeros exist in this simualtion data.
+\e 
+\o ERROR (ADE-2709): Evaluation of output 'Poles' returned 'nil' for point:'43' test:'DC_AC'
+\o 	Expression:'pzFrequencyAndRealFilter(getData("poles" ?result "pz"))'.
+\o Ensure that the definition of output is correct.
+\o 
+\o 
+\o *Info*    Run complete for Point ID (10 43) on testbench [ DC_AC ].
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o *Info*    Run start for Point ID (10 50) on testbench [ DC_AC ].
+\o 
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var temperature = "-40"
+\o Setting temp(T) = -40
+\o 
+\o *Info*    Netlist Directory =
+\o           /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/Interactive.29/50/DC_AC/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/Interactive.29/50/DC_AC
+\o 
+\o 
+\o *Info*    Creating Netlist for Point ID (10 50)
+\o 
+\o generate netlist...
+\o function ansCdlCompPrim redefined
+\o function ansCdlCompPrim redefined
+\o Begin Incremental Netlisting Nov 22 11:58:08 2025
+\o End netlisting Nov 22 11:58:08 2025
+\o 
+\o 	The netlist is up to date.
+\o 	Time taken to compare the design with netlist:   0.0s
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o 
+\o *Info*    Running simulation on testbench [ DC_AC ] for Point ID (10
+\o           50).
+\o 
+\o Delete psf data in /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/Interactive.29/50/DC_AC/psf.
+\o compose simulator input file...
+\o       ...successful.
+\o start simulator if needed...
+\o       ...successful.
+\o simulate...
+\o To view the simulator output, right-click on the test name, result 
+\o name, or any value in the "Results" tab of the Outputs section and 
+\o choose "Output Log" menu option.
+\o INFO (ADE-3071): Simulation completed successfully.
+\o reading simulation data...
+\o       ...successful.
+\o *Info*    Client has finished evaluating ... 
+\o 
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/Interactive.29/50/DC_AC. Use results() for a list of available results.
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/Interactive.29/50/DC_AC. Use results() for a list of available results.
+\e *Error* 
+\e  Error in locating poles-zeros. Ensure that poles and zeros exist in this simualtion data.
+\e 
+\o ERROR (ADE-2709): Evaluation of output 'Zeros' returned 'nil' for point:'50' test:'DC_AC'
+\o 	Expression:'pzFrequencyAndRealFilter(getData("zeros" ?result "pz"))'.
+\o Ensure that the definition of output is correct.
+\o 
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/Interactive.29/50/DC_AC. Use results() for a list of available results.
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/Interactive.29/50/DC_AC. Use results() for a list of available results.
+\e *Error* 
+\e  Error in locating poles-zeros. Ensure that poles and zeros exist in this simualtion data.
+\e 
+\o ERROR (ADE-2709): Evaluation of output 'Poles' returned 'nil' for point:'50' test:'DC_AC'
+\o 	Expression:'pzFrequencyAndRealFilter(getData("poles" ?result "pz"))'.
+\o Ensure that the definition of output is correct.
+\o 
+\o 
+\o *Info*    Run complete for Point ID (10 50) on testbench [ DC_AC ].
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o *Info*    Run start for Point ID (10 58) on testbench [ DC_AC ].
+\o 
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o 
+\o *Info*    Netlist Directory =
+\o           /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/Interactive.29/58/DC_AC/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/Interactive.29/58/DC_AC
+\o 
+\o 
+\o *Info*    Creating Netlist for Point ID (10 58)
+\o 
+\o generate netlist...
+\o function ansCdlCompPrim redefined
+\o function ansCdlCompPrim redefined
+\o Begin Incremental Netlisting Nov 22 11:58:13 2025
+\o End netlisting Nov 22 11:58:13 2025
+\o 
+\o 	The netlist is up to date.
+\o 	Time taken to compare the design with netlist:   0.0s
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o 
+\o *Info*    Running simulation on testbench [ DC_AC ] for Point ID (10
+\o           58).
+\o 
+\o Delete psf data in /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/Interactive.29/58/DC_AC/psf.
+\o compose simulator input file...
+\o       ...successful.
+\o start simulator if needed...
+\o       ...successful.
+\o simulate...
+\o To view the simulator output, right-click on the test name, result 
+\o name, or any value in the "Results" tab of the Outputs section and 
+\o choose "Output Log" menu option.
+\o INFO (ADE-3071): Simulation completed successfully.
+\o reading simulation data...
+\o       ...successful.
+\o *Info*    Client has finished evaluating ... 
+\o 
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/Interactive.29/58/DC_AC. Use results() for a list of available results.
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/Interactive.29/58/DC_AC. Use results() for a list of available results.
+\e *Error* 
+\e  Error in locating poles-zeros. Ensure that poles and zeros exist in this simualtion data.
+\e 
+\o ERROR (ADE-2709): Evaluation of output 'Zeros' returned 'nil' for point:'58' test:'DC_AC'
+\o 	Expression:'pzFrequencyAndRealFilter(getData("zeros" ?result "pz"))'.
+\o Ensure that the definition of output is correct.
+\o 
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/Interactive.29/58/DC_AC. Use results() for a list of available results.
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/Interactive.29/58/DC_AC. Use results() for a list of available results.
+\e *Error* 
+\e  Error in locating poles-zeros. Ensure that poles and zeros exist in this simualtion data.
+\e 
+\o ERROR (ADE-2709): Evaluation of output 'Poles' returned 'nil' for point:'58' test:'DC_AC'
+\o 	Expression:'pzFrequencyAndRealFilter(getData("poles" ?result "pz"))'.
+\o Ensure that the definition of output is correct.
+\o 
+\o 
+\o *Info*    Run complete for Point ID (10 58) on testbench [ DC_AC ].
+\o 
+\o 
+\o 
+\o 
+\o 
+\# Memory report: Maximum memory size now 18,631 MB at UTC 2025.11.22 12:00:58.808
+\o Simulation design variables differ from those on the cellView,
+\o they have been saved in the file "/tmp/saved-design-variables".
+\o To save future changes, copy variables to cellView before exiting.
+\o 
+\o 
+\o *Info*    Configuring the session ...
+\o 
+\o 	Library      = LAB4
+\o 	Cell         = final_amp_tb
+\o 	View         = schematic
+\o 	Simulator    = spectre
+\o 	State Path   = $AXL_SETUPDB_DIR/test_states
+\o 	State Name   = DC_AC_none_Interactive.30
+\o 	Results DB   = /home/saul/projects/FIL3601/LAB4/final_amp_tb/adexl/results/data/Interactive.30.rdb
+\o 	Results Dir  = /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/Interactive.30/1/DC_AC
+\o 	Results Loc  = /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data
+\o 	Project Dir  = /home/saul/projects/FIL3601/Sim
+\o 	Setup DB loc = /home/saul/projects/FIL3601/LAB4/final_amp_tb/adexl
+\o 	File Encoding = 0
+\o 
+\o 
+\o 
+\o *Info*    The auto suspension is disabled.
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o *Info*    Run start for Point ID (11 1) on testbench [ DC_AC ].
+\o 
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var IS = "1"
+\o Setting var IS_AMP = "0.7u"
+\o Setting var IS_FREQ = "1M"
+\o Setting var IS_PULSE = "0"
+\o Setting var VDD = "1.8"
+\o Setting var VDD_PULSE = "0"
+\o Setting var temperature = "27"
+\o Setting temp(T) = 27
+\o 
+\o *Info*    Netlist Directory =
+\o           /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/Interactive.30/1/DC_AC/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/Interactive.30/1/DC_AC
+\o 
+\o 
+\o *Info*    Creating Netlist for Point ID (11 1)
+\o 
+\o generate netlist...
+\o function ansCdlCompPrim redefined
+\o function ansCdlCompPrim redefined
+\o Begin Incremental Netlisting Nov 22 12:01:31 2025
+\o End netlisting Nov 22 12:01:31 2025
+\o 
+\o 	The netlist is up to date.
+\o 	Time taken to compare the design with netlist:   0.0s
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o 
+\o *Info*    Running simulation on testbench [ DC_AC ] for Point ID (11
+\o           1).
+\o 
+\o Delete psf data in /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/Interactive.30/1/DC_AC/psf.
+\o compose simulator input file...
+\o       ...successful.
+\o start simulator if needed...
+\o       ...successful.
+\o simulate...
+\o To view the simulator output, right-click on the test name, result 
+\o name, or any value in the "Results" tab of the Outputs section and 
+\o choose "Output Log" menu option.
+\o INFO (ADE-3071): Simulation completed successfully.
+\o reading simulation data...
+\o       ...successful.
+\o *Info*    Client has finished evaluating ... 
+\o 
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/Interactive.30/1/DC_AC. Use results() for a list of available results.
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/Interactive.30/1/DC_AC. Use results() for a list of available results.
+\e *Error* 
+\e  Error in locating poles-zeros. Ensure that poles and zeros exist in this simualtion data.
+\e 
+\o ERROR (ADE-2709): Evaluation of output 'Zeros' returned 'nil' for point:'1' test:'DC_AC'
+\o 	Expression:'pzFrequencyAndRealFilter(getData("zeros" ?result "pz"))'.
+\o Ensure that the definition of output is correct.
+\o 
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/Interactive.30/1/DC_AC. Use results() for a list of available results.
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/Interactive.30/1/DC_AC. Use results() for a list of available results.
+\e *Error* 
+\e  Error in locating poles-zeros. Ensure that poles and zeros exist in this simualtion data.
+\e 
+\o ERROR (ADE-2709): Evaluation of output 'Poles' returned 'nil' for point:'1' test:'DC_AC'
+\o 	Expression:'pzFrequencyAndRealFilter(getData("poles" ?result "pz"))'.
+\o Ensure that the definition of output is correct.
+\o 
+\o 
+\o *Info*    Run complete for Point ID (11 1) on testbench [ DC_AC ].
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o *Info*    Run start for Point ID (11 16) on testbench [ DC_AC ].
+\o 
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var VDD = "1.62"
+\o 
+\o *Info*    Netlist Directory =
+\o           /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/Interactive.30/16/DC_AC/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/Interactive.30/16/DC_AC
+\o 
+\o 
+\o *Info*    Creating Netlist for Point ID (11 16)
+\o 
+\o generate netlist...
+\o function ansCdlCompPrim redefined
+\o function ansCdlCompPrim redefined
+\o Begin Incremental Netlisting Nov 22 12:01:39 2025
+\o End netlisting Nov 22 12:01:39 2025
+\o 
+\o 	The netlist is up to date.
+\o 	Time taken to compare the design with netlist:   0.0s
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o 
+\o *Info*    Running simulation on testbench [ DC_AC ] for Point ID (11
+\o           16).
+\o 
+\o Delete psf data in /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/Interactive.30/16/DC_AC/psf.
+\o compose simulator input file...
+\o       ...successful.
+\o start simulator if needed...
+\o       ...successful.
+\o simulate...
+\o To view the simulator output, right-click on the test name, result 
+\o name, or any value in the "Results" tab of the Outputs section and 
+\o choose "Output Log" menu option.
+\o INFO (ADE-3071): Simulation completed successfully.
+\o reading simulation data...
+\o       ...successful.
+\o *Info*    Client has finished evaluating ... 
+\o 
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/Interactive.30/16/DC_AC. Use results() for a list of available results.
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/Interactive.30/16/DC_AC. Use results() for a list of available results.
+\e *Error* 
+\e  Error in locating poles-zeros. Ensure that poles and zeros exist in this simualtion data.
+\e 
+\o ERROR (ADE-2709): Evaluation of output 'Zeros' returned 'nil' for point:'16' test:'DC_AC'
+\o 	Expression:'pzFrequencyAndRealFilter(getData("zeros" ?result "pz"))'.
+\o Ensure that the definition of output is correct.
+\o 
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/Interactive.30/16/DC_AC. Use results() for a list of available results.
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/Interactive.30/16/DC_AC. Use results() for a list of available results.
+\e *Error* 
+\e  Error in locating poles-zeros. Ensure that poles and zeros exist in this simualtion data.
+\e 
+\o ERROR (ADE-2709): Evaluation of output 'Poles' returned 'nil' for point:'16' test:'DC_AC'
+\o 	Expression:'pzFrequencyAndRealFilter(getData("poles" ?result "pz"))'.
+\o Ensure that the definition of output is correct.
+\o 
+\o 
+\o *Info*    Run complete for Point ID (11 16) on testbench [ DC_AC ].
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o *Info*    Run start for Point ID (11 24) on testbench [ DC_AC ].
+\o 
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o 
+\o *Info*    Netlist Directory =
+\o           /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/Interactive.30/24/DC_AC/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/Interactive.30/24/DC_AC
+\o 
+\o 
+\o *Info*    Creating Netlist for Point ID (11 24)
+\o 
+\o generate netlist...
+\o function ansCdlCompPrim redefined
+\o function ansCdlCompPrim redefined
+\o Begin Incremental Netlisting Nov 22 12:01:43 2025
+\o End netlisting Nov 22 12:01:43 2025
+\o 
+\o 	The netlist is up to date.
+\o 	Time taken to compare the design with netlist:   0.0s
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o 
+\o *Info*    Running simulation on testbench [ DC_AC ] for Point ID (11
+\o           24).
+\o 
+\o Delete psf data in /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/Interactive.30/24/DC_AC/psf.
+\o compose simulator input file...
+\o       ...successful.
+\o start simulator if needed...
+\o       ...successful.
+\o simulate...
+\o To view the simulator output, right-click on the test name, result 
+\o name, or any value in the "Results" tab of the Outputs section and 
+\o choose "Output Log" menu option.
+\o INFO (ADE-3071): Simulation completed successfully.
+\o reading simulation data...
+\o       ...successful.
+\o *Info*    Client has finished evaluating ... 
+\o 
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/Interactive.30/24/DC_AC. Use results() for a list of available results.
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/Interactive.30/24/DC_AC. Use results() for a list of available results.
+\e *Error* 
+\e  Error in locating poles-zeros. Ensure that poles and zeros exist in this simualtion data.
+\e 
+\o ERROR (ADE-2709): Evaluation of output 'Zeros' returned 'nil' for point:'24' test:'DC_AC'
+\o 	Expression:'pzFrequencyAndRealFilter(getData("zeros" ?result "pz"))'.
+\o Ensure that the definition of output is correct.
+\o 
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/Interactive.30/24/DC_AC. Use results() for a list of available results.
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/Interactive.30/24/DC_AC. Use results() for a list of available results.
+\e *Error* 
+\e  Error in locating poles-zeros. Ensure that poles and zeros exist in this simualtion data.
+\e 
+\o ERROR (ADE-2709): Evaluation of output 'Poles' returned 'nil' for point:'24' test:'DC_AC'
+\o 	Expression:'pzFrequencyAndRealFilter(getData("poles" ?result "pz"))'.
+\o Ensure that the definition of output is correct.
+\o 
+\o 
+\o *Info*    Run complete for Point ID (11 24) on testbench [ DC_AC ].
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o *Info*    Run start for Point ID (11 32) on testbench [ DC_AC ].
+\o 
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o 
+\o *Info*    Netlist Directory =
+\o           /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/Interactive.30/32/DC_AC/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/Interactive.30/32/DC_AC
+\o 
+\o 
+\o *Info*    Creating Netlist for Point ID (11 32)
+\o 
+\o generate netlist...
+\o function ansCdlCompPrim redefined
+\o function ansCdlCompPrim redefined
+\o Begin Incremental Netlisting Nov 22 12:01:48 2025
+\o End netlisting Nov 22 12:01:48 2025
+\o 
+\o 	The netlist is up to date.
+\o 	Time taken to compare the design with netlist:   0.0s
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o 
+\o *Info*    Running simulation on testbench [ DC_AC ] for Point ID (11
+\o           32).
+\o 
+\o Delete psf data in /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/Interactive.30/32/DC_AC/psf.
+\o compose simulator input file...
+\o       ...successful.
+\o start simulator if needed...
+\o       ...successful.
+\o simulate...
+\o To view the simulator output, right-click on the test name, result 
+\o name, or any value in the "Results" tab of the Outputs section and 
+\o choose "Output Log" menu option.
+\o INFO (ADE-3071): Simulation completed successfully.
+\o reading simulation data...
+\o       ...successful.
+\o *Info*    Client has finished evaluating ... 
+\o 
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/Interactive.30/32/DC_AC. Use results() for a list of available results.
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/Interactive.30/32/DC_AC. Use results() for a list of available results.
+\e *Error* 
+\e  Error in locating poles-zeros. Ensure that poles and zeros exist in this simualtion data.
+\e 
+\o ERROR (ADE-2709): Evaluation of output 'Zeros' returned 'nil' for point:'32' test:'DC_AC'
+\o 	Expression:'pzFrequencyAndRealFilter(getData("zeros" ?result "pz"))'.
+\o Ensure that the definition of output is correct.
+\o 
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/Interactive.30/32/DC_AC. Use results() for a list of available results.
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/Interactive.30/32/DC_AC. Use results() for a list of available results.
+\e *Error* 
+\e  Error in locating poles-zeros. Ensure that poles and zeros exist in this simualtion data.
+\e 
+\o ERROR (ADE-2709): Evaluation of output 'Poles' returned 'nil' for point:'32' test:'DC_AC'
+\o 	Expression:'pzFrequencyAndRealFilter(getData("poles" ?result "pz"))'.
+\o Ensure that the definition of output is correct.
+\o 
+\o 
+\o *Info*    Run complete for Point ID (11 32) on testbench [ DC_AC ].
+\o 
+\o 
+\o 
+\o 
+\o 
+\# Memory report: using         479 MB, process size 2,282 MB at UTC 2025.11.22 12:01:53.372
+\# Memory report: Maximum memory size now 18,242 MB at UTC 2025.11.22 12:01:57.808
+\# Memory report: Maximum memory size now 18,637 MB at UTC 2025.11.22 12:03:07.807
+\o Simulation design variables differ from those on the cellView,
+\o they have been saved in the file "/tmp/saved-design-variables".
+\o To save future changes, copy variables to cellView before exiting.
+\o 
+\o 
+\o *Info*    Configuring the session ...
+\o 
+\o 	Library      = LAB4
+\o 	Cell         = final_amp_tb
+\o 	View         = schematic
+\o 	Simulator    = spectre
+\o 	State Path   = $AXL_SETUPDB_DIR/test_states
+\o 	State Name   = DC_AC_MC_DC_AC:1_state_MonteCarlo.0
+\o 	Results DB   = /home/saul/projects/FIL3601/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.0.rdb
+\o 	Results Dir  = /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.0/1/DC_AC_MC
+\o 	Results Loc  = /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data
+\o 	Project Dir  = /home/saul/projects/FIL3601/Sim
+\o 	Setup DB loc = /home/saul/projects/FIL3601/LAB4/final_amp_tb/adexl
+\o 	File Encoding = 0
+\o 
+\o 
+\o 
+\o *Info*    The auto suspension is disabled.
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o *Info*    Run start for Point ID (12 4) on testbench [ DC_AC_MC ].
+\o 
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var IS = "1"
+\o Setting var IS_AMP = "0.7u"
+\o Setting var IS_FREQ = "1M"
+\o Setting var IS_PULSE = "0"
+\o Setting var VDD = "1.8"
+\o Setting var VDD_PULSE = "0"
+\o Setting var temperature = "27"
+\o Setting temp(T) = 27
+\o 
+\o *Info*    Netlist Directory =
+\o           /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.0/4/DC_AC_MC/groupRunDataDir/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.0/4/DC_AC_MC/groupRunDataDir
+\o 
+\o 
+\o *Info*    Creating Netlist for Point ID (12 4)
+\o 
+\o generate netlist...
+\o function ansCdlCompPrim redefined
+\o function ansCdlCompPrim redefined
+\o Initializing the control file using cp:
+\o     cp /opt/tools/cadence/installs/IC618/tools.lnx86/dfII/etc/si/control.spectre /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.0/4/DC_AC_MC/groupRunDataDir/netlist/control
+\o Copying Spectre source file 'spectre.inp'
+\o Copying Spectre command file 'spectre.sim'
+\o Begin Incremental Netlisting Nov 22 12:06:20 2025
+\o Loading json.cxt 
+\o End netlisting Nov 22 12:06:20 2025
+\o 
+\o Netlisting Statistics:
+\o 	Number of components:   28
+\o 
+\o 	Elapsed time:          0.0s
+\o Errors: 0	Warnings: 0
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o 
+\o *Info*    Running simulation on testbench [ DC_AC_MC ] for Point ID
+\o           (12 4).
+\o 
+\o *Info*    Spectre controlMode is set "batch" due to monte carlo run.
+\o 
+\o Delete psf data in /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.0/4/DC_AC_MC/groupRunDataDir/psf.
+\o generate netlist...
+\o function ansCdlCompPrim redefined
+\o function ansCdlCompPrim redefined
+\o Begin Incremental Netlisting Nov 22 12:06:21 2025
+\o End netlisting Nov 22 12:06:21 2025
+\o 
+\o 	The netlist is up to date.
+\o 	Time taken to compare the design with netlist:   0.0s
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o start simulator if needed...
+\o       ...successful.
+\o simulate...
+\o To view the simulator output, right-click on the test name, result 
+\o name, or any value in the "Results" tab of the Outputs section and 
+\o choose "Output Log" menu option.
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.0/4/DC_AC_MC/groupRunDataDir/psf/mc1_separate/004/. Use results() for a list of available results.
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.0/4/DC_AC_MC/groupRunDataDir/psf/mc1_separate/004/. Use results() for a list of available results.
+\e *Error* 
+\e  Error in locating poles-zeros. Ensure that poles and zeros exist in this simualtion data.
+\e 
+\o ERROR (ADE-2709): Evaluation of output 'Zeros' returned 'nil' for point:'4' test:'DC_AC_MC'
+\o 	Expression:'pzFrequencyAndRealFilter(getData("zeros" ?result "pz"))'.
+\o Ensure that the definition of output is correct.
+\o 
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.0/4/DC_AC_MC/groupRunDataDir/psf/mc1_separate/004/. Use results() for a list of available results.
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.0/4/DC_AC_MC/groupRunDataDir/psf/mc1_separate/004/. Use results() for a list of available results.
+\e *Error* 
+\e  Error in locating poles-zeros. Ensure that poles and zeros exist in this simualtion data.
+\e 
+\o ERROR (ADE-2709): Evaluation of output 'Poles' returned 'nil' for point:'4' test:'DC_AC_MC'
+\o 	Expression:'pzFrequencyAndRealFilter(getData("poles" ?result "pz"))'.
+\o Ensure that the definition of output is correct.
+\o 
+\o *Info*    Client has finished evaluating ... 
+\o 
+\o 
+\o *Info*    Run complete for Point ID (12 4) on testbench [ DC_AC_MC ].
+\o 
+\o 
+\o 
+\o 
+\o 
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.0/4/DC_AC_MC/groupRunDataDir/psf/mc1_separate/005/. Use results() for a list of available results.
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.0/4/DC_AC_MC/groupRunDataDir/psf/mc1_separate/005/. Use results() for a list of available results.
+\e *Error* 
+\e  Error in locating poles-zeros. Ensure that poles and zeros exist in this simualtion data.
+\e 
+\o ERROR (ADE-2709): Evaluation of output 'Zeros' returned 'nil' for point:'5' test:'DC_AC_MC'
+\o 	Expression:'pzFrequencyAndRealFilter(getData("zeros" ?result "pz"))'.
+\o Ensure that the definition of output is correct.
+\o 
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.0/4/DC_AC_MC/groupRunDataDir/psf/mc1_separate/005/. Use results() for a list of available results.
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.0/4/DC_AC_MC/groupRunDataDir/psf/mc1_separate/005/. Use results() for a list of available results.
+\e *Error* 
+\e  Error in locating poles-zeros. Ensure that poles and zeros exist in this simualtion data.
+\e 
+\o ERROR (ADE-2709): Evaluation of output 'Poles' returned 'nil' for point:'5' test:'DC_AC_MC'
+\o 	Expression:'pzFrequencyAndRealFilter(getData("poles" ?result "pz"))'.
+\o Ensure that the definition of output is correct.
+\o 
+\o *Info*    Client has finished evaluating ... 
+\o 
+\o 
+\o *Info*    Run complete for Point ID (12 5) on testbench [ DC_AC_MC ].
+\o 
+\o 
+\o 
+\o 
+\o 
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.0/4/DC_AC_MC/groupRunDataDir/psf/mc1_separate/006/. Use results() for a list of available results.
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.0/4/DC_AC_MC/groupRunDataDir/psf/mc1_separate/006/. Use results() for a list of available results.
+\e *Error* 
+\e  Error in locating poles-zeros. Ensure that poles and zeros exist in this simualtion data.
+\e 
+\o ERROR (ADE-2709): Evaluation of output 'Zeros' returned 'nil' for point:'6' test:'DC_AC_MC'
+\o 	Expression:'pzFrequencyAndRealFilter(getData("zeros" ?result "pz"))'.
+\o Ensure that the definition of output is correct.
+\o 
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.0/4/DC_AC_MC/groupRunDataDir/psf/mc1_separate/006/. Use results() for a list of available results.
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.0/4/DC_AC_MC/groupRunDataDir/psf/mc1_separate/006/. Use results() for a list of available results.
+\e *Error* 
+\e  Error in locating poles-zeros. Ensure that poles and zeros exist in this simualtion data.
+\e 
+\o ERROR (ADE-2709): Evaluation of output 'Poles' returned 'nil' for point:'6' test:'DC_AC_MC'
+\o 	Expression:'pzFrequencyAndRealFilter(getData("poles" ?result "pz"))'.
+\o Ensure that the definition of output is correct.
+\o 
 \o INFO (ADE-3071): Simulation completed successfully.
 \o reading simulation data...
 \o       ...successful.
 \o *Info*    Client has finished evaluating ... 
 \o 
 \o 
-\o *Info*    Run complete for Point ID (8 1) on testbench [ LoopGain ].
+\o *Info*    Run complete for Point ID (12 6) on testbench [ DC_AC_MC ].
 \o 
 \o 
 \o 
 \o 
 \o 
-\# Available memory:         20,078 MB at UTC 2025.11.13 09:31:07.009
-\# Memory report: Maximum memory size now 20,542 MB at UTC 2025.11.13 09:31:07.009
-\# Thread usage report: 22 active threads, active load 1.40 at UTC 2025.11.13 09:31:07.009
+\o *Info*    Monte Carlo Simulation completed successfully...
+\o Simulation design variables differ from those on the cellView,
+\o they have been saved in the file "/tmp/saved-design-variables".
+\o To save future changes, copy variables to cellView before exiting.
+\o 
+\o 
+\o *Info*    Configuring the session ...
+\o 
+\o 	Library      = LAB4
+\o 	Cell         = final_amp_tb
+\o 	View         = schematic
+\o 	Simulator    = spectre
+\o 	State Path   = $AXL_SETUPDB_DIR/test_states
+\o 	State Name   = DC_AC_MC_DC_AC:1_state_MonteCarlo.1
+\o 	Results DB   = /home/saul/projects/FIL3601/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.1.rdb
+\o 	Results Dir  = /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.1/1/DC_AC_MC
+\o 	Results Loc  = /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data
+\o 	Project Dir  = /home/saul/projects/FIL3601/Sim
+\o 	Setup DB loc = /home/saul/projects/FIL3601/LAB4/final_amp_tb/adexl
+\o 	File Encoding = 0
+\o 
+\o 
+\o 
+\o *Info*    The auto suspension is disabled.
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o *Info*    Run start for Point ID (13 4) on testbench [ DC_AC_MC ].
+\o 
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var IS = "1"
+\o Setting var IS_AMP = "0.7u"
+\o Setting var IS_FREQ = "1M"
+\o Setting var IS_PULSE = "0"
+\o Setting var VDD = "1.8"
+\o Setting var VDD_PULSE = "0"
+\o Setting var temperature = "27"
+\o Setting temp(T) = 27
+\o 
+\o *Info*    Netlist Directory =
+\o           /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.1/4/DC_AC_MC/groupRunDataDir/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.1/4/DC_AC_MC/groupRunDataDir
+\o 
+\o 
+\o *Info*    Creating Netlist for Point ID (13 4)
+\o 
+\o generate netlist...
+\o function ansCdlCompPrim redefined
+\o function ansCdlCompPrim redefined
+\o Begin Incremental Netlisting Nov 22 12:07:36 2025
+\o End netlisting Nov 22 12:07:36 2025
+\o 
+\o 	The netlist is up to date.
+\o 	Time taken to compare the design with netlist:   0.0s
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o 
+\o *Info*    Running simulation on testbench [ DC_AC_MC ] for Point ID
+\o           (13 4).
+\o 
+\o *Info*    Spectre controlMode is set "batch" due to monte carlo run.
+\o 
+\o Delete psf data in /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.1/4/DC_AC_MC/groupRunDataDir/psf.
+\o generate netlist...
+\o function ansCdlCompPrim redefined
+\o function ansCdlCompPrim redefined
+\o Begin Incremental Netlisting Nov 22 12:07:37 2025
+\o End netlisting Nov 22 12:07:37 2025
+\o 
+\o 	The netlist is up to date.
+\o 	Time taken to compare the design with netlist:   0.0s
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o start simulator if needed...
+\o       ...successful.
+\o simulate...
+\o To view the simulator output, right-click on the test name, result 
+\o name, or any value in the "Results" tab of the Outputs section and 
+\o choose "Output Log" menu option.
+\o INFO (ADE-3071): Simulation completed successfully.
+\o reading simulation data...
+\o       ...successful.
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.1/4/DC_AC_MC/groupRunDataDir/psf/mc1_separate/004/. Use results() for a list of available results.
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.1/4/DC_AC_MC/groupRunDataDir/psf/mc1_separate/004/. Use results() for a list of available results.
+\e *Error* 
+\e  Error in locating poles-zeros. Ensure that poles and zeros exist in this simualtion data.
+\e 
+\o ERROR (ADE-2709): Evaluation of output 'Zeros' returned 'nil' for point:'4' test:'DC_AC_MC'
+\o 	Expression:'pzFrequencyAndRealFilter(getData("zeros" ?result "pz"))'.
+\o Ensure that the definition of output is correct.
+\o 
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.1/4/DC_AC_MC/groupRunDataDir/psf/mc1_separate/004/. Use results() for a list of available results.
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.1/4/DC_AC_MC/groupRunDataDir/psf/mc1_separate/004/. Use results() for a list of available results.
+\e *Error* 
+\e  Error in locating poles-zeros. Ensure that poles and zeros exist in this simualtion data.
+\e 
+\o ERROR (ADE-2709): Evaluation of output 'Poles' returned 'nil' for point:'4' test:'DC_AC_MC'
+\o 	Expression:'pzFrequencyAndRealFilter(getData("poles" ?result "pz"))'.
+\o Ensure that the definition of output is correct.
+\o 
+\o *Info*    Client has finished evaluating ... 
+\o 
+\o 
+\o *Info*    Run complete for Point ID (13 4) on testbench [ DC_AC_MC ].
+\o 
+\o 
+\o 
+\o 
+\o 
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.1/4/DC_AC_MC/groupRunDataDir/psf/mc1_separate/005/. Use results() for a list of available results.
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.1/4/DC_AC_MC/groupRunDataDir/psf/mc1_separate/005/. Use results() for a list of available results.
+\e *Error* 
+\e  Error in locating poles-zeros. Ensure that poles and zeros exist in this simualtion data.
+\e 
+\o ERROR (ADE-2709): Evaluation of output 'Zeros' returned 'nil' for point:'5' test:'DC_AC_MC'
+\o 	Expression:'pzFrequencyAndRealFilter(getData("zeros" ?result "pz"))'.
+\o Ensure that the definition of output is correct.
+\o 
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.1/4/DC_AC_MC/groupRunDataDir/psf/mc1_separate/005/. Use results() for a list of available results.
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.1/4/DC_AC_MC/groupRunDataDir/psf/mc1_separate/005/. Use results() for a list of available results.
+\e *Error* 
+\e  Error in locating poles-zeros. Ensure that poles and zeros exist in this simualtion data.
+\e 
+\o ERROR (ADE-2709): Evaluation of output 'Poles' returned 'nil' for point:'5' test:'DC_AC_MC'
+\o 	Expression:'pzFrequencyAndRealFilter(getData("poles" ?result "pz"))'.
+\o Ensure that the definition of output is correct.
+\o 
+\o *Info*    Client has finished evaluating ... 
+\o 
+\o 
+\o *Info*    Run complete for Point ID (13 5) on testbench [ DC_AC_MC ].
+\o 
+\o 
+\o 
+\o 
+\o 
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.1/4/DC_AC_MC/groupRunDataDir/psf/mc1_separate/006/. Use results() for a list of available results.
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.1/4/DC_AC_MC/groupRunDataDir/psf/mc1_separate/006/. Use results() for a list of available results.
+\e *Error* 
+\e  Error in locating poles-zeros. Ensure that poles and zeros exist in this simualtion data.
+\e 
+\o ERROR (ADE-2709): Evaluation of output 'Zeros' returned 'nil' for point:'6' test:'DC_AC_MC'
+\o 	Expression:'pzFrequencyAndRealFilter(getData("zeros" ?result "pz"))'.
+\o Ensure that the definition of output is correct.
+\o 
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.1/4/DC_AC_MC/groupRunDataDir/psf/mc1_separate/006/. Use results() for a list of available results.
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.1/4/DC_AC_MC/groupRunDataDir/psf/mc1_separate/006/. Use results() for a list of available results.
+\e *Error* 
+\e  Error in locating poles-zeros. Ensure that poles and zeros exist in this simualtion data.
+\e 
+\o ERROR (ADE-2709): Evaluation of output 'Poles' returned 'nil' for point:'6' test:'DC_AC_MC'
+\o 	Expression:'pzFrequencyAndRealFilter(getData("poles" ?result "pz"))'.
+\o Ensure that the definition of output is correct.
+\o 
+\o *Info*    Client has finished evaluating ... 
+\o 
+\o 
+\o *Info*    Run complete for Point ID (13 6) on testbench [ DC_AC_MC ].
+\o 
+\o 
+\o 
+\o 
+\o 
+\o *Info*    Monte Carlo Simulation completed successfully...
+\o Simulation design variables differ from those on the cellView,
+\o they have been saved in the file "/tmp/saved-design-variables".
+\o To save future changes, copy variables to cellView before exiting.
+\o 
+\o 
+\o *Info*    Configuring the session ...
+\o 
+\o 	Library      = LAB4
+\o 	Cell         = final_amp_tb
+\o 	View         = schematic
+\o 	Simulator    = spectre
+\o 	State Path   = $AXL_SETUPDB_DIR/test_states
+\o 	State Name   = DC_AC_MC_DC_AC:1_state_MonteCarlo.2
+\o 	Results DB   = /home/saul/projects/FIL3601/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.2.rdb
+\o 	Results Dir  = /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.2/1/DC_AC_MC
+\o 	Results Loc  = /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data
+\o 	Project Dir  = /home/saul/projects/FIL3601/Sim
+\o 	Setup DB loc = /home/saul/projects/FIL3601/LAB4/final_amp_tb/adexl
+\o 	File Encoding = 0
+\o 
+\o 
+\o 
+\o *Info*    The auto suspension is disabled.
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o *Info*    Run start for Point ID (14 14) on testbench [ DC_AC_MC ].
+\o 
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var IS = "1"
+\o Setting var IS_AMP = "0.7u"
+\o Setting var IS_FREQ = "1M"
+\o Setting var IS_PULSE = "0"
+\o Setting var VDD = "1.8"
+\o Setting var VDD_PULSE = "0"
+\o Setting var temperature = "27"
+\o Setting temp(T) = 27
+\o 
+\o *Info*    Netlist Directory =
+\o           /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.2/14/DC_AC_MC/groupRunDataDir/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.2/14/DC_AC_MC/groupRunDataDir
+\o 
+\o 
+\o *Info*    Creating Netlist for Point ID (14 14)
+\o 
+\o generate netlist...
+\o function ansCdlCompPrim redefined
+\o function ansCdlCompPrim redefined
+\o Begin Incremental Netlisting Nov 22 12:08:42 2025
+\o End netlisting Nov 22 12:08:42 2025
+\o 
+\o 	The netlist is up to date.
+\o 	Time taken to compare the design with netlist:   0.0s
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o 
+\o *Info*    Running simulation on testbench [ DC_AC_MC ] for Point ID
+\o           (14 14).
+\o 
+\o *Info*    Spectre controlMode is set "batch" due to monte carlo run.
+\o 
+\o Delete psf data in /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.2/14/DC_AC_MC/groupRunDataDir/psf.
+\o generate netlist...
+\o function ansCdlCompPrim redefined
+\o function ansCdlCompPrim redefined
+\o Begin Incremental Netlisting Nov 22 12:08:43 2025
+\o End netlisting Nov 22 12:08:43 2025
+\o 
+\o 	The netlist is up to date.
+\o 	Time taken to compare the design with netlist:   0.0s
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o start simulator if needed...
+\o       ...successful.
+\o simulate...
+\o To view the simulator output, right-click on the test name, result 
+\o name, or any value in the "Results" tab of the Outputs section and 
+\o choose "Output Log" menu option.
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.2/14/DC_AC_MC/groupRunDataDir/psf/mc1_separate/014/. Use results() for a list of available results.
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.2/14/DC_AC_MC/groupRunDataDir/psf/mc1_separate/014/. Use results() for a list of available results.
+\e *Error* 
+\e  Error in locating poles-zeros. Ensure that poles and zeros exist in this simualtion data.
+\e 
+\o ERROR (ADE-2709): Evaluation of output 'Zeros' returned 'nil' for point:'14' test:'DC_AC_MC'
+\o 	Expression:'pzFrequencyAndRealFilter(getData("zeros" ?result "pz"))'.
+\o Ensure that the definition of output is correct.
+\o 
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.2/14/DC_AC_MC/groupRunDataDir/psf/mc1_separate/014/. Use results() for a list of available results.
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.2/14/DC_AC_MC/groupRunDataDir/psf/mc1_separate/014/. Use results() for a list of available results.
+\e *Error* 
+\e  Error in locating poles-zeros. Ensure that poles and zeros exist in this simualtion data.
+\e 
+\o ERROR (ADE-2709): Evaluation of output 'Poles' returned 'nil' for point:'14' test:'DC_AC_MC'
+\o 	Expression:'pzFrequencyAndRealFilter(getData("poles" ?result "pz"))'.
+\o Ensure that the definition of output is correct.
+\o 
+\o *Info*    Client has finished evaluating ... 
+\o 
+\o 
+\o *Info*    Run complete for Point ID (14 14) on testbench [ DC_AC_MC ].
+\o 
+\o 
+\o 
+\o 
+\o 
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.2/14/DC_AC_MC/groupRunDataDir/psf/mc1_separate/015/. Use results() for a list of available results.
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.2/14/DC_AC_MC/groupRunDataDir/psf/mc1_separate/015/. Use results() for a list of available results.
+\e *Error* 
+\e  Error in locating poles-zeros. Ensure that poles and zeros exist in this simualtion data.
+\e 
+\o ERROR (ADE-2709): Evaluation of output 'Zeros' returned 'nil' for point:'15' test:'DC_AC_MC'
+\o 	Expression:'pzFrequencyAndRealFilter(getData("zeros" ?result "pz"))'.
+\o Ensure that the definition of output is correct.
+\o 
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.2/14/DC_AC_MC/groupRunDataDir/psf/mc1_separate/015/. Use results() for a list of available results.
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.2/14/DC_AC_MC/groupRunDataDir/psf/mc1_separate/015/. Use results() for a list of available results.
+\e *Error* 
+\e  Error in locating poles-zeros. Ensure that poles and zeros exist in this simualtion data.
+\e 
+\o ERROR (ADE-2709): Evaluation of output 'Poles' returned 'nil' for point:'15' test:'DC_AC_MC'
+\o 	Expression:'pzFrequencyAndRealFilter(getData("poles" ?result "pz"))'.
+\o Ensure that the definition of output is correct.
+\o 
+\o *Info*    Client has finished evaluating ... 
+\o 
+\o 
+\o *Info*    Run complete for Point ID (14 15) on testbench [ DC_AC_MC ].
+\o 
+\o 
+\o 
+\o 
+\o 
+\o INFO (ADE-3071): Simulation completed successfully.
+\o reading simulation data...
+\o       ...successful.
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.2/14/DC_AC_MC/groupRunDataDir/psf/mc1_separate/016/. Use results() for a list of available results.
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.2/14/DC_AC_MC/groupRunDataDir/psf/mc1_separate/016/. Use results() for a list of available results.
+\e *Error* 
+\e  Error in locating poles-zeros. Ensure that poles and zeros exist in this simualtion data.
+\e 
+\o ERROR (ADE-2709): Evaluation of output 'Zeros' returned 'nil' for point:'16' test:'DC_AC_MC'
+\o 	Expression:'pzFrequencyAndRealFilter(getData("zeros" ?result "pz"))'.
+\o Ensure that the definition of output is correct.
+\o 
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.2/14/DC_AC_MC/groupRunDataDir/psf/mc1_separate/016/. Use results() for a list of available results.
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.2/14/DC_AC_MC/groupRunDataDir/psf/mc1_separate/016/. Use results() for a list of available results.
+\e *Error* 
+\e  Error in locating poles-zeros. Ensure that poles and zeros exist in this simualtion data.
+\e 
+\o ERROR (ADE-2709): Evaluation of output 'Poles' returned 'nil' for point:'16' test:'DC_AC_MC'
+\o 	Expression:'pzFrequencyAndRealFilter(getData("poles" ?result "pz"))'.
+\o Ensure that the definition of output is correct.
+\o 
+\o *Info*    Client has finished evaluating ... 
+\o 
+\o 
+\o *Info*    Run complete for Point ID (14 16) on testbench [ DC_AC_MC ].
+\o 
+\o 
+\o 
+\o 
+\o 
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.2/14/DC_AC_MC/groupRunDataDir/psf/mc1_separate/017/. Use results() for a list of available results.
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.2/14/DC_AC_MC/groupRunDataDir/psf/mc1_separate/017/. Use results() for a list of available results.
+\e *Error* 
+\e  Error in locating poles-zeros. Ensure that poles and zeros exist in this simualtion data.
+\e 
+\o ERROR (ADE-2709): Evaluation of output 'Zeros' returned 'nil' for point:'17' test:'DC_AC_MC'
+\o 	Expression:'pzFrequencyAndRealFilter(getData("zeros" ?result "pz"))'.
+\o Ensure that the definition of output is correct.
+\o 
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.2/14/DC_AC_MC/groupRunDataDir/psf/mc1_separate/017/. Use results() for a list of available results.
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.2/14/DC_AC_MC/groupRunDataDir/psf/mc1_separate/017/. Use results() for a list of available results.
+\e *Error* 
+\e  Error in locating poles-zeros. Ensure that poles and zeros exist in this simualtion data.
+\e 
+\o ERROR (ADE-2709): Evaluation of output 'Poles' returned 'nil' for point:'17' test:'DC_AC_MC'
+\o 	Expression:'pzFrequencyAndRealFilter(getData("poles" ?result "pz"))'.
+\o Ensure that the definition of output is correct.
+\o 
+\o *Info*    Client has finished evaluating ... 
+\o 
+\o 
+\o *Info*    Run complete for Point ID (14 17) on testbench [ DC_AC_MC ].
+\o 
+\o 
+\o 
+\o 
+\o 
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.2/14/DC_AC_MC/groupRunDataDir/psf/mc1_separate/018/. Use results() for a list of available results.
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.2/14/DC_AC_MC/groupRunDataDir/psf/mc1_separate/018/. Use results() for a list of available results.
+\e *Error* 
+\e  Error in locating poles-zeros. Ensure that poles and zeros exist in this simualtion data.
+\e 
+\o ERROR (ADE-2709): Evaluation of output 'Zeros' returned 'nil' for point:'18' test:'DC_AC_MC'
+\o 	Expression:'pzFrequencyAndRealFilter(getData("zeros" ?result "pz"))'.
+\o Ensure that the definition of output is correct.
+\o 
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.2/14/DC_AC_MC/groupRunDataDir/psf/mc1_separate/018/. Use results() for a list of available results.
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.2/14/DC_AC_MC/groupRunDataDir/psf/mc1_separate/018/. Use results() for a list of available results.
+\e *Error* 
+\e  Error in locating poles-zeros. Ensure that poles and zeros exist in this simualtion data.
+\e 
+\o ERROR (ADE-2709): Evaluation of output 'Poles' returned 'nil' for point:'18' test:'DC_AC_MC'
+\o 	Expression:'pzFrequencyAndRealFilter(getData("poles" ?result "pz"))'.
+\o Ensure that the definition of output is correct.
+\o 
+\o *Info*    Client has finished evaluating ... 
+\o 
+\o 
+\o *Info*    Run complete for Point ID (14 18) on testbench [ DC_AC_MC ].
+\o 
+\o 
+\o 
+\o 
+\o 
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.2/14/DC_AC_MC/groupRunDataDir/psf/mc1_separate/019/. Use results() for a list of available results.
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.2/14/DC_AC_MC/groupRunDataDir/psf/mc1_separate/019/. Use results() for a list of available results.
+\e *Error* 
+\e  Error in locating poles-zeros. Ensure that poles and zeros exist in this simualtion data.
+\e 
+\o ERROR (ADE-2709): Evaluation of output 'Zeros' returned 'nil' for point:'19' test:'DC_AC_MC'
+\o 	Expression:'pzFrequencyAndRealFilter(getData("zeros" ?result "pz"))'.
+\o Ensure that the definition of output is correct.
+\o 
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.2/14/DC_AC_MC/groupRunDataDir/psf/mc1_separate/019/. Use results() for a list of available results.
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.2/14/DC_AC_MC/groupRunDataDir/psf/mc1_separate/019/. Use results() for a list of available results.
+\e *Error* 
+\e  Error in locating poles-zeros. Ensure that poles and zeros exist in this simualtion data.
+\e 
+\o ERROR (ADE-2709): Evaluation of output 'Poles' returned 'nil' for point:'19' test:'DC_AC_MC'
+\o 	Expression:'pzFrequencyAndRealFilter(getData("poles" ?result "pz"))'.
+\o Ensure that the definition of output is correct.
+\o 
+\o *Info*    Client has finished evaluating ... 
+\o 
+\o 
+\o *Info*    Run complete for Point ID (14 19) on testbench [ DC_AC_MC ].
+\o 
+\o 
+\o 
+\o 
+\o 
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.2/14/DC_AC_MC/groupRunDataDir/psf/mc1_separate/020/. Use results() for a list of available results.
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.2/14/DC_AC_MC/groupRunDataDir/psf/mc1_separate/020/. Use results() for a list of available results.
+\e *Error* 
+\e  Error in locating poles-zeros. Ensure that poles and zeros exist in this simualtion data.
+\e 
+\o ERROR (ADE-2709): Evaluation of output 'Zeros' returned 'nil' for point:'20' test:'DC_AC_MC'
+\o 	Expression:'pzFrequencyAndRealFilter(getData("zeros" ?result "pz"))'.
+\o Ensure that the definition of output is correct.
+\o 
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.2/14/DC_AC_MC/groupRunDataDir/psf/mc1_separate/020/. Use results() for a list of available results.
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.2/14/DC_AC_MC/groupRunDataDir/psf/mc1_separate/020/. Use results() for a list of available results.
+\e *Error* 
+\e  Error in locating poles-zeros. Ensure that poles and zeros exist in this simualtion data.
+\e 
+\o ERROR (ADE-2709): Evaluation of output 'Poles' returned 'nil' for point:'20' test:'DC_AC_MC'
+\o 	Expression:'pzFrequencyAndRealFilter(getData("poles" ?result "pz"))'.
+\o Ensure that the definition of output is correct.
+\o 
+\o *Info*    Client has finished evaluating ... 
+\o 
+\o 
+\o *Info*    Run complete for Point ID (14 20) on testbench [ DC_AC_MC ].
+\o 
+\o 
+\o 
+\o 
+\o 
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.2/14/DC_AC_MC/groupRunDataDir/psf/mc1_separate/021/. Use results() for a list of available results.
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.2/14/DC_AC_MC/groupRunDataDir/psf/mc1_separate/021/. Use results() for a list of available results.
+\e *Error* 
+\e  Error in locating poles-zeros. Ensure that poles and zeros exist in this simualtion data.
+\e 
+\o ERROR (ADE-2709): Evaluation of output 'Zeros' returned 'nil' for point:'21' test:'DC_AC_MC'
+\o 	Expression:'pzFrequencyAndRealFilter(getData("zeros" ?result "pz"))'.
+\o Ensure that the definition of output is correct.
+\o 
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.2/14/DC_AC_MC/groupRunDataDir/psf/mc1_separate/021/. Use results() for a list of available results.
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.2/14/DC_AC_MC/groupRunDataDir/psf/mc1_separate/021/. Use results() for a list of available results.
+\e *Error* 
+\e  Error in locating poles-zeros. Ensure that poles and zeros exist in this simualtion data.
+\e 
+\o ERROR (ADE-2709): Evaluation of output 'Poles' returned 'nil' for point:'21' test:'DC_AC_MC'
+\o 	Expression:'pzFrequencyAndRealFilter(getData("poles" ?result "pz"))'.
+\o Ensure that the definition of output is correct.
+\o 
+\o *Info*    Client has finished evaluating ... 
+\o 
+\o 
+\o *Info*    Run complete for Point ID (14 21) on testbench [ DC_AC_MC ].
+\o 
+\o 
+\o 
+\o 
+\o 
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.2/14/DC_AC_MC/groupRunDataDir/psf/mc1_separate/022/. Use results() for a list of available results.
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.2/14/DC_AC_MC/groupRunDataDir/psf/mc1_separate/022/. Use results() for a list of available results.
+\e *Error* 
+\e  Error in locating poles-zeros. Ensure that poles and zeros exist in this simualtion data.
+\e 
+\o ERROR (ADE-2709): Evaluation of output 'Zeros' returned 'nil' for point:'22' test:'DC_AC_MC'
+\o 	Expression:'pzFrequencyAndRealFilter(getData("zeros" ?result "pz"))'.
+\o Ensure that the definition of output is correct.
+\o 
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.2/14/DC_AC_MC/groupRunDataDir/psf/mc1_separate/022/. Use results() for a list of available results.
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.2/14/DC_AC_MC/groupRunDataDir/psf/mc1_separate/022/. Use results() for a list of available results.
+\e *Error* 
+\e  Error in locating poles-zeros. Ensure that poles and zeros exist in this simualtion data.
+\e 
+\o ERROR (ADE-2709): Evaluation of output 'Poles' returned 'nil' for point:'22' test:'DC_AC_MC'
+\o 	Expression:'pzFrequencyAndRealFilter(getData("poles" ?result "pz"))'.
+\o Ensure that the definition of output is correct.
+\o 
+\o *Info*    Client has finished evaluating ... 
+\o 
+\o 
+\o *Info*    Run complete for Point ID (14 22) on testbench [ DC_AC_MC ].
+\o 
+\o 
+\o 
+\o 
+\o 
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.2/14/DC_AC_MC/groupRunDataDir/psf/mc1_separate/023/. Use results() for a list of available results.
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.2/14/DC_AC_MC/groupRunDataDir/psf/mc1_separate/023/. Use results() for a list of available results.
+\e *Error* 
+\e  Error in locating poles-zeros. Ensure that poles and zeros exist in this simualtion data.
+\e 
+\o ERROR (ADE-2709): Evaluation of output 'Zeros' returned 'nil' for point:'23' test:'DC_AC_MC'
+\o 	Expression:'pzFrequencyAndRealFilter(getData("zeros" ?result "pz"))'.
+\o Ensure that the definition of output is correct.
+\o 
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.2/14/DC_AC_MC/groupRunDataDir/psf/mc1_separate/023/. Use results() for a list of available results.
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.2/14/DC_AC_MC/groupRunDataDir/psf/mc1_separate/023/. Use results() for a list of available results.
+\e *Error* 
+\e  Error in locating poles-zeros. Ensure that poles and zeros exist in this simualtion data.
+\e 
+\o ERROR (ADE-2709): Evaluation of output 'Poles' returned 'nil' for point:'23' test:'DC_AC_MC'
+\o 	Expression:'pzFrequencyAndRealFilter(getData("poles" ?result "pz"))'.
+\o Ensure that the definition of output is correct.
+\o 
+\o *Info*    Client has finished evaluating ... 
+\o 
+\o 
+\o *Info*    Run complete for Point ID (14 23) on testbench [ DC_AC_MC ].
+\o 
+\o 
+\o 
+\o 
+\o 
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.2/14/DC_AC_MC/groupRunDataDir/psf/mc1_separate/024/. Use results() for a list of available results.
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.2/14/DC_AC_MC/groupRunDataDir/psf/mc1_separate/024/. Use results() for a list of available results.
+\e *Error* 
+\e  Error in locating poles-zeros. Ensure that poles and zeros exist in this simualtion data.
+\e 
+\o ERROR (ADE-2709): Evaluation of output 'Zeros' returned 'nil' for point:'24' test:'DC_AC_MC'
+\o 	Expression:'pzFrequencyAndRealFilter(getData("zeros" ?result "pz"))'.
+\o Ensure that the definition of output is correct.
+\o 
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.2/14/DC_AC_MC/groupRunDataDir/psf/mc1_separate/024/. Use results() for a list of available results.
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.2/14/DC_AC_MC/groupRunDataDir/psf/mc1_separate/024/. Use results() for a list of available results.
+\e *Error* 
+\e  Error in locating poles-zeros. Ensure that poles and zeros exist in this simualtion data.
+\e 
+\o ERROR (ADE-2709): Evaluation of output 'Poles' returned 'nil' for point:'24' test:'DC_AC_MC'
+\o 	Expression:'pzFrequencyAndRealFilter(getData("poles" ?result "pz"))'.
+\o Ensure that the definition of output is correct.
+\o 
+\o *Info*    Client has finished evaluating ... 
+\o 
+\o 
+\o *Info*    Run complete for Point ID (14 24) on testbench [ DC_AC_MC ].
+\o 
+\o 
+\o 
+\o 
+\o 
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.2/14/DC_AC_MC/groupRunDataDir/psf/mc1_separate/025/. Use results() for a list of available results.
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.2/14/DC_AC_MC/groupRunDataDir/psf/mc1_separate/025/. Use results() for a list of available results.
+\e *Error* 
+\e  Error in locating poles-zeros. Ensure that poles and zeros exist in this simualtion data.
+\e 
+\o ERROR (ADE-2709): Evaluation of output 'Zeros' returned 'nil' for point:'25' test:'DC_AC_MC'
+\o 	Expression:'pzFrequencyAndRealFilter(getData("zeros" ?result "pz"))'.
+\o Ensure that the definition of output is correct.
+\o 
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.2/14/DC_AC_MC/groupRunDataDir/psf/mc1_separate/025/. Use results() for a list of available results.
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.2/14/DC_AC_MC/groupRunDataDir/psf/mc1_separate/025/. Use results() for a list of available results.
+\e *Error* 
+\e  Error in locating poles-zeros. Ensure that poles and zeros exist in this simualtion data.
+\e 
+\o ERROR (ADE-2709): Evaluation of output 'Poles' returned 'nil' for point:'25' test:'DC_AC_MC'
+\o 	Expression:'pzFrequencyAndRealFilter(getData("poles" ?result "pz"))'.
+\o Ensure that the definition of output is correct.
+\o 
+\o *Info*    Client has finished evaluating ... 
+\o 
+\o 
+\o *Info*    Run complete for Point ID (14 25) on testbench [ DC_AC_MC ].
+\o 
+\o 
+\o 
+\o 
+\o 
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.2/14/DC_AC_MC/groupRunDataDir/psf/mc1_separate/026/. Use results() for a list of available results.
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.2/14/DC_AC_MC/groupRunDataDir/psf/mc1_separate/026/. Use results() for a list of available results.
+\e *Error* 
+\e  Error in locating poles-zeros. Ensure that poles and zeros exist in this simualtion data.
+\e 
+\o ERROR (ADE-2709): Evaluation of output 'Zeros' returned 'nil' for point:'26' test:'DC_AC_MC'
+\o 	Expression:'pzFrequencyAndRealFilter(getData("zeros" ?result "pz"))'.
+\o Ensure that the definition of output is correct.
+\o 
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.2/14/DC_AC_MC/groupRunDataDir/psf/mc1_separate/026/. Use results() for a list of available results.
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.2/14/DC_AC_MC/groupRunDataDir/psf/mc1_separate/026/. Use results() for a list of available results.
+\e *Error* 
+\e  Error in locating poles-zeros. Ensure that poles and zeros exist in this simualtion data.
+\e 
+\o ERROR (ADE-2709): Evaluation of output 'Poles' returned 'nil' for point:'26' test:'DC_AC_MC'
+\o 	Expression:'pzFrequencyAndRealFilter(getData("poles" ?result "pz"))'.
+\o Ensure that the definition of output is correct.
+\o 
+\o *Info*    Client has finished evaluating ... 
+\o 
+\o 
+\o *Info*    Run complete for Point ID (14 26) on testbench [ DC_AC_MC ].
+\o 
+\o 
+\o 
+\o 
+\o 
+\o *Info*    Monte Carlo Simulation completed successfully...
 \o Simulation design variables differ from those on the cellView,
 \o they have been saved in the file "/tmp/saved-design-variables".
 \o To save future changes, copy variables to cellView before exiting.
 \# Lic Summary:
-\# [09:36:11.430651] Cdslmd servers:3000@lic08.ug.kth.se
-\# [09:36:11.431155] Feature usage summary:
-\# Memory report: on exit            464 MB, process size 2,267 MB at UTC 2025.11.13 09:36:11.955
-\# Memory report: peak usage         464 MB, process size 2,267 MB
+\# [12:12:41.068192] Cdslmd servers:3000@lic08.ug.kth.se
+\# [12:12:41.068259] Feature usage summary:
+\# Memory report: on exit            521 MB, process size 2,325 MB at UTC 2025.11.22 12:12:41.592
+\# Memory report: peak usage         521 MB, process size 2,325 MB

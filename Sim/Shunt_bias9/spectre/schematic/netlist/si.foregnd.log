@@ -1,2 +1,18 @@
-Begin Incremental Netlisting Nov 21 12:25:56 2025
-End netlisting Nov 21 12:25:56 2025
+Begin Incremental Netlisting Nov 22 20:33:58 2025
+ERROR (OSSHNL-109): The cellview 'LAB4/Shunt_bias9/schematic' has been modified
+since the last extraction. Validate
+that the schematic is correct and run Check
+and Save to correct this error.
+
+End netlisting Nov 22 20:33:58 2025
+Begin Incremental Netlisting Nov 22 20:34:06 2025
+ERROR (OSSHNL-109): The cellview 'LAB4/Shunt_bias9/schematic' has been modified
+since the last extraction. Validate
+that the schematic is correct and run Check
+and Save to correct this error.
+
+End netlisting Nov 22 20:34:06 2025
+Begin Incremental Netlisting Nov 22 20:34:19 2025
+End netlisting Nov 22 20:34:19 2025
+Begin Incremental Netlisting Nov 22 20:37:31 2025
+End netlisting Nov 22 20:37:31 2025

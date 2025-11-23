@@ -1,14 +1,14 @@
-\# Program start time:     UTC 2025.11.12 13:43:48.019
-\# Local time: UTC (UTC+00:00) 2025.11.12 13:43:48.019
+\# Program start time:     UTC 2025.11.22 18:15:44.631
+\# Local time: UTC (UTC+00:00) 2025.11.22 18:15:44.631
 \o Program:		@(#)$CDS: virtuoso version 6.1.8-64b 09/03/2024 19:11 (sjfhw316) $
 \o Hierarchy:		/opt/tools/cadence/installs/IC618/tools.lnx86/dfII/
 \o Sub version:		sub-version  IC6.1.8-64b.500.36  (64-bit addresses)
-\# Command line:	/opt/tools/cadence/installs/IC618/tools.lnx86/dfII/bin/64bit/virtuoso -noautostart -mpssession virtuosoEOpt-9Os2NgYalkzc2608K_92532 -mpshost 58099@edatools -davinciService DaVinciService_92732_1762954251 -log /home/saul/projects/FIL3601/logs_saul/logs1/Job21.log -licenseLockFileName /home/saul/projects/FIL3601/.tmp_saul/.edatools_92732 -interactiveA -interactiveE -interactiveRTT -nostdin -nographE -axlChildIdFlag 21
+\# Command line:	/opt/tools/cadence/installs/IC618/tools.lnx86/dfII/bin/64bit/virtuoso -noautostart -mpssession virtuosoEEUL48Ii08RxP6yEgdARKL_84669 -mpshost 35961@edatools -davinciService DaVinciService_84872_1763833780 -log /home/saul/projects/FIL3601/logs_saul/logs1/Job21.log -licenseLockFileName /home/saul/projects/FIL3601/.tmp_saul/.edatools_84872 -interactiveA -interactiveE -interactiveRTT -nostdin -nographE -axlChildIdFlag 21
 \# Host name (type):	edatools (x86_64)
 \# Operating system:	Linux 6.10.14-linuxkit #1 SMP PREEMPT_DYNAMIC Tue Oct 14 07:34:37 UTC 2025
 \# Linux /etc/issue:	\S
 \# Linux /etc/issue:	Kernel \r on an \m
-\# X display name (WxH):	:887 (1024x868)
+\# X display name (WxH):	:7289 (1024x868)
 \# Available geometry:			TL(0:0) BR(1023:867)
 \# X server:			The X.Org Foundation
 \# Depth of Visual (Root):	24 (24)
@@ -18,11 +18,11 @@
 \# 			current id 0x0, current max 0x1ffffa (2097146)
 \# Max data seg size:	     unlimited
 \# Max process size:	     unlimited
-\# Initial sbrk value:	        662 MB
-\# Available memory:	     21,911 MB
+\# Initial sbrk value:	        878 MB
+\# Available memory:	     20,690 MB
 \# System memory:	     28,093 MB
-\# Maximum memory size:	     27,552 MB
-\# Max mem available:	     22,032 MB
+\# Maximum memory size:	     27,336 MB
+\# Max mem available:	     20,810 MB
 \# Initial memory used:	        120 MB
 \#        process size:	      1,677 MB
 \# Thread usage limits (effective/default):	maxthreads 4294967295/4294967295 maxload 16.00/16.00
@@ -30,8 +30,8 @@
 \# Window Manager:	other
 \# User Name:		saul
 \o Working Directory:	edatools:/home/saul/projects/FIL3601
-\# Process Id:		7656
-\# Container Id:	EOpt-9Os2NgYalkzc2608K
+\# Process Id:		91614
+\# Container Id:	EEUL48Ii08RxP6yEgdARKL
 \o 
 \o COPYRIGHT (C) 1992-2024  CADENCE DESIGN SYSTEMS INC.  ALL RIGHTS RESERVED.
 \o           (C) 1992-2024  UNIX SYSTEMS Laboratories INC.,
@@ -68,23 +68,20 @@
 \o Loading caa.cxt 
 \o Loading amps.cxt 
 \o Loading adexlCore.cxt 
+\# Memory report: using         233 MB, process size 1,878 MB at UTC 2025.11.22 18:15:47.292
 \o Loading adexl.cxt 
-\# Memory report: using         251 MB, process size 1,933 MB at UTC 2025.11.12 13:44:01.151
 \o *Info*    Exporting services from client ... 
 \o 
 \o Loading adexlDM.cxt 
 \o Loading cpf.cxt 
 \o Loading cli.cxt 
 \o Loading lp.cxt 
-\# Available memory:         20,769 MB at UTC 2025.11.12 13:44:02.220
-\# Memory report: Maximum memory size now 21,026 MB at UTC 2025.11.12 13:44:02.220
-\# Thread usage report: 21 active threads, active load 1.40 at UTC 2025.11.12 13:44:02.220
-\o INFO (ELI-00302) Connecting to parent process (session=virtuosoEOpt-9Os2NgYalkzc2608K_92532, host=58099@edatools). Connection mode is ICRP. Total timeout is 180 seconds. Connection timeout is 90 seconds.
+\o INFO (ELI-00302) Connecting to parent process (session=virtuosoEEUL48Ii08RxP6yEgdARKL_84669, host=35961@edatools). Connection mode is ICRP. Total timeout is 180 seconds. Connection timeout is 90 seconds.
 \o INFO (ELI-00303) Step 1: Connecting to parent. Time spent is 0 seconds.
-\o INFO (ELI-00304) The registration of the child 7656 within 90 seconds is being processed...
-\o INFO (ELI-00305) The result of registration is true. Time spent is 1 seconds.
-\o INFO (ELI-00308) The connection has ended. Result is true. Total time spent is 1 seconds.
-\# [13:43:49.512449] Configured Lic search path (22.01-s002): 3000@lic08.ug.kth.se
+\o INFO (ELI-00304) The registration of the child 91614 within 90 seconds is being processed...
+\o INFO (ELI-00305) The result of registration is true. Time spent is 0 seconds.
+\o INFO (ELI-00308) The connection has ended. Result is true. Total time spent is 0 seconds.
+\# [18:15:44.512441] Configured Lic search path (22.01-s002): 3000@lic08.ug.kth.se
 \o Loading .cdsinit for the XH018 X-Fab XKit.
 \o     LOAD xh018_1143 SPECIFIC CALL-BACK ROUTINES
 \o     LOAD ALL AVAILABLE P-CELL FUNCTIONS
@@ -109,13 +106,13 @@
 \o Loading devCheck.cxt 
 \o Loading relXpert.cxt 
 \o Loading vdsil.cxt 
+\# Memory report: using         354 MB, process size 2,041 MB at UTC 2025.11.22 18:15:49.214
 \o Loading hspiceD.cxt 
 \o Loading spectreinl.cxt 
 \o Loading UltraSim.cxt 
 \o Loading msgHandler.cxt 
 \o Loading AMSOSS.cxt 
 \o Loading AMS.cxt 
-\# Memory report: using         365 MB, process size 2,052 MB at UTC 2025.11.12 13:44:05.072
 \o  --> Finished setting the required PDK definitions
 \o  --> Setting the recommended EDA tool defaults...
 \o  --> Finished setting the recommended EDA tool defaults
@@ -127,27 +124,31 @@
 \w *WARNING* could not load font "-*-courier-medium-r-*-*-12-*", using font "fixed"
 \# Loading perfDiag...
 \# (PerfDiag): Set GDB path to environment variable 'gdbPath' (gdb).
-\# Performance Diagnostic tool is installed. You can access PerfDiag from CIW Tools or use the shell command 'cdsPerfDiag -p 7656' to open it when Virtuoso freezes.
+\# Performance Diagnostic tool is installed. You can access PerfDiag from CIW Tools or use the shell command 'cdsPerfDiag -p 91614' to open it when Virtuoso freezes.
 \# (PerfDiag): Use backtrace from GLIBC.
 \w *WARNING* _perfPstackCheck: Cannot find pstack/gstack. Please setup PATH environment variable to pstack/gstack executable.
 \o Loading vqp.cxt 
 \o Loading hdlPkg.cxt 
-\o Loading simui.cxt 
 \o 
 \o 
 \o *Info*    Configuring the session ...
 \o 
-\o 	Library      = LAB1
-\o 	Cell         = GM_ID
+\o Loading simui.cxt 
+\o 	Library      = LAB4
+\o 	Cell         = final_amp_tb
 \o 	View         = schematic
-\o 	Netlist  	  = nil
 \o 	Simulator    = spectre
 \o 	State Path   = $AXL_SETUPDB_DIR/test_states
-\o 	State Name   = DAY2:GM_ID:1_DAY2:GM_ID:1_Nov_12_13_43_42_2025_Ocean.52
-\o 	Results DB   = /home/saul/projects/FIL3601/LAB1/GM_ID/adexl/results/data/Ocean.52.rdb
-\o 	Setup DB loc = /home/saul/projects/FIL3601/LAB1/GM_ID/adexl
+\o 	State Name   = DC_AC_none_Interactive.33
+\o 	Results DB   = /home/saul/projects/FIL3601/LAB4/final_amp_tb/adexl/results/data/Interactive.33.rdb
+\o 	Results Dir  = /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/Interactive.33/1/DC_AC
+\o 	Results Loc  = /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data
+\o 	Project Dir  = /home/saul/projects/FIL3601/Sim
+\o 	Setup DB loc = /home/saul/projects/FIL3601/LAB4/final_amp_tb/adexl
+\o 	File Encoding = 0
 \o 
 \o 
+\o WARNING (ADE-7017): The Spectre run mode needs to be 'batch' when EM/IR analysis is enabled. Automatically setting the run mode to 'batch'.
 \o 
 \o *Info*    The auto suspension is disabled.
 \o 
@@ -169,39 +170,40 @@
 \o 
 \o 
 \o 
-\o *Info*    Run start for Point ID (0 6) on testbench [ DAY2:GM_ID:1 ].
+\o *Info*    Run start for Point ID (3 5) on testbench [ DC_AC ].
 \o 
 \o Resetting statistical vars
 \o 
 \o *Info*    Setting parameter values ...
 \o 
-\o Setting var IDS = "3.16227766n"
-\o Setting var L = "1e-6"
-\o Setting var NF = "80"
-\o Setting var VDS = "0.9"
-\o Setting var WF = "8e-6"
+\o Setting var IS = "1"
+\o Setting var IS_AMP = "0.7u"
+\o Setting var IS_FREQ = "1M"
+\o Setting var IS_PULSE = "0"
+\o Setting var VDD = "1.98"
+\o Setting var VDD_PULSE = "0"
 \o Setting var temperature = "27"
 \o Setting temp(T) = 27
 \o 
 \o *Info*    Netlist Directory =
-\o           /home/saul/projects/FIL3601/Sim/LAB1/GM_ID/adexl/results/data/Ocean.52/6/DAY2:GM_ID:1/netlist
+\o           /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/Interactive.33/5/DC_AC/netlist
 \o 
 \o 
 \o *Info*    Data Directory    =
-\o           /home/saul/projects/FIL3601/Sim/LAB1/GM_ID/adexl/results/data/Ocean.52/6/DAY2:GM_ID:1
+\o           /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/Interactive.33/5/DC_AC
 \o 
 \o 
-\o *Info*    Creating Netlist for Point ID (0 6)
+\o *Info*    Creating Netlist for Point ID (3 5)
 \o 
 \o generate netlist...
 \o Loading hnlInit.cxt 
 \o Loading seCore.cxt 
 \o function ansCdlCompPrim redefined
 \o function ansCdlCompPrim redefined
-\# [13:44:07.099920] Periodic Lic check successful
-\# [13:44:07.099921] Feature usage summary:
-\o Begin Incremental Netlisting Nov 12 13:44:07 2025
-\o End netlisting Nov 12 13:44:07 2025
+\# [18:15:52.471219] Periodic Lic check successful
+\# [18:15:52.471224] Feature usage summary:
+\o Begin Incremental Netlisting Nov 22 18:15:52 2025
+\o End netlisting Nov 22 18:15:52 2025
 \o 
 \o 	The netlist is up to date.
 \o 	Time taken to compare the design with netlist:   0.0s
@@ -209,19 +211,30 @@
 \o compose simulator input file...
 \o       ...successful.
 \o 
-\o *Info*    Running simulation on testbench [ DAY2:GM_ID:1 ] for Point
-\o           ID (0 6).
+\o *Info*    Running simulation on testbench [ DC_AC ] for Point ID (3
+\o           5).
 \o 
-\o Delete psf data in /home/saul/projects/FIL3601/Sim/LAB1/GM_ID/adexl/results/data/Ocean.52/6/DAY2:GM_ID:1/psf.
+\o Delete psf data in /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/Interactive.33/5/DC_AC/psf.
+\o compose simulator input file...
+\o       ...successful.
+\o start simulator if needed...
+\o       ...successful.
 \o simulate...
+\o To view the simulator output, right-click on the test name, result 
+\o name, or any value in the "Results" tab of the Outputs section and 
+\o choose "Output Log" menu option.
+\# Memory report: using         459 MB, process size 2,262 MB at UTC 2025.11.22 18:15:54.128
+\o Loading paraplot.cxt 
+\# Available memory:         18,788 MB at UTC 2025.11.22 18:15:54.609
+\# Memory report: Maximum memory size now 19,246 MB at UTC 2025.11.22 18:15:54.609
+\# Thread usage report: 22 active threads, active load 1.40 at UTC 2025.11.22 18:15:54.609
 \o INFO (ADE-3071): Simulation completed successfully.
 \o reading simulation data...
 \o       ...successful.
 \o *Info*    Client has finished evaluating ... 
 \o 
 \o 
-\o *Info*    Run complete for Point ID (0 6) on testbench [ DAY2:GM_ID:1
-\o           ].
+\o *Info*    Run complete for Point ID (3 5) on testbench [ DC_AC ].
 \o 
 \o 
 \o 
@@ -232,29 +245,29 @@
 \o 
 \o 
 \o 
-\o *Info*    Run start for Point ID (0 14) on testbench [ DAY2:GM_ID:1 ].
+\o *Info*    Run start for Point ID (3 10) on testbench [ DC_AC ].
 \o 
 \o Resetting statistical vars
 \o 
 \o *Info*    Setting parameter values ...
 \o 
-\o Setting var IDS = "19.95262315n"
+\o Setting var VDD = "1.62"
 \o 
 \o *Info*    Netlist Directory =
-\o           /home/saul/projects/FIL3601/Sim/LAB1/GM_ID/adexl/results/data/Ocean.52/14/DAY2:GM_ID:1/netlist
+\o           /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/Interactive.33/10/DC_AC/netlist
 \o 
 \o 
 \o *Info*    Data Directory    =
-\o           /home/saul/projects/FIL3601/Sim/LAB1/GM_ID/adexl/results/data/Ocean.52/14/DAY2:GM_ID:1
+\o           /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/Interactive.33/10/DC_AC
 \o 
 \o 
-\o *Info*    Creating Netlist for Point ID (0 14)
+\o *Info*    Creating Netlist for Point ID (3 10)
 \o 
 \o generate netlist...
 \o function ansCdlCompPrim redefined
 \o function ansCdlCompPrim redefined
-\o Begin Incremental Netlisting Nov 12 13:44:11 2025
-\o End netlisting Nov 12 13:44:11 2025
+\o Begin Incremental Netlisting Nov 22 18:15:58 2025
+\o End netlisting Nov 22 18:15:58 2025
 \o 
 \o 	The netlist is up to date.
 \o 	Time taken to compare the design with netlist:   0.0s
@@ -262,21 +275,25 @@
 \o compose simulator input file...
 \o       ...successful.
 \o 
-\o *Info*    Running simulation on testbench [ DAY2:GM_ID:1 ] for Point
-\o           ID (0 14).
+\o *Info*    Running simulation on testbench [ DC_AC ] for Point ID (3
+\o           10).
 \o 
-\o Delete psf data in /home/saul/projects/FIL3601/Sim/LAB1/GM_ID/adexl/results/data/Ocean.52/14/DAY2:GM_ID:1/psf.
+\o Delete psf data in /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/Interactive.33/10/DC_AC/psf.
+\o compose simulator input file...
+\o       ...successful.
+\o start simulator if needed...
+\o       ...successful.
 \o simulate...
-\# Memory report: Maximum memory size now 19,444 MB at UTC 2025.11.12 13:44:12.406
-\# Thread usage report: 22 active threads, active load 1.40 at UTC 2025.11.12 13:44:12.407
+\o To view the simulator output, right-click on the test name, result 
+\o name, or any value in the "Results" tab of the Outputs section and 
+\o choose "Output Log" menu option.
 \o INFO (ADE-3071): Simulation completed successfully.
 \o reading simulation data...
 \o       ...successful.
 \o *Info*    Client has finished evaluating ... 
 \o 
 \o 
-\o *Info*    Run complete for Point ID (0 14) on testbench [
-\o           DAY2:GM_ID:1 ].
+\o *Info*    Run complete for Point ID (3 10) on testbench [ DC_AC ].
 \o 
 \o 
 \o 
@@ -287,29 +304,28 @@
 \o 
 \o 
 \o 
-\o *Info*    Run start for Point ID (0 24) on testbench [ DAY2:GM_ID:1 ].
+\o *Info*    Run start for Point ID (3 18) on testbench [ DC_AC ].
 \o 
 \o Resetting statistical vars
 \o 
 \o *Info*    Setting parameter values ...
 \o 
-\o Setting var IDS = "199.5262315n"
 \o 
 \o *Info*    Netlist Directory =
-\o           /home/saul/projects/FIL3601/Sim/LAB1/GM_ID/adexl/results/data/Ocean.52/24/DAY2:GM_ID:1/netlist
+\o           /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/Interactive.33/18/DC_AC/netlist
 \o 
 \o 
 \o *Info*    Data Directory    =
-\o           /home/saul/projects/FIL3601/Sim/LAB1/GM_ID/adexl/results/data/Ocean.52/24/DAY2:GM_ID:1
+\o           /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/Interactive.33/18/DC_AC
 \o 
 \o 
-\o *Info*    Creating Netlist for Point ID (0 24)
+\o *Info*    Creating Netlist for Point ID (3 18)
 \o 
 \o generate netlist...
 \o function ansCdlCompPrim redefined
 \o function ansCdlCompPrim redefined
-\o Begin Incremental Netlisting Nov 12 13:44:16 2025
-\o End netlisting Nov 12 13:44:16 2025
+\o Begin Incremental Netlisting Nov 22 18:16:02 2025
+\o End netlisting Nov 22 18:16:02 2025
 \o 
 \o 	The netlist is up to date.
 \o 	Time taken to compare the design with netlist:   0.0s
@@ -317,19 +333,26 @@
 \o compose simulator input file...
 \o       ...successful.
 \o 
-\o *Info*    Running simulation on testbench [ DAY2:GM_ID:1 ] for Point
-\o           ID (0 24).
+\o *Info*    Running simulation on testbench [ DC_AC ] for Point ID (3
+\o           18).
 \o 
-\o Delete psf data in /home/saul/projects/FIL3601/Sim/LAB1/GM_ID/adexl/results/data/Ocean.52/24/DAY2:GM_ID:1/psf.
+\o Delete psf data in /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/Interactive.33/18/DC_AC/psf.
+\o compose simulator input file...
+\o       ...successful.
+\o start simulator if needed...
+\o       ...successful.
 \o simulate...
+\o To view the simulator output, right-click on the test name, result 
+\o name, or any value in the "Results" tab of the Outputs section and 
+\o choose "Output Log" menu option.
+\# Memory report: Maximum memory size now 18,654 MB at UTC 2025.11.22 18:16:04.609
 \o INFO (ADE-3071): Simulation completed successfully.
 \o reading simulation data...
 \o       ...successful.
 \o *Info*    Client has finished evaluating ... 
 \o 
 \o 
-\o *Info*    Run complete for Point ID (0 24) on testbench [
-\o           DAY2:GM_ID:1 ].
+\o *Info*    Run complete for Point ID (3 18) on testbench [ DC_AC ].
 \o 
 \o 
 \o 
@@ -340,29 +363,29 @@
 \o 
 \o 
 \o 
-\o *Info*    Run start for Point ID (0 31) on testbench [ DAY2:GM_ID:1 ].
+\o *Info*    Run start for Point ID (3 25) on testbench [ DC_AC ].
 \o 
 \o Resetting statistical vars
 \o 
 \o *Info*    Setting parameter values ...
 \o 
-\o Setting var IDS = "1u"
+\o Setting var VDD = "1.98"
 \o 
 \o *Info*    Netlist Directory =
-\o           /home/saul/projects/FIL3601/Sim/LAB1/GM_ID/adexl/results/data/Ocean.52/31/DAY2:GM_ID:1/netlist
+\o           /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/Interactive.33/25/DC_AC/netlist
 \o 
 \o 
 \o *Info*    Data Directory    =
-\o           /home/saul/projects/FIL3601/Sim/LAB1/GM_ID/adexl/results/data/Ocean.52/31/DAY2:GM_ID:1
+\o           /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/Interactive.33/25/DC_AC
 \o 
 \o 
-\o *Info*    Creating Netlist for Point ID (0 31)
+\o *Info*    Creating Netlist for Point ID (3 25)
 \o 
 \o generate netlist...
 \o function ansCdlCompPrim redefined
 \o function ansCdlCompPrim redefined
-\o Begin Incremental Netlisting Nov 12 13:44:20 2025
-\o End netlisting Nov 12 13:44:20 2025
+\o Begin Incremental Netlisting Nov 22 18:16:07 2025
+\o End netlisting Nov 22 18:16:07 2025
 \o 
 \o 	The netlist is up to date.
 \o 	Time taken to compare the design with netlist:   0.0s
@@ -370,187 +393,33 @@
 \o compose simulator input file...
 \o       ...successful.
 \o 
-\o *Info*    Running simulation on testbench [ DAY2:GM_ID:1 ] for Point
-\o           ID (0 31).
+\o *Info*    Running simulation on testbench [ DC_AC ] for Point ID (3
+\o           25).
 \o 
-\o Delete psf data in /home/saul/projects/FIL3601/Sim/LAB1/GM_ID/adexl/results/data/Ocean.52/31/DAY2:GM_ID:1/psf.
-\o simulate...
-\# Available memory:         18,707 MB at UTC 2025.11.12 13:44:22.583
-\o INFO (ADE-3071): Simulation completed successfully.
-\o reading simulation data...
-\o       ...successful.
-\o *Info*    Client has finished evaluating ... 
-\o 
-\o 
-\o *Info*    Run complete for Point ID (0 31) on testbench [
-\o           DAY2:GM_ID:1 ].
-\o 
-\o 
-\o 
-\o 
-\o 
-\o 
-\o 
-\o 
-\o 
-\o 
-\o *Info*    Run start for Point ID (0 38) on testbench [ DAY2:GM_ID:1 ].
-\o 
-\o Resetting statistical vars
-\o 
-\o *Info*    Setting parameter values ...
-\o 
-\o Setting var IDS = "5.011872336u"
-\o 
-\o *Info*    Netlist Directory =
-\o           /home/saul/projects/FIL3601/Sim/LAB1/GM_ID/adexl/results/data/Ocean.52/38/DAY2:GM_ID:1/netlist
-\o 
-\o 
-\o *Info*    Data Directory    =
-\o           /home/saul/projects/FIL3601/Sim/LAB1/GM_ID/adexl/results/data/Ocean.52/38/DAY2:GM_ID:1
-\o 
-\o 
-\o *Info*    Creating Netlist for Point ID (0 38)
-\o 
-\o generate netlist...
-\o function ansCdlCompPrim redefined
-\o function ansCdlCompPrim redefined
-\o Begin Incremental Netlisting Nov 12 13:44:25 2025
-\o End netlisting Nov 12 13:44:25 2025
-\o 
-\o 	The netlist is up to date.
-\o 	Time taken to compare the design with netlist:   0.0s
-\o       ...successful.
+\o Delete psf data in /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/Interactive.33/25/DC_AC/psf.
 \o compose simulator input file...
 \o       ...successful.
-\o 
-\o *Info*    Running simulation on testbench [ DAY2:GM_ID:1 ] for Point
-\o           ID (0 38).
-\o 
-\o Delete psf data in /home/saul/projects/FIL3601/Sim/LAB1/GM_ID/adexl/results/data/Ocean.52/38/DAY2:GM_ID:1/psf.
+\o start simulator if needed...
+\o       ...successful.
 \o simulate...
+\o To view the simulator output, right-click on the test name, result 
+\o name, or any value in the "Results" tab of the Outputs section and 
+\o choose "Output Log" menu option.
 \o INFO (ADE-3071): Simulation completed successfully.
 \o reading simulation data...
 \o       ...successful.
 \o *Info*    Client has finished evaluating ... 
 \o 
 \o 
-\o *Info*    Run complete for Point ID (0 38) on testbench [
-\o           DAY2:GM_ID:1 ].
+\o *Info*    Run complete for Point ID (3 25) on testbench [ DC_AC ].
 \o 
 \o 
 \o 
 \o 
 \o 
+\# Memory report: Maximum memory size now 19,027 MB at UTC 2025.11.22 18:18:04.608
+\o Simulation design variables differ from those on the cellView,
+\o they have been saved in the file "/tmp/saved-design-variables".
+\o To save future changes, copy variables to cellView before exiting.
 \o 
-\o 
-\o 
-\o 
-\o 
-\o *Info*    Run start for Point ID (0 46) on testbench [ DAY2:GM_ID:1 ].
-\o 
-\o Resetting statistical vars
-\o 
-\o *Info*    Setting parameter values ...
-\o 
-\o Setting var IDS = "31.6227766u"
-\o 
-\o *Info*    Netlist Directory =
-\o           /home/saul/projects/FIL3601/Sim/LAB1/GM_ID/adexl/results/data/Ocean.52/46/DAY2:GM_ID:1/netlist
-\o 
-\o 
-\o *Info*    Data Directory    =
-\o           /home/saul/projects/FIL3601/Sim/LAB1/GM_ID/adexl/results/data/Ocean.52/46/DAY2:GM_ID:1
-\o 
-\o 
-\o *Info*    Creating Netlist for Point ID (0 46)
-\o 
-\o generate netlist...
-\o function ansCdlCompPrim redefined
-\o function ansCdlCompPrim redefined
-\o Begin Incremental Netlisting Nov 12 13:44:29 2025
-\o End netlisting Nov 12 13:44:29 2025
-\o 
-\o 	The netlist is up to date.
-\o 	Time taken to compare the design with netlist:   0.0s
-\o       ...successful.
-\o compose simulator input file...
-\o       ...successful.
-\o 
-\o *Info*    Running simulation on testbench [ DAY2:GM_ID:1 ] for Point
-\o           ID (0 46).
-\o 
-\o Delete psf data in /home/saul/projects/FIL3601/Sim/LAB1/GM_ID/adexl/results/data/Ocean.52/46/DAY2:GM_ID:1/psf.
-\o simulate...
-\# Memory report: Maximum memory size now 19,060 MB at UTC 2025.11.12 13:44:32.583
-\o INFO (ADE-3071): Simulation completed successfully.
-\o reading simulation data...
-\o       ...successful.
-\o *Info*    Client has finished evaluating ... 
-\o 
-\o 
-\o *Info*    Run complete for Point ID (0 46) on testbench [
-\o           DAY2:GM_ID:1 ].
-\o 
-\o 
-\o 
-\o 
-\o 
-\o 
-\o 
-\o 
-\o 
-\o 
-\o *Info*    Run start for Point ID (0 53) on testbench [ DAY2:GM_ID:1 ].
-\o 
-\o Resetting statistical vars
-\o 
-\o *Info*    Setting parameter values ...
-\o 
-\o Setting var IDS = "158.4893192u"
-\o 
-\o *Info*    Netlist Directory =
-\o           /home/saul/projects/FIL3601/Sim/LAB1/GM_ID/adexl/results/data/Ocean.52/53/DAY2:GM_ID:1/netlist
-\o 
-\o 
-\o *Info*    Data Directory    =
-\o           /home/saul/projects/FIL3601/Sim/LAB1/GM_ID/adexl/results/data/Ocean.52/53/DAY2:GM_ID:1
-\o 
-\o 
-\o *Info*    Creating Netlist for Point ID (0 53)
-\o 
-\o generate netlist...
-\o function ansCdlCompPrim redefined
-\o function ansCdlCompPrim redefined
-\o Begin Incremental Netlisting Nov 12 13:44:33 2025
-\o End netlisting Nov 12 13:44:33 2025
-\o 
-\o 	The netlist is up to date.
-\o 	Time taken to compare the design with netlist:   0.0s
-\o       ...successful.
-\o compose simulator input file...
-\o       ...successful.
-\o 
-\o *Info*    Running simulation on testbench [ DAY2:GM_ID:1 ] for Point
-\o           ID (0 53).
-\o 
-\o Delete psf data in /home/saul/projects/FIL3601/Sim/LAB1/GM_ID/adexl/results/data/Ocean.52/53/DAY2:GM_ID:1/psf.
-\o simulate...
-\o INFO (ADE-3071): Simulation completed successfully.
-\o reading simulation data...
-\o       ...successful.
-\o *Info*    Client has finished evaluating ... 
-\o 
-\o 
-\o *Info*    Run complete for Point ID (0 53) on testbench [
-\o           DAY2:GM_ID:1 ].
-\o 
-\o 
-\o 
-\o 
-\o 
-\# Lic Summary:
-\# [13:44:43.102835] Cdslmd servers:3000@lic08.ug.kth.se
-\# [13:44:43.102938] Feature usage summary:
-\# Memory report: on exit            449 MB, process size 2,253 MB at UTC 2025.11.12 13:44:43.103
-\# Memory report: peak usage         449 MB, process size 2,253 MB
+\o *Info*    Received signal SIGTERM.

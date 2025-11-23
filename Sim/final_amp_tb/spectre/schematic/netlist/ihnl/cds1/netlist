@@ -1,0 +1,12 @@
+
+// Library name: LAB4
+// Cell name: final_amp_tb
+// View name: schematic
+I0 (net1 0 net2 VOUT net3) final_amp
+R2 (0 VG) resistor r=100k
+C0 (VOUT 0) capacitor c=100f
+C4 (VG net2) capacitor c=1u
+C1 (VG 0) capacitor c=2p
+I7 (0 VG) isource mag=IS type=sine
+I24 (0 net1) isource dc=2u type=dc
+V1 (net3 0) vsource dc=VDD type=dc

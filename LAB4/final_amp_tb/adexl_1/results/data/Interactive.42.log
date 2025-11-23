@@ -1,0 +1,80 @@
+Starting Single Run, Sweeps and Corners...
+
+Current time: Sat Nov 22 21:36:25 2025 
+Best design point: 1
+Design specs: 
+	DC_AC	corner	CMOS_VDD_TEMP_RC_0 - 
+	DC_AC	corner	CMOS_VDD_TEMP_RC_1 - 
+	DC_AC	corner	CMOS_VDD_TEMP_RC_2 - 
+	DC_AC	corner	CMOS_VDD_TEMP_RC_3 - 
+	DC_AC	corner	CMOS_VDD_TEMP_RC_4 - 
+	DC_AC	corner	CMOS_VDD_TEMP_RC_5 - 
+	DC_AC	corner	CMOS_VDD_TEMP_RC_6 - 
+	DC_AC	corner	CMOS_VDD_TEMP_RC_7 - 
+	DC_AC	corner	CMOS_VDD_TEMP_RC_8 - 
+	DC_AC	corner	CMOS_VDD_TEMP_RC_9 - 
+	DC_AC	corner	CMOS_VDD_TEMP_RC_10 - 
+	DC_AC	corner	CMOS_VDD_TEMP_RC_11 - 
+	DC_AC	corner	CMOS_VDD_TEMP_RC_12 - 
+	DC_AC	corner	CMOS_VDD_TEMP_RC_13 - 
+	DC_AC	corner	CMOS_VDD_TEMP_RC_14 - 
+	DC_AC	corner	CMOS_VDD_TEMP_RC_15 - 
+	DC_AC	corner	CMOS_VDD_TEMP_RC_16 - 
+	DC_AC	corner	CMOS_VDD_TEMP_RC_17 - 
+	DC_AC	corner	CMOS_VDD_TEMP_RC_18 - 
+	DC_AC	corner	CMOS_VDD_TEMP_RC_19 - 
+	DC_AC	corner	CMOS_VDD_TEMP_RC_20 - 
+	DC_AC	corner	CMOS_VDD_TEMP_RC_21 - 
+	DC_AC	corner	CMOS_VDD_TEMP_RC_22 - 
+	DC_AC	corner	CMOS_VDD_TEMP_RC_23 - 
+	DC_AC	corner	CMOS_VDD_TEMP_RC_24 - 
+	DC_AC	corner	CMOS_VDD_TEMP_RC_25 - 
+	DC_AC	corner	CMOS_VDD_TEMP_RC_26 - 
+	DC_AC	corner	CMOS_VDD_TEMP_RC_27 - 
+	DC_AC	corner	CMOS_VDD_TEMP_RC_28 - 
+	DC_AC	corner	CMOS_VDD_TEMP_RC_29 - 
+	DC_AC	corner	CMOS_VDD_TEMP_RC_30 - 
+	DC_AC	corner	CMOS_VDD_TEMP_RC_31 - 
+	DC_AC	corner	CMOS_VDD_TEMP_RC_32 - 
+	DC_AC	corner	CMOS_VDD_TEMP_RC_33 - 
+	DC_AC	corner	CMOS_VDD_TEMP_RC_34 - 
+	DC_AC	corner	CMOS_VDD_TEMP_RC_35 - 
+	DC_AC	corner	CMOS_VDD_TEMP_RC_36 - 
+	DC_AC	corner	CMOS_VDD_TEMP_RC_37 - 
+	DC_AC	corner	CMOS_VDD_TEMP_RC_38 - 
+	DC_AC	corner	CMOS_VDD_TEMP_RC_39 - 
+	DC_AC	corner	CMOS_VDD_TEMP_RC_40 - 
+	DC_AC	corner	CMOS_VDD_TEMP_RC_41 - 
+	DC_AC	corner	CMOS_VDD_TEMP_RC_42 - 
+	DC_AC	corner	CMOS_VDD_TEMP_RC_43 - 
+	DC_AC	corner	CMOS_VDD_TEMP_RC_44 - 
+	DC_AC	corner	CMOS_VDD_TEMP_RC_45 - 
+	DC_AC	corner	CMOS_VDD_TEMP_RC_46 - 
+	DC_AC	corner	CMOS_VDD_TEMP_RC_47 - 
+	DC_AC	corner	CMOS_VDD_TEMP_RC_48 - 
+	DC_AC	corner	CMOS_VDD_TEMP_RC_49 - 
+	DC_AC	corner	CMOS_VDD_TEMP_RC_50 - 
+	DC_AC	corner	CMOS_VDD_TEMP_RC_51 - 
+	DC_AC	corner	CMOS_VDD_TEMP_RC_52 - 
+	DC_AC	corner	CMOS_VDD_TEMP_RC_53 - 
+	DC_AC	corner	CMOS_VDD_TEMP_RC_54 - 
+	DC_AC	corner	CMOS_VDD_TEMP_RC_55 - 
+	DC_AC	corner	CMOS_VDD_TEMP_RC_56 - 
+	DC_AC	corner	CMOS_VDD_TEMP_RC_57 - 
+	DC_AC	corner	CMOS_VDD_TEMP_RC_58 - 
+	DC_AC	corner	CMOS_VDD_TEMP_RC_59 - 
+	DC_AC	corner	CMOS_VDD_TEMP_RC_60 - 
+	DC_AC	corner	CMOS_VDD_TEMP_RC_61 - 
+	DC_AC	corner	CMOS_VDD_TEMP_RC_62 - 
+	DC_AC	corner	CMOS_VDD_TEMP_RC_63 - 
+	DC_AC	corner	Nominal - 
+Design parameters: 
+	IS		1
+	VDD		1.8
+	IS_FREQ		1M
+
+Interactive.42
+Number of points completed: 1
+Number of simulation errors: 0
+Interactive.42 completed. 
+Current time: Sat Nov 22 21:37:10 2025 

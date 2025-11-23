@@ -5,8 +5,8 @@ Copyright (C) 1989-2025 Cadence Design Systems, Inc. All rights reserved worldwi
 
 Includes RSA BSAFE(R) Cryptographic or Security Protocol Software from RSA Security, Inc.
 
-User: saul   Host: edatools   HostID: 11AC0200   PID: 28978
-Memory  available: 24.5650 GB  physical: 27.3104 GB
+User: saul   Host: edatools   HostID: 11AC0200   PID: 31233
+Memory  available: 24.4174 GB  physical: 27.3104 GB
 Linux   : Rocky Linux release 8.10 (Green Obsidian)
 CPU Type: 11th Gen Intel(R) Core(TM) i7-11700K @ 3.60GHz
 All processors running at 3600.0 MHz
@@ -14,11 +14,11 @@ All processors running at 3600.0 MHz
         0:       0,  1,  2,  3,  4,  5,  6,  7,  8,  9
                 10, 11, 12, 13, 14, 15
         
-System load averages (1min, 5min, 15min) : 5.1 %, 5.1 %, 5.3 %
+System load averages (1min, 5min, 15min) : 11.3 %, 9.2 %, 6.7 %
 HPC is enabled
 
 
-Simulating `input.scs' on edatools at 12:25:57 PM, Fri Nov 21, 2025 (process id: 28978).
+Simulating `input.scs' on edatools at 8:37:32 PM, Sat Nov 22, 2025 (process id: 31233).
 Current working directory: /home/saul/projects/FIL3601/Sim/Shunt_bias9/spectre/schematic/netlist
 Command line:
     /opt/tools/cadence/installs/SPECTRE241/tools/bin/spectre -64  \
@@ -27,10 +27,10 @@ Command line:
         +adespetkn=adespe
 
 Licensing Information:
-[12:25:58.188857] Configured Lic search path (24.01-s002): 3000@lic08.ug.kth.se
+[20:37:33.188817] Configured Lic search path (24.01-s002): 3000@lic08.ug.kth.se
 
 Licensing Information:
-[12:25:58.445712] Periodic Lic check successful
+[20:37:33.449219] Periodic Lic check successful
 
 Loading /opt/tools/cadence/installs/SPECTRE241/tools.lnx86/cmi/lib/64bit/5.0/libinfineon_sh.so ...
 Loading /opt/tools/cadence/installs/SPECTRE241/tools.lnx86/cmi/lib/64bit/5.0/libphilips_I_sh.so ...
@@ -392,12 +392,12 @@ Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/mode
 Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/res/rmtpl.scs
 Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/res/pfuse.scs
 Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/res/s_res.scs
-Time for NDB Parsing: CPU = 183.98 ms, elapsed = 668.427 ms.
-Time accumulated: CPU = 342.907 ms, elapsed = 668.429 ms.
+Time for NDB Parsing: CPU = 178.145 ms, elapsed = 802.616 ms.
+Time accumulated: CPU = 332.904 ms, elapsed = 802.617 ms.
 Peak resident memory used = 200 Mbytes.
 
-Time for Elaboration: CPU = 14.381 ms, elapsed = 15.9411 ms.
-Time accumulated: CPU = 357.373 ms, elapsed = 684.535 ms.
+Time for Elaboration: CPU = 15.277 ms, elapsed = 16.8438 ms.
+Time accumulated: CPU = 348.266 ms, elapsed = 819.593 ms.
 Peak resident memory used = 211 Mbytes.
 
 
@@ -405,8 +405,25 @@ Notice from spectre during hierarchy flattening.
     The value 'psf' specified for the 'checklimitdest' option will no longer be supported in future releases. Use 'spectre -h' to see other recommended values for the 'checklimitdest' option.
 
 
-Time for EDB Visiting: CPU = 1.339 ms, elapsed = 1.6799 ms.
-Time accumulated: CPU = 358.798 ms, elapsed = 686.358 ms.
+
+Warning from spectre during hierarchy flattening.
+    WARNING (SPECTRE-8527): There are some nodes and instances removed from the netlist topology check. Check the circuit and correct the topology. Or use preserve_inst to keep them if necessary.
+
+***********************************************
+  Total removed instances 1 ( dangling 1, terminals connected together 0)  
+
+Warning from spectre during hierarchy flattening.
+    WARNING (SPECTRE-8529): Dangling instance. V12 is removed.
+
+
+  Total removed nodes 1 ( dangling nodes 1, floating nodes 0 )
+
+Warning from spectre during hierarchy flattening.
+    WARNING (SPECTRE-8530): Dangling node. net5 is removed.
+
+***********************************************
+Time for EDB Visiting: CPU = 1.65 ms, elapsed = 2.08783 ms.
+Time accumulated: CPU = 350.005 ms, elapsed = 821.826 ms.
 Peak resident memory used = 213 Mbytes.
 
 
@@ -442,13 +459,13 @@ Scoped user options:
 
 Circuit inventory:
               nodes 28
-            bsim3v3 18    
+            bsim3v3 17    
           capacitor 7     
               diode 3     
             isource 2     
           juncap200 3     
            resistor 14    
-            vsource 4     
+            vsource 5     
 
 Analysis and control statement inventory:
                  ac 1     
@@ -456,6 +473,7 @@ Analysis and control statement inventory:
                info 7     
               noise 1     
                  pz 1     
+                 xf 1     
 
 Output statements:
              .probe 0     
@@ -466,8 +484,8 @@ Output statements:
 Notice from spectre during initial setup.
     APS enabled.
 
-Time for parsing: CPU = 2.14 ms, elapsed = 7.75218 ms.
-Time accumulated: CPU = 361.001 ms, elapsed = 694.215 ms.
+Time for parsing: CPU = 2.967 ms, elapsed = 8.30317 ms.
+Time accumulated: CPU = 353.096 ms, elapsed = 830.294 ms.
 Peak resident memory used = 216 Mbytes.
 
 ~~~~~~~~~~~~~~~~~~~~~~
@@ -493,11 +511,11 @@ Important parameter values:
 
 Maximum value achieved for any signal of each quantity: 
 V: V(C3.ds) = 3 V
-I: I(V1:p) = 34.06 uA
-Convergence achieved in 14 iterations.
-DC simulation time: CPU = 2.104 ms, elapsed = 7.07912 ms.
-Total time required for dc analysis `dcOp': CPU = 2.178 ms, elapsed = 7.21002 ms, util. = 30.2%.
-Time accumulated: CPU = 371.106 ms, elapsed = 713.804 ms.
+I: I(V1:p) = 34.07 uA
+Convergence achieved in 17 iterations.
+DC simulation time: CPU = 2.829 ms, elapsed = 7.84588 ms.
+Total time required for dc analysis `dcOp': CPU = 2.924 ms, elapsed = 8.00085 ms, util. = 36.5%.
+Time accumulated: CPU = 364.141 ms, elapsed = 850.411 ms.
 Peak resident memory used = 219 Mbytes.
 
 dcOpInfo: writing operating point information to rawfile.
@@ -507,8 +525,8 @@ Opening the PSF file ../psf/dcOpInfo.info ...
 ********************************************
 AC Analysis `ac': freq = (10 mHz -> 100 MHz)
 ********************************************
-Convergence achieved in 24 iterations.
-DC simulation time: CPU = 617 us, elapsed = 734.091 us.
+Convergence achieved in 15 iterations.
+DC simulation time: CPU = 463 us, elapsed = 541.925 us.
 
 Opening the PSF file ../psf/ac.ac ...
     ac: freq = 18.48 mHz   (2.67 %), step = 1.365 mHz    (333 m%)
@@ -804,10 +822,10 @@ Opening the PSF file ../psf/ac.ac ...
     ac: freq = 85.77 MHz   (99.3 %), step = 6.337 MHz    (333 m%)
     ac: freq = 92.61 MHz   (99.7 %), step = 6.842 MHz    (333 m%)
     ac: freq = 100 MHz      (100 %), step = 7.388 MHz    (333 m%)
-Accumulated DC solution time =            782.013 us.
-Intrinsic ac analysis time =              18.7311 ms.
-Total time required for ac analysis `ac': CPU = 11.163 ms, elapsed = 20.0751 ms, util. = 55.6%.
-Time accumulated: CPU = 384.256 ms, elapsed = 749.168 ms.
+Accumulated DC solution time =            582.218 us.
+Intrinsic ac analysis time =              20.4327 ms.
+Total time required for ac analysis `ac': CPU = 12.037 ms, elapsed = 21.3931 ms, util. = 56.3%.
+Time accumulated: CPU = 378.264 ms, elapsed = 886.469 ms.
 Peak resident memory used = 220 Mbytes.
 
 
@@ -821,20 +839,20 @@ Warning from spectre during PZ analysis `pz'.
 
 Opening the PSF file ../psf/pz.pz ...
 Convergence achieved in 2 iterations.
-DC simulation time: CPU = 224 us, elapsed = 235.081 us.
+DC simulation time: CPU = 234 us, elapsed = 247.002 us.
                       Poles (Hz)
 
            Real                       Imaginary                 Qfactor
 
-   1   -1.58873e+00                  0.00000e+00              5.00000e-01 
+   1   -1.58723e+00                  0.00000e+00              5.00000e-01 
    2   -1.89025e+04                  0.00000e+00              5.00000e-01 
-   3   -3.44151e+05                  0.00000e+00              5.00000e-01 
-   4   -5.51046e+06                  0.00000e+00              5.00000e-01 
-   5   -4.36067e+06              +/- 1.37253e+07              1.65128e+00 
-   6   -7.59453e+07                  0.00000e+00              5.00000e-01 
-   7   -1.40485e+08                  0.00000e+00              5.00000e-01 
-   8   -7.99079e+08                  0.00000e+00              5.00000e-01 
-   9   -2.61006e+09                  0.00000e+00              5.00000e-01 
+   3   -3.16454e+05                  0.00000e+00              5.00000e-01 
+   4   -4.42813e+05                  0.00000e+00              5.00000e-01 
+   5   -3.69915e+06              +/- 7.25395e+06              1.10062e+00 
+   6   -8.79562e+06                  0.00000e+00              5.00000e-01 
+   7   -1.39138e+08                  0.00000e+00              5.00000e-01 
+   8   -7.99112e+08                  0.00000e+00              5.00000e-01 
+   9   -2.60970e+09                  0.00000e+00              5.00000e-01 
 
                       Zeros (Hz)
                       at V(VOUT,0)/I7
@@ -843,16 +861,16 @@ DC simulation time: CPU = 224 us, elapsed = 235.081 us.
 
    1    0.00000e+00                  0.00000e+00              nan         
    2   -1.89136e+04                  0.00000e+00              5.00000e-01 
-   3   -3.44351e+05                  0.00000e+00              5.00000e-01 
-   4   -7.79297e+07                  0.00000e+00              5.00000e-01 
-   5    2.17927e+08                  0.00000e+00              -5.00000e-01
-   6   -1.86436e+08              +/- 2.62949e+08              8.64470e-01 
-   7   -7.92918e+08                  0.00000e+00              5.00000e-01 
-   8   -2.60489e+09                  0.00000e+00              5.00000e-01 
+   3   -3.39298e+05                  0.00000e+00              5.00000e-01 
+   4   -4.12099e+05                  0.00000e+00              5.00000e-01 
+   5    1.78257e+08                  0.00000e+00              -5.00000e-01
+   6   -1.76128e+08              +/- 1.67263e+08              6.89541e-01 
+   7   -7.92947e+08                  0.00000e+00              5.00000e-01 
+   8   -2.60546e+09                  0.00000e+00              5.00000e-01 
 
-Constant factor =  4.37061e+10
+Constant factor =  4.88662e+10
 
-DC gain =  9.99823e+04
+DC gain =  9.99728e+04
 
 
 Warning from spectre at 0 during PZ analysis `pz'.
@@ -863,10 +881,10 @@ Warning from spectre at 0 during PZ analysis `pz'.
     WARNING (UWI-8101): The specified waveform format 'psf' (improper context for requested action) could not be added. The simulator will ignore the waveform. Check the application programming interface (API) before running the simulation again.
         Further occurrences of this warning will be suppressed.
 
-Accumulated DC solution time =            270.844 us.
-Intrinsic pz analysis time =              15.0852 ms.
-Total time required for pz analysis `pz': CPU = 9.174 ms, elapsed = 15.451 ms, util. = 59.4%.
-Time accumulated: CPU = 393.741 ms, elapsed = 768.563 ms.
+Accumulated DC solution time =            283.957 us.
+Intrinsic pz analysis time =              15.444 ms.
+Total time required for pz analysis `pz': CPU = 9.252 ms, elapsed = 15.8229 ms, util. = 58.5%.
+Time accumulated: CPU = 387.818 ms, elapsed = 906.037 ms.
 Peak resident memory used = 226 Mbytes.
 
 
@@ -877,8 +895,8 @@ Notice from spectre.
 **************************************************
 Noise Analysis `noise': freq = (10 mHz -> 100 MHz)
 **************************************************
-Convergence achieved in 24 iterations.
-DC simulation time: CPU = 673 us, elapsed = 834.942 us.
+Convergence achieved in 15 iterations.
+DC simulation time: CPU = 526 us, elapsed = 629.187 us.
 
 Opening the PSF file ../psf/noise.noise ...
     noise: freq = 18.48 mHz   (2.67 %), step = 1.365 mHz    (333 m%)
@@ -1174,10 +1192,319 @@ Opening the PSF file ../psf/noise.noise ...
     noise: freq = 85.77 MHz   (99.3 %), step = 6.337 MHz    (333 m%)
     noise: freq = 92.61 MHz   (99.7 %), step = 6.842 MHz    (333 m%)
     noise: freq = 100 MHz      (100 %), step = 7.388 MHz    (333 m%)
-Accumulated DC solution time =            952.959 us.
-Intrinsic noise analysis time =              113.753 ms.
-Total time required for noise analysis `noise': CPU = 15.052 ms, elapsed = 114.779 ms, util. = 13.1%.
-Time accumulated: CPU = 409.133 ms, elapsed = 888.773 ms.
+Accumulated DC solution time =            691.175 us.
+Intrinsic noise analysis time =              116.725 ms.
+Total time required for noise analysis `noise': CPU = 18.035 ms, elapsed = 117.499 ms, util. = 15.3%.
+Time accumulated: CPU = 406.284 ms, elapsed = 1.02933 s.
+Peak resident memory used = 226 Mbytes.
+
+
+***********************************************************
+Transfer Function Analysis `xf': freq = (10 mHz -> 100 MHz)
+***********************************************************
+
+Notice from spectre during XF analysis `xf'.
+    Operating points will not be recomputed: the circuit and conditions were not changed since previous analysis.
+
+
+Opening the PSF file ../psf/xf.xf ...
+    xf: freq = 18.48 mHz   (2.67 %), step = 1.365 mHz    (333 m%)
+    xf: freq = 19.95 mHz      (3 %), step = 1.474 mHz    (333 m%)
+    xf: freq = 21.54 mHz   (3.33 %), step = 1.592 mHz    (333 m%)
+    xf: freq = 23.26 mHz   (3.67 %), step = 1.719 mHz    (333 m%)
+    xf: freq = 25.12 mHz      (4 %), step = 1.856 mHz    (333 m%)
+    xf: freq = 27.12 mHz   (4.33 %), step = 2.004 mHz    (333 m%)
+    xf: freq = 29.29 mHz   (4.67 %), step = 2.164 mHz    (333 m%)
+    xf: freq = 31.62 mHz      (5 %), step = 2.336 mHz    (333 m%)
+    xf: freq = 34.15 mHz   (5.33 %), step = 2.523 mHz    (333 m%)
+    xf: freq = 36.87 mHz   (5.67 %), step = 2.724 mHz    (333 m%)
+    xf: freq = 39.81 mHz      (6 %), step = 2.941 mHz    (333 m%)
+    xf: freq = 42.99 mHz   (6.33 %), step = 3.176 mHz    (333 m%)
+    xf: freq = 46.42 mHz   (6.67 %), step = 3.429 mHz    (333 m%)
+    xf: freq = 50.12 mHz      (7 %), step = 3.703 mHz    (333 m%)
+    xf: freq = 54.12 mHz   (7.33 %), step = 3.998 mHz    (333 m%)
+    xf: freq = 58.43 mHz   (7.67 %), step = 4.317 mHz    (333 m%)
+    xf: freq = 63.1 mHz       (8 %), step = 4.662 mHz    (333 m%)
+    xf: freq = 68.13 mHz   (8.33 %), step = 5.033 mHz    (333 m%)
+    xf: freq = 73.56 mHz   (8.67 %), step = 5.435 mHz    (333 m%)
+    xf: freq = 79.43 mHz      (9 %), step = 5.869 mHz    (333 m%)
+    xf: freq = 85.77 mHz   (9.33 %), step = 6.337 mHz    (333 m%)
+    xf: freq = 92.61 mHz   (9.67 %), step = 6.842 mHz    (333 m%)
+    xf: freq = 100 mHz       (10 %), step = 7.388 mHz    (333 m%)
+    xf: freq = 108 mHz     (10.3 %), step = 7.978 mHz    (333 m%)
+    xf: freq = 116.6 mHz   (10.7 %), step = 8.614 mHz    (333 m%)
+    xf: freq = 125.9 mHz     (11 %), step = 9.301 mHz    (333 m%)
+    xf: freq = 135.9 mHz   (11.3 %), step = 10.04 mHz    (333 m%)
+    xf: freq = 146.8 mHz   (11.7 %), step = 10.84 mHz    (333 m%)
+    xf: freq = 158.5 mHz     (12 %), step = 11.71 mHz    (333 m%)
+    xf: freq = 171.1 mHz   (12.3 %), step = 12.64 mHz    (333 m%)
+    xf: freq = 184.8 mHz   (12.7 %), step = 13.65 mHz    (333 m%)
+    xf: freq = 199.5 mHz     (13 %), step = 14.74 mHz    (333 m%)
+    xf: freq = 215.4 mHz   (13.3 %), step = 15.92 mHz    (333 m%)
+    xf: freq = 232.6 mHz   (13.7 %), step = 17.19 mHz    (333 m%)
+    xf: freq = 251.2 mHz     (14 %), step = 18.56 mHz    (333 m%)
+    xf: freq = 271.2 mHz   (14.3 %), step = 20.04 mHz    (333 m%)
+    xf: freq = 292.9 mHz   (14.7 %), step = 21.64 mHz    (333 m%)
+    xf: freq = 316.2 mHz     (15 %), step = 23.36 mHz    (333 m%)
+    xf: freq = 341.5 mHz   (15.3 %), step = 25.23 mHz    (333 m%)
+    xf: freq = 368.7 mHz   (15.7 %), step = 27.24 mHz    (333 m%)
+    xf: freq = 398.1 mHz     (16 %), step = 29.41 mHz    (333 m%)
+    xf: freq = 429.9 mHz   (16.3 %), step = 31.76 mHz    (333 m%)
+    xf: freq = 464.2 mHz   (16.7 %), step = 34.29 mHz    (333 m%)
+    xf: freq = 501.2 mHz     (17 %), step = 37.03 mHz    (333 m%)
+    xf: freq = 541.2 mHz   (17.3 %), step = 39.98 mHz    (333 m%)
+    xf: freq = 584.3 mHz   (17.7 %), step = 43.17 mHz    (333 m%)
+    xf: freq = 631 mHz       (18 %), step = 46.62 mHz    (333 m%)
+    xf: freq = 681.3 mHz   (18.3 %), step = 50.33 mHz    (333 m%)
+    xf: freq = 735.6 mHz   (18.7 %), step = 54.35 mHz    (333 m%)
+    xf: freq = 794.3 mHz     (19 %), step = 58.69 mHz    (333 m%)
+    xf: freq = 857.7 mHz   (19.3 %), step = 63.37 mHz    (333 m%)
+    xf: freq = 926.1 mHz   (19.7 %), step = 68.42 mHz    (333 m%)
+    xf: freq = 1 Hz          (20 %), step = 73.88 mHz    (333 m%)
+    xf: freq = 1.08 Hz     (20.3 %), step = 79.78 mHz    (333 m%)
+    xf: freq = 1.166 Hz    (20.7 %), step = 86.14 mHz    (333 m%)
+    xf: freq = 1.259 Hz      (21 %), step = 93.01 mHz    (333 m%)
+    xf: freq = 1.359 Hz    (21.3 %), step = 100.4 mHz    (333 m%)
+    xf: freq = 1.468 Hz    (21.7 %), step = 108.4 mHz    (333 m%)
+    xf: freq = 1.585 Hz      (22 %), step = 117.1 mHz    (333 m%)
+    xf: freq = 1.711 Hz    (22.3 %), step = 126.4 mHz    (333 m%)
+    xf: freq = 1.848 Hz    (22.7 %), step = 136.5 mHz    (333 m%)
+    xf: freq = 1.995 Hz      (23 %), step = 147.4 mHz    (333 m%)
+    xf: freq = 2.154 Hz    (23.3 %), step = 159.2 mHz    (333 m%)
+    xf: freq = 2.326 Hz    (23.7 %), step = 171.9 mHz    (333 m%)
+    xf: freq = 2.512 Hz      (24 %), step = 185.6 mHz    (333 m%)
+    xf: freq = 2.712 Hz    (24.3 %), step = 200.4 mHz    (333 m%)
+    xf: freq = 2.929 Hz    (24.7 %), step = 216.4 mHz    (333 m%)
+    xf: freq = 3.162 Hz      (25 %), step = 233.6 mHz    (333 m%)
+    xf: freq = 3.415 Hz    (25.3 %), step = 252.3 mHz    (333 m%)
+    xf: freq = 3.687 Hz    (25.7 %), step = 272.4 mHz    (333 m%)
+    xf: freq = 3.981 Hz      (26 %), step = 294.1 mHz    (333 m%)
+    xf: freq = 4.299 Hz    (26.3 %), step = 317.6 mHz    (333 m%)
+    xf: freq = 4.642 Hz    (26.7 %), step = 342.9 mHz    (333 m%)
+    xf: freq = 5.012 Hz      (27 %), step = 370.3 mHz    (333 m%)
+    xf: freq = 5.412 Hz    (27.3 %), step = 399.8 mHz    (333 m%)
+    xf: freq = 5.843 Hz    (27.7 %), step = 431.7 mHz    (333 m%)
+    xf: freq = 6.31 Hz       (28 %), step = 466.2 mHz    (333 m%)
+    xf: freq = 6.813 Hz    (28.3 %), step = 503.3 mHz    (333 m%)
+    xf: freq = 7.356 Hz    (28.7 %), step = 543.5 mHz    (333 m%)
+    xf: freq = 7.943 Hz      (29 %), step = 586.9 mHz    (333 m%)
+    xf: freq = 8.577 Hz    (29.3 %), step = 633.7 mHz    (333 m%)
+    xf: freq = 9.261 Hz    (29.7 %), step = 684.2 mHz    (333 m%)
+    xf: freq = 10 Hz         (30 %), step = 738.8 mHz    (333 m%)
+    xf: freq = 10.8 Hz     (30.3 %), step = 797.8 mHz    (333 m%)
+    xf: freq = 11.66 Hz    (30.7 %), step = 861.4 mHz    (333 m%)
+    xf: freq = 12.59 Hz      (31 %), step = 930.1 mHz    (333 m%)
+    xf: freq = 13.59 Hz    (31.3 %), step = 1.004 Hz     (333 m%)
+    xf: freq = 14.68 Hz    (31.7 %), step = 1.084 Hz     (333 m%)
+    xf: freq = 15.85 Hz      (32 %), step = 1.171 Hz     (333 m%)
+    xf: freq = 17.11 Hz    (32.3 %), step = 1.264 Hz     (333 m%)
+    xf: freq = 18.48 Hz    (32.7 %), step = 1.365 Hz     (333 m%)
+    xf: freq = 19.95 Hz      (33 %), step = 1.474 Hz     (333 m%)
+    xf: freq = 21.54 Hz    (33.3 %), step = 1.592 Hz     (333 m%)
+    xf: freq = 23.26 Hz    (33.7 %), step = 1.719 Hz     (333 m%)
+    xf: freq = 25.12 Hz      (34 %), step = 1.856 Hz     (333 m%)
+    xf: freq = 27.12 Hz    (34.3 %), step = 2.004 Hz     (333 m%)
+    xf: freq = 29.29 Hz    (34.7 %), step = 2.164 Hz     (333 m%)
+    xf: freq = 31.62 Hz      (35 %), step = 2.336 Hz     (333 m%)
+    xf: freq = 34.15 Hz    (35.3 %), step = 2.523 Hz     (333 m%)
+    xf: freq = 36.87 Hz    (35.7 %), step = 2.724 Hz     (333 m%)
+    xf: freq = 39.81 Hz      (36 %), step = 2.941 Hz     (333 m%)
+    xf: freq = 42.99 Hz    (36.3 %), step = 3.176 Hz     (333 m%)
+    xf: freq = 46.42 Hz    (36.7 %), step = 3.429 Hz     (333 m%)
+    xf: freq = 50.12 Hz      (37 %), step = 3.703 Hz     (333 m%)
+    xf: freq = 54.12 Hz    (37.3 %), step = 3.998 Hz     (333 m%)
+    xf: freq = 58.43 Hz    (37.7 %), step = 4.317 Hz     (333 m%)
+    xf: freq = 63.1 Hz       (38 %), step = 4.662 Hz     (333 m%)
+    xf: freq = 68.13 Hz    (38.3 %), step = 5.033 Hz     (333 m%)
+    xf: freq = 73.56 Hz    (38.7 %), step = 5.435 Hz     (333 m%)
+    xf: freq = 79.43 Hz      (39 %), step = 5.869 Hz     (333 m%)
+    xf: freq = 85.77 Hz    (39.3 %), step = 6.337 Hz     (333 m%)
+    xf: freq = 92.61 Hz    (39.7 %), step = 6.842 Hz     (333 m%)
+    xf: freq = 100 Hz        (40 %), step = 7.388 Hz     (333 m%)
+    xf: freq = 108 Hz      (40.3 %), step = 7.978 Hz     (333 m%)
+    xf: freq = 116.6 Hz    (40.7 %), step = 8.614 Hz     (333 m%)
+    xf: freq = 125.9 Hz      (41 %), step = 9.301 Hz     (333 m%)
+    xf: freq = 135.9 Hz    (41.3 %), step = 10.04 Hz     (333 m%)
+    xf: freq = 146.8 Hz    (41.7 %), step = 10.84 Hz     (333 m%)
+    xf: freq = 158.5 Hz      (42 %), step = 11.71 Hz     (333 m%)
+    xf: freq = 171.1 Hz    (42.3 %), step = 12.64 Hz     (333 m%)
+    xf: freq = 184.8 Hz    (42.7 %), step = 13.65 Hz     (333 m%)
+    xf: freq = 199.5 Hz      (43 %), step = 14.74 Hz     (333 m%)
+    xf: freq = 215.4 Hz    (43.3 %), step = 15.92 Hz     (333 m%)
+    xf: freq = 232.6 Hz    (43.7 %), step = 17.19 Hz     (333 m%)
+    xf: freq = 251.2 Hz      (44 %), step = 18.56 Hz     (333 m%)
+    xf: freq = 271.2 Hz    (44.3 %), step = 20.04 Hz     (333 m%)
+    xf: freq = 292.9 Hz    (44.7 %), step = 21.64 Hz     (333 m%)
+    xf: freq = 316.2 Hz      (45 %), step = 23.36 Hz     (333 m%)
+    xf: freq = 341.5 Hz    (45.3 %), step = 25.23 Hz     (333 m%)
+    xf: freq = 368.7 Hz    (45.7 %), step = 27.24 Hz     (333 m%)
+    xf: freq = 398.1 Hz      (46 %), step = 29.41 Hz     (333 m%)
+    xf: freq = 429.9 Hz    (46.3 %), step = 31.76 Hz     (333 m%)
+    xf: freq = 464.2 Hz    (46.7 %), step = 34.29 Hz     (333 m%)
+    xf: freq = 501.2 Hz      (47 %), step = 37.03 Hz     (333 m%)
+    xf: freq = 541.2 Hz    (47.3 %), step = 39.98 Hz     (333 m%)
+    xf: freq = 584.3 Hz    (47.7 %), step = 43.17 Hz     (333 m%)
+    xf: freq = 631 Hz        (48 %), step = 46.62 Hz     (333 m%)
+    xf: freq = 681.3 Hz    (48.3 %), step = 50.33 Hz     (333 m%)
+    xf: freq = 735.6 Hz    (48.7 %), step = 54.35 Hz     (333 m%)
+    xf: freq = 794.3 Hz      (49 %), step = 58.69 Hz     (333 m%)
+    xf: freq = 857.7 Hz    (49.3 %), step = 63.37 Hz     (333 m%)
+    xf: freq = 926.1 Hz    (49.7 %), step = 68.42 Hz     (333 m%)
+    xf: freq = 1 kHz         (50 %), step = 73.88 Hz     (333 m%)
+    xf: freq = 1.08 kHz    (50.3 %), step = 79.78 Hz     (333 m%)
+    xf: freq = 1.166 kHz   (50.7 %), step = 86.14 Hz     (333 m%)
+    xf: freq = 1.259 kHz     (51 %), step = 93.01 Hz     (333 m%)
+    xf: freq = 1.359 kHz   (51.3 %), step = 100.4 Hz     (333 m%)
+    xf: freq = 1.468 kHz   (51.7 %), step = 108.4 Hz     (333 m%)
+    xf: freq = 1.585 kHz     (52 %), step = 117.1 Hz     (333 m%)
+    xf: freq = 1.711 kHz   (52.3 %), step = 126.4 Hz     (333 m%)
+    xf: freq = 1.848 kHz   (52.7 %), step = 136.5 Hz     (333 m%)
+    xf: freq = 1.995 kHz     (53 %), step = 147.4 Hz     (333 m%)
+    xf: freq = 2.154 kHz   (53.3 %), step = 159.2 Hz     (333 m%)
+    xf: freq = 2.326 kHz   (53.7 %), step = 171.9 Hz     (333 m%)
+    xf: freq = 2.512 kHz     (54 %), step = 185.6 Hz     (333 m%)
+    xf: freq = 2.712 kHz   (54.3 %), step = 200.4 Hz     (333 m%)
+    xf: freq = 2.929 kHz   (54.7 %), step = 216.4 Hz     (333 m%)
+    xf: freq = 3.162 kHz     (55 %), step = 233.6 Hz     (333 m%)
+    xf: freq = 3.415 kHz   (55.3 %), step = 252.3 Hz     (333 m%)
+    xf: freq = 3.687 kHz   (55.7 %), step = 272.4 Hz     (333 m%)
+    xf: freq = 3.981 kHz     (56 %), step = 294.1 Hz     (333 m%)
+    xf: freq = 4.299 kHz   (56.3 %), step = 317.6 Hz     (333 m%)
+    xf: freq = 4.642 kHz   (56.7 %), step = 342.9 Hz     (333 m%)
+    xf: freq = 5.012 kHz     (57 %), step = 370.3 Hz     (333 m%)
+    xf: freq = 5.412 kHz   (57.3 %), step = 399.8 Hz     (333 m%)
+    xf: freq = 5.843 kHz   (57.7 %), step = 431.7 Hz     (333 m%)
+    xf: freq = 6.31 kHz      (58 %), step = 466.2 Hz     (333 m%)
+    xf: freq = 6.813 kHz   (58.3 %), step = 503.3 Hz     (333 m%)
+    xf: freq = 7.356 kHz   (58.7 %), step = 543.5 Hz     (333 m%)
+    xf: freq = 7.943 kHz     (59 %), step = 586.9 Hz     (333 m%)
+    xf: freq = 8.577 kHz   (59.3 %), step = 633.7 Hz     (333 m%)
+    xf: freq = 9.261 kHz   (59.7 %), step = 684.2 Hz     (333 m%)
+    xf: freq = 10 kHz        (60 %), step = 738.8 Hz     (333 m%)
+    xf: freq = 10.8 kHz    (60.3 %), step = 797.8 Hz     (333 m%)
+    xf: freq = 11.66 kHz   (60.7 %), step = 861.4 Hz     (333 m%)
+    xf: freq = 12.59 kHz     (61 %), step = 930.1 Hz     (333 m%)
+    xf: freq = 13.59 kHz   (61.3 %), step = 1.004 kHz    (333 m%)
+    xf: freq = 14.68 kHz   (61.7 %), step = 1.084 kHz    (333 m%)
+    xf: freq = 15.85 kHz     (62 %), step = 1.171 kHz    (333 m%)
+    xf: freq = 17.11 kHz   (62.3 %), step = 1.264 kHz    (333 m%)
+    xf: freq = 18.48 kHz   (62.7 %), step = 1.365 kHz    (333 m%)
+    xf: freq = 19.95 kHz     (63 %), step = 1.474 kHz    (333 m%)
+    xf: freq = 21.54 kHz   (63.3 %), step = 1.592 kHz    (333 m%)
+    xf: freq = 23.26 kHz   (63.7 %), step = 1.719 kHz    (333 m%)
+    xf: freq = 25.12 kHz     (64 %), step = 1.856 kHz    (333 m%)
+    xf: freq = 27.12 kHz   (64.3 %), step = 2.004 kHz    (333 m%)
+    xf: freq = 29.29 kHz   (64.7 %), step = 2.164 kHz    (333 m%)
+    xf: freq = 31.62 kHz     (65 %), step = 2.336 kHz    (333 m%)
+    xf: freq = 34.15 kHz   (65.3 %), step = 2.523 kHz    (333 m%)
+    xf: freq = 36.87 kHz   (65.7 %), step = 2.724 kHz    (333 m%)
+    xf: freq = 39.81 kHz     (66 %), step = 2.941 kHz    (333 m%)
+    xf: freq = 42.99 kHz   (66.3 %), step = 3.176 kHz    (333 m%)
+    xf: freq = 46.42 kHz   (66.7 %), step = 3.429 kHz    (333 m%)
+    xf: freq = 50.12 kHz     (67 %), step = 3.703 kHz    (333 m%)
+    xf: freq = 54.12 kHz   (67.3 %), step = 3.998 kHz    (333 m%)
+    xf: freq = 58.43 kHz   (67.7 %), step = 4.317 kHz    (333 m%)
+    xf: freq = 63.1 kHz      (68 %), step = 4.662 kHz    (333 m%)
+    xf: freq = 68.13 kHz   (68.3 %), step = 5.033 kHz    (333 m%)
+    xf: freq = 73.56 kHz   (68.7 %), step = 5.435 kHz    (333 m%)
+    xf: freq = 79.43 kHz     (69 %), step = 5.869 kHz    (333 m%)
+    xf: freq = 85.77 kHz   (69.3 %), step = 6.337 kHz    (333 m%)
+    xf: freq = 92.61 kHz   (69.7 %), step = 6.842 kHz    (333 m%)
+    xf: freq = 100 kHz       (70 %), step = 7.388 kHz    (333 m%)
+    xf: freq = 108 kHz     (70.3 %), step = 7.978 kHz    (333 m%)
+    xf: freq = 116.6 kHz   (70.7 %), step = 8.614 kHz    (333 m%)
+    xf: freq = 125.9 kHz     (71 %), step = 9.301 kHz    (333 m%)
+    xf: freq = 135.9 kHz   (71.3 %), step = 10.04 kHz    (333 m%)
+    xf: freq = 146.8 kHz   (71.7 %), step = 10.84 kHz    (333 m%)
+    xf: freq = 158.5 kHz     (72 %), step = 11.71 kHz    (333 m%)
+    xf: freq = 171.1 kHz   (72.3 %), step = 12.64 kHz    (333 m%)
+    xf: freq = 184.8 kHz   (72.7 %), step = 13.65 kHz    (333 m%)
+    xf: freq = 199.5 kHz     (73 %), step = 14.74 kHz    (333 m%)
+    xf: freq = 215.4 kHz   (73.3 %), step = 15.92 kHz    (333 m%)
+    xf: freq = 232.6 kHz   (73.7 %), step = 17.19 kHz    (333 m%)
+    xf: freq = 251.2 kHz     (74 %), step = 18.56 kHz    (333 m%)
+    xf: freq = 271.2 kHz   (74.3 %), step = 20.04 kHz    (333 m%)
+    xf: freq = 292.9 kHz   (74.7 %), step = 21.64 kHz    (333 m%)
+    xf: freq = 316.2 kHz     (75 %), step = 23.36 kHz    (333 m%)
+    xf: freq = 341.5 kHz   (75.3 %), step = 25.23 kHz    (333 m%)
+    xf: freq = 368.7 kHz   (75.7 %), step = 27.24 kHz    (333 m%)
+    xf: freq = 398.1 kHz     (76 %), step = 29.41 kHz    (333 m%)
+    xf: freq = 429.9 kHz   (76.3 %), step = 31.76 kHz    (333 m%)
+    xf: freq = 464.2 kHz   (76.7 %), step = 34.29 kHz    (333 m%)
+    xf: freq = 501.2 kHz     (77 %), step = 37.03 kHz    (333 m%)
+    xf: freq = 541.2 kHz   (77.3 %), step = 39.98 kHz    (333 m%)
+    xf: freq = 584.3 kHz   (77.7 %), step = 43.17 kHz    (333 m%)
+    xf: freq = 631 kHz       (78 %), step = 46.62 kHz    (333 m%)
+    xf: freq = 681.3 kHz   (78.3 %), step = 50.33 kHz    (333 m%)
+    xf: freq = 735.6 kHz   (78.7 %), step = 54.35 kHz    (333 m%)
+    xf: freq = 794.3 kHz     (79 %), step = 58.69 kHz    (333 m%)
+    xf: freq = 857.7 kHz   (79.3 %), step = 63.37 kHz    (333 m%)
+    xf: freq = 926.1 kHz   (79.7 %), step = 68.42 kHz    (333 m%)
+    xf: freq = 1 MHz         (80 %), step = 73.88 kHz    (333 m%)
+    xf: freq = 1.08 MHz    (80.3 %), step = 79.78 kHz    (333 m%)
+    xf: freq = 1.166 MHz   (80.7 %), step = 86.14 kHz    (333 m%)
+    xf: freq = 1.259 MHz     (81 %), step = 93.01 kHz    (333 m%)
+    xf: freq = 1.359 MHz   (81.3 %), step = 100.4 kHz    (333 m%)
+    xf: freq = 1.468 MHz   (81.7 %), step = 108.4 kHz    (333 m%)
+    xf: freq = 1.585 MHz     (82 %), step = 117.1 kHz    (333 m%)
+    xf: freq = 1.711 MHz   (82.3 %), step = 126.4 kHz    (333 m%)
+    xf: freq = 1.848 MHz   (82.7 %), step = 136.5 kHz    (333 m%)
+    xf: freq = 1.995 MHz     (83 %), step = 147.4 kHz    (333 m%)
+    xf: freq = 2.154 MHz   (83.3 %), step = 159.2 kHz    (333 m%)
+    xf: freq = 2.326 MHz   (83.7 %), step = 171.9 kHz    (333 m%)
+    xf: freq = 2.512 MHz     (84 %), step = 185.6 kHz    (333 m%)
+    xf: freq = 2.712 MHz   (84.3 %), step = 200.4 kHz    (333 m%)
+    xf: freq = 2.929 MHz   (84.7 %), step = 216.4 kHz    (333 m%)
+    xf: freq = 3.162 MHz     (85 %), step = 233.6 kHz    (333 m%)
+    xf: freq = 3.415 MHz   (85.3 %), step = 252.3 kHz    (333 m%)
+    xf: freq = 3.687 MHz   (85.7 %), step = 272.4 kHz    (333 m%)
+    xf: freq = 3.981 MHz     (86 %), step = 294.1 kHz    (333 m%)
+    xf: freq = 4.299 MHz   (86.3 %), step = 317.6 kHz    (333 m%)
+    xf: freq = 4.642 MHz   (86.7 %), step = 342.9 kHz    (333 m%)
+    xf: freq = 5.012 MHz     (87 %), step = 370.3 kHz    (333 m%)
+    xf: freq = 5.412 MHz   (87.3 %), step = 399.8 kHz    (333 m%)
+    xf: freq = 5.843 MHz   (87.7 %), step = 431.7 kHz    (333 m%)
+    xf: freq = 6.31 MHz      (88 %), step = 466.2 kHz    (333 m%)
+    xf: freq = 6.813 MHz   (88.3 %), step = 503.3 kHz    (333 m%)
+    xf: freq = 7.356 MHz   (88.7 %), step = 543.5 kHz    (333 m%)
+    xf: freq = 7.943 MHz     (89 %), step = 586.9 kHz    (333 m%)
+    xf: freq = 8.577 MHz   (89.3 %), step = 633.7 kHz    (333 m%)
+    xf: freq = 9.261 MHz   (89.7 %), step = 684.2 kHz    (333 m%)
+    xf: freq = 10 MHz        (90 %), step = 738.8 kHz    (333 m%)
+    xf: freq = 10.8 MHz    (90.3 %), step = 797.8 kHz    (333 m%)
+    xf: freq = 11.66 MHz   (90.7 %), step = 861.4 kHz    (333 m%)
+    xf: freq = 12.59 MHz     (91 %), step = 930.1 kHz    (333 m%)
+    xf: freq = 13.59 MHz   (91.3 %), step = 1.004 MHz    (333 m%)
+    xf: freq = 14.68 MHz   (91.7 %), step = 1.084 MHz    (333 m%)
+    xf: freq = 15.85 MHz     (92 %), step = 1.171 MHz    (333 m%)
+    xf: freq = 17.11 MHz   (92.3 %), step = 1.264 MHz    (333 m%)
+    xf: freq = 18.48 MHz   (92.7 %), step = 1.365 MHz    (333 m%)
+    xf: freq = 19.95 MHz     (93 %), step = 1.474 MHz    (333 m%)
+    xf: freq = 21.54 MHz   (93.3 %), step = 1.592 MHz    (333 m%)
+    xf: freq = 23.26 MHz   (93.7 %), step = 1.719 MHz    (333 m%)
+    xf: freq = 25.12 MHz     (94 %), step = 1.856 MHz    (333 m%)
+    xf: freq = 27.12 MHz   (94.3 %), step = 2.004 MHz    (333 m%)
+    xf: freq = 29.29 MHz   (94.7 %), step = 2.164 MHz    (333 m%)
+    xf: freq = 31.62 MHz     (95 %), step = 2.336 MHz    (333 m%)
+    xf: freq = 34.15 MHz   (95.3 %), step = 2.523 MHz    (333 m%)
+    xf: freq = 36.87 MHz   (95.7 %), step = 2.724 MHz    (333 m%)
+    xf: freq = 39.81 MHz     (96 %), step = 2.941 MHz    (333 m%)
+    xf: freq = 42.99 MHz   (96.3 %), step = 3.176 MHz    (333 m%)
+    xf: freq = 46.42 MHz   (96.7 %), step = 3.429 MHz    (333 m%)
+    xf: freq = 50.12 MHz     (97 %), step = 3.703 MHz    (333 m%)
+    xf: freq = 54.12 MHz   (97.3 %), step = 3.998 MHz    (333 m%)
+    xf: freq = 58.43 MHz   (97.7 %), step = 4.317 MHz    (333 m%)
+    xf: freq = 63.1 MHz      (98 %), step = 4.662 MHz    (333 m%)
+    xf: freq = 68.13 MHz   (98.3 %), step = 5.033 MHz    (333 m%)
+    xf: freq = 73.56 MHz   (98.7 %), step = 5.435 MHz    (333 m%)
+    xf: freq = 79.43 MHz     (99 %), step = 5.869 MHz    (333 m%)
+    xf: freq = 85.77 MHz   (99.3 %), step = 6.337 MHz    (333 m%)
+    xf: freq = 92.61 MHz   (99.7 %), step = 6.842 MHz    (333 m%)
+    xf: freq = 100 MHz      (100 %), step = 7.388 MHz    (333 m%)
+Accumulated DC solution time =            53.8826 us.
+Intrinsic xf analysis time =              13.8371 ms.
+Total time required for xf analysis `xf': CPU = 7.158 ms, elapsed = 13.952 ms, util. = 51.3%.
+Time accumulated: CPU = 413.723 ms, elapsed = 1.04745 s.
 Peak resident memory used = 226 Mbytes.
 
 modelParameter: writing model parameter values to rawfile.
@@ -1200,14 +1527,14 @@ subckts: writing subcircuits to rawfile.
 Opening the PSFASCII file ../psf/subckts.info.subckts ...
 Licensing Information:
 Lic Summary:
-[12:25:58.399298] Cdslmd servers:3000@lic08.ug.kth.se
-[12:25:58.923632] Feature usage summary:
-[12:25:58.923633] Virtuoso_Multi_mode_Simulation
+[20:37:33.431179] Cdslmd servers:3000@lic08.ug.kth.se
+[20:37:33.955507] Feature usage summary:
+[20:37:33.955512] Virtuoso_Multi_mode_Simulation
 
 
-Aggregate audit (12:25:58 PM, Fri Nov 21, 2025):
-Time used: CPU = 423 ms, elapsed = 947 ms, util. = 44.7%.
-Time spent in licensing: elapsed = 293 ms, percentage of total = 30.9%.
+Aggregate audit (8:37:33 PM, Sat Nov 22, 2025):
+Time used: CPU = 430 ms, elapsed = 1.11 s, util. = 38.8%.
+Time spent in licensing: elapsed = 573 ms, percentage of total = 51.7%.
 Peak memory used = 227 Mbytes.
-Simulation started at: 12:25:57 PM, Fri Nov 21, 2025, ended at: 12:25:58 PM, Fri Nov 21, 2025, with elapsed time (wall clock): 947 ms.
-spectre completes with 0 errors, 6 warnings, and 5 notices.
+Simulation started at: 8:37:32 PM, Sat Nov 22, 2025, ended at: 8:37:33 PM, Sat Nov 22, 2025, with elapsed time (wall clock): 1.11 s.
+spectre completes with 0 errors, 9 warnings, and 6 notices.

@@ -1,0 +1,12 @@
+CADENCE IHNL11140
+$model
+LAB4/final_amp_tb/schematic final_amp_tb
+LAB4/final_amp/schematic final_amp
+$endmodel
+$net
+gnd! 0
+$endnet
+$param
+VDD VDD
+IS IS
+$endparam

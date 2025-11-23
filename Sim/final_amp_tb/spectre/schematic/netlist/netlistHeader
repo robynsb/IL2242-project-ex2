@@ -1,0 +1,7 @@
+// Generated for: spectre
+// Generated on: Nov 22 10:20:01 2025
+// Design library name: LAB4
+// Design cell name: final_amp_tb
+// Design view name: schematic
+simulator lang=spectre
+global 0

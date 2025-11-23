@@ -1,0 +1,6 @@
+simulator lang=spectre
+include "cmm5t.scs"
+include "mosvc.scs"
+include "nel.scs"
+include "pel.scs"
+include "rpp1k1_3.scs"

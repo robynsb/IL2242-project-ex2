@@ -1,1 +1,1 @@
-parameters IS=1
+parameters IS_DC=0 IS=1

@@ -1,0 +1,5 @@
+
+// Library name: LAB4
+// Cell name: final_amp
+// View name: schematic
+subckt final_amp BIAS GNDA IN OUT VDDA

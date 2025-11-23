@@ -1,14 +1,14 @@
-\# Program start time:     UTC 2025.11.13 09:37:21.425
-\# Local time: UTC (UTC+00:00) 2025.11.13 09:37:21.425
+\# Program start time:     UTC 2025.11.22 12:08:43.876
+\# Local time: UTC (UTC+00:00) 2025.11.22 12:08:43.876
 \o Program:		@(#)$CDS: virtuoso version 6.1.8-64b 09/03/2024 19:11 (sjfhw316) $
 \o Hierarchy:		/opt/tools/cadence/installs/IC618/tools.lnx86/dfII/
 \o Sub version:		sub-version  IC6.1.8-64b.500.36  (64-bit addresses)
-\# Command line:	/opt/tools/cadence/installs/IC618/tools.lnx86/dfII/bin/64bit/virtuoso -noautostart -mpssession virtuosoEOpt-9Os2NgYalkzc2608K_92532 -mpshost 58099@edatools -davinciService DaVinciService_92732_1762954251 -log /home/saul/projects/FIL3601/logs_saul/logs1/Job48.log -licenseLockFileName /home/saul/projects/FIL3601/.tmp_saul/.edatools_92732 -interactiveA -interactiveE -interactiveRTT -nostdin -nographE -axlChildIdFlag 48
+\# Command line:	/opt/tools/cadence/installs/IC618/tools.lnx86/dfII/bin/64bit/virtuoso -noautostart -mpssession virtuosoEK3yeJ1ADV3mOO3R8K3TRI_29620 -mpshost 46465@edatools -davinciService DaVinciService_29821_1763806995 -log /home/saul/projects/FIL3601/logs_saul/logs1/Job48.log -licenseLockFileName /home/saul/projects/FIL3601/.tmp_saul/.edatools_29821 -interactiveA -interactiveE -interactiveRTT -nostdin -nographE -axlChildIdFlag 48
 \# Host name (type):	edatools (x86_64)
 \# Operating system:	Linux 6.10.14-linuxkit #1 SMP PREEMPT_DYNAMIC Tue Oct 14 07:34:37 UTC 2025
 \# Linux /etc/issue:	\S
 \# Linux /etc/issue:	Kernel \r on an \m
-\# X display name (WxH):	:3590 (1024x868)
+\# X display name (WxH):	:8154 (1024x868)
 \# Available geometry:			TL(0:0) BR(1023:867)
 \# X server:			The X.Org Foundation
 \# Depth of Visual (Root):	24 (24)
@@ -18,11 +18,11 @@
 \# 			current id 0x0, current max 0x1ffffa (2097146)
 \# Max data seg size:	     unlimited
 \# Max process size:	     unlimited
-\# Initial sbrk value:	      1,262 MB
-\# Available memory:	     21,476 MB
+\# Initial sbrk value:	      1,072 MB
+\# Available memory:	     18,484 MB
 \# System memory:	     28,093 MB
-\# Maximum memory size:	     26,952 MB
-\# Max mem available:	     21,596 MB
+\# Maximum memory size:	     27,141 MB
+\# Max mem available:	     18,604 MB
 \# Initial memory used:	        120 MB
 \#        process size:	      1,677 MB
 \# Thread usage limits (effective/default):	maxthreads 4294967295/4294967295 maxload 16.00/16.00
@@ -30,8 +30,8 @@
 \# Window Manager:	other
 \# User Name:		saul
 \o Working Directory:	edatools:/home/saul/projects/FIL3601
-\# Process Id:		39632
-\# Container Id:	EOpt-9Os2NgYalkzc2608K
+\# Process Id:		81475
+\# Container Id:	EK3yeJ1ADV3mOO3R8K3TRI
 \o 
 \o COPYRIGHT (C) 1992-2024  CADENCE DESIGN SYSTEMS INC.  ALL RIGHTS RESERVED.
 \o           (C) 1992-2024  UNIX SYSTEMS Laboratories INC.,
@@ -69,19 +69,19 @@
 \o Loading amps.cxt 
 \o Loading adexlCore.cxt 
 \o Loading adexl.cxt 
+\# Memory report: using         249 MB, process size 1,931 MB at UTC 2025.11.22 12:08:47.112
 \o *Info*    Exporting services from client ... 
 \o 
 \o Loading adexlDM.cxt 
 \o Loading cpf.cxt 
 \o Loading cli.cxt 
 \o Loading lp.cxt 
-\o INFO (ELI-00302) Connecting to parent process (session=virtuosoEOpt-9Os2NgYalkzc2608K_92532, host=58099@edatools). Connection mode is ICRP. Total timeout is 180 seconds. Connection timeout is 90 seconds.
+\o INFO (ELI-00302) Connecting to parent process (session=virtuosoEK3yeJ1ADV3mOO3R8K3TRI_29620, host=46465@edatools). Connection mode is ICRP. Total timeout is 180 seconds. Connection timeout is 90 seconds.
 \o INFO (ELI-00303) Step 1: Connecting to parent. Time spent is 0 seconds.
-\o INFO (ELI-00304) The registration of the child 39632 within 90 seconds is being processed...
+\o INFO (ELI-00304) The registration of the child 81475 within 90 seconds is being processed...
 \o INFO (ELI-00305) The result of registration is true. Time spent is 0 seconds.
 \o INFO (ELI-00308) The connection has ended. Result is true. Total time spent is 0 seconds.
-\# [09:37:21.512433] Configured Lic search path (22.01-s002): 3000@lic08.ug.kth.se
-\# Memory report: using         273 MB, process size 1,960 MB at UTC 2025.11.13 09:37:24.658
+\# [12:08:43.512401] Configured Lic search path (22.01-s002): 3000@lic08.ug.kth.se
 \o Loading .cdsinit for the XH018 X-Fab XKit.
 \o     LOAD xh018_1143 SPECIFIC CALL-BACK ROUTINES
 \o     LOAD ALL AVAILABLE P-CELL FUNCTIONS
@@ -112,6 +112,10 @@
 \o Loading msgHandler.cxt 
 \o Loading AMSOSS.cxt 
 \o Loading AMS.cxt 
+\# Available memory:         17,993 MB at UTC 2025.11.22 12:08:54.267
+\# Memory report: Maximum memory size now 18,367 MB at UTC 2025.11.22 12:08:54.267
+\# Thread usage report: 21 active threads, active load 1.40 at UTC 2025.11.22 12:08:54.267
+\# Memory report: using         374 MB, process size 2,061 MB at UTC 2025.11.22 12:08:54.267
 \o  --> Finished setting the required PDK definitions
 \o  --> Setting the recommended EDA tool defaults...
 \o  --> Finished setting the recommended EDA tool defaults
@@ -123,8 +127,7 @@
 \w *WARNING* could not load font "-*-courier-medium-r-*-*-12-*", using font "fixed"
 \# Loading perfDiag...
 \# (PerfDiag): Set GDB path to environment variable 'gdbPath' (gdb).
-\# Memory report: using         377 MB, process size 2,067 MB at UTC 2025.11.13 09:37:26.244
-\# Performance Diagnostic tool is installed. You can access PerfDiag from CIW Tools or use the shell command 'cdsPerfDiag -p 39632' to open it when Virtuoso freezes.
+\# Performance Diagnostic tool is installed. You can access PerfDiag from CIW Tools or use the shell command 'cdsPerfDiag -p 81475' to open it when Virtuoso freezes.
 \# (PerfDiag): Use backtrace from GLIBC.
 \w *WARNING* _perfPstackCheck: Cannot find pstack/gstack. Please setup PATH environment variable to pstack/gstack executable.
 \o Loading vqp.cxt 
@@ -134,17 +137,17 @@
 \o *Info*    Configuring the session ...
 \o 
 \o Loading simui.cxt 
-\o 	Library      = LAB3
-\o 	Cell         = Shunt
+\o 	Library      = LAB4
+\o 	Cell         = final_amp_tb
 \o 	View         = schematic
 \o 	Simulator    = spectre
 \o 	State Path   = $AXL_SETUPDB_DIR/test_states
-\o 	State Name   = Af_none_Interactive.47
-\o 	Results DB   = /home/saul/projects/FIL3601/LAB3/Shunt/adexl/results/data/Interactive.47.rdb
-\o 	Results Dir  = /home/saul/projects/FIL3601/Sim/LAB3/Shunt/adexl/results/data/Interactive.47/1/Af
-\o 	Results Loc  = /home/saul/projects/FIL3601/Sim/LAB3/Shunt/adexl/results/data
+\o 	State Name   = DC_AC_MC_DC_AC:1_state_MonteCarlo.2
+\o 	Results DB   = /home/saul/projects/FIL3601/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.2.rdb
+\o 	Results Dir  = /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.2/92/DC_AC_MC
+\o 	Results Loc  = /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data
 \o 	Project Dir  = /home/saul/projects/FIL3601/Sim
-\o 	Setup DB loc = /home/saul/projects/FIL3601/LAB3/Shunt/adexl
+\o 	Setup DB loc = /home/saul/projects/FIL3601/LAB4/final_amp_tb/adexl
 \o 	File Encoding = 0
 \o 
 \o 
@@ -170,65 +173,62 @@
 \o 
 \o 
 \o 
-\o *Info*    Run start for Point ID (9 1) on testbench [ Af ].
+\o *Info*    Run start for Point ID (14 92) on testbench [ DC_AC_MC ].
 \o 
 \o Resetting statistical vars
 \o 
 \o *Info*    Setting parameter values ...
 \o 
 \o Setting var IS = "1"
-\o Setting var IT = "0"
-\o Setting var cdb1 = "160f"
-\o Setting var cdb2 = "36.3f"
-\o Setting var cds1 = "46.01f"
-\o Setting var cds2 = "0"
-\o Setting var cgb1 = "160.37f"
-\o Setting var cgb2 = "36.3f"
-\o Setting var cgd1 = "26.40f"
-\o Setting var cgd2 = "25.6f"
-\o Setting var cgs1 = "112.78f"
-\o Setting var cgs2 = "28.61f"
-\o Setting var gm = "0.227m"
-\o Setting var gm1 = "1000"
-\o Setting var gm2 = "0.2291m"
-\o Setting var rds1 = "23893065.17"
-\o Setting var rds2 = "200823"
+\o Setting var IS_AMP = "0.7u"
+\o Setting var IS_FREQ = "1M"
+\o Setting var IS_PULSE = "0"
+\o Setting var VDD = "1.8"
+\o Setting var VDD_PULSE = "0"
 \o Setting var temperature = "27"
 \o Setting temp(T) = 27
 \o 
 \o *Info*    Netlist Directory =
-\o           /home/saul/projects/FIL3601/Sim/LAB3/Shunt/adexl/results/data/Interactive.47/1/Af/netlist
+\o           /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.2/92/DC_AC_MC/groupRunDataDir/netlist
 \o 
 \o 
 \o *Info*    Data Directory    =
-\o           /home/saul/projects/FIL3601/Sim/LAB3/Shunt/adexl/results/data/Interactive.47/1/Af
+\o           /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.2/92/DC_AC_MC/groupRunDataDir
 \o 
 \o 
-\o *Info*    Creating Netlist for Point ID (9 1)
+\o *Info*    Creating Netlist for Point ID (14 92)
 \o 
 \o generate netlist...
 \o Loading hnlInit.cxt 
 \o Loading seCore.cxt 
 \o function ansCdlCompPrim redefined
 \o function ansCdlCompPrim redefined
-\# [09:37:27.518833] Periodic Lic check successful
-\# [09:37:27.518833] Feature usage summary:
-\o Begin Incremental Netlisting Nov 13 09:37:27 2025
-\o Loading json.cxt 
-\o End netlisting Nov 13 09:37:27 2025
+\# [12:08:56.313298] Periodic Lic check successful
+\# [12:08:56.313299] Feature usage summary:
+\o Begin Incremental Netlisting Nov 22 12:08:56 2025
+\o End netlisting Nov 22 12:08:56 2025
 \o 
-\o Netlisting Statistics:
-\o 	Number of components:   10
-\o 
-\o 	Elapsed time:          0.0s
-\o Errors: 0	Warnings: 0
+\o 	The netlist is up to date.
+\o 	Time taken to compare the design with netlist:   0.0s
 \o       ...successful.
 \o compose simulator input file...
 \o       ...successful.
 \o 
-\o *Info*    Running simulation on testbench [ Af ] for Point ID (9 1).
+\o *Info*    Running simulation on testbench [ DC_AC_MC ] for Point ID
+\o           (14 92).
 \o 
-\o Delete psf data in /home/saul/projects/FIL3601/Sim/LAB3/Shunt/adexl/results/data/Interactive.47/1/Af/psf.
+\o *Info*    Spectre controlMode is set "batch" due to monte carlo run.
+\o 
+\o Delete psf data in /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.2/92/DC_AC_MC/groupRunDataDir/psf.
+\o generate netlist...
+\o function ansCdlCompPrim redefined
+\o function ansCdlCompPrim redefined
+\o Begin Incremental Netlisting Nov 22 12:08:57 2025
+\o End netlisting Nov 22 12:08:57 2025
+\o 
+\o 	The netlist is up to date.
+\o 	Time taken to compare the design with netlist:   0.0s
+\o       ...successful.
 \o compose simulator input file...
 \o       ...successful.
 \o start simulator if needed...
@@ -238,1161 +238,261 @@
 \o name, or any value in the "Results" tab of the Outputs section and 
 \o choose "Output Log" menu option.
 \o Loading paraplot.cxt 
-\# Available memory:         19,977 MB at UTC 2025.11.13 09:37:31.172
-\# Memory report: Maximum memory size now 20,436 MB at UTC 2025.11.13 09:37:31.172
-\# Thread usage report: 22 active threads, active load 1.40 at UTC 2025.11.13 09:37:31.173
 \o INFO (ADE-3071): Simulation completed successfully.
 \o reading simulation data...
 \o       ...successful.
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.2/92/DC_AC_MC/groupRunDataDir/psf/mc1_separate/092/. Use results() for a list of available results.
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.2/92/DC_AC_MC/groupRunDataDir/psf/mc1_separate/092/. Use results() for a list of available results.
+\e *Error* 
+\e  Error in locating poles-zeros. Ensure that poles and zeros exist in this simualtion data.
+\e 
+\o ERROR (ADE-2709): Evaluation of output 'Zeros' returned 'nil' for point:'92' test:'DC_AC_MC'
+\o 	Expression:'pzFrequencyAndRealFilter(getData("zeros" ?result "pz"))'.
+\o Ensure that the definition of output is correct.
+\o 
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.2/92/DC_AC_MC/groupRunDataDir/psf/mc1_separate/092/. Use results() for a list of available results.
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.2/92/DC_AC_MC/groupRunDataDir/psf/mc1_separate/092/. Use results() for a list of available results.
+\e *Error* 
+\e  Error in locating poles-zeros. Ensure that poles and zeros exist in this simualtion data.
+\e 
+\o ERROR (ADE-2709): Evaluation of output 'Poles' returned 'nil' for point:'92' test:'DC_AC_MC'
+\o 	Expression:'pzFrequencyAndRealFilter(getData("poles" ?result "pz"))'.
+\o Ensure that the definition of output is correct.
+\o 
 \o *Info*    Client has finished evaluating ... 
 \o 
 \o 
-\o *Info*    Run complete for Point ID (9 1) on testbench [ Af ].
+\o *Info*    Run complete for Point ID (14 92) on testbench [ DC_AC_MC ].
 \o 
 \o 
 \o 
 \o 
 \o 
-\o Simulation design variables differ from those on the cellView,
-\o they have been saved in the file "/tmp/saved-design-variables".
-\o To save future changes, copy variables to cellView before exiting.
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.2/92/DC_AC_MC/groupRunDataDir/psf/mc1_separate/093/. Use results() for a list of available results.
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.2/92/DC_AC_MC/groupRunDataDir/psf/mc1_separate/093/. Use results() for a list of available results.
+\e *Error* 
+\e  Error in locating poles-zeros. Ensure that poles and zeros exist in this simualtion data.
+\e 
+\o ERROR (ADE-2709): Evaluation of output 'Zeros' returned 'nil' for point:'93' test:'DC_AC_MC'
+\o 	Expression:'pzFrequencyAndRealFilter(getData("zeros" ?result "pz"))'.
+\o Ensure that the definition of output is correct.
 \o 
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.2/92/DC_AC_MC/groupRunDataDir/psf/mc1_separate/093/. Use results() for a list of available results.
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.2/92/DC_AC_MC/groupRunDataDir/psf/mc1_separate/093/. Use results() for a list of available results.
+\e *Error* 
+\e  Error in locating poles-zeros. Ensure that poles and zeros exist in this simualtion data.
+\e 
+\o ERROR (ADE-2709): Evaluation of output 'Poles' returned 'nil' for point:'93' test:'DC_AC_MC'
+\o 	Expression:'pzFrequencyAndRealFilter(getData("poles" ?result "pz"))'.
+\o Ensure that the definition of output is correct.
 \o 
-\o *Info*    Configuring the session ...
-\o 
-\o 	Library      = LAB3
-\o 	Cell         = Shunt
-\o 	View         = schematic
-\o 	Simulator    = spectre
-\o 	State Path   = $AXL_SETUPDB_DIR/test_states
-\o 	State Name   = Af_none_Interactive.48
-\o 	Results DB   = /home/saul/projects/FIL3601/LAB3/Shunt/adexl/results/data/Interactive.48.rdb
-\o 	Results Dir  = /home/saul/projects/FIL3601/Sim/LAB3/Shunt/adexl/results/data/Interactive.48/1/Af
-\o 	Results Loc  = /home/saul/projects/FIL3601/Sim/LAB3/Shunt/adexl/results/data
-\o 	Project Dir  = /home/saul/projects/FIL3601/Sim
-\o 	Setup DB loc = /home/saul/projects/FIL3601/LAB3/Shunt/adexl
-\o 	File Encoding = 0
-\o 
-\o 
-\o 
-\o *Info*    The auto suspension is disabled.
-\o 
-\o 
-\o 
-\o 
-\o 
-\o 
-\o *Info*    Run start for Point ID (10 1) on testbench [ Af ].
-\o 
-\o Resetting statistical vars
-\o 
-\o *Info*    Setting parameter values ...
-\o 
-\o Setting var IS = "1"
-\o Setting var IT = "0"
-\o Setting var cdb1 = "160f"
-\o Setting var cdb2 = "36.3f"
-\o Setting var cds1 = "46.01f"
-\o Setting var cds2 = "0"
-\o Setting var cgb1 = "160.37f"
-\o Setting var cgb2 = "36.3f"
-\o Setting var cgd1 = "26.40f"
-\o Setting var cgd2 = "25.6f"
-\o Setting var cgs1 = "112.78f"
-\o Setting var cgs2 = "28.61f"
-\o Setting var gm = "0.227m"
-\o Setting var gm1 = "1000"
-\o Setting var gm2 = "0.2291m"
-\o Setting var rds1 = "23893065.17"
-\o Setting var rds2 = "200823"
-\o Setting var temperature = "27"
-\o Setting temp(T) = 27
-\o 
-\o *Info*    Netlist Directory =
-\o           /home/saul/projects/FIL3601/Sim/LAB3/Shunt/adexl/results/data/Interactive.48/1/Af/netlist
-\o 
-\o 
-\o *Info*    Data Directory    =
-\o           /home/saul/projects/FIL3601/Sim/LAB3/Shunt/adexl/results/data/Interactive.48/1/Af
-\o 
-\o 
-\o *Info*    Creating Netlist for Point ID (10 1)
-\o 
-\o generate netlist...
-\o function ansCdlCompPrim redefined
-\o function ansCdlCompPrim redefined
-\o Begin Incremental Netlisting Nov 13 09:42:12 2025
-\o End netlisting Nov 13 09:42:12 2025
-\o 
-\o Netlisting Statistics:
-\o 	Number of components:   10
-\o 
-\o 	Elapsed time:          0.0s
-\o Errors: 0	Warnings: 0
-\o       ...successful.
-\o compose simulator input file...
-\o       ...successful.
-\o 
-\o *Info*    Running simulation on testbench [ Af ] for Point ID (10 1).
-\o 
-\o Delete psf data in /home/saul/projects/FIL3601/Sim/LAB3/Shunt/adexl/results/data/Interactive.48/1/Af/psf.
-\o compose simulator input file...
-\o       ...successful.
-\o start simulator if needed...
-\o       ...successful.
-\o simulate...
-\o To view the simulator output, right-click on the test name, result 
-\o name, or any value in the "Results" tab of the Outputs section and 
-\o choose "Output Log" menu option.
-\o INFO (ADE-3071): Simulation completed successfully.
-\o reading simulation data...
-\o       ...successful.
 \o *Info*    Client has finished evaluating ... 
 \o 
 \o 
-\o *Info*    Run complete for Point ID (10 1) on testbench [ Af ].
+\o *Info*    Run complete for Point ID (14 93) on testbench [ DC_AC_MC ].
 \o 
 \o 
 \o 
 \o 
 \o 
-\o Simulation design variables differ from those on the cellView,
-\o they have been saved in the file "/tmp/saved-design-variables".
-\o To save future changes, copy variables to cellView before exiting.
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.2/92/DC_AC_MC/groupRunDataDir/psf/mc1_separate/094/. Use results() for a list of available results.
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.2/92/DC_AC_MC/groupRunDataDir/psf/mc1_separate/094/. Use results() for a list of available results.
+\e *Error* 
+\e  Error in locating poles-zeros. Ensure that poles and zeros exist in this simualtion data.
+\e 
+\o ERROR (ADE-2709): Evaluation of output 'Zeros' returned 'nil' for point:'94' test:'DC_AC_MC'
+\o 	Expression:'pzFrequencyAndRealFilter(getData("zeros" ?result "pz"))'.
+\o Ensure that the definition of output is correct.
 \o 
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.2/92/DC_AC_MC/groupRunDataDir/psf/mc1_separate/094/. Use results() for a list of available results.
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.2/92/DC_AC_MC/groupRunDataDir/psf/mc1_separate/094/. Use results() for a list of available results.
+\e *Error* 
+\e  Error in locating poles-zeros. Ensure that poles and zeros exist in this simualtion data.
+\e 
+\o ERROR (ADE-2709): Evaluation of output 'Poles' returned 'nil' for point:'94' test:'DC_AC_MC'
+\o 	Expression:'pzFrequencyAndRealFilter(getData("poles" ?result "pz"))'.
+\o Ensure that the definition of output is correct.
 \o 
-\o *Info*    Configuring the session ...
-\o 
-\o 	Library      = LAB3
-\o 	Cell         = Shunt
-\o 	View         = schematic
-\o 	Simulator    = spectre
-\o 	State Path   = $AXL_SETUPDB_DIR/test_states
-\o 	State Name   = Af_none_Interactive.49
-\o 	Results DB   = /home/saul/projects/FIL3601/LAB3/Shunt/adexl/results/data/Interactive.49.rdb
-\o 	Results Dir  = /home/saul/projects/FIL3601/Sim/LAB3/Shunt/adexl/results/data/Interactive.49/1/Af
-\o 	Results Loc  = /home/saul/projects/FIL3601/Sim/LAB3/Shunt/adexl/results/data
-\o 	Project Dir  = /home/saul/projects/FIL3601/Sim
-\o 	Setup DB loc = /home/saul/projects/FIL3601/LAB3/Shunt/adexl
-\o 	File Encoding = 0
-\o 
-\o 
-\o 
-\o *Info*    The auto suspension is disabled.
-\o 
-\o 
-\o 
-\o 
-\o 
-\o 
-\o *Info*    Run start for Point ID (11 1) on testbench [ Af ].
-\o 
-\o Resetting statistical vars
-\o 
-\o *Info*    Setting parameter values ...
-\o 
-\o Setting var IS = "1"
-\o Setting var IT = "0"
-\o Setting var cdb1 = "160f"
-\o Setting var cdb2 = "36.3f"
-\o Setting var cds1 = "46.01f"
-\o Setting var cds2 = "0"
-\o Setting var cgb1 = "160.37f"
-\o Setting var cgb2 = "36.3f"
-\o Setting var cgd1 = "26.40f"
-\o Setting var cgd2 = "25.6f"
-\o Setting var cgs1 = "112.78f"
-\o Setting var cgs2 = "28.61f"
-\o Setting var gm = "0.227m"
-\o Setting var gm1 = "1000"
-\o Setting var gm2 = "0.2291m"
-\o Setting var rds1 = "23893065.17"
-\o Setting var rds2 = "200823"
-\o Setting var temperature = "27"
-\o Setting temp(T) = 27
-\o 
-\o *Info*    Netlist Directory =
-\o           /home/saul/projects/FIL3601/Sim/LAB3/Shunt/adexl/results/data/Interactive.49/1/Af/netlist
-\o 
-\o 
-\o *Info*    Data Directory    =
-\o           /home/saul/projects/FIL3601/Sim/LAB3/Shunt/adexl/results/data/Interactive.49/1/Af
-\o 
-\o 
-\o *Info*    Creating Netlist for Point ID (11 1)
-\o 
-\o generate netlist...
-\o function ansCdlCompPrim redefined
-\o function ansCdlCompPrim redefined
-\o Begin Incremental Netlisting Nov 13 09:42:52 2025
-\o End netlisting Nov 13 09:42:52 2025
-\o 
-\o Netlisting Statistics:
-\o 	Number of components:   10
-\o 
-\o 	Elapsed time:          0.0s
-\o Errors: 0	Warnings: 0
-\o       ...successful.
-\o compose simulator input file...
-\o       ...successful.
-\o 
-\o *Info*    Running simulation on testbench [ Af ] for Point ID (11 1).
-\o 
-\o Delete psf data in /home/saul/projects/FIL3601/Sim/LAB3/Shunt/adexl/results/data/Interactive.49/1/Af/psf.
-\o compose simulator input file...
-\o       ...successful.
-\o start simulator if needed...
-\o       ...successful.
-\o simulate...
-\o To view the simulator output, right-click on the test name, result 
-\o name, or any value in the "Results" tab of the Outputs section and 
-\o choose "Output Log" menu option.
-\o INFO (ADE-3071): Simulation completed successfully.
-\o reading simulation data...
-\o       ...successful.
 \o *Info*    Client has finished evaluating ... 
 \o 
 \o 
-\o *Info*    Run complete for Point ID (11 1) on testbench [ Af ].
+\o *Info*    Run complete for Point ID (14 94) on testbench [ DC_AC_MC ].
 \o 
 \o 
 \o 
 \o 
 \o 
-\o Simulation design variables differ from those on the cellView,
-\o they have been saved in the file "/tmp/saved-design-variables".
-\o To save future changes, copy variables to cellView before exiting.
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.2/92/DC_AC_MC/groupRunDataDir/psf/mc1_separate/095/. Use results() for a list of available results.
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.2/92/DC_AC_MC/groupRunDataDir/psf/mc1_separate/095/. Use results() for a list of available results.
+\e *Error* 
+\e  Error in locating poles-zeros. Ensure that poles and zeros exist in this simualtion data.
+\e 
+\o ERROR (ADE-2709): Evaluation of output 'Zeros' returned 'nil' for point:'95' test:'DC_AC_MC'
+\o 	Expression:'pzFrequencyAndRealFilter(getData("zeros" ?result "pz"))'.
+\o Ensure that the definition of output is correct.
 \o 
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.2/92/DC_AC_MC/groupRunDataDir/psf/mc1_separate/095/. Use results() for a list of available results.
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.2/92/DC_AC_MC/groupRunDataDir/psf/mc1_separate/095/. Use results() for a list of available results.
+\e *Error* 
+\e  Error in locating poles-zeros. Ensure that poles and zeros exist in this simualtion data.
+\e 
+\o ERROR (ADE-2709): Evaluation of output 'Poles' returned 'nil' for point:'95' test:'DC_AC_MC'
+\o 	Expression:'pzFrequencyAndRealFilter(getData("poles" ?result "pz"))'.
+\o Ensure that the definition of output is correct.
 \o 
-\o *Info*    Configuring the session ...
-\o 
-\o 	Library      = LAB3
-\o 	Cell         = Shunt
-\o 	View         = schematic
-\o 	Simulator    = spectre
-\o 	State Path   = $AXL_SETUPDB_DIR/test_states
-\o 	State Name   = Af_none_Interactive.50
-\o 	Results DB   = /home/saul/projects/FIL3601/LAB3/Shunt/adexl/results/data/Interactive.50.rdb
-\o 	Results Dir  = /home/saul/projects/FIL3601/Sim/LAB3/Shunt/adexl/results/data/Interactive.50/1/Af
-\o 	Results Loc  = /home/saul/projects/FIL3601/Sim/LAB3/Shunt/adexl/results/data
-\o 	Project Dir  = /home/saul/projects/FIL3601/Sim
-\o 	Setup DB loc = /home/saul/projects/FIL3601/LAB3/Shunt/adexl
-\o 	File Encoding = 0
-\o 
-\o 
-\o 
-\o *Info*    The auto suspension is disabled.
-\o 
-\o 
-\o 
-\o 
-\o 
-\o 
-\o *Info*    Run start for Point ID (12 1) on testbench [ Af ].
-\o 
-\o Resetting statistical vars
-\o 
-\o *Info*    Setting parameter values ...
-\o 
-\o Setting var IS = "1"
-\o Setting var IT = "0"
-\o Setting var cdb1 = "160f"
-\o Setting var cdb2 = "36.3f"
-\o Setting var cds1 = "46.01f"
-\o Setting var cds2 = "0"
-\o Setting var cgb1 = "160.37f"
-\o Setting var cgb2 = "36.3f"
-\o Setting var cgd1 = "26.40f"
-\o Setting var cgd2 = "25.6f"
-\o Setting var cgs1 = "112.78f"
-\o Setting var cgs2 = "28.61f"
-\o Setting var gm = "0.227m"
-\o Setting var gm1 = "1000"
-\o Setting var gm2 = "0.2291m"
-\o Setting var rds1 = "23893065.17"
-\o Setting var rds2 = "200823"
-\o Setting var temperature = "27"
-\o Setting temp(T) = 27
-\o 
-\o *Info*    Netlist Directory =
-\o           /home/saul/projects/FIL3601/Sim/LAB3/Shunt/adexl/results/data/Interactive.50/1/Af/netlist
-\o 
-\o 
-\o *Info*    Data Directory    =
-\o           /home/saul/projects/FIL3601/Sim/LAB3/Shunt/adexl/results/data/Interactive.50/1/Af
-\o 
-\o 
-\o *Info*    Creating Netlist for Point ID (12 1)
-\o 
-\o generate netlist...
-\o function ansCdlCompPrim redefined
-\o function ansCdlCompPrim redefined
-\o Begin Incremental Netlisting Nov 13 09:43:31 2025
-\o End netlisting Nov 13 09:43:31 2025
-\o 
-\o Netlisting Statistics:
-\o 	Number of components:   10
-\o 
-\o 	Elapsed time:          0.0s
-\o Errors: 0	Warnings: 0
-\o       ...successful.
-\o compose simulator input file...
-\o       ...successful.
-\o 
-\o *Info*    Running simulation on testbench [ Af ] for Point ID (12 1).
-\o 
-\o Delete psf data in /home/saul/projects/FIL3601/Sim/LAB3/Shunt/adexl/results/data/Interactive.50/1/Af/psf.
-\o compose simulator input file...
-\o       ...successful.
-\o start simulator if needed...
-\o       ...successful.
-\o simulate...
-\o To view the simulator output, right-click on the test name, result 
-\o name, or any value in the "Results" tab of the Outputs section and 
-\o choose "Output Log" menu option.
-\o INFO (ADE-3071): Simulation completed successfully.
-\o reading simulation data...
-\o       ...successful.
 \o *Info*    Client has finished evaluating ... 
 \o 
 \o 
-\o *Info*    Run complete for Point ID (12 1) on testbench [ Af ].
+\o *Info*    Run complete for Point ID (14 95) on testbench [ DC_AC_MC ].
 \o 
 \o 
 \o 
 \o 
 \o 
-\o Simulation design variables differ from those on the cellView,
-\o they have been saved in the file "/tmp/saved-design-variables".
-\o To save future changes, copy variables to cellView before exiting.
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.2/92/DC_AC_MC/groupRunDataDir/psf/mc1_separate/096/. Use results() for a list of available results.
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.2/92/DC_AC_MC/groupRunDataDir/psf/mc1_separate/096/. Use results() for a list of available results.
+\e *Error* 
+\e  Error in locating poles-zeros. Ensure that poles and zeros exist in this simualtion data.
+\e 
+\o ERROR (ADE-2709): Evaluation of output 'Zeros' returned 'nil' for point:'96' test:'DC_AC_MC'
+\o 	Expression:'pzFrequencyAndRealFilter(getData("zeros" ?result "pz"))'.
+\o Ensure that the definition of output is correct.
 \o 
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.2/92/DC_AC_MC/groupRunDataDir/psf/mc1_separate/096/. Use results() for a list of available results.
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.2/92/DC_AC_MC/groupRunDataDir/psf/mc1_separate/096/. Use results() for a list of available results.
+\e *Error* 
+\e  Error in locating poles-zeros. Ensure that poles and zeros exist in this simualtion data.
+\e 
+\o ERROR (ADE-2709): Evaluation of output 'Poles' returned 'nil' for point:'96' test:'DC_AC_MC'
+\o 	Expression:'pzFrequencyAndRealFilter(getData("poles" ?result "pz"))'.
+\o Ensure that the definition of output is correct.
 \o 
-\o *Info*    Configuring the session ...
-\o 
-\o 	Library      = LAB3
-\o 	Cell         = Shunt
-\o 	View         = schematic
-\o 	Simulator    = spectre
-\o 	State Path   = $AXL_SETUPDB_DIR/test_states
-\o 	State Name   = Af_none_Interactive.51
-\o 	Results DB   = /home/saul/projects/FIL3601/LAB3/Shunt/adexl/results/data/Interactive.51.rdb
-\o 	Results Dir  = /home/saul/projects/FIL3601/Sim/LAB3/Shunt/adexl/results/data/Interactive.51/1/Af
-\o 	Results Loc  = /home/saul/projects/FIL3601/Sim/LAB3/Shunt/adexl/results/data
-\o 	Project Dir  = /home/saul/projects/FIL3601/Sim
-\o 	Setup DB loc = /home/saul/projects/FIL3601/LAB3/Shunt/adexl
-\o 	File Encoding = 0
-\o 
-\o 
-\o 
-\o *Info*    The auto suspension is disabled.
-\o 
-\o 
-\o 
-\o 
-\o 
-\o 
-\o *Info*    Run start for Point ID (13 1) on testbench [ Af ].
-\o 
-\o Resetting statistical vars
-\o 
-\o *Info*    Setting parameter values ...
-\o 
-\o Setting var IS = "1"
-\o Setting var IT = "0"
-\o Setting var cdb1 = "160f"
-\o Setting var cdb2 = "36.3f"
-\o Setting var cds1 = "46.01f"
-\o Setting var cds2 = "0"
-\o Setting var cgb1 = "160.37f"
-\o Setting var cgb2 = "36.3f"
-\o Setting var cgd1 = "26.40f"
-\o Setting var cgd2 = "25.6f"
-\o Setting var cgs1 = "112.78f"
-\o Setting var cgs2 = "28.61f"
-\o Setting var gm = "0.227m"
-\o Setting var gm1 = "1000"
-\o Setting var gm2 = "0.2291m"
-\o Setting var rds1 = "23893065.17"
-\o Setting var rds2 = "200823"
-\o Setting var temperature = "27"
-\o Setting temp(T) = 27
-\o 
-\o *Info*    Netlist Directory =
-\o           /home/saul/projects/FIL3601/Sim/LAB3/Shunt/adexl/results/data/Interactive.51/1/Af/netlist
-\o 
-\o 
-\o *Info*    Data Directory    =
-\o           /home/saul/projects/FIL3601/Sim/LAB3/Shunt/adexl/results/data/Interactive.51/1/Af
-\o 
-\o 
-\o *Info*    Creating Netlist for Point ID (13 1)
-\o 
-\o generate netlist...
-\o function ansCdlCompPrim redefined
-\o function ansCdlCompPrim redefined
-\o Begin Incremental Netlisting Nov 13 09:45:23 2025
-\o End netlisting Nov 13 09:45:23 2025
-\o 
-\o 	The netlist is up to date.
-\o 	Time taken to compare the design with netlist:   0.0s
-\o       ...successful.
-\o compose simulator input file...
-\o       ...successful.
-\o 
-\o *Info*    Running simulation on testbench [ Af ] for Point ID (13 1).
-\o 
-\o Delete psf data in /home/saul/projects/FIL3601/Sim/LAB3/Shunt/adexl/results/data/Interactive.51/1/Af/psf.
-\o compose simulator input file...
-\o       ...successful.
-\o start simulator if needed...
-\o       ...successful.
-\o simulate...
-\o To view the simulator output, right-click on the test name, result 
-\o name, or any value in the "Results" tab of the Outputs section and 
-\o choose "Output Log" menu option.
-\o INFO (ADE-3071): Simulation completed successfully.
-\o reading simulation data...
-\o       ...successful.
 \o *Info*    Client has finished evaluating ... 
 \o 
 \o 
-\o *Info*    Run complete for Point ID (13 1) on testbench [ Af ].
+\o *Info*    Run complete for Point ID (14 96) on testbench [ DC_AC_MC ].
 \o 
 \o 
 \o 
 \o 
 \o 
-\o Simulation design variables differ from those on the cellView,
-\o they have been saved in the file "/tmp/saved-design-variables".
-\o To save future changes, copy variables to cellView before exiting.
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.2/92/DC_AC_MC/groupRunDataDir/psf/mc1_separate/097/. Use results() for a list of available results.
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.2/92/DC_AC_MC/groupRunDataDir/psf/mc1_separate/097/. Use results() for a list of available results.
+\e *Error* 
+\e  Error in locating poles-zeros. Ensure that poles and zeros exist in this simualtion data.
+\e 
+\o ERROR (ADE-2709): Evaluation of output 'Zeros' returned 'nil' for point:'97' test:'DC_AC_MC'
+\o 	Expression:'pzFrequencyAndRealFilter(getData("zeros" ?result "pz"))'.
+\o Ensure that the definition of output is correct.
 \o 
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.2/92/DC_AC_MC/groupRunDataDir/psf/mc1_separate/097/. Use results() for a list of available results.
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.2/92/DC_AC_MC/groupRunDataDir/psf/mc1_separate/097/. Use results() for a list of available results.
+\e *Error* 
+\e  Error in locating poles-zeros. Ensure that poles and zeros exist in this simualtion data.
+\e 
+\o ERROR (ADE-2709): Evaluation of output 'Poles' returned 'nil' for point:'97' test:'DC_AC_MC'
+\o 	Expression:'pzFrequencyAndRealFilter(getData("poles" ?result "pz"))'.
+\o Ensure that the definition of output is correct.
 \o 
-\o *Info*    Configuring the session ...
-\o 
-\o 	Library      = LAB3
-\o 	Cell         = Shunt
-\o 	View         = schematic
-\o 	Simulator    = spectre
-\o 	State Path   = $AXL_SETUPDB_DIR/test_states
-\o 	State Name   = Af_none_Interactive.52
-\o 	Results DB   = /home/saul/projects/FIL3601/LAB3/Shunt/adexl/results/data/Interactive.52.rdb
-\o 	Results Dir  = /home/saul/projects/FIL3601/Sim/LAB3/Shunt/adexl/results/data/Interactive.52/1/Af
-\o 	Results Loc  = /home/saul/projects/FIL3601/Sim/LAB3/Shunt/adexl/results/data
-\o 	Project Dir  = /home/saul/projects/FIL3601/Sim
-\o 	Setup DB loc = /home/saul/projects/FIL3601/LAB3/Shunt/adexl
-\o 	File Encoding = 0
-\o 
-\o 
-\o 
-\o *Info*    The auto suspension is disabled.
-\o 
-\o 
-\o 
-\o 
-\o 
-\o 
-\o *Info*    Run start for Point ID (14 1) on testbench [ Af ].
-\o 
-\o Resetting statistical vars
-\o 
-\o *Info*    Setting parameter values ...
-\o 
-\o Setting var IS = "1"
-\o Setting var IT = "0"
-\o Setting var cdb1 = "160f"
-\o Setting var cdb2 = "36.3f"
-\o Setting var cds1 = "46.01f"
-\o Setting var cds2 = "0"
-\o Setting var cgb1 = "160.37f"
-\o Setting var cgb2 = "36.3f"
-\o Setting var cgd1 = "26.40f"
-\o Setting var cgd2 = "25.6f"
-\o Setting var cgs1 = "112.78f"
-\o Setting var cgs2 = "28.61f"
-\o Setting var gm1 = "0.227m"
-\o Setting var gm2 = "0.2291m"
-\o Setting var rds1 = "23893065.17"
-\o Setting var rds2 = "200823"
-\o Setting var temperature = "27"
-\o Setting temp(T) = 27
-\o 
-\o *Info*    Netlist Directory =
-\o           /home/saul/projects/FIL3601/Sim/LAB3/Shunt/adexl/results/data/Interactive.52/1/Af/netlist
-\o 
-\o 
-\o *Info*    Data Directory    =
-\o           /home/saul/projects/FIL3601/Sim/LAB3/Shunt/adexl/results/data/Interactive.52/1/Af
-\o 
-\o 
-\o *Info*    Creating Netlist for Point ID (14 1)
-\o 
-\o generate netlist...
-\o function ansCdlCompPrim redefined
-\o function ansCdlCompPrim redefined
-\o Begin Incremental Netlisting Nov 13 09:48:51 2025
-\o WARNING (OSSHNL-225): The design variable 'gm', used in the last netlisting session in the current
-\o run directory is not used in this netlisting session. The netlist(s) generated
-\o in the last netlisting session cannot be reused for incremental netlisting.
-\o Therefore re-netlisting the design.
-\o 
-\o End netlisting Nov 13 09:48:51 2025
-\o 
-\o Netlisting Statistics:
-\o 	Number of components:   17
-\o 
-\o 	Elapsed time:          0.0s
-\o Errors: 0	Warnings: 0
-\o       ...successful.
-\o compose simulator input file...
-\o       ...successful.
-\# Memory report: using         479 MB, process size 2,282 MB at UTC 2025.11.13 09:48:52.827
-\o 
-\o *Info*    Running simulation on testbench [ Af ] for Point ID (14 1).
-\o 
-\o Delete psf data in /home/saul/projects/FIL3601/Sim/LAB3/Shunt/adexl/results/data/Interactive.52/1/Af/psf.
-\o compose simulator input file...
-\o       ...successful.
-\o start simulator if needed...
-\o       ...successful.
-\o simulate...
-\o To view the simulator output, right-click on the test name, result 
-\o name, or any value in the "Results" tab of the Outputs section and 
-\o choose "Output Log" menu option.
-\o INFO (ADE-3071): Simulation completed successfully.
-\o reading simulation data...
-\o       ...successful.
 \o *Info*    Client has finished evaluating ... 
 \o 
 \o 
-\o *Info*    Run complete for Point ID (14 1) on testbench [ Af ].
+\o *Info*    Run complete for Point ID (14 97) on testbench [ DC_AC_MC ].
 \o 
 \o 
 \o 
 \o 
 \o 
-\o Simulation design variables differ from those on the cellView,
-\o they have been saved in the file "/tmp/saved-design-variables".
-\o To save future changes, copy variables to cellView before exiting.
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.2/92/DC_AC_MC/groupRunDataDir/psf/mc1_separate/098/. Use results() for a list of available results.
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.2/92/DC_AC_MC/groupRunDataDir/psf/mc1_separate/098/. Use results() for a list of available results.
+\e *Error* 
+\e  Error in locating poles-zeros. Ensure that poles and zeros exist in this simualtion data.
+\e 
+\o ERROR (ADE-2709): Evaluation of output 'Zeros' returned 'nil' for point:'98' test:'DC_AC_MC'
+\o 	Expression:'pzFrequencyAndRealFilter(getData("zeros" ?result "pz"))'.
+\o Ensure that the definition of output is correct.
 \o 
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.2/92/DC_AC_MC/groupRunDataDir/psf/mc1_separate/098/. Use results() for a list of available results.
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.2/92/DC_AC_MC/groupRunDataDir/psf/mc1_separate/098/. Use results() for a list of available results.
+\e *Error* 
+\e  Error in locating poles-zeros. Ensure that poles and zeros exist in this simualtion data.
+\e 
+\o ERROR (ADE-2709): Evaluation of output 'Poles' returned 'nil' for point:'98' test:'DC_AC_MC'
+\o 	Expression:'pzFrequencyAndRealFilter(getData("poles" ?result "pz"))'.
+\o Ensure that the definition of output is correct.
 \o 
-\o *Info*    Configuring the session ...
-\o 
-\o 	Library      = LAB3
-\o 	Cell         = Shunt
-\o 	View         = schematic
-\o 	Simulator    = spectre
-\o 	State Path   = $AXL_SETUPDB_DIR/test_states
-\o 	State Name   = Af_none_Interactive.53
-\o 	Results DB   = /home/saul/projects/FIL3601/LAB3/Shunt/adexl/results/data/Interactive.53.rdb
-\o 	Results Dir  = /home/saul/projects/FIL3601/Sim/LAB3/Shunt/adexl/results/data/Interactive.53/1/Af
-\o 	Results Loc  = /home/saul/projects/FIL3601/Sim/LAB3/Shunt/adexl/results/data
-\o 	Project Dir  = /home/saul/projects/FIL3601/Sim
-\o 	Setup DB loc = /home/saul/projects/FIL3601/LAB3/Shunt/adexl
-\o 	File Encoding = 0
-\o 
-\o 
-\o 
-\o *Info*    The auto suspension is disabled.
-\o 
-\o 
-\o 
-\o 
-\o 
-\o 
-\o *Info*    Run start for Point ID (15 1) on testbench [ Af ].
-\o 
-\o Resetting statistical vars
-\o 
-\o *Info*    Setting parameter values ...
-\o 
-\o Setting var IS = "1"
-\o Setting var IT = "0"
-\o Setting var cdb1 = "160f"
-\o Setting var cdb2 = "36.3f"
-\o Setting var cds1 = "46.01f"
-\o Setting var cds2 = "0"
-\o Setting var cgb1 = "160.37f"
-\o Setting var cgb2 = "36.3f"
-\o Setting var cgd1 = "26.40f"
-\o Setting var cgd2 = "25.6f"
-\o Setting var cgs1 = "112.78f"
-\o Setting var cgs2 = "28.61f"
-\o Setting var gm1 = "0.227m"
-\o Setting var gm2 = "0.2291m"
-\o Setting var rds1 = "23893065.17"
-\o Setting var rds2 = "200823"
-\o Setting var temperature = "27"
-\o Setting temp(T) = 27
-\o 
-\o *Info*    Netlist Directory =
-\o           /home/saul/projects/FIL3601/Sim/LAB3/Shunt/adexl/results/data/Interactive.53/1/Af/netlist
-\o 
-\o 
-\o *Info*    Data Directory    =
-\o           /home/saul/projects/FIL3601/Sim/LAB3/Shunt/adexl/results/data/Interactive.53/1/Af
-\o 
-\o 
-\o *Info*    Creating Netlist for Point ID (15 1)
-\o 
-\o generate netlist...
-\o function ansCdlCompPrim redefined
-\o function ansCdlCompPrim redefined
-\o Begin Incremental Netlisting Nov 13 09:50:49 2025
-\o End netlisting Nov 13 09:50:50 2025
-\o 
-\o Netlisting Statistics:
-\o 	Number of components:   10
-\o 
-\o 	Elapsed time:          1.0s (10.00/s)
-\o Errors: 0	Warnings: 0
-\o       ...successful.
-\o compose simulator input file...
-\o       ...successful.
-\o 
-\o *Info*    Running simulation on testbench [ Af ] for Point ID (15 1).
-\o 
-\o Delete psf data in /home/saul/projects/FIL3601/Sim/LAB3/Shunt/adexl/results/data/Interactive.53/1/Af/psf.
-\o compose simulator input file...
-\o       ...successful.
-\o start simulator if needed...
-\o       ...successful.
-\o simulate...
-\o To view the simulator output, right-click on the test name, result 
-\o name, or any value in the "Results" tab of the Outputs section and 
-\o choose "Output Log" menu option.
-\o INFO (ADE-3071): Simulation completed successfully.
-\o reading simulation data...
-\o       ...successful.
 \o *Info*    Client has finished evaluating ... 
 \o 
 \o 
-\o *Info*    Run complete for Point ID (15 1) on testbench [ Af ].
+\o *Info*    Run complete for Point ID (14 98) on testbench [ DC_AC_MC ].
 \o 
 \o 
 \o 
 \o 
 \o 
-\o Simulation design variables differ from those on the cellView,
-\o they have been saved in the file "/tmp/saved-design-variables".
-\o To save future changes, copy variables to cellView before exiting.
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.2/92/DC_AC_MC/groupRunDataDir/psf/mc1_separate/099/. Use results() for a list of available results.
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.2/92/DC_AC_MC/groupRunDataDir/psf/mc1_separate/099/. Use results() for a list of available results.
+\e *Error* 
+\e  Error in locating poles-zeros. Ensure that poles and zeros exist in this simualtion data.
+\e 
+\o ERROR (ADE-2709): Evaluation of output 'Zeros' returned 'nil' for point:'99' test:'DC_AC_MC'
+\o 	Expression:'pzFrequencyAndRealFilter(getData("zeros" ?result "pz"))'.
+\o Ensure that the definition of output is correct.
 \o 
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.2/92/DC_AC_MC/groupRunDataDir/psf/mc1_separate/099/. Use results() for a list of available results.
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.2/92/DC_AC_MC/groupRunDataDir/psf/mc1_separate/099/. Use results() for a list of available results.
+\e *Error* 
+\e  Error in locating poles-zeros. Ensure that poles and zeros exist in this simualtion data.
+\e 
+\o ERROR (ADE-2709): Evaluation of output 'Poles' returned 'nil' for point:'99' test:'DC_AC_MC'
+\o 	Expression:'pzFrequencyAndRealFilter(getData("poles" ?result "pz"))'.
+\o Ensure that the definition of output is correct.
 \o 
-\o *Info*    Configuring the session ...
-\o 
-\o 	Library      = LAB3
-\o 	Cell         = Shunt
-\o 	View         = schematic
-\o 	Simulator    = spectre
-\o 	State Path   = $AXL_SETUPDB_DIR/test_states
-\o 	State Name   = Af_none_Interactive.54
-\o 	Results DB   = /home/saul/projects/FIL3601/LAB3/Shunt/adexl/results/data/Interactive.54.rdb
-\o 	Results Dir  = /home/saul/projects/FIL3601/Sim/LAB3/Shunt/adexl/results/data/Interactive.54/1/Af
-\o 	Results Loc  = /home/saul/projects/FIL3601/Sim/LAB3/Shunt/adexl/results/data
-\o 	Project Dir  = /home/saul/projects/FIL3601/Sim
-\o 	Setup DB loc = /home/saul/projects/FIL3601/LAB3/Shunt/adexl
-\o 	File Encoding = 0
-\o 
-\o 
-\o 
-\o *Info*    The auto suspension is disabled.
-\o 
-\o 
-\o 
-\o 
-\o 
-\o 
-\o *Info*    Run start for Point ID (16 1) on testbench [ Af ].
-\o 
-\o Resetting statistical vars
-\o 
-\o *Info*    Setting parameter values ...
-\o 
-\o Setting var IS = "1"
-\o Setting var IT = "0"
-\o Setting var cdb1 = "160f"
-\o Setting var cdb2 = "36.3f"
-\o Setting var cds1 = "46.01f"
-\o Setting var cds2 = "0"
-\o Setting var cgb1 = "160.37f"
-\o Setting var cgb2 = "36.3f"
-\o Setting var cgd1 = "26.40f"
-\o Setting var cgd2 = "25.6f"
-\o Setting var cgs1 = "112.78f"
-\o Setting var cgs2 = "28.61f"
-\o Setting var gm1 = "0.227m"
-\o Setting var gm2 = "0.2291m"
-\o Setting var rds1 = "23893065.17"
-\o Setting var rds2 = "200823"
-\o Setting var temperature = "27"
-\o Setting temp(T) = 27
-\o 
-\o *Info*    Netlist Directory =
-\o           /home/saul/projects/FIL3601/Sim/LAB3/Shunt/adexl/results/data/Interactive.54/1/Af/netlist
-\o 
-\o 
-\o *Info*    Data Directory    =
-\o           /home/saul/projects/FIL3601/Sim/LAB3/Shunt/adexl/results/data/Interactive.54/1/Af
-\o 
-\o 
-\o *Info*    Creating Netlist for Point ID (16 1)
-\o 
-\o generate netlist...
-\o function ansCdlCompPrim redefined
-\o function ansCdlCompPrim redefined
-\o Begin Incremental Netlisting Nov 13 09:52:16 2025
-\o End netlisting Nov 13 09:52:16 2025
-\o 
-\o Netlisting Statistics:
-\o 	Number of components:   10
-\o 
-\o 	Elapsed time:          0.0s
-\o Errors: 0	Warnings: 0
-\o       ...successful.
-\o compose simulator input file...
-\o       ...successful.
-\o 
-\o *Info*    Running simulation on testbench [ Af ] for Point ID (16 1).
-\o 
-\o Delete psf data in /home/saul/projects/FIL3601/Sim/LAB3/Shunt/adexl/results/data/Interactive.54/1/Af/psf.
-\o compose simulator input file...
-\o       ...successful.
-\o start simulator if needed...
-\o       ...successful.
-\o simulate...
-\o To view the simulator output, right-click on the test name, result 
-\o name, or any value in the "Results" tab of the Outputs section and 
-\o choose "Output Log" menu option.
-\o INFO (ADE-3071): Simulation completed successfully.
-\o reading simulation data...
-\o       ...successful.
 \o *Info*    Client has finished evaluating ... 
 \o 
 \o 
-\o *Info*    Run complete for Point ID (16 1) on testbench [ Af ].
+\o *Info*    Run complete for Point ID (14 99) on testbench [ DC_AC_MC ].
 \o 
 \o 
 \o 
 \o 
 \o 
-\o Simulation design variables differ from those on the cellView,
-\o they have been saved in the file "/tmp/saved-design-variables".
-\o To save future changes, copy variables to cellView before exiting.
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.2/92/DC_AC_MC/groupRunDataDir/psf/mc1_separate/100/. Use results() for a list of available results.
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.2/92/DC_AC_MC/groupRunDataDir/psf/mc1_separate/100/. Use results() for a list of available results.
+\e *Error* 
+\e  Error in locating poles-zeros. Ensure that poles and zeros exist in this simualtion data.
+\e 
+\o ERROR (ADE-2709): Evaluation of output 'Zeros' returned 'nil' for point:'100' test:'DC_AC_MC'
+\o 	Expression:'pzFrequencyAndRealFilter(getData("zeros" ?result "pz"))'.
+\o Ensure that the definition of output is correct.
 \o 
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.2/92/DC_AC_MC/groupRunDataDir/psf/mc1_separate/100/. Use results() for a list of available results.
+\o WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/MonteCarlo.2/92/DC_AC_MC/groupRunDataDir/psf/mc1_separate/100/. Use results() for a list of available results.
+\e *Error* 
+\e  Error in locating poles-zeros. Ensure that poles and zeros exist in this simualtion data.
+\e 
+\o ERROR (ADE-2709): Evaluation of output 'Poles' returned 'nil' for point:'100' test:'DC_AC_MC'
+\o 	Expression:'pzFrequencyAndRealFilter(getData("poles" ?result "pz"))'.
+\o Ensure that the definition of output is correct.
 \o 
-\o *Info*    Configuring the session ...
-\o 
-\o 	Library      = LAB3
-\o 	Cell         = Shunt
-\o 	View         = schematic
-\o 	Simulator    = spectre
-\o 	State Path   = $AXL_SETUPDB_DIR/test_states
-\o 	State Name   = Af_none_Interactive.55
-\o 	Results DB   = /home/saul/projects/FIL3601/LAB3/Shunt/adexl/results/data/Interactive.55.rdb
-\o 	Results Dir  = /home/saul/projects/FIL3601/Sim/LAB3/Shunt/adexl/results/data/Interactive.55/1/Af
-\o 	Results Loc  = /home/saul/projects/FIL3601/Sim/LAB3/Shunt/adexl/results/data
-\o 	Project Dir  = /home/saul/projects/FIL3601/Sim
-\o 	Setup DB loc = /home/saul/projects/FIL3601/LAB3/Shunt/adexl
-\o 	File Encoding = 0
-\o 
-\o 
-\o 
-\o *Info*    The auto suspension is disabled.
-\o 
-\o 
-\o 
-\o 
-\o 
-\o 
-\o *Info*    Run start for Point ID (17 1) on testbench [ Af ].
-\o 
-\o Resetting statistical vars
-\o 
-\o *Info*    Setting parameter values ...
-\o 
-\o Setting var IS = "1"
-\o Setting var IT = "0"
-\o Setting var cdb1 = "160f"
-\o Setting var cdb2 = "36.3f"
-\o Setting var cds1 = "46.01f"
-\o Setting var cds2 = "0"
-\o Setting var cgb1 = "160.37f"
-\o Setting var cgb2 = "36.3f"
-\o Setting var cgd1 = "26.40f"
-\o Setting var cgd2 = "25.6f"
-\o Setting var cgs1 = "112.78f"
-\o Setting var cgs2 = "28.61f"
-\o Setting var gm1 = "0.227m"
-\o Setting var gm2 = "0.2291m"
-\o Setting var rds1 = "23893065.17"
-\o Setting var rds2 = "200823"
-\o Setting var temperature = "27"
-\o Setting temp(T) = 27
-\o 
-\o *Info*    Netlist Directory =
-\o           /home/saul/projects/FIL3601/Sim/LAB3/Shunt/adexl/results/data/Interactive.55/1/Af/netlist
-\o 
-\o 
-\o *Info*    Data Directory    =
-\o           /home/saul/projects/FIL3601/Sim/LAB3/Shunt/adexl/results/data/Interactive.55/1/Af
-\o 
-\o 
-\o *Info*    Creating Netlist for Point ID (17 1)
-\o 
-\o generate netlist...
-\o function ansCdlCompPrim redefined
-\o function ansCdlCompPrim redefined
-\o Begin Incremental Netlisting Nov 13 09:54:49 2025
-\o End netlisting Nov 13 09:54:49 2025
-\o 
-\o Netlisting Statistics:
-\o 	Number of components:   10
-\o 
-\o 	Elapsed time:          0.0s
-\o Errors: 0	Warnings: 0
-\o       ...successful.
-\o compose simulator input file...
-\o       ...successful.
-\o 
-\o *Info*    Running simulation on testbench [ Af ] for Point ID (17 1).
-\o 
-\o Delete psf data in /home/saul/projects/FIL3601/Sim/LAB3/Shunt/adexl/results/data/Interactive.55/1/Af/psf.
-\o compose simulator input file...
-\o       ...successful.
-\o start simulator if needed...
-\o       ...successful.
-\o simulate...
-\o To view the simulator output, right-click on the test name, result 
-\o name, or any value in the "Results" tab of the Outputs section and 
-\o choose "Output Log" menu option.
-\o INFO (ADE-3071): Simulation completed successfully.
-\o reading simulation data...
-\o       ...successful.
 \o *Info*    Client has finished evaluating ... 
 \o 
 \o 
-\o *Info*    Run complete for Point ID (17 1) on testbench [ Af ].
+\o *Info*    Run complete for Point ID (14 100) on testbench [ DC_AC_MC
+\o           ].
 \o 
 \o 
 \o 
 \o 
 \o 
-\o Simulation design variables differ from those on the cellView,
-\o they have been saved in the file "/tmp/saved-design-variables".
-\o To save future changes, copy variables to cellView before exiting.
-\o 
-\o 
-\o *Info*    Configuring the session ...
-\o 
-\o 	Library      = LAB3
-\o 	Cell         = Shunt
-\o 	View         = schematic
-\o 	Simulator    = spectre
-\o 	State Path   = $AXL_SETUPDB_DIR/test_states
-\o 	State Name   = Af_none_Interactive.56
-\o 	Results DB   = /home/saul/projects/FIL3601/LAB3/Shunt/adexl/results/data/Interactive.56.rdb
-\o 	Results Dir  = /home/saul/projects/FIL3601/Sim/LAB3/Shunt/adexl/results/data/Interactive.56/1/Af
-\o 	Results Loc  = /home/saul/projects/FIL3601/Sim/LAB3/Shunt/adexl/results/data
-\o 	Project Dir  = /home/saul/projects/FIL3601/Sim
-\o 	Setup DB loc = /home/saul/projects/FIL3601/LAB3/Shunt/adexl
-\o 	File Encoding = 0
-\o 
-\o 
-\o 
-\o *Info*    The auto suspension is disabled.
-\o 
-\o 
-\o 
-\o 
-\o 
-\o 
-\o *Info*    Run start for Point ID (18 1) on testbench [ Af ].
-\o 
-\o Resetting statistical vars
-\o 
-\o *Info*    Setting parameter values ...
-\o 
-\o Setting var IS = "1"
-\o Setting var IT = "0"
-\o Setting var cdb1 = "160f"
-\o Setting var cdb2 = "36.3f"
-\o Setting var cds1 = "46.01f"
-\o Setting var cds2 = "0"
-\o Setting var cgb1 = "160.37f"
-\o Setting var cgb2 = "36.3f"
-\o Setting var cgd1 = "26.40f"
-\o Setting var cgd2 = "25.6f"
-\o Setting var cgs1 = "112.78f"
-\o Setting var cgs2 = "28.61f"
-\o Setting var gm1 = "0.227m"
-\o Setting var gm2 = "0.2291m"
-\o Setting var rds1 = "23893065.17"
-\o Setting var rds2 = "200823"
-\o Setting var temperature = "27"
-\o Setting temp(T) = 27
-\o 
-\o *Info*    Netlist Directory =
-\o           /home/saul/projects/FIL3601/Sim/LAB3/Shunt/adexl/results/data/Interactive.56/1/Af/netlist
-\o 
-\o 
-\o *Info*    Data Directory    =
-\o           /home/saul/projects/FIL3601/Sim/LAB3/Shunt/adexl/results/data/Interactive.56/1/Af
-\o 
-\o 
-\o *Info*    Creating Netlist for Point ID (18 1)
-\o 
-\o generate netlist...
-\o function ansCdlCompPrim redefined
-\o function ansCdlCompPrim redefined
-\o Begin Incremental Netlisting Nov 13 09:56:31 2025
-\o End netlisting Nov 13 09:56:31 2025
-\o 
-\o Netlisting Statistics:
-\o 	Number of components:   10
-\o 
-\o 	Elapsed time:          0.0s
-\o Errors: 0	Warnings: 0
-\o       ...successful.
-\o compose simulator input file...
-\o       ...successful.
-\o 
-\o *Info*    Running simulation on testbench [ Af ] for Point ID (18 1).
-\o 
-\o Delete psf data in /home/saul/projects/FIL3601/Sim/LAB3/Shunt/adexl/results/data/Interactive.56/1/Af/psf.
-\o compose simulator input file...
-\o       ...successful.
-\o start simulator if needed...
-\o       ...successful.
-\o simulate...
-\o To view the simulator output, right-click on the test name, result 
-\o name, or any value in the "Results" tab of the Outputs section and 
-\o choose "Output Log" menu option.
-\o INFO (ADE-3071): Simulation completed successfully.
-\o reading simulation data...
-\o       ...successful.
-\o *Info*    Client has finished evaluating ... 
-\o 
-\o 
-\o *Info*    Run complete for Point ID (18 1) on testbench [ Af ].
-\o 
-\o 
-\o 
-\o 
-\o 
-\o Simulation design variables differ from those on the cellView,
-\o they have been saved in the file "/tmp/saved-design-variables".
-\o To save future changes, copy variables to cellView before exiting.
-\o 
-\o 
-\o *Info*    Configuring the session ...
-\o 
-\o 	Library      = LAB3
-\o 	Cell         = Shunt
-\o 	View         = schematic
-\o 	Simulator    = spectre
-\o 	State Path   = $AXL_SETUPDB_DIR/test_states
-\o 	State Name   = Af_none_Interactive.57
-\o 	Results DB   = /home/saul/projects/FIL3601/LAB3/Shunt/adexl/results/data/Interactive.57.rdb
-\o 	Results Dir  = /home/saul/projects/FIL3601/Sim/LAB3/Shunt/adexl/results/data/Interactive.57/1/Af
-\o 	Results Loc  = /home/saul/projects/FIL3601/Sim/LAB3/Shunt/adexl/results/data
-\o 	Project Dir  = /home/saul/projects/FIL3601/Sim
-\o 	Setup DB loc = /home/saul/projects/FIL3601/LAB3/Shunt/adexl
-\o 	File Encoding = 0
-\o 
-\o 
-\o 
-\o *Info*    The auto suspension is disabled.
-\o 
-\o 
-\o 
-\o 
-\o 
-\o 
-\o *Info*    Run start for Point ID (19 1) on testbench [ Af ].
-\o 
-\o Resetting statistical vars
-\o 
-\o *Info*    Setting parameter values ...
-\o 
-\o Setting var IS = "1"
-\o Setting var IT = "0"
-\o Setting var cdb1 = "160f"
-\o Setting var cdb2 = "36.3f"
-\o Setting var cds1 = "46.01f"
-\o Setting var cds2 = "0"
-\o Setting var cgb1 = "160.37f"
-\o Setting var cgb2 = "36.3f"
-\o Setting var cgd1 = "26.40f"
-\o Setting var cgd2 = "25.6f"
-\o Setting var cgs1 = "112.78f"
-\o Setting var cgs2 = "28.61f"
-\o Setting var gm1 = "0.227m"
-\o Setting var gm2 = "0.2291m"
-\o Setting var rds1 = "23893065.17"
-\o Setting var rds2 = "200823"
-\o Setting var temperature = "27"
-\o Setting temp(T) = 27
-\o 
-\o *Info*    Netlist Directory =
-\o           /home/saul/projects/FIL3601/Sim/LAB3/Shunt/adexl/results/data/Interactive.57/1/Af/netlist
-\o 
-\o 
-\o *Info*    Data Directory    =
-\o           /home/saul/projects/FIL3601/Sim/LAB3/Shunt/adexl/results/data/Interactive.57/1/Af
-\o 
-\o 
-\o *Info*    Creating Netlist for Point ID (19 1)
-\o 
-\o generate netlist...
-\o function ansCdlCompPrim redefined
-\o function ansCdlCompPrim redefined
-\o Begin Incremental Netlisting Nov 13 09:57:21 2025
-\o WARNING (OSSHNL-941): Failed to open the sameCellNamesInMultipleLibs file '/home/saul/projects/FIL3601/Sim/LAB3/Shunt/adexl/results/data/Interactive.47/1/Af/netlist/ihnl/sameCellNamesInMultipleLibs', in the append mode.
-\o Ensure that you have the write permission for the mentioned file.
-\o 
-\o End netlisting Nov 13 09:57:21 2025
-\o 
-\o Netlisting Statistics:
-\o 	Number of components:   10
-\o 
-\o 	Elapsed time:          0.0s
-\o Errors: 0	Warnings: 0
-\o       ...successful.
-\o compose simulator input file...
-\o       ...successful.
-\o 
-\o *Info*    Running simulation on testbench [ Af ] for Point ID (19 1).
-\o 
-\o Delete psf data in /home/saul/projects/FIL3601/Sim/LAB3/Shunt/adexl/results/data/Interactive.57/1/Af/psf.
-\o compose simulator input file...
-\o       ...successful.
-\o start simulator if needed...
-\o       ...successful.
-\o simulate...
-\o To view the simulator output, right-click on the test name, result 
-\o name, or any value in the "Results" tab of the Outputs section and 
-\o choose "Output Log" menu option.
-\o INFO (ADE-3071): Simulation completed successfully.
-\o reading simulation data...
-\o       ...successful.
-\o *Info*    Client has finished evaluating ... 
-\o 
-\o 
-\o *Info*    Run complete for Point ID (19 1) on testbench [ Af ].
-\o 
-\o 
-\o 
-\o 
-\o 
-\o Simulation design variables differ from those on the cellView,
-\o they have been saved in the file "/tmp/saved-design-variables".
-\o To save future changes, copy variables to cellView before exiting.
-\o 
-\o 
-\o *Info*    Configuring the session ...
-\o 
-\o 	Library      = LAB3
-\o 	Cell         = Shunt
-\o 	View         = schematic
-\o 	Simulator    = spectre
-\o 	State Path   = $AXL_SETUPDB_DIR/test_states
-\o 	State Name   = Af_none_Interactive.58
-\o 	Results DB   = /home/saul/projects/FIL3601/LAB3/Shunt/adexl/results/data/Interactive.58.rdb
-\o 	Results Dir  = /home/saul/projects/FIL3601/Sim/LAB3/Shunt/adexl/results/data/Interactive.58/1/Af
-\o 	Results Loc  = /home/saul/projects/FIL3601/Sim/LAB3/Shunt/adexl/results/data
-\o 	Project Dir  = /home/saul/projects/FIL3601/Sim
-\o 	Setup DB loc = /home/saul/projects/FIL3601/LAB3/Shunt/adexl
-\o 	File Encoding = 0
-\o 
-\o 
-\o 
-\o *Info*    The auto suspension is disabled.
-\o 
-\o 
-\o 
-\o 
-\o 
-\o 
-\o *Info*    Run start for Point ID (20 1) on testbench [ Af ].
-\o 
-\o Resetting statistical vars
-\o 
-\o *Info*    Setting parameter values ...
-\o 
-\o Setting var IS = "1"
-\o Setting var IT = "0"
-\o Setting var cdb1 = "160f"
-\o Setting var cdb2 = "36.3f"
-\o Setting var cds1 = "46.01f"
-\o Setting var cds2 = "0"
-\o Setting var cgb1 = "160.37f"
-\o Setting var cgb2 = "36.3f"
-\o Setting var cgd1 = "26.40f"
-\o Setting var cgd2 = "25.6f"
-\o Setting var cgs1 = "112.78f"
-\o Setting var cgs2 = "28.61f"
-\o Setting var gm1 = "0.227m"
-\o Setting var gm2 = "0.2291m"
-\o Setting var rds1 = "23893065.17"
-\o Setting var rds2 = "200823"
-\o Setting var temperature = "27"
-\o Setting temp(T) = 27
-\o 
-\o *Info*    Netlist Directory =
-\o           /home/saul/projects/FIL3601/Sim/LAB3/Shunt/adexl/results/data/Interactive.58/1/Af/netlist
-\o 
-\o 
-\o *Info*    Data Directory    =
-\o           /home/saul/projects/FIL3601/Sim/LAB3/Shunt/adexl/results/data/Interactive.58/1/Af
-\o 
-\o 
-\o *Info*    Creating Netlist for Point ID (20 1)
-\o 
-\o generate netlist...
-\o function ansCdlCompPrim redefined
-\o function ansCdlCompPrim redefined
-\o Begin Incremental Netlisting Nov 13 09:58:07 2025
-\o WARNING (OSSHNL-941): Failed to open the sameCellNamesInMultipleLibs file '/home/saul/projects/FIL3601/Sim/LAB3/Shunt/adexl/results/data/Interactive.47/1/Af/netlist/ihnl/sameCellNamesInMultipleLibs', in the append mode.
-\o Ensure that you have the write permission for the mentioned file.
-\o 
-\o End netlisting Nov 13 09:58:07 2025
-\o 
-\o Netlisting Statistics:
-\o 	Number of components:   10
-\o 
-\o 	Elapsed time:          0.0s
-\o Errors: 0	Warnings: 0
-\o       ...successful.
-\o compose simulator input file...
-\o       ...successful.
-\o 
-\o *Info*    Running simulation on testbench [ Af ] for Point ID (20 1).
-\o 
-\o Delete psf data in /home/saul/projects/FIL3601/Sim/LAB3/Shunt/adexl/results/data/Interactive.58/1/Af/psf.
-\o compose simulator input file...
-\o       ...successful.
-\o start simulator if needed...
-\o       ...successful.
-\o simulate...
-\o To view the simulator output, right-click on the test name, result 
-\o name, or any value in the "Results" tab of the Outputs section and 
-\o choose "Output Log" menu option.
-\o INFO (ADE-3071): Simulation completed successfully.
-\o reading simulation data...
-\o       ...successful.
-\o *Info*    Client has finished evaluating ... 
-\o 
-\o 
-\o *Info*    Run complete for Point ID (20 1) on testbench [ Af ].
-\o 
-\o 
-\o 
-\o 
-\o 
+\o *Info*    Monte Carlo Simulation completed successfully...
+\# Thread usage report: 22 active threads, active load 1.40 at UTC 2025.11.22 12:09:03.804
+\# Memory report: using         475 MB, process size 2,279 MB at UTC 2025.11.22 12:09:03.804
 \o Simulation design variables differ from those on the cellView,
 \o they have been saved in the file "/tmp/saved-design-variables".
 \o To save future changes, copy variables to cellView before exiting.
 \# Lic Summary:
-\# [10:03:17.414738] Cdslmd servers:3000@lic08.ug.kth.se
-\# [10:03:17.415297] Feature usage summary:
-\# Memory report: on exit            489 MB, process size 2,293 MB at UTC 2025.11.13 10:03:17.939
-\# Memory report: peak usage         489 MB, process size 2,293 MB
+\# [12:12:41.049219] Cdslmd servers:3000@lic08.ug.kth.se
+\# [12:12:41.049274] Feature usage summary:
+\# Memory report: on exit            475 MB, process size 2,279 MB at UTC 2025.11.22 12:12:41.573
+\# Memory report: peak usage         475 MB, process size 2,279 MB

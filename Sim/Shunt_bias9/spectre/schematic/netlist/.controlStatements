@@ -7,6 +7,7 @@ dcOpInfo info what=oppoint where=rawfile
 ac ac start=0.01 stop=100M dec=30 annotate=status 
 pz ( VOUT ) pz iprobe=I7 freq=1 
 noise ( VOUT ) noise start=0.01 stop=100M dec=30 iprobe=I7 annotate=status 
+xf ( VOUT ) xf start=0.01 stop=100M dec=30 annotate=status 
 modelParameter info what=models where=rawfile
 element info what=inst where=rawfile
 outputParameter info what=output where=rawfile

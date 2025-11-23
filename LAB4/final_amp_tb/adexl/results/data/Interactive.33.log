@@ -1,0 +1,49 @@
+Starting Single Run, Sweeps and Corners...
+
+Current time: Sat Nov 22 18:15:41 2025 
+Best design point: 1
+Design specs: 
+	DC_AC	corner	CMOS_RES_CAP_VDD_0 - 
+	DC_AC	corner	CMOS_RES_CAP_VDD_1 - 
+	DC_AC	corner	CMOS_RES_CAP_VDD_2 - 
+	DC_AC	corner	CMOS_RES_CAP_VDD_3 - 
+	DC_AC	corner	CMOS_RES_CAP_VDD_4 - 
+	DC_AC	corner	CMOS_RES_CAP_VDD_5 - 
+	DC_AC	corner	CMOS_RES_CAP_VDD_6 - 
+	DC_AC	corner	CMOS_RES_CAP_VDD_7 - 
+	DC_AC	corner	CMOS_RES_CAP_VDD_8 - 
+	DC_AC	corner	CMOS_RES_CAP_VDD_9 - 
+	DC_AC	corner	CMOS_RES_CAP_VDD_10 - 
+	DC_AC	corner	CMOS_RES_CAP_VDD_11 - 
+	DC_AC	corner	CMOS_RES_CAP_VDD_12 - 
+	DC_AC	corner	CMOS_RES_CAP_VDD_13 - 
+	DC_AC	corner	CMOS_RES_CAP_VDD_14 - 
+	DC_AC	corner	CMOS_RES_CAP_VDD_15 - 
+	DC_AC	corner	CMOS_RES_CAP_VDD_16 - 
+	DC_AC	corner	CMOS_RES_CAP_VDD_17 - 
+	DC_AC	corner	CMOS_RES_CAP_VDD_18 - 
+	DC_AC	corner	CMOS_RES_CAP_VDD_19 - 
+	DC_AC	corner	CMOS_RES_CAP_VDD_20 - 
+	DC_AC	corner	CMOS_RES_CAP_VDD_21 - 
+	DC_AC	corner	CMOS_RES_CAP_VDD_22 - 
+	DC_AC	corner	CMOS_RES_CAP_VDD_23 - 
+	DC_AC	corner	CMOS_RES_CAP_VDD_24 - 
+	DC_AC	corner	CMOS_RES_CAP_VDD_25 - 
+	DC_AC	corner	CMOS_RES_CAP_VDD_26 - 
+	DC_AC	corner	CMOS_RES_CAP_VDD_27 - 
+	DC_AC	corner	CMOS_RES_CAP_VDD_28 - 
+	DC_AC	corner	CMOS_RES_CAP_VDD_29 - 
+	DC_AC	corner	CMOS_RES_CAP_VDD_30 - 
+	DC_AC	corner	CMOS_RES_CAP_VDD_31 - 
+	DC_AC	corner	Nominal - 
+Design parameters: 
+	IS		1
+	VDD		1.8
+	IS_AMP		700n
+	IS_FREQ		1M
+
+Interactive.33
+Number of points completed: 1
+Number of simulation errors: 0
+Interactive.33 completed. 
+Current time: Sat Nov 22 18:16:15 2025 

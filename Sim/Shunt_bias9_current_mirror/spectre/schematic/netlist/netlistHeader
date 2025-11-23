@@ -1,0 +1,7 @@
+// Generated for: spectre
+// Generated on: Nov 22 20:41:35 2025
+// Design library name: LAB4
+// Design cell name: Shunt_bias9_current_mirror
+// Design view name: schematic
+simulator lang=spectre
+global 0

@@ -1,0 +1,20 @@
+( ( nil
+  version "2.1"
+  mapType "incremental"
+  blockName "final_amp_tb"
+  repList "spectre cmos_sch cmos.sch schematic veriloga"
+  stopList "spectre"
+  globalList "gnd!"
+  hierDelim "."
+  netlistDir "/home/saul/projects/FIL3601/Sim/final_amp_tb/spectre/schematic/netlist"
+ )
+( net
+( "gnd!" "0" )
+ )
+( model
+( "LAB4/final_amp_tb/schematic" "final_amp_tb" )
+( "LAB4/final_amp/schematic" "final_amp" )
+ )
+( "final_amp" "ihnl/cds0/map" )
+( "final_amp_tb" "ihnl/cds1/map" )
+ )

@@ -1,0 +1,32 @@
+Starting Single Run, Sweeps and Corners...
+
+Current time: Sat Nov 22 21:31:10 2025 
+Best design point: 1
+Design specs: 
+	DC_AC	corner	CMOS_VDD_TEMP_0 - 
+	DC_AC	corner	CMOS_VDD_TEMP_1 - 
+	DC_AC	corner	CMOS_VDD_TEMP_2 - 
+	DC_AC	corner	CMOS_VDD_TEMP_3 - 
+	DC_AC	corner	CMOS_VDD_TEMP_4 - 
+	DC_AC	corner	CMOS_VDD_TEMP_5 - 
+	DC_AC	corner	CMOS_VDD_TEMP_6 - 
+	DC_AC	corner	CMOS_VDD_TEMP_7 - 
+	DC_AC	corner	CMOS_VDD_TEMP_8 - 
+	DC_AC	corner	CMOS_VDD_TEMP_9 - 
+	DC_AC	corner	CMOS_VDD_TEMP_10 - 
+	DC_AC	corner	CMOS_VDD_TEMP_11 - 
+	DC_AC	corner	CMOS_VDD_TEMP_12 - 
+	DC_AC	corner	CMOS_VDD_TEMP_13 - 
+	DC_AC	corner	CMOS_VDD_TEMP_14 - 
+	DC_AC	corner	CMOS_VDD_TEMP_15 - 
+	DC_AC	corner	Nominal - 
+Design parameters: 
+	IS		1
+	VDD		1.8
+	IS_FREQ		1M
+
+Interactive.41
+Number of points completed: 1
+Number of simulation errors: 0
+Interactive.41 completed. 
+Current time: Sat Nov 22 21:31:25 2025 

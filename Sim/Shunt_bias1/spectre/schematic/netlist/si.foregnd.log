@@ -510,11 +510,5 @@ hnlPrintTopCellHeader hnlPrintTopCellFooter hnlPrintPorts hnlPrintDeviceHeader
 hnlPrintDeviceFooter hnlPrintInst) .
 Loading the file
 '/opt/tools/cadence/installs/IC618/tools.lnx86/dfII/etc/skill/hnl/spectre.ile'.Loading the file
-'/opt/tools/cadence/installs/IC618/tools.lnx86/dfII/etc/skill/hnl/driver.ile'.Begin Incremental Netlisting Nov 21 06:00:38 2025
-End netlisting Nov 21 06:00:38 2025
-Begin Incremental Netlisting Nov 21 06:01:56 2025
-End netlisting Nov 21 06:01:56 2025
-Begin Incremental Netlisting Nov 21 06:02:22 2025
-End netlisting Nov 21 06:02:22 2025
-Begin Incremental Netlisting Nov 21 06:02:48 2025
-End netlisting Nov 21 06:02:48 2025
+'/opt/tools/cadence/installs/IC618/tools.lnx86/dfII/etc/skill/hnl/driver.ile'.Begin Incremental Netlisting Nov 23 14:51:44 2025
+End netlisting Nov 23 14:51:44 2025

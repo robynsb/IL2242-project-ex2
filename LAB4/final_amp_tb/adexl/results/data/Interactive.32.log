@@ -1,0 +1,17 @@
+Starting Single Run, Sweeps and Corners...
+
+Current time: Sat Nov 22 18:14:25 2025 
+Best design point: 1
+Design specs: 
+	DC_AC	corner	Nominal - 
+Design parameters: 
+	IS		1
+	VDD		1.8
+	IS_AMP		700n
+	IS_FREQ		1M
+
+Interactive.32
+Number of points completed: 1
+Number of simulation errors: 0
+Interactive.32 completed. 
+Current time: Sat Nov 22 18:14:32 2025 

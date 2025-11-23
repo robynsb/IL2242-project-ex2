@@ -1,0 +1,19 @@
+#
+# Edit Lock-Stake file. CAUTION: Please do not change.
+#
+# Information about current Edit Lock Owner.
+#
+LockStakeVersion               1.2
+LoginName                      saul
+HostName                       43845@edatools
+ProcessIdentifier              52637
+ProcessCreationTime_UTC        1763811924
+ProcessCreationTime_Readable   Sat Nov 22 11:45:24 2025 UTC
+AppIdentifier                  /opt/tools/cadence/installs/IC618/tools.lnx86/dfII/bin/64bit/virtuoso
+OSType                         lnx86
+ReasonForPlacingEditLock       Set lock by hiiLockFile
+FilePathUsedToEditLock         /home/saul/projects/FIL3601/logs_saul/logs1/Job38.log1
+TimeEditLocked                 Sat Nov 22 11:45:24 2025 UTC
+ProcessScopeIdentifier         EK3yeJ1ADV3mOO3R8K3TRI
+ExpirationTime_UTC             1763898324
+ExpirationTime_Readable        Sun Nov 23 11:45:24 2025 UTC

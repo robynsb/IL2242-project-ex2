@@ -1,0 +1,37 @@
+Begin Incremental Netlisting Nov 22 09:50:50 2025
+End netlisting Nov 22 09:50:50 2025
+Begin Incremental Netlisting Nov 22 10:09:34 2025
+WARNING (OSSHNL-160): The primitive, 'PRIMLIB/cmm5t/spectre', was not used in
+the last netlisting session in this
+current run directory. Therefore,
+re-netlisting all cell views where this
+primitive is instantiated.
+
+WARNING (OSSHNL-160): The primitive, 'PRIMLIB/rpp1k1_3/spectre', was not used in
+the last netlisting session in this
+current run directory. Therefore,
+re-netlisting all cell views where this
+primitive is instantiated.
+
+End netlisting Nov 22 10:09:34 2025
+Begin Incremental Netlisting Nov 22 10:10:50 2025
+End netlisting Nov 22 10:10:50 2025
+Begin Incremental Netlisting Nov 22 10:11:55 2025
+End netlisting Nov 22 10:11:55 2025
+Begin Incremental Netlisting Nov 22 10:12:30 2025
+End netlisting Nov 22 10:12:30 2025
+Begin Incremental Netlisting Nov 22 10:13:19 2025
+ERROR (OSSHNL-109): The cellview 'LAB4/final_amp/schematic' has been modified
+since the last extraction. Validate
+that the schematic is correct and run Check
+and Save to correct this error.
+
+End netlisting Nov 22 10:13:19 2025
+Begin Incremental Netlisting Nov 22 10:13:22 2025
+End netlisting Nov 22 10:13:22 2025
+Begin Incremental Netlisting Nov 22 10:17:27 2025
+End netlisting Nov 22 10:17:27 2025
+Begin Incremental Netlisting Nov 22 10:19:20 2025
+End netlisting Nov 22 10:19:20 2025
+Begin Incremental Netlisting Nov 22 10:20:01 2025
+End netlisting Nov 22 10:20:01 2025

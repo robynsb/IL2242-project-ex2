@@ -2,7 +2,7 @@ HEADER
 "PSFversion" "1.00"
 "simulator" "spectre"
 "version" "24.1.0.288.isr5"
-"date" "12:25:58 PM, Fri Nov 21, 2025"
+"date" "8:37:33 PM, Sat Nov 22, 2025"
 "design" "// Generated for: spectre"
 "analysis type" "info.subckts"
 "analysis name" "subckts"
@@ -269,7 +269,7 @@ VALUE
 "/opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/./models/mos/pel.scs 22"
 "psl wcd_au0 ad nrs nrsl xf_subext as par1 pd w adl ps nrdl l wcd_avt asl nrd pdl"
 "d g s b"
-"M13 M8 M1 M3"
+"M8 M1 M3"
 )
 "pesvti_m_5" "subckt" (
 "/opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/./models/mos/pesvti_m_5.scs 25"
@@ -281,7 +281,7 @@ VALUE
 "/opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/./models/dio/dnw.scs 22"
 "m_soa perimeter xf_subext dbv par1 area pgate"
 "a c"
-"C6.xd1 C5.xd1 C3.xd1"
+"C6.xd1 C3.xd1 C5.xd1"
 )
 "cpod_i" "subckt" (
 "/opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/./models/cap/cpod_i.scs 22"
@@ -707,7 +707,7 @@ VALUE
 "/opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/./models/cap/mosvc.scs 22"
 "lg lnw wnw xf_subext par1 w l wg"
 "n1 n2 nj"
-"C6 C5 C3"
+"C6 C3 C5"
 )
 "cmmh4" "subckt" (
 "/opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/./models/cap/cmmh4.scs 22"
@@ -1283,7 +1283,7 @@ VALUE
 "/opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/./models/mos/nel.scs 22"
 "psl wcd_au0 ad nrs nrsl xf_subext as par1 pd w adl ps nrdl l wcd_avt asl nrd pdl"
 "d g s b"
-"M14 M12 M11 M10 M9 M7 M6 M5 M4 M2 M0"
+"M12 M11 M14 M10 M9 M7 M5 M6 M4 M2 M0"
 )
 "nd3i_6" "subckt" (
 "/opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/./models/mos/nd3i_6.scs 24"
