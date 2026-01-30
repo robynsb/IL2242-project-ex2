@@ -1,0 +1,10 @@
+CADENCE IHNL11140
+$model
+VERILOG_TUT/ADC_va_tb/schematic ADC_va_tb
+$endmodel
+$net
+gnd! 0
+$endnet
+$param
+vh vh
+$endparam

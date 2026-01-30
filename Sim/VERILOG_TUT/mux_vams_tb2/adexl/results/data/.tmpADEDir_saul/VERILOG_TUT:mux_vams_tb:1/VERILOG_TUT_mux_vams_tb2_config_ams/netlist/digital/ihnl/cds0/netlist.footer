@@ -1,0 +1,6 @@
+
+mux_vams I0 ( .out(out), .in(in), .sel(sel));
+
+dec_2_4 I2 ( .out(sel), .enable(en), .in(dec));
+
+endmodule

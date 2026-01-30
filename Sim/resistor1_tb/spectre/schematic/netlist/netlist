@@ -1,0 +1,6 @@
+
+// Library name: VERILOG_TUT
+// Cell name: resistor1_tb
+// View name: schematic
+I0 (net1 0) resistor1 r=1
+V0 (net1 0) vsource dc=1 type=dc

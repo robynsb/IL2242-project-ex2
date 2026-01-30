@@ -1,0 +1,26 @@
+//Verilog-AMS HDL for "VERILOG_TUT", "mux_vams" "verilogams"
+
+`include "constants.vams"
+`include "disciplines.vams"
+
+`timescale 1ns / 1ps
+
+module mux_vams(out, in, sel);
+output out; electrical out;
+input [3:0] in; electrical [3:0] in;
+input [3:0] sel; logic [3:0] sel;  // Digital inputs
+reg sync = 0;
+
+always @(sel) begin
+	sync <= !sync;
+end
+
+analog begin
+    @(posedge sync or negedge sync)
+        ;
+    V(out) <+ V(in[0])*transition(sel === 0, 0, 10n);
+    V(out) <+ V(in[1])*transition(sel === 1, 0, 10n);
+    V(out) <+ V(in[2])*transition(sel === 2, 0, 10n);
+    V(out) <+ V(in[3])*transition(sel === 3, 0, 10n);
+end
+endmodule

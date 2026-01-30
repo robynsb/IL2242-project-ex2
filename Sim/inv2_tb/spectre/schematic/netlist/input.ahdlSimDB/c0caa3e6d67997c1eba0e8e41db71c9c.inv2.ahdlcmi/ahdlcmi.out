@@ -1,0 +1,66 @@
+ahdlcmicompile: Compiling ahdlcmi in ./input.ahdlSimDB//c0caa3e6d67997c1eba0e8e41db71c9c.inv2.ahdlcmi/Linux-64/ for Linux-64 with optimize using gcc on Fri Jan 23 14:41:05 UTC 2026 [5.0]
+ahdlcmicompile: Generating makefile
+PATH:  /opt/tools/cadence/installs/SPECTRE241/bin:/opt/tools/cadence/installs/SPECTRE241/tools/bin/64bit:/opt/tools/cadence/installs/SPECTRE241/tools/bin:/opt/tools/cadence/installs/IC618/bin:/opt/tools/cadence/installs/IC618/tools/bin/64bit:/opt/tools/cadence/installs/IC618/tools/bin:/opt/pdk/xfab/XKIT/x_all/cadence/xenv:/usr/share/Modules/bin:/usr/local/bin:/usr/bin:/usr/local/sbin:/usr/sbin:/home/saul/bin:/opt/tools/cadence/installs/IC618/tools/dfII/bin:/opt/tools/cadence/installs/PVS241/tools/bin:/opt/tools/cadence/installs/QUANTUS241/tools/bin:/opt/tools/cadence/installs/XCELIUM2409/tools/bin/64bit:/opt/tools/cadence/installs/XCELIUM2409/tools/bin:/opt/tools/cadence/installs/GENUS211/tools.lnx86/bin:/opt/tools/cadence/installs/INNOVUS211/tools/bin/64bit:/opt/tools/cadence/installs/INNOVUS211/tools/bin:/bin
+LD_LIBRARY_PATH:  /opt/tools/cadence/installs/SPECTRE241/tools/TPtools/libstdc++6/lib/64bit:/opt/tools/cadence/installs/SPECTRE241/tools/TPtools/cuda/lib64:/opt/tools/cadence/installs/SPECTRE241/tools/giganta/lib/64bit:/opt/tools/cadence/installs/SPECTRE241/tools/mdl/lib/64bit:/opt/tools/cadence/installs/SPECTRE241/tools/mmsim/lib/64bit:/opt/tools/cadence/installs/SPECTRE241/tools/hdf/lib/64bit:/opt/tools/cadence/installs/SPECTRE241/tools/python/64bit/lib:/opt/tools/cadence/installs/SPECTRE241/tools/inca/lib/64bit:/opt/tools/cadence/installs/SPECTRE241/tools/awrmwo/lib/64bit:/opt/tools/cadence/installs/SPECTRE241/tools/spectre/lib/64bit:/opt/tools/cadence/installs/SPECTRE241/tools/dfII/lib/64bit:/opt/tools/cadence/installs/SPECTRE241/tools/TPtools/libstdc++/lib64:/opt/tools/cadence/installs/SPECTRE241/tools/TPtools/zlib/lib64:/opt/tools/cadence/installs/SPECTRE241/tools/TPtools/abseil/lib64:/opt/tools/cadence/installs/SPECTRE241/tools/TPtools/grpc/lib64:/opt/tools/cadence/installs/SPECTRE241/tools/TPtools/protobuf/lib64:/opt/tools/cadence/installs/SPECTRE241/tools/TPtools/libffi/lib64:/opt/tools/cadence/installs/SPECTRE241/tools/ithaca/lib/64bit:/opt/tools/cadence/installs/SPECTRE241/tools/fmc/lib/64bit:/opt/tools/cadence/installs/SPECTRE241/tools/lib/64bit:/opt/tools/cadence/installs/SPECTRE241/tools/lib/64bit:/opt/tools/cadence/installs/SPECTRE241/tools/lib:/opt/tools/cadence/installs/SPECTRE241/tools/lib/64bit/RHEL/RHEL8:/opt/tools/cadence/installs/IC618/share/oa/lib/lnx86/opt:/opt/tools/cadence/installs/IC618/tools/dfII/lib/64bit:/opt/tools/cadence/installs/IC618/tools/sev/lib/64bit:/opt/tools/cadence/installs/IC618/tools/lib/64bit:/opt/tools/cadence/installs/IC618/tools/lib:/opt/tools/cadence/installs/IC618/tools/hdf5/lib/64bit:/opt/tools/cadence/installs/IC618/tools/lz4/lib/64bit:/opt/tools/cadence/installs/IC618/tools/python/64bit/lib:/opt/tools/cadence/installs/XCELIUM2409/tools.lnx86/lib/64bit:/opt/tools/cadence/installs/IC618/tools/TPtools/grpc/lib64:/opt/tools/cadence/installs/IC618/tools/TPtools/grpc/lib:/opt/tools/cadence/installs/IC618/tools/Qt/v5/64bit/lib
+/opt/tools/cadence/installs/SPECTRE241/tools.lnx86/spectre/ahdlcmi/bin/gnumake -j8 -f GNUmakefile
+Cleaning ./obj/optimize/5.0
+rm -f -rf ./obj/optimize/5.0
+Compiling C file inv2.c (optimize)
+/opt/tools/cadence/installs/SPECTRE241/tools.lnx86/spectre/ahdlcmi/bin/64bit/ahdlcc 0 /opt/tools/cadence/installs/SPECTRE241/tools.lnx86/cdsgcc/gcc/12.3/bin/gcc  -ffast-math  -fno-unsafe-math-optimizations -Wno-error=int-conversion -O3 -m64 -DSYSV -DSVR4 -D_REENTRANT -fPIC   -DconfigSPECTRE -I. -I/opt/tools/cadence/installs/SPECTRE241/tools.lnx86/spectre/ahdlcmi/include -c inv2.c -o obj/optimize/5.0/inv2.o || rm -f -f obj/optimize/5.0/inv2.o
+<stdin>: In function 'inv2_pPrintDescription':
+<stdin>:1271:3: warning: implicit declaration of function 'msgWrite' [-Wimplicit-function-declaration]
+<stdin>:1273:67: warning: implicit declaration of function 'devGetRFinFreqDomain' [-Wimplicit-function-declaration]
+<stdin>: In function 'inv2_pGetInstanceParams':
+<stdin>:1502:41: warning: implicit declaration of function 'devGetInstKnotStatus'; did you mean 'devGetInstState'? [-Wimplicit-function-declaration]
+<stdin>: In function 'inv2_pDC_Load':
+<stdin>:1788:41: warning: passing argument 1 of 'aslDevFillZeorDiagonalElemet' makes pointer from integer without a cast [-Wint-conversion]
+In file included from <stdin>:24:
+/opt/tools/cadence/installs/SPECTRE241/tools.lnx86/spectre/ahdlcmi/include/ahdlDevLibGlobal.h:2884:63: note: expected 'void *' but argument is of type 'long int'
+ 2884 | ASL_FUNC_DECL_START extern void aslDevFillZeorDiagonalElemet( void *, int, unsigned int, struct ahdlFuncModeParam * );
+      |                                                               ^~~~~~
+<stdin>: In function 'inv2_pCompare':
+<stdin>:2429:3: warning: implicit declaration of function 'spReplaceMatrixPointer'; did you mean 'aslDevLaplaceGetMatrixPointer'? [-Wimplicit-function-declaration]
+<stdin>:2433:36: warning: assignment to 'long int' from 'long int *' makes integer from pointer without a cast [-Wint-conversion]
+<stdin>:2434:23: warning: passing argument 1 of 'memcpy' makes pointer from integer without a cast [-Wint-conversion]
+In file included from /opt/tools/cadence/installs/SPECTRE241/tools.lnx86/spectre/ahdlcmi/include/ahdlPiCmi.h:5,
+                 from /opt/tools/cadence/installs/SPECTRE241/tools.lnx86/spectre/ahdlcmi/include/ahdlDevLibGlobal.h:80:
+/usr/include/string.h:43:39: note: expected 'void * restrict' but argument is of type 'long int'
+   43 | extern void *memcpy (void *__restrict __dest, const void *__restrict __src,
+      |                      ~~~~~~~~~~~~~~~~~^~~~~~
+<stdin>:2434:57: warning: passing argument 2 of 'memcpy' makes pointer from integer without a cast [-Wint-conversion]
+/usr/include/string.h:43:70: note: expected 'const void * restrict' but argument is of type 'long int'
+   43 | extern void *memcpy (void *__restrict __dest, const void *__restrict __src,
+      |                                               ~~~~~~~~~~~~~~~~~~~~~~~^~~~~
+<stdin>:2436:36: warning: assignment to 'long int' from 'void *' makes integer from pointer without a cast [-Wint-conversion]
+<stdin>: In function 'inv2_pMapSignals':
+<stdin>:2496:26: warning: comparison between pointer and integer
+<stdin>: In function 'inv2_pGetMatrixPointers':
+<stdin>:2616:33: warning: assignment to 'long int' from 'void *' makes integer from pointer without a cast [-Wint-conversion]
+<stdin>: In function 'inv2_pAnalTranLoad':
+<stdin>:3547:42: warning: passing argument 1 of 'aslDevFillZeorDiagonalElemet' makes pointer from integer without a cast [-Wint-conversion]
+/opt/tools/cadence/installs/SPECTRE241/tools.lnx86/spectre/ahdlcmi/include/ahdlDevLibGlobal.h:2884:63: note: expected 'void *' but argument is of type 'long int'
+ 2884 | ASL_FUNC_DECL_START extern void aslDevFillZeorDiagonalElemet( void *, int, unsigned int, struct ahdlFuncModeParam * );
+      |                                                               ^~~~~~
+<stdin>: In function 'inv2_pSaveRestart':
+<stdin>:3814:13: warning: implicit declaration of function 'mmsThreshSR' [-Wimplicit-function-declaration]
+<stdin>:3821:4: warning: implicit declaration of function 'pklAccessDouble' [-Wimplicit-function-declaration]
+<stdin>:3822:29: warning: passing argument 2 of 'aslDevAvarSR' from incompatible pointer type [-Wincompatible-pointer-types]
+/opt/tools/cadence/installs/SPECTRE241/tools.lnx86/spectre/ahdlcmi/include/ahdlDevLibGlobal.h:1230:58: note: expected 'struct ahdlAnalogVar *' but argument is of type 'char *'
+ 1230 | ASL_FUNC_DECL_START extern PklError_e aslDevAvarSR( int, struct ahdlAnalogVar *, char *, char *, char *, PklJar_t * );
+      |                                                          ^~~~~~~~~~~~~~~~~~~~~~
+<stdin>: In function 'inv2_pSaveRestartInst':
+<stdin>:3901:27: warning: passing argument 2 of 'aslDevAvarSR' from incompatible pointer type [-Wincompatible-pointer-types]
+/opt/tools/cadence/installs/SPECTRE241/tools.lnx86/spectre/ahdlcmi/include/ahdlDevLibGlobal.h:1230:58: note: expected 'struct ahdlAnalogVar *' but argument is of type 'char *'
+ 1230 | ASL_FUNC_DECL_START extern PklError_e aslDevAvarSR( int, struct ahdlAnalogVar *, char *, char *, char *, PklJar_t * );
+      |                                                          ^~~~~~~~~~~~~~~~~~~~~~
+<stdin>: In function 'ahdlinv2DescInstall':
+<stdin>:4032:2: warning: implicit declaration of function 'descSetDeviceType'; did you mean 'descSetDelete'? [-Wimplicit-function-declaration]
+<stdin>:4034:2: warning: implicit declaration of function 'descSetSetContrInfoPtr'; did you mean 'inv2_pSetContrInfoPtr'? [-Wimplicit-function-declaration]
+<stdin>:4042:2: warning: implicit declaration of function 'descSetCopySignals'; did you mean 'descSetMapSignals'? [-Wimplicit-function-declaration]
+<stdin>:4072:2: warning: implicit declaration of function 'descSetPrintDescription'; did you mean 'inv2_pPrintDescription'? [-Wimplicit-function-declaration]
+<stdin>:4074:2: warning: implicit declaration of function 'descSetVATermInfo'; did you mean 'descSetGetInfo'? [-Wimplicit-function-declaration]
+<stdin>:4075:2: warning: implicit declaration of function 'descSetGetNodeNamesForBranch'; did you mean 'inv2_pGetNodeNamesForBranch'? [-Wimplicit-function-declaration]
+<stdin>:4076:2: warning: implicit declaration of function 'descSetGetLinearityFactor'; did you mean 'inv2_pGetLinearityFactor'? [-Wimplicit-function-declaration]
+rm -f -rf inv2.c
+/opt/tools/cadence/installs/SPECTRE241/tools.lnx86/cdsgcc/gcc/12.3/bin/gcc -shared -O3 -m64 -fPIC -o obj/optimize/5.0/libahdlcmi_inv2.so ./obj/optimize/5.0/inv2.o  -Wl,-rpath,/usr/lib -Wl,-rpath,/lib -lm -s 
+rm -f -f ./obj/optimize/5.0/inv2.o 

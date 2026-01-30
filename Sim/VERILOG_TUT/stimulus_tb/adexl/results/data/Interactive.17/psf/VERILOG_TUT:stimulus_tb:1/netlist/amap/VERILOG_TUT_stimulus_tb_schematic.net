@@ -1,0 +1,11 @@
+HEADER
+"PSFversion" "1.00"
+"OUT_DIG<0>v" "OUT_DIG[0]v"
+"OUT_DIG<1>v" "OUT_DIG[1]v"
+"OUT_DIG<2>v" "OUT_DIG[2]v"
+"OUT_DIG<3>v" "OUT_DIG[3]v"
+"OUT_DIG<4>v" "OUT_DIG[4]v"
+"OUT_DIG<5>v" "OUT_DIG[5]v"
+"dec<0>v" "dec[0]v"
+"dec<1>v" "dec[1]v"
+"gnd!v" "cds_globals.\\gnd! v"

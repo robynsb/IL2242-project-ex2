@@ -1,0 +1,11 @@
+("VERILOG_TUT" "switch" "veriloga" nil) nil
+("VERILOG_TUT" "dec_2_4" "functional" nil) nil
+("analogLib" "idc" "spectre" spectreSrcPrim) t
+("VERILOG_TUT" "core_example" "schematic" nil) nil
+("analogLib" "res" "spectre" nil) t
+("analogLib" "cap" "spectre" _spectreCap) t
+("VERILOG_TUT" "stimulus" "verilogams" nil) nil
+("analogLib" "vsin" "spectre" spectreSrcPrim) t
+("VERILOG_TUT" "opamp1" "veriloga1" nil) nil
+("analogLib" "vdc" "spectre" spectreSrcPrim) t
+("VERILOG_TUT" "ADC_vams" "verilogams" nil) nil

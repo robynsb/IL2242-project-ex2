@@ -1,0 +1,5 @@
+("VERILOG_TUT" "dec_2_4" "functional" nil) nil
+("analogLib" "vpulse" "spectre" spectreSrcPrim) t
+("analogLib" "cap" "spectre" _spectreCap) t
+("VERILOG_TUT" "mux_vams" "verilogams" nil) nil
+("analogLib" "vdc" "spectre" spectreSrcPrim) t

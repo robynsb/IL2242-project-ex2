@@ -1,0 +1,4 @@
+("VERILOG_TUT" "ADC_vams_tb" "schematic" "schematic") nil
+("analogLib" "vpulse" "spectre" "spectre") nil
+("analogLib" "vsin" "spectre" "spectre") nil
+("VERILOG_TUT" "ADC_vams" "verilogams" "verilogams") nil

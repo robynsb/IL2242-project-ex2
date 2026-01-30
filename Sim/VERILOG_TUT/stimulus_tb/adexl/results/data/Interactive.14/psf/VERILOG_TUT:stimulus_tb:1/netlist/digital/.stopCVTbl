@@ -1,0 +1,11 @@
+("VERILOG_TUT" "switch" "veriloga" "veriloga") t
+("PRIMLIB" "nel" "spectre" "spectre") t
+("analogLib" "idc" "spectre" "spectre") t
+("analogLib" "res" "spectre" "spectre") t
+("analogLib" "cap" "spectre" "spectre") t
+("PRIMLIB" "mosvc" "spectre" "spectre") t
+("analogLib" "vsin" "spectre" "spectre") t
+("PRIMLIB" "cmm5t" "spectre" "spectre") t
+("analogLib" "vdc" "spectre" "spectre") t
+("PRIMLIB" "pel" "spectre" "spectre") t
+("PRIMLIB" "rpp1k1_3" "spectre" "spectre") t

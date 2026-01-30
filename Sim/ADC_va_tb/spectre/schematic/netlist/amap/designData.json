@@ -1,0 +1,1 @@
+{"hierarchy":{"top_level":1,"1":{"insts":{"V1":4,"I0":2,"V0":3}}},"modelMap":{"ADC_va":[2],"vsource":[4,3]},"cellviews":[["VERILOG_TUT","ADC_va_tb","schematic"],["VERILOG_TUT","ADC_va","veriloga"],["analogLib","vpulse","spectre"],["analogLib","vsin","spectre"]]}

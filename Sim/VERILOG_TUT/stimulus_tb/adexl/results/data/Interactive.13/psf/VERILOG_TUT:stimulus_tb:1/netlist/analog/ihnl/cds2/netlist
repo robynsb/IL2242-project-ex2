@@ -1,0 +1,12 @@
+
+// Library name: VERILOG_TUT
+// Cell name: stimulus_tb
+// View name: schematic
+// Inherited view list: schematic
+I5 core_example
+V3 (net4 0) vsource dc=900.0m type=dc
+V1 (VDD 0) vsource dc=1.8 type=dc
+V0 (VDDA 0) vsource dc=1.8 type=dc
+I9 (0 net1) isource dc=1u type=dc
+V2 (VIN 0) vsource type=sine ampl=100m freq=2K
+C0 (VIN net2) capacitor c=10u

@@ -1,0 +1,24 @@
+CADENCE IHNL11140
+$model
+DAY2/MOS_AC/schematic MOS_AC
+DAY7/diff_pair_single_ended_model/schematic diff_pair_single_ended_model
+$endmodel
+$net
+gnd! 0
+$endnet
+$param
+cdb4 cdb4
+cgs1 cgs1
+gm1 gm1
+cgb4 cgb4
+cdb1 cdb1
+cgd1 cgd1
+gm4 gm4
+cgb1 cgb1
+cgs4 cgs4
+rds1 rds1
+rds4 rds4
+cgd4 cgd4
+cds1 cds1
+cds4 cds4
+$endparam

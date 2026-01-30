@@ -1,0 +1,3 @@
+designtop="VERILOG_TUT.ADC_vams_tb:schematic"
+cell="vsource" view="analogtext" 
+cell="ADC_vams" lib="VERILOG_TUT" view="verilogams" 

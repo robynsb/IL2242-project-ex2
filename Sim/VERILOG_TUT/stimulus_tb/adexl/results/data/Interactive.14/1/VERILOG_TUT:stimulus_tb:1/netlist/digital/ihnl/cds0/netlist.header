@@ -1,0 +1,19 @@
+// Library - VERILOG_TUT, Cell - opamp1, View - schematic
+// LAST TIME SAVED: Sep  3 16:38:51 2025
+// NETLIST TIME: Jan 28 08:26:02 2026
+`timescale 1ns / 1ps 
+
+`worklib VERILOG_TUT
+`view schematic
+
+(* cds_ams_schematic *) 
+(* dfII_lib="VERILOG_TUT", dfII_cell="opamp1", dfII_view="schematic", worklib_name="VERILOG_TUT", view_name="schematic", last_save_time="Sep  3 16:38:51 2025" *)
+
+module opamp1 (OUT, GNDA, VDDA, BIAS, INN, INP);
+
+output  OUT;
+
+inout  GNDA, VDDA;
+
+input  BIAS, INN, INP;
+

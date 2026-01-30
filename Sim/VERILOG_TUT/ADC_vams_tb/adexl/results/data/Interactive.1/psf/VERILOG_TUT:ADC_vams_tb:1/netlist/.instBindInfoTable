@@ -1,0 +1,3 @@
+"V0" ((("analogLib" "vpulse" "spectre" "spectre") ("VERILOG_TUT" "ADC_vams_tb" "schematic" "schematic")))
+"I2" ((("VERILOG_TUT" "ADC_vams" "verilogams" "verilogams") ("VERILOG_TUT" "ADC_vams_tb" "schematic" "schematic")))
+"V1" ((("analogLib" "vsin" "spectre" "spectre") ("VERILOG_TUT" "ADC_vams_tb" "schematic" "schematic")))

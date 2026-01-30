@@ -1,0 +1,32 @@
+// VerilogA for VERILOG_TUT, opamp1, veriloga1
+
+`include "constants.vams"
+`include "disciplines.vams"
+
+module opamp1(OUT, GNDA, VDDA, BIAS, INN, INP);
+output OUT;
+electrical OUT;
+inout GNDA;
+electrical GNDA;
+inout VDDA;
+electrical VDDA;
+input BIAS;
+electrical BIAS;
+input INN;
+electrical INN;
+input INP;
+electrical INP;
+
+parameter real gain = 1000;
+parameter real sigin_offset = 0;
+
+analog begin
+
+	// Sink the bias current in a resistance
+	V(BIAS,GNDA) <+ I(BIAS,GNDA)*500e3;
+
+	//Amplification with offset
+	V(OUT,GNDA) <+ gain*(V(INP,INN) - sigin_offset);
+end
+
+endmodule

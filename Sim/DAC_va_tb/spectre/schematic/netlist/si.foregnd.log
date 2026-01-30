@@ -1,0 +1,10 @@
+Begin Incremental Netlisting Jan 30 13:27:47 2026
+WARNING (OSSHNL-169): The property bag for the library 'VERILOG_TUT', has been
+modified or added since the
+last netlisting session. Therefore, re-netlisting
+all the cell views used from
+this library as well as all the cell views where
+instances of cell views from
+this library are used.
+
+End netlisting Jan 30 13:27:47 2026

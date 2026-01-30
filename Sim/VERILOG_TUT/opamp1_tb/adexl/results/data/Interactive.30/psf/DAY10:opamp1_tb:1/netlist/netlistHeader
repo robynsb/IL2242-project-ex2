@@ -1,0 +1,7 @@
+// Generated for: spectre
+// Design Netlist Generated on: Jan 24 22:06:54 2026
+// Design library name: VERILOG_TUT
+// Design cell name: opamp1_tb
+// Design view name: config
+simulator lang=spectre
+global 0

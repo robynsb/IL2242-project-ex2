@@ -1,0 +1,38 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
+-XLMODE
+/home/saul/projects/FIL3601/Sim/VERILOG_TUT/ADC_vams_tb/adexl/results/data/Interactive.0/1/VERILOG_TUT:ADC_vams_tb:1/netlist/.mapi/xcelium.d/run.lnx8664.24.09.d
+-RUNMODE
+-amsdlibdir
+/home/saul/projects/FIL3601/Sim/VERILOG_TUT/ADC_vams_tb/adexl/results/data/Interactive.0/1/VERILOG_TUT:ADC_vams_tb:1/netlist/.mapi/xcelium.d/AMSD
+-NOCOPYRIGHT
+-NOSTDOUT
+-NOWARN
+DLNOHV
+-NOWARN
+DLNOHV
+-NOWARN
+DLCLAP
+-ALLOWREDEFINITION
+-INCDIR
+/home/saul/projects/FIL3601/
+-XMLIBDIRPATH
+/home/saul/projects/FIL3601/Sim/VERILOG_TUT/ADC_vams_tb/adexl/results/data/Interactive.0/1/VERILOG_TUT:ADC_vams_tb:1/netlist/.mapi/
+-CDSLIB
+/home/saul/projects/FIL3601/Sim/VERILOG_TUT/ADC_vams_tb/adexl/results/data/Interactive.0/1/VERILOG_TUT:ADC_vams_tb:1/netlist/.mapi/xcelium.d/run.lnx8664.24.09.d/cdsrun.lib
+/home/saul/projects/FIL3601/Sim/VERILOG_TUT/ADC_vams_tb/adexl/results/data/Interactive.0/1/VERILOG_TUT:ADC_vams_tb:1/netlist/.mapi//dummyMapi.vams
+-HDLVAR
+/home/saul/projects/FIL3601/Sim/VERILOG_TUT/ADC_vams_tb/adexl/results/data/Interactive.0/1/VERILOG_TUT:ADC_vams_tb:1/netlist/.mapi/xcelium.d/run.lnx8664.24.09.d/hdlrun.var
+/home/saul/projects/FIL3601/VERILOG_TUT/ADC_vams/verilogams/verilog.vams
+-amscompilefile
+"file:/home/saul/projects/FIL3601/VERILOG_TUT/ADC_vams/verilogams/verilog.vams lib:VERILOG_TUT cell:ADC_vams view:verilogams"
+-MESSAGES
+-UPDATE
+-XLLIBSTORE
+/home/saul/projects/FIL3601/Sim/VERILOG_TUT/ADC_vams_tb/adexl/results/data/Interactive.0/1/VERILOG_TUT:ADC_vams_tb:1/netlist/.mapi/xcelium.d/run.lnx8664.24.09.d/xllibs
+-ALLOWUNBOUND
+-HASVLOGAMSINPUT
+-amscommfile
+/home/saul/projects/FIL3601/Sim/VERILOG_TUT/ADC_vams_tb/adexl/results/data/Interactive.0/1/VERILOG_TUT:ADC_vams_tb:1/netlist/.mapi/xcelium.d/AMSD/ams_spice_in/amscomm.list

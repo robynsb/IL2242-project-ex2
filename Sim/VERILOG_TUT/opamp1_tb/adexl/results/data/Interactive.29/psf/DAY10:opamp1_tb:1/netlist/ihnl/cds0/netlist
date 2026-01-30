@@ -1,0 +1,47 @@
+    C2 (BIAS GNDA GNDA) mosvc w=18u l=10u m=(1)*(1) par1=(1)*(1) \
+        xf_subext=0
+    C1 (VDDA GNDA GNDA) mosvc w=8u l=10u m=(1)*(1) par1=(1)*(1) \
+        xf_subext=0
+    M13 (GNDA GNDA GNDA GNDA) nel w=1u l=2u as=4.8e-13 ad=4.8e-13 \
+        ps=2.96e-06 pd=2.96e-06 nrs=0.27 nrd=0.27 m=(28)*(1) par1=(28)*(1) \
+        xf_subext=0
+    M12 (GNDA GNDA GNDA GNDA) nel w=10u l=2u as=4.8e-12 ad=4.8e-12 \
+        ps=2.096e-05 pd=2.096e-05 nrs=0.027 nrd=0.027 m=(6)*(1) \
+        par1=(6)*(1) xf_subext=0
+    M10 (GNDA GNDA GNDA GNDA) nel w=10u l=1u as=4.8e-12 ad=4.8e-12 \
+        ps=2.096e-05 pd=2.096e-05 nrs=0.027 nrd=0.027 m=(4)*(1) \
+        par1=(4)*(1) xf_subext=0
+    M8 (BIAS BIAS A GNDA) nel w=5u l=250.0n as=1.6125e-12 ad=1.35e-12 \
+        ps=6.895e-06 pd=5.54e-06 nrs=0.054 nrd=0.054 m=(1)*(8) \
+        par1=(1)*(8) xf_subext=0
+    M1 (D INN B GNDA) nel w=10u l=1u as=4.8e-12 ad=4.8e-12 ps=2.096e-05 \
+        pd=2.096e-05 nrs=0.027 nrd=0.027 m=(10)*(1) par1=(10)*(1) \
+        xf_subext=0
+    M0 (C INP B GNDA) nel w=10u l=1u as=4.8e-12 ad=4.8e-12 ps=2.096e-05 \
+        pd=2.096e-05 nrs=0.027 nrd=0.027 m=(10)*(1) par1=(10)*(1) \
+        xf_subext=0
+    M9 (B BIAS net5 GNDA) nel w=5u l=250.0n as=1.48125e-12 ad=1.35e-12 \
+        ps=6.2175e-06 pd=5.54e-06 nrs=0.054 nrd=0.054 m=(1)*(16) \
+        par1=(1)*(16) xf_subext=0
+    M7 (A A GNDA GNDA) nel w=10u l=2u as=4.8e-12 ad=4.8e-12 ps=2.096e-05 \
+        pd=2.096e-05 nrs=0.027 nrd=0.027 m=(2)*(1) par1=(2)*(1) \
+        xf_subext=0
+    M6 (OUT A GNDA GNDA) nel w=10u l=2u as=4.8e-12 ad=4.8e-12 ps=2.096e-05 \
+        pd=2.096e-05 nrs=0.027 nrd=0.027 m=(30)*(1) par1=(30)*(1) \
+        xf_subext=0
+    M2 (net5 A GNDA GNDA) nel w=10u l=2u as=4.8e-12 ad=4.8e-12 \
+        ps=2.096e-05 pd=2.096e-05 nrs=0.027 nrd=0.027 m=(4)*(1) \
+        par1=(4)*(1) xf_subext=0
+    C0 (net6 OUT) cmm5t area=7.5e-10 perimeter=110.00000u m=1 par1=1
+    R0 (net6 C VDDA) rpp1k1_3 l=124.48u w=2u m=1 par1=1
+    M5 (OUT C VDDA VDDA) pel w=2.5u l=500n as=8.0625e-13 ad=6.75e-13 \
+        ps=3.77e-06 pd=3.04e-06 nrs=0.108 nrd=0.108 m=(1)*(8) par1=(1)*(8)
+    M4 (C D VDDA VDDA) pel w=10u l=2u as=4.8e-12 ad=4.8e-12 ps=2.096e-05 \
+        pd=2.096e-05 nrs=0.027 nrd=0.027 m=(8)*(1) par1=(8)*(1)
+    M3 (D D VDDA VDDA) pel w=10u l=2u as=4.8e-12 ad=4.8e-12 ps=2.096e-05 \
+        pd=2.096e-05 nrs=0.027 nrd=0.027 m=(8)*(1) par1=(8)*(1)
+    M11 (VDDA VDDA VDDA VDDA) pel w=10u l=2u as=4.8e-12 ad=4.8e-12 \
+        ps=2.096e-05 pd=2.096e-05 nrs=0.027 nrd=0.027 m=(4)*(1) \
+        par1=(4)*(1)
+ends opamp1
+// End of subcircuit definition.

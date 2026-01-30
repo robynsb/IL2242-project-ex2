@@ -1,0 +1,7 @@
+// Generated for: spectre
+// Generated on: Jan 30 12:34:05 2026
+// Design library name: VERILOG_TUT
+// Design cell name: resistor1_tb
+// Design view name: schematic
+simulator lang=spectre
+global 0

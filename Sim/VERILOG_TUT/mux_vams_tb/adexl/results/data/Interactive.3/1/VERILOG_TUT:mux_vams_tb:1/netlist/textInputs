@@ -1,0 +1,7 @@
+// -----------------------------------------------------------------------------
+// (c) Copyright 2010 Cadence Design Systems, Inc. All rights reserved worldwide.
+// -----------------------------------------------------------------------------
+
+// HDL file for Lib - VERILOG_TUT ,Cell - mux_vams, View - verilogams
+-amscompilefile "file:${IC_INVOKE_DIR}/VERILOG_TUT/mux_vams/verilogams/verilog.vams lib:VERILOG_TUT cell:mux_vams view:verilogams"
+

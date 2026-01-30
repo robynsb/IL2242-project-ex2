@@ -1,0 +1,7 @@
+
+// Library name: VERILOG_TUT
+// Cell name: vcvs_lim_tb
+// View name: schematic
+V0 (VIN 0) vsource dc=100.0m type=dc
+R0 (VOUT 0) resistor r=1K
+I2 (VOUT 0 VIN 0) vcvs_lim gain=100 vmin=0 vmax=3.3

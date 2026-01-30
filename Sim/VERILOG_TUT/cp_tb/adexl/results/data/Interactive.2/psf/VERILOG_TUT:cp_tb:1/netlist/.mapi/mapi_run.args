@@ -1,0 +1,8 @@
+-64bit  -compile -NOCOPYRIGHT -nostdout -nowarn DLNOHV
+-logfile /home/saul/projects/FIL3601/Sim/VERILOG_TUT/cp_tb/adexl/results/data/Interactive.2/1/VERILOG_TUT:cp_tb:1/netlist/.mapi/mapirun.log
+-nowarn DLNOHV -nowarn DLCLAP -v93 -allowredefinition -incdir /home/saul/projects/FIL3601/ 
+-xmlibdirpath /home/saul/projects/FIL3601/Sim/VERILOG_TUT/cp_tb/adexl/results/data/Interactive.2/1/VERILOG_TUT:cp_tb:1/netlist/.mapi/
+-cdslib /home/saul/projects/FIL3601/Sim/VERILOG_TUT/cp_tb/adexl/results/data/Interactive.2/1/VERILOG_TUT:cp_tb:1/netlist/.mapi/cds.lib
+-amscompilefile "file:/home/saul/projects/FIL3601/VERILOG_TUT/cp/verilogams/verilog.vams lib:VERILOG_TUT cell:cp view:verilogams"
+/home/saul/projects/FIL3601/Sim/VERILOG_TUT/cp_tb/adexl/results/data/Interactive.2/1/VERILOG_TUT:cp_tb:1/netlist/.mapi//dummyMapi.vams
+/home/saul/projects/FIL3601/Sim/VERILOG_TUT/cp_tb/adexl/results/data/Interactive.2/1/VERILOG_TUT:cp_tb:1/netlist/.mapi//dummyMapi.vhms

@@ -1,0 +1,6 @@
+//Verilog HDL for "VERILOG_TUT", "dec_2_4" "functional"
+
+
+module dec_2_4 ( );
+
+endmodule

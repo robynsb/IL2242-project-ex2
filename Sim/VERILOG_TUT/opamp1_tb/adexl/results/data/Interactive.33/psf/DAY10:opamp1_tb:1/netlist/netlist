@@ -1,0 +1,14 @@
+
+// Library name: VERILOG_TUT
+// Cell name: opamp1_tb
+// View name: schematic
+// Inherited view list: spectre spice pspice verilog verilogams behavioral
+// functional systemVerilog schematic veriloga vhdl vhdlams wreal
+V2 (net2 0) vsource dc=900.0m type=dc
+V0 (VDDA 0) vsource dc=1.8 type=dc
+C0 (OUT 0) capacitor c=5p
+I2 (0 net1) isource dc=1u type=dc
+V1 (IN net3) vsource mag=1 type=sine
+V3 (net3 net2) vsource type=pulse val0=0 val1=100m period=1 delay=10u \
+        rise=1n fall=1n width=500.0m
+I0 (OUT 0 VDDA net1 OUT IN) opamp1 gain=835000

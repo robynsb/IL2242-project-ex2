@@ -1,0 +1,17 @@
+// -----------------------------------------------------------------------------
+// (c) Copyright 2010 Cadence Design Systems, Inc. All rights reserved worldwide.
+// -----------------------------------------------------------------------------
+
+
+// Binding AMSD Control Block for config VERILOG_TUT.mux_vams_tb:config
+// Created On: Jan 26 06:57:19 2026
+// NOTE      : DO NOT change this system generated file.
+
+amsd {
+	config designtop="VERILOG_TUT.mux_vams_tb:schematic"
+
+	config cell="capacitor" view="analogtext"
+	config cell="vsource" view="analogtext"
+	config cell="mux_vams" lib="VERILOG_TUT" view="verilogams"
+
+ }

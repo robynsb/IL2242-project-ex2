@@ -1,0 +1,4 @@
+designtop="VERILOG_TUT.mux_vams_tb:schematic"
+cell="capacitor" view="analogtext" 
+cell="vsource" view="analogtext" 
+cell="mux_vams" lib="VERILOG_TUT" view="verilogams" 

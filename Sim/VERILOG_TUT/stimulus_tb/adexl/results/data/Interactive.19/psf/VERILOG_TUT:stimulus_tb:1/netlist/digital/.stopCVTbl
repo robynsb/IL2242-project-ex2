@@ -1,0 +1,7 @@
+("VERILOG_TUT" "switch" "veriloga" "veriloga") t
+("analogLib" "idc" "spectre" "spectre") t
+("analogLib" "res" "spectre" "spectre") t
+("analogLib" "cap" "spectre" "spectre") t
+("analogLib" "vsin" "spectre" "spectre") t
+("VERILOG_TUT" "opamp1" "veriloga1" "veriloga1") t
+("analogLib" "vdc" "spectre" "spectre") t

@@ -1,0 +1,29 @@
+// -----------------------------------------------------------------------------
+// (c) Copyright 2010 Cadence Design Systems, Inc. All rights reserved worldwide.
+// -----------------------------------------------------------------------------
+
+
+// Binding AMSD Control Block for config VERILOG_TUT.stimulus_tb:config
+// Created On: Jan 28 08:24:59 2026
+// NOTE      : DO NOT change this system generated file.
+
+amsd {
+	config designtop="VERILOG_TUT.stimulus_tb:schematic"
+
+	config cell="nel" view="analogtext"
+	config cell="switch" lib="VERILOG_TUT" view="veriloga" stopview="yes"
+	config cell="dec_2_4" lib="VERILOG_TUT" view="functional"
+	config cell="capacitor" view="analogtext"
+	config cell="isource" view="analogtext"
+	config cell="core_example" lib="VERILOG_TUT" view="schematic"
+	config cell="resistor" view="analogtext"
+	config cell="vsource" view="analogtext"
+	config cell="opamp1" lib="VERILOG_TUT" view="schematic"
+	config cell="mosvc" view="analogtext"
+	config cell="ADC_vams" lib="VERILOG_TUT" view="verilogams"
+	config cell="pel" view="analogtext"
+	config cell="rpp1k1_3" view="analogtext"
+	config cell="stimulus" lib="VERILOG_TUT" view="verilogams"
+	config cell="cmm5t" view="analogtext"
+
+ }

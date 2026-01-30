@@ -1,0 +1,72 @@
+Begin Netlisting Jan 26 07:36:54 2026
+INFO (VLOGNET-60): The stimulus name mapped table will not be printed in the
+
+"/home/saul/projects/FIL3601/Sim/VERILOG_TUT/mux_vams_tb2/adexl/results/data/Interactive.6/1/VERILOG_TUT:mux_vams_tb:1/netlist/digital/testfixture.verilog"
+file. To print the stimulus name mapped table, set
+
+simVerilogPrintStimulusNameMappingTable = t either in CIW or the .simrc file
+
+before invoking Verilog netlister.
+ 
+INFO (VLOGNET-62): Database internal net names will be printed for floating
+instance ports. To prevent 
+them from being printed, set
+simVerilogProcessNullPorts = t either in CIW or 
+the .simrc file.
+ 
+INFO (VLOGNET-64): All cellviews in the design will be printed in the Netlist
+Configuration list. 
+If you want to print only those cellviews that need to be
+re-netlisted in the 
+list, set simVerilogIncrementalNetlistConfigList = t either
+in CIW or the 
+.simrc file.
+ 
+INFO (VLOGNET-68): The initial state of stimulus of all inout pins is set to
+"z". To get inout 
+pins with initial state of "0", set
+hnlVerilogIOInitStimulusStr = "0" 
+either in CIW or the .simrc file.
+ 
+INFO (AMS-2150): Generating the 'changedVarsSummary' file in the 'netlist'
+directory. This file prints the values of the netlister control variables, which
+are different from their default values. To disable the file creation, type
+'envSetVal("ams.netlisterOpts" "print_control_vars" 'boolean nil )' in the
+'.cdsinit' file.
+
+INFO (VLOGNET-117): Re-netlisting the entire design.
+
+INFO (VLOGNET-118): Using connection by name (explicit connections) for all
+stopping and 
+non-stopping cells.
+ 
+WARNING (VLOGNET-110): The cell 'VERILOG_TUT/mux_vams_tb2/schematic' has no
+ports. Make sure that this was the intended 
+design.
+ 
+INFO (VLOGNET-126): ---------- Beginning netlist configuration information
+----------
+
+
+
+LIB NAME                    CELL NAME                   VIEW NAME           
+NOTE             
+---------                   ---------                   ---------           
+----             
+
+VERILOG_TUT                 mux_vams                    verilogams          
+*Stopping View*  
+analogLib                   vpulse                      spectre             
+*Stopping View*  
+analogLib                   vdc                         spectre             
+*Stopping View*  
+analogLib                   cap                         spectre             
+*Stopping View*  
+VERILOG_TUT                 dec_2_4                     functional          
+*Stopping View*  
+VERILOG_TUT                 mux_vams_tb2                schematic               
+             
+
+---------- End of netlist configuration information   ----------
+Running netlist assembly..
+End netlisting Jan 26 07:37:00 2026

@@ -1,0 +1,5 @@
+("VERILOG_TUT" "dec_2_4" "functional" "functional") "USED"
+("analogLib" "vpulse" "spectre" "spectre") "USED"
+("analogLib" "cap" "spectre" "spectre") "USED"
+("VERILOG_TUT" "mux_vams" "verilogams" "verilogams") "USED"
+("analogLib" "vdc" "spectre" "spectre") "USED"

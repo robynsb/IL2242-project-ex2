@@ -1,0 +1,9 @@
+CADENCE IHNL11140
+$model
+VERILOG_TUT/resistor1_tb/schematic resistor1_tb
+$endmodel
+$net
+gnd! 0
+$endnet
+$param
+$endparam

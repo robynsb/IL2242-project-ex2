@@ -1,0 +1,17 @@
+// Library - VERILOG_TUT, Cell - ADC_vams_tb, View - schematic
+// LAST TIME SAVED: Jan 26 07:48:16 2026
+// NETLIST TIME: Jan 26 07:51:50 2026
+`timescale 1ns / 1ps 
+
+`worklib VERILOG_TUT
+`view schematic
+
+(* cds_ams_schematic *) 
+(* dfII_lib="VERILOG_TUT", dfII_cell="ADC_vams_tb", dfII_view="schematic", worklib_name="VERILOG_TUT", view_name="schematic", last_save_time="Jan 26 07:48:16 2026" *)
+
+module ADC_vams_tb ();
+
+// Buses in the design
+
+wire  [5:0]  out;
+

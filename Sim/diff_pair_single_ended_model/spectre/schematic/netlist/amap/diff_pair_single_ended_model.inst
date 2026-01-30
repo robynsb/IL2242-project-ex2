@@ -1,0 +1,9 @@
+HEADER
+"PSFversion" "1.00"
+"I24n I23n I20n I18n I12n I10n I6n I4n I2n I0n" "MOS_AC"
+"V9n V8n V7n V6n V5n V4n V3n V2n V1n V0n" "analogLib_vsin_spectre"
+"F0n" "analogLib_cccs_spectre"
+"IPRB0n" "analogLib_iprobe_spectre"
+"R6n R4n R5n R0n" "analogLib_res_spectre"
+"C6n C5n C4n C3n C2n C1n C0n" "analogLib_cap_spectre"
+"G0n" "analogLib_vccs_spectre"

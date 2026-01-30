@@ -1,0 +1,13 @@
+\o ERROR (ADEXL-5011): While simulating run Interactive.30, point 1, test DAY10:opamp1_tb:1, received error:
+\o Simulation Error:
+\o  ------------------------------
+\o  Simulator failed to complete the simulation.
+\o  Fatal error found by spectre during topology check.
+\o FATAL: The following branches form a loop of rigid branches (shorts) when added to the circuit:
+\o 
+\o  
+\o  For details open log: /home/saul/projects/FIL3601/Sim/VERILOG_TUT/opamp1_tb/adexl/results/data/Interactive.30/1/DAY10:opamp1_tb:1/psf/spectre.out for the point: (1 1)
+\o  ------------------------------
+\o 
+\o For more details, consult the job log file:
+\o /home/saul/projects/FIL3601/logs_saul/logs1/Job4.log1

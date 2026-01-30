@@ -1,0 +1,5 @@
+netMap,*cp_tb,*gnd!,*cds_globals.\gnd! 
+instMap,*cp_tb,*I0,*I0
+instMaster,*cp_tb,*I0,*VERILOG_TUT_cp_verilogams
+cellMap,*cp_tb,*cp_tb,*VERILOG_TUT,*schematic
+topMap,*cp_tb

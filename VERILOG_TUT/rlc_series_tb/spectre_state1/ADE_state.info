@@ -1,0 +1,3 @@
+projectDir = '"./Sim"
+designInfo = '("VERILOG_TUT" "rlc_series_tb" "schematic" "spectre")
+descriptionText = "None"

@@ -1,0 +1,6 @@
+xmvlog: *W,UNDLNG: The language type for the input file ./xcelium.d/AMSD/ahdl_in/generated_skeleton_ahdl.skl_vams cannot be determined, defaulting to basic Verilog.
+file: ./xcelium.d/AMSD/ahdl_in/generated_skeleton_ahdl.skl_vams
+	module VERILOG_TUT.switch:veriloga
+		errors: 0, warnings: 0
+	Total errors/warnings found outside modules and primitives:
+		errors: 0, warnings: 1

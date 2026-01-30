@@ -1,0 +1,5 @@
+SOFTINCLUDE /opt/tools/cadence/installs/XCELIUM2409/tools/inca/files/IEEE_vhdlams/cds.lib
+include ../../cds.lib
+define VERILOG_TUT ../VERILOG_TUT
+define worklib ../worklib
+define vhdlspice_skeletons ../vhdlspice_skeletons

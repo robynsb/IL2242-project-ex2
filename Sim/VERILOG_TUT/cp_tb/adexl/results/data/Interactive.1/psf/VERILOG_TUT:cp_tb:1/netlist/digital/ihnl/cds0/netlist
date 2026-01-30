@@ -1,0 +1,17 @@
+// Library - VERILOG_TUT, Cell - cp_tb, View - schematic
+// LAST TIME SAVED: Jan 23 20:36:45 2026
+// NETLIST TIME: Jan 23 20:37:01 2026
+`timescale 1ns / 1ps 
+
+`worklib VERILOG_TUT
+`view schematic
+
+(* cds_ams_schematic *) 
+(* dfII_lib="VERILOG_TUT", dfII_cell="cp_tb", dfII_view="schematic", worklib_name="VERILOG_TUT", view_name="schematic", last_save_time="Jan 23 20:36:45 2026" *)
+
+module cp_tb ();
+
+
+cp I0 ( .out(out), .d(d), .u(u));
+
+endmodule

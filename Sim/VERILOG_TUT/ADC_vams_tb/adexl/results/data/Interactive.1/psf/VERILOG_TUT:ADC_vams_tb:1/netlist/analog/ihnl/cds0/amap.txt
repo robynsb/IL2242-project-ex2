@@ -1,0 +1,13 @@
+cellMap,*ADC_vams_tb,*ADC_vams_tb,*null,*null
+topMap,*ADC_vams_tb
+netMap,*ADC_vams_tb,*out<5>,*out_5
+netMap,*ADC_vams_tb,*out<4>,*out_4
+netMap,*ADC_vams_tb,*out<3>,*out_3
+netMap,*ADC_vams_tb,*out<2>,*out_2
+netMap,*ADC_vams_tb,*out<1>,*out_1
+netMap,*ADC_vams_tb,*out<0>,*out_0
+netMap,*ADC_vams_tb,*gnd!,*0
+instMap,*ADC_vams_tb,*V0,*V0
+instMaster,*ADC_vams_tb,*V0,*analogLib_vpulse_spectre,*vsource
+instMap,*ADC_vams_tb,*V1,*V1
+instMaster,*ADC_vams_tb,*V1,*analogLib_vsin_spectre,*vsource

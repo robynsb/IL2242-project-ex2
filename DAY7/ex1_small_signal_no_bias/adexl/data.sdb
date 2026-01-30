@@ -511,2661 +511,6 @@
 		<disabledtests></disabledtests>
 	</active>
 	<history>History
-		<historyentry assemblerOrExplorer="adexl" roOrView="view">Interactive.73
-			<checkpoint>
-				<corners>
-					<corner enabled="1">_default</corner>
-				</corners>
-				<extensions>
-					<extension>Parasitics
-						<callback>_parSetupDBExtensionCB</callback>
-						<iconvalue></iconvalue>
-						<icontype></icontype>
-					</extension>
-				</extensions>
-				<currentmode>Single Run, Sweeps and Corners</currentmode>
-				<overwritehistory>0</overwritehistory>
-				<tests>
-					<test enabled="1">Closed_loop
-						<tool>ADE</tool>
-						<tooloptions>
-							<option>cell
-								<value>ex1_small_signal_no_bias</value>
-							</option>
-							<option>lib
-								<value>DAY7</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>state
-								<value>Closed_loop_spectre_state1_Interactive.73</value>
-							</option>
-						</tooloptions>
-						<origoptions>
-							<option>cell
-								<value>ex1_small_signal_no_bias</value>
-							</option>
-							<option>lib
-								<value>DAY7</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>state
-								<value>spectre_state1</value>
-							</option>
-						</origoptions>
-					</test>
-					<test enabled="1">Asymptotic
-						<tool>ADE</tool>
-						<tooloptions>
-							<option>cell
-								<value>ex1_small_signal_no_bias</value>
-							</option>
-							<option>lib
-								<value>DAY7</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>state
-								<value>Asymptotic_Closed_loop:1_state_Interactive.73</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-						</tooloptions>
-						<prerunscript>0</prerunscript>
-						<origoptions>
-							<option>cell
-								<value>ex1_small_signal_no_bias</value>
-							</option>
-							<option>lib
-								<value>DAY7</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>state
-								<value>Closed_loop:1_state</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-						</origoptions>
-					</test>
-					<test enabled="1">AB
-						<tool>ADE</tool>
-						<tooloptions>
-							<option>cell
-								<value>ex1_small_signal_no_bias</value>
-							</option>
-							<option>lib
-								<value>DAY7</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>state
-								<value>AB_Asymptotic:1_state_Interactive.73</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-						</tooloptions>
-						<prerunscript>0</prerunscript>
-						<origoptions>
-							<option>cell
-								<value>ex1_small_signal_no_bias</value>
-							</option>
-							<option>lib
-								<value>DAY7</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>state
-								<value>Asymptotic:1_state</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-						</origoptions>
-						<outputs>
-							<output>AB
-								<evalType>point</evalType>
-							</output>
-							<output>AB_dB
-								<evalType>point</evalType>
-							</output>
-							<output>AB_Phase
-								<evalType>point</evalType>
-							</output>
-						</outputs>
-					</test>
-					<test enabled="1">root_locus
-						<tool>ADE</tool>
-						<tooloptions>
-							<option>cell
-								<value>ex1_small_signal_no_bias</value>
-							</option>
-							<option>lib
-								<value>DAY7</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>state
-								<value>root_locus_Closed_loop:1_state_Interactive.73</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-						</tooloptions>
-						<prerunscript>0</prerunscript>
-						<origoptions>
-							<option>cell
-								<value>ex1_small_signal_no_bias</value>
-							</option>
-							<option>lib
-								<value>DAY7</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>state
-								<value>Closed_loop:1_state</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-						</origoptions>
-					</test>
-				</tests>
-				<vars>
-					<var>gm3
-						<value>0.319m</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>rds3
-						<value>13.043M</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cgb3
-						<value>84.34f</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cgs3
-						<value>372.5f</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cgd3
-						<value>13.22f</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cdb3
-						<value>79.52f</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cds3
-						<value>184.79f</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cdb2
-						<value>9.65f</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cds2
-						<value>0.02f</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cgb2
-						<value>3.61f</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cgd2
-						<value>3.2f</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cgs2
-						<value>26.9f</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>gm2
-						<value>0.227m</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>rds2
-						<value>452599</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cdb4
-						<value>66f</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cds4
-						<value>0.77f</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cgb4
-						<value>178f</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cgd4
-						<value>25.65f</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cgs4
-						<value>317f</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>gm4
-						<value>97u</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>rds4
-						<value>2.355M</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cdb1
-						<value>32.99f</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cds1
-						<value>0.96f</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cgb1
-						<value>35f</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cgd1
-						<value>13.2f</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cgs1
-						<value>14.9f</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var enabled="0">gm1
-						<value>0.122m</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="0">Asymptotic</dependentTest>
-							<dependentTest enabled="0">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>rds1
-						<value>4.068M</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var enabled="0">IT
-						<value>0</value>
-						<dependentTests>
-							<dependentTest enabled="0">Closed_loop</dependentTest>
-							<dependentTest enabled="0">Asymptotic</dependentTest>
-							<dependentTest enabled="0">AB</dependentTest>
-							<dependentTest enabled="0">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var enabled="0">VIN
-						<value>1</value>
-						<dependentTests>
-							<dependentTest enabled="0">Closed_loop</dependentTest>
-							<dependentTest enabled="0">Asymptotic</dependentTest>
-							<dependentTest enabled="0">AB</dependentTest>
-							<dependentTest enabled="0">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>gm
-						<value>0.122m</value>
-						<dependentTests>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-				</vars>
-				<distributeoptions></distributeoptions>
-				<overwritehistoryname>Interactive.0</overwritehistoryname>
-				<plottingoptions>
-					<plottingoption>plottingmode
-						<value>New Win</value>
-					</plottingoption>
-					<plottingoption>plottype
-						<value>None</value>
-					</plottingoption>
-					<plottingoption>usewaveformtemplate
-						<value>no</value>
-					</plottingoption>
-					<plottingoption>useMaestroPlottingTemplate
-						<value>yes</value>
-					</plottingoption>
-					<plottingoption>waveformtemplate
-						<value></value>
-					</plottingoption>
-					<plottingoption>allplottingtemplates
-						<value></value>
-					</plottingoption>
-					<plottingoption>defaultplottingtemplate
-						<value></value>
-					</plottingoption>
-					<plottingoption>distributedplot_enabled
-						<value>no</value>
-					</plottingoption>
-				</plottingoptions>
-				<jobpolicyname>ADE XL Default</jobpolicyname>
-				<disabledtests></disabledtests>
-				<sortVariableValues>0</sortVariableValues>
-			</checkpoint>
-			<timestamp>Nov 14 11:50:14 2025</timestamp>
-			<uuid>{43faecd4-d21c-4007-9410-2d4e3e0c07ae}</uuid>
-			<resultsname>/home/saul/projects/FIL3601/DAY7/ex1_small_signal_no_bias/adexl/results/data/Interactive.73.rdb</resultsname>
-			<simresults>$AXL_SETUPDB_DIR/results/data/Interactive.73.rdb</simresults>
-			<rawdatadelstrategy>SaveAll
-				<simdatasavemode>All</simdatasavemode>
-			</rawdatadelstrategy>
-			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
-			<netlistdelstrategy>SaveAll</netlistdelstrategy>
-			<uselocalpsfdir>false</uselocalpsfdir>
-			<localpsfdir>/tmp/edatools_saul_115014094</localpsfdir>
-			<psfdir>/home/saul/projects/FIL3601/Sim/DAY7/ex1_small_signal_no_bias/adexl/results/data/Interactive.73</psfdir>
-			<simdir>$AXL_PROJECT_DIR/DAY7/ex1_small_signal_no_bias/adexl/results/data/Interactive.73</simdir>
-			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
-			<runlog>/home/saul/projects/FIL3601/DAY7/ex1_small_signal_no_bias/adexl/results/data/Interactive.73.log</runlog>
-			<runlogfile>$AXL_SETUPDB_DIR/results/data/Interactive.73.log</runlogfile>
-			<schematicpoint></schematicpoint>
-			<test>all</test>
-		</historyentry>
-		<historyentry assemblerOrExplorer="adexl" roOrView="view">Interactive.74
-			<checkpoint>
-				<corners>
-					<corner enabled="1">_default</corner>
-				</corners>
-				<extensions>
-					<extension>Parasitics
-						<callback>_parSetupDBExtensionCB</callback>
-						<iconvalue></iconvalue>
-						<icontype></icontype>
-					</extension>
-				</extensions>
-				<currentmode>Single Run, Sweeps and Corners</currentmode>
-				<overwritehistory>0</overwritehistory>
-				<tests>
-					<test enabled="1">Closed_loop
-						<tool>ADE</tool>
-						<tooloptions>
-							<option>cell
-								<value>ex1_small_signal_no_bias</value>
-							</option>
-							<option>lib
-								<value>DAY7</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>state
-								<value>Closed_loop_spectre_state1_Interactive.74</value>
-							</option>
-						</tooloptions>
-						<origoptions>
-							<option>cell
-								<value>ex1_small_signal_no_bias</value>
-							</option>
-							<option>lib
-								<value>DAY7</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>state
-								<value>spectre_state1</value>
-							</option>
-						</origoptions>
-					</test>
-					<test enabled="1">Asymptotic
-						<tool>ADE</tool>
-						<tooloptions>
-							<option>cell
-								<value>ex1_small_signal_no_bias</value>
-							</option>
-							<option>lib
-								<value>DAY7</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>state
-								<value>Asymptotic_Closed_loop:1_state_Interactive.74</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-						</tooloptions>
-						<prerunscript>0</prerunscript>
-						<origoptions>
-							<option>cell
-								<value>ex1_small_signal_no_bias</value>
-							</option>
-							<option>lib
-								<value>DAY7</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>state
-								<value>Closed_loop:1_state</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-						</origoptions>
-					</test>
-					<test enabled="1">AB
-						<tool>ADE</tool>
-						<tooloptions>
-							<option>cell
-								<value>ex1_small_signal_no_bias</value>
-							</option>
-							<option>lib
-								<value>DAY7</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>state
-								<value>AB_Asymptotic:1_state_Interactive.74</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-						</tooloptions>
-						<prerunscript>0</prerunscript>
-						<origoptions>
-							<option>cell
-								<value>ex1_small_signal_no_bias</value>
-							</option>
-							<option>lib
-								<value>DAY7</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>state
-								<value>Asymptotic:1_state</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-						</origoptions>
-						<outputs>
-							<output>AB
-								<evalType>point</evalType>
-							</output>
-							<output>AB_dB
-								<evalType>point</evalType>
-							</output>
-							<output>AB_Phase
-								<evalType>point</evalType>
-							</output>
-						</outputs>
-					</test>
-					<test enabled="1">root_locus
-						<tool>ADE</tool>
-						<tooloptions>
-							<option>cell
-								<value>ex1_small_signal_no_bias</value>
-							</option>
-							<option>lib
-								<value>DAY7</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>state
-								<value>root_locus_Closed_loop:1_state_Interactive.74</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-						</tooloptions>
-						<prerunscript>0</prerunscript>
-						<origoptions>
-							<option>cell
-								<value>ex1_small_signal_no_bias</value>
-							</option>
-							<option>lib
-								<value>DAY7</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>state
-								<value>Closed_loop:1_state</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-						</origoptions>
-					</test>
-				</tests>
-				<vars>
-					<var>gm3
-						<value>0.319m</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>rds3
-						<value>13.043M</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cgb3
-						<value>84.34f</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cgs3
-						<value>372.5f</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cgd3
-						<value>13.22f</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cdb3
-						<value>79.52f</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cds3
-						<value>184.79f</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cdb2
-						<value>9.65f</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cds2
-						<value>0.02f</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cgb2
-						<value>3.61f</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cgd2
-						<value>3.2f</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cgs2
-						<value>26.9f</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>gm2
-						<value>0.227m</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>rds2
-						<value>452599</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cdb4
-						<value>66f</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cds4
-						<value>0.77f</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cgb4
-						<value>178f</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cgd4
-						<value>25.65f</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cgs4
-						<value>317f</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>gm4
-						<value>97u</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>rds4
-						<value>2.355M</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cdb1
-						<value>32.99f</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cds1
-						<value>0.96f</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cgb1
-						<value>35f</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cgd1
-						<value>13.2f</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cgs1
-						<value>14.9f</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var enabled="0">gm1
-						<value>0.122m</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="0">Asymptotic</dependentTest>
-							<dependentTest enabled="0">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>rds1
-						<value>4.068M</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var enabled="0">IT
-						<value>0</value>
-						<dependentTests>
-							<dependentTest enabled="0">Closed_loop</dependentTest>
-							<dependentTest enabled="0">Asymptotic</dependentTest>
-							<dependentTest enabled="0">AB</dependentTest>
-							<dependentTest enabled="0">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var enabled="0">VIN
-						<value>1</value>
-						<dependentTests>
-							<dependentTest enabled="0">Closed_loop</dependentTest>
-							<dependentTest enabled="0">Asymptotic</dependentTest>
-							<dependentTest enabled="0">AB</dependentTest>
-							<dependentTest enabled="0">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>gm
-						<value>0.122m</value>
-						<dependentTests>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-				</vars>
-				<distributeoptions></distributeoptions>
-				<overwritehistoryname>Interactive.0</overwritehistoryname>
-				<plottingoptions>
-					<plottingoption>plottingmode
-						<value>New Win</value>
-					</plottingoption>
-					<plottingoption>plottype
-						<value>None</value>
-					</plottingoption>
-					<plottingoption>usewaveformtemplate
-						<value>no</value>
-					</plottingoption>
-					<plottingoption>useMaestroPlottingTemplate
-						<value>yes</value>
-					</plottingoption>
-					<plottingoption>waveformtemplate
-						<value></value>
-					</plottingoption>
-					<plottingoption>allplottingtemplates
-						<value></value>
-					</plottingoption>
-					<plottingoption>defaultplottingtemplate
-						<value></value>
-					</plottingoption>
-					<plottingoption>distributedplot_enabled
-						<value>no</value>
-					</plottingoption>
-				</plottingoptions>
-				<jobpolicyname>ADE XL Default</jobpolicyname>
-				<disabledtests></disabledtests>
-				<sortVariableValues>0</sortVariableValues>
-			</checkpoint>
-			<timestamp>Nov 14 11:57:27 2025</timestamp>
-			<uuid>{f860d116-4228-4183-9828-7795a453ec06}</uuid>
-			<resultsname>/home/saul/projects/FIL3601/DAY7/ex1_small_signal_no_bias/adexl/results/data/Interactive.74.rdb</resultsname>
-			<simresults>$AXL_SETUPDB_DIR/results/data/Interactive.74.rdb</simresults>
-			<rawdatadelstrategy>SaveAll
-				<simdatasavemode>All</simdatasavemode>
-			</rawdatadelstrategy>
-			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
-			<netlistdelstrategy>SaveAll</netlistdelstrategy>
-			<uselocalpsfdir>false</uselocalpsfdir>
-			<localpsfdir>/tmp/edatools_saul_115727317</localpsfdir>
-			<psfdir>/home/saul/projects/FIL3601/Sim/DAY7/ex1_small_signal_no_bias/adexl/results/data/Interactive.74</psfdir>
-			<simdir>$AXL_PROJECT_DIR/DAY7/ex1_small_signal_no_bias/adexl/results/data/Interactive.74</simdir>
-			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
-			<runlog>/home/saul/projects/FIL3601/DAY7/ex1_small_signal_no_bias/adexl/results/data/Interactive.74.log</runlog>
-			<runlogfile>$AXL_SETUPDB_DIR/results/data/Interactive.74.log</runlogfile>
-			<schematicpoint></schematicpoint>
-			<test>all</test>
-		</historyentry>
-		<historyentry assemblerOrExplorer="adexl" roOrView="view">Interactive.75
-			<checkpoint>
-				<corners>
-					<corner enabled="1">_default</corner>
-				</corners>
-				<extensions>
-					<extension>Parasitics
-						<callback>_parSetupDBExtensionCB</callback>
-						<iconvalue></iconvalue>
-						<icontype></icontype>
-					</extension>
-				</extensions>
-				<currentmode>Single Run, Sweeps and Corners</currentmode>
-				<overwritehistory>0</overwritehistory>
-				<tests>
-					<test enabled="1">Closed_loop
-						<tool>ADE</tool>
-						<tooloptions>
-							<option>cell
-								<value>ex1_small_signal_no_bias</value>
-							</option>
-							<option>lib
-								<value>DAY7</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>state
-								<value>Closed_loop_spectre_state1_Interactive.75</value>
-							</option>
-						</tooloptions>
-						<origoptions>
-							<option>cell
-								<value>ex1_small_signal_no_bias</value>
-							</option>
-							<option>lib
-								<value>DAY7</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>state
-								<value>spectre_state1</value>
-							</option>
-						</origoptions>
-					</test>
-					<test enabled="1">Asymptotic
-						<tool>ADE</tool>
-						<tooloptions>
-							<option>cell
-								<value>ex1_small_signal_no_bias</value>
-							</option>
-							<option>lib
-								<value>DAY7</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>state
-								<value>Asymptotic_Closed_loop:1_state_Interactive.75</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-						</tooloptions>
-						<prerunscript>0</prerunscript>
-						<origoptions>
-							<option>cell
-								<value>ex1_small_signal_no_bias</value>
-							</option>
-							<option>lib
-								<value>DAY7</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>state
-								<value>Closed_loop:1_state</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-						</origoptions>
-					</test>
-					<test enabled="1">AB
-						<tool>ADE</tool>
-						<tooloptions>
-							<option>cell
-								<value>ex1_small_signal_no_bias</value>
-							</option>
-							<option>lib
-								<value>DAY7</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>state
-								<value>AB_Asymptotic:1_state_Interactive.75</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-						</tooloptions>
-						<prerunscript>0</prerunscript>
-						<origoptions>
-							<option>cell
-								<value>ex1_small_signal_no_bias</value>
-							</option>
-							<option>lib
-								<value>DAY7</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>state
-								<value>Asymptotic:1_state</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-						</origoptions>
-						<outputs>
-							<output>AB
-								<evalType>point</evalType>
-							</output>
-							<output>AB_dB
-								<evalType>point</evalType>
-							</output>
-							<output>AB_Phase
-								<evalType>point</evalType>
-							</output>
-						</outputs>
-					</test>
-					<test enabled="1">root_locus
-						<tool>ADE</tool>
-						<tooloptions>
-							<option>cell
-								<value>ex1_small_signal_no_bias</value>
-							</option>
-							<option>lib
-								<value>DAY7</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>state
-								<value>root_locus_Closed_loop:1_state_Interactive.75</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-						</tooloptions>
-						<prerunscript>0</prerunscript>
-						<origoptions>
-							<option>cell
-								<value>ex1_small_signal_no_bias</value>
-							</option>
-							<option>lib
-								<value>DAY7</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>state
-								<value>Closed_loop:1_state</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-						</origoptions>
-					</test>
-				</tests>
-				<vars>
-					<var>gm3
-						<value>0.319m</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>rds3
-						<value>13.043M</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cgb3
-						<value>84.34f</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cgs3
-						<value>372.5f</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cgd3
-						<value>13.22f</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cdb3
-						<value>79.52f</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cds3
-						<value>184.79f</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cdb2
-						<value>9.65f</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cds2
-						<value>0.02f</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cgb2
-						<value>3.61f</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cgd2
-						<value>3.2f</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cgs2
-						<value>26.9f</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>gm2
-						<value>0.227m</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>rds2
-						<value>452599</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cdb4
-						<value>66f</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cds4
-						<value>0.77f</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cgb4
-						<value>178f</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cgd4
-						<value>25.65f</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cgs4
-						<value>317f</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>gm4
-						<value>97u</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>rds4
-						<value>2.355M</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cdb1
-						<value>32.99f</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cds1
-						<value>0.96f</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cgb1
-						<value>35f</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cgd1
-						<value>13.2f</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cgs1
-						<value>14.9f</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var enabled="0">gm1
-						<value>0.122m</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="0">Asymptotic</dependentTest>
-							<dependentTest enabled="0">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>rds1
-						<value>4.068M</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var enabled="0">IT
-						<value>0</value>
-						<dependentTests>
-							<dependentTest enabled="0">Closed_loop</dependentTest>
-							<dependentTest enabled="0">Asymptotic</dependentTest>
-							<dependentTest enabled="0">AB</dependentTest>
-							<dependentTest enabled="0">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var enabled="0">VIN
-						<value>1</value>
-						<dependentTests>
-							<dependentTest enabled="0">Closed_loop</dependentTest>
-							<dependentTest enabled="0">Asymptotic</dependentTest>
-							<dependentTest enabled="0">AB</dependentTest>
-							<dependentTest enabled="0">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>gm
-						<value>0.122m</value>
-						<dependentTests>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-				</vars>
-				<distributeoptions></distributeoptions>
-				<overwritehistoryname>Interactive.0</overwritehistoryname>
-				<plottingoptions>
-					<plottingoption>plottingmode
-						<value>New Win</value>
-					</plottingoption>
-					<plottingoption>plottype
-						<value>None</value>
-					</plottingoption>
-					<plottingoption>usewaveformtemplate
-						<value>no</value>
-					</plottingoption>
-					<plottingoption>useMaestroPlottingTemplate
-						<value>yes</value>
-					</plottingoption>
-					<plottingoption>waveformtemplate
-						<value></value>
-					</plottingoption>
-					<plottingoption>allplottingtemplates
-						<value></value>
-					</plottingoption>
-					<plottingoption>defaultplottingtemplate
-						<value></value>
-					</plottingoption>
-					<plottingoption>distributedplot_enabled
-						<value>no</value>
-					</plottingoption>
-				</plottingoptions>
-				<jobpolicyname>ADE XL Default</jobpolicyname>
-				<disabledtests></disabledtests>
-				<sortVariableValues>0</sortVariableValues>
-			</checkpoint>
-			<timestamp>Nov 14 12:17:02 2025</timestamp>
-			<uuid>{3a3ba1eb-55ab-4e54-87bf-eb9d8c114909}</uuid>
-			<resultsname>/home/saul/projects/FIL3601/DAY7/ex1_small_signal_no_bias/adexl/results/data/Interactive.75.rdb</resultsname>
-			<simresults>$AXL_SETUPDB_DIR/results/data/Interactive.75.rdb</simresults>
-			<rawdatadelstrategy>SaveAll
-				<simdatasavemode>All</simdatasavemode>
-			</rawdatadelstrategy>
-			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
-			<netlistdelstrategy>SaveAll</netlistdelstrategy>
-			<uselocalpsfdir>false</uselocalpsfdir>
-			<localpsfdir>/tmp/edatools_saul_121702558</localpsfdir>
-			<psfdir>/home/saul/projects/FIL3601/Sim/DAY7/ex1_small_signal_no_bias/adexl/results/data/Interactive.75</psfdir>
-			<simdir>$AXL_PROJECT_DIR/DAY7/ex1_small_signal_no_bias/adexl/results/data/Interactive.75</simdir>
-			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
-			<runlog>/home/saul/projects/FIL3601/DAY7/ex1_small_signal_no_bias/adexl/results/data/Interactive.75.log</runlog>
-			<runlogfile>$AXL_SETUPDB_DIR/results/data/Interactive.75.log</runlogfile>
-			<schematicpoint></schematicpoint>
-			<test>all</test>
-		</historyentry>
-		<historyentry assemblerOrExplorer="adexl" roOrView="view">Interactive.76
-			<checkpoint>
-				<corners>
-					<corner enabled="1">_default</corner>
-				</corners>
-				<extensions>
-					<extension>Parasitics
-						<callback>_parSetupDBExtensionCB</callback>
-						<iconvalue></iconvalue>
-						<icontype></icontype>
-					</extension>
-				</extensions>
-				<currentmode>Single Run, Sweeps and Corners</currentmode>
-				<overwritehistory>0</overwritehistory>
-				<tests>
-					<test enabled="1">Closed_loop
-						<tool>ADE</tool>
-						<tooloptions>
-							<option>cell
-								<value>ex1_small_signal_no_bias</value>
-							</option>
-							<option>lib
-								<value>DAY7</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>state
-								<value>Closed_loop_spectre_state1_Interactive.76</value>
-							</option>
-						</tooloptions>
-						<origoptions>
-							<option>cell
-								<value>ex1_small_signal_no_bias</value>
-							</option>
-							<option>lib
-								<value>DAY7</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>state
-								<value>spectre_state1</value>
-							</option>
-						</origoptions>
-					</test>
-					<test enabled="1">Asymptotic
-						<tool>ADE</tool>
-						<tooloptions>
-							<option>cell
-								<value>ex1_small_signal_no_bias</value>
-							</option>
-							<option>lib
-								<value>DAY7</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>state
-								<value>Asymptotic_Closed_loop:1_state_Interactive.76</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-						</tooloptions>
-						<prerunscript>0</prerunscript>
-						<origoptions>
-							<option>cell
-								<value>ex1_small_signal_no_bias</value>
-							</option>
-							<option>lib
-								<value>DAY7</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>state
-								<value>Closed_loop:1_state</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-						</origoptions>
-					</test>
-					<test enabled="1">AB
-						<tool>ADE</tool>
-						<tooloptions>
-							<option>cell
-								<value>ex1_small_signal_no_bias</value>
-							</option>
-							<option>lib
-								<value>DAY7</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>state
-								<value>AB_Asymptotic:1_state_Interactive.76</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-						</tooloptions>
-						<prerunscript>0</prerunscript>
-						<origoptions>
-							<option>cell
-								<value>ex1_small_signal_no_bias</value>
-							</option>
-							<option>lib
-								<value>DAY7</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>state
-								<value>Asymptotic:1_state</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-						</origoptions>
-						<outputs>
-							<output>AB
-								<evalType>point</evalType>
-							</output>
-							<output>AB_dB
-								<evalType>point</evalType>
-							</output>
-							<output>AB_Phase
-								<evalType>point</evalType>
-							</output>
-						</outputs>
-					</test>
-					<test enabled="1">root_locus
-						<tool>ADE</tool>
-						<tooloptions>
-							<option>cell
-								<value>ex1_small_signal_no_bias</value>
-							</option>
-							<option>lib
-								<value>DAY7</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>state
-								<value>root_locus_Closed_loop:1_state_Interactive.76</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-						</tooloptions>
-						<prerunscript>0</prerunscript>
-						<origoptions>
-							<option>cell
-								<value>ex1_small_signal_no_bias</value>
-							</option>
-							<option>lib
-								<value>DAY7</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>state
-								<value>Closed_loop:1_state</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-						</origoptions>
-					</test>
-				</tests>
-				<vars>
-					<var>gm3
-						<value>0.319m</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>rds3
-						<value>13.043M</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cgb3
-						<value>84.34f</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cgs3
-						<value>372.5f</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cgd3
-						<value>13.22f</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cdb3
-						<value>79.52f</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cds3
-						<value>184.79f</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cdb2
-						<value>9.65f</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cds2
-						<value>0.02f</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cgb2
-						<value>3.61f</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cgd2
-						<value>3.2f</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cgs2
-						<value>26.9f</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>gm2
-						<value>0.227m</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>rds2
-						<value>452599</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cdb4
-						<value>66f</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cds4
-						<value>0.77f</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cgb4
-						<value>178f</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cgd4
-						<value>25.65f</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cgs4
-						<value>317f</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>gm4
-						<value>97u</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>rds4
-						<value>2.355M</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cdb1
-						<value>32.99f</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cds1
-						<value>0.96f</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cgb1
-						<value>35f</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cgd1
-						<value>13.2f</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cgs1
-						<value>14.9f</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var enabled="0">gm1
-						<value>0.122m</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="0">Asymptotic</dependentTest>
-							<dependentTest enabled="0">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>rds1
-						<value>4.068M</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var enabled="0">IT
-						<value>0</value>
-						<dependentTests>
-							<dependentTest enabled="0">Closed_loop</dependentTest>
-							<dependentTest enabled="0">Asymptotic</dependentTest>
-							<dependentTest enabled="0">AB</dependentTest>
-							<dependentTest enabled="0">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var enabled="0">VIN
-						<value>1</value>
-						<dependentTests>
-							<dependentTest enabled="0">Closed_loop</dependentTest>
-							<dependentTest enabled="0">Asymptotic</dependentTest>
-							<dependentTest enabled="0">AB</dependentTest>
-							<dependentTest enabled="0">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>gm
-						<value>0.122m</value>
-						<dependentTests>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-				</vars>
-				<distributeoptions></distributeoptions>
-				<overwritehistoryname>Interactive.0</overwritehistoryname>
-				<plottingoptions>
-					<plottingoption>plottingmode
-						<value>New Win</value>
-					</plottingoption>
-					<plottingoption>plottype
-						<value>None</value>
-					</plottingoption>
-					<plottingoption>usewaveformtemplate
-						<value>no</value>
-					</plottingoption>
-					<plottingoption>useMaestroPlottingTemplate
-						<value>yes</value>
-					</plottingoption>
-					<plottingoption>waveformtemplate
-						<value></value>
-					</plottingoption>
-					<plottingoption>allplottingtemplates
-						<value></value>
-					</plottingoption>
-					<plottingoption>defaultplottingtemplate
-						<value></value>
-					</plottingoption>
-					<plottingoption>distributedplot_enabled
-						<value>no</value>
-					</plottingoption>
-				</plottingoptions>
-				<jobpolicyname>ADE XL Default</jobpolicyname>
-				<disabledtests></disabledtests>
-				<sortVariableValues>0</sortVariableValues>
-			</checkpoint>
-			<timestamp>Nov 14 12:18:01 2025</timestamp>
-			<uuid>{656d88c6-ec67-47e5-b650-45d5a6845449}</uuid>
-			<resultsname>/home/saul/projects/FIL3601/DAY7/ex1_small_signal_no_bias/adexl/results/data/Interactive.76.rdb</resultsname>
-			<simresults>$AXL_SETUPDB_DIR/results/data/Interactive.76.rdb</simresults>
-			<rawdatadelstrategy>SaveAll
-				<simdatasavemode>All</simdatasavemode>
-			</rawdatadelstrategy>
-			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
-			<netlistdelstrategy>SaveAll</netlistdelstrategy>
-			<uselocalpsfdir>false</uselocalpsfdir>
-			<localpsfdir>/tmp/edatools_saul_121801850</localpsfdir>
-			<psfdir>/home/saul/projects/FIL3601/Sim/DAY7/ex1_small_signal_no_bias/adexl/results/data/Interactive.76</psfdir>
-			<simdir>$AXL_PROJECT_DIR/DAY7/ex1_small_signal_no_bias/adexl/results/data/Interactive.76</simdir>
-			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
-			<runlog>/home/saul/projects/FIL3601/DAY7/ex1_small_signal_no_bias/adexl/results/data/Interactive.76.log</runlog>
-			<runlogfile>$AXL_SETUPDB_DIR/results/data/Interactive.76.log</runlogfile>
-			<schematicpoint></schematicpoint>
-			<test>all</test>
-		</historyentry>
-		<historyentry assemblerOrExplorer="adexl" roOrView="view">Interactive.77
-			<checkpoint>
-				<corners>
-					<corner enabled="1">_default</corner>
-				</corners>
-				<extensions>
-					<extension>Parasitics
-						<callback>_parSetupDBExtensionCB</callback>
-						<iconvalue></iconvalue>
-						<icontype></icontype>
-					</extension>
-				</extensions>
-				<currentmode>Single Run, Sweeps and Corners</currentmode>
-				<overwritehistory>0</overwritehistory>
-				<tests>
-					<test enabled="1">Closed_loop
-						<tool>ADE</tool>
-						<tooloptions>
-							<option>cell
-								<value>ex1_small_signal_no_bias</value>
-							</option>
-							<option>lib
-								<value>DAY7</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>state
-								<value>Closed_loop_spectre_state1_Interactive.77</value>
-							</option>
-						</tooloptions>
-						<origoptions>
-							<option>cell
-								<value>ex1_small_signal_no_bias</value>
-							</option>
-							<option>lib
-								<value>DAY7</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>state
-								<value>spectre_state1</value>
-							</option>
-						</origoptions>
-					</test>
-					<test enabled="1">Asymptotic
-						<tool>ADE</tool>
-						<tooloptions>
-							<option>cell
-								<value>ex1_small_signal_no_bias</value>
-							</option>
-							<option>lib
-								<value>DAY7</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>state
-								<value>Asymptotic_Closed_loop:1_state_Interactive.77</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-						</tooloptions>
-						<prerunscript>0</prerunscript>
-						<origoptions>
-							<option>cell
-								<value>ex1_small_signal_no_bias</value>
-							</option>
-							<option>lib
-								<value>DAY7</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>state
-								<value>Closed_loop:1_state</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-						</origoptions>
-					</test>
-					<test enabled="1">AB
-						<tool>ADE</tool>
-						<tooloptions>
-							<option>cell
-								<value>ex1_small_signal_no_bias</value>
-							</option>
-							<option>lib
-								<value>DAY7</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>state
-								<value>AB_Asymptotic:1_state_Interactive.77</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-						</tooloptions>
-						<prerunscript>0</prerunscript>
-						<origoptions>
-							<option>cell
-								<value>ex1_small_signal_no_bias</value>
-							</option>
-							<option>lib
-								<value>DAY7</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>state
-								<value>Asymptotic:1_state</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-						</origoptions>
-						<outputs>
-							<output>AB
-								<evalType>point</evalType>
-							</output>
-							<output>AB_dB
-								<evalType>point</evalType>
-							</output>
-							<output>AB_Phase
-								<evalType>point</evalType>
-							</output>
-						</outputs>
-					</test>
-					<test enabled="1">root_locus
-						<tool>ADE</tool>
-						<tooloptions>
-							<option>cell
-								<value>ex1_small_signal_no_bias</value>
-							</option>
-							<option>lib
-								<value>DAY7</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>state
-								<value>root_locus_Closed_loop:1_state_Interactive.77</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-						</tooloptions>
-						<prerunscript>0</prerunscript>
-						<origoptions>
-							<option>cell
-								<value>ex1_small_signal_no_bias</value>
-							</option>
-							<option>lib
-								<value>DAY7</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>state
-								<value>Closed_loop:1_state</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-						</origoptions>
-					</test>
-				</tests>
-				<vars>
-					<var>gm3
-						<value>0.319m</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>rds3
-						<value>13.043M</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cgb3
-						<value>84.34f</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cgs3
-						<value>372.5f</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cgd3
-						<value>13.22f</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cdb3
-						<value>79.52f</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cds3
-						<value>184.79f</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cdb2
-						<value>9.65f</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cds2
-						<value>0.02f</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cgb2
-						<value>3.61f</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cgd2
-						<value>3.2f</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cgs2
-						<value>26.9f</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>gm2
-						<value>0.227m</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>rds2
-						<value>452599</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cdb4
-						<value>66f</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cds4
-						<value>0.77f</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cgb4
-						<value>178f</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cgd4
-						<value>25.65f</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cgs4
-						<value>317f</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>gm4
-						<value>97u</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>rds4
-						<value>2.355M</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cdb1
-						<value>32.99f</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cds1
-						<value>0.96f</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cgb1
-						<value>35f</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cgd1
-						<value>13.2f</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cgs1
-						<value>14.9f</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var enabled="0">gm1
-						<value>0.122m</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="0">Asymptotic</dependentTest>
-							<dependentTest enabled="0">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>rds1
-						<value>4.068M</value>
-						<dependentTests>
-							<dependentTest enabled="1">Closed_loop</dependentTest>
-							<dependentTest enabled="1">Asymptotic</dependentTest>
-							<dependentTest enabled="1">AB</dependentTest>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var enabled="0">IT
-						<value>0</value>
-						<dependentTests>
-							<dependentTest enabled="0">Closed_loop</dependentTest>
-							<dependentTest enabled="0">Asymptotic</dependentTest>
-							<dependentTest enabled="0">AB</dependentTest>
-							<dependentTest enabled="0">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var enabled="0">VIN
-						<value>1</value>
-						<dependentTests>
-							<dependentTest enabled="0">Closed_loop</dependentTest>
-							<dependentTest enabled="0">Asymptotic</dependentTest>
-							<dependentTest enabled="0">AB</dependentTest>
-							<dependentTest enabled="0">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-					<var>gm
-						<value>0.122m</value>
-						<dependentTests>
-							<dependentTest enabled="1">root_locus</dependentTest>
-						</dependentTests>
-					</var>
-				</vars>
-				<distributeoptions></distributeoptions>
-				<overwritehistoryname>Interactive.0</overwritehistoryname>
-				<plottingoptions>
-					<plottingoption>plottingmode
-						<value>New Win</value>
-					</plottingoption>
-					<plottingoption>plottype
-						<value>None</value>
-					</plottingoption>
-					<plottingoption>usewaveformtemplate
-						<value>no</value>
-					</plottingoption>
-					<plottingoption>useMaestroPlottingTemplate
-						<value>yes</value>
-					</plottingoption>
-					<plottingoption>waveformtemplate
-						<value></value>
-					</plottingoption>
-					<plottingoption>allplottingtemplates
-						<value></value>
-					</plottingoption>
-					<plottingoption>defaultplottingtemplate
-						<value></value>
-					</plottingoption>
-					<plottingoption>distributedplot_enabled
-						<value>no</value>
-					</plottingoption>
-				</plottingoptions>
-				<jobpolicyname>ADE XL Default</jobpolicyname>
-				<disabledtests></disabledtests>
-				<sortVariableValues>0</sortVariableValues>
-			</checkpoint>
-			<timestamp>Nov 14 12:54:04 2025</timestamp>
-			<uuid>{98b2bf65-430a-4622-9534-635ce3c5c550}</uuid>
-			<resultsname>/home/saul/projects/FIL3601/DAY7/ex1_small_signal_no_bias/adexl/results/data/Interactive.77.rdb</resultsname>
-			<simresults>$AXL_SETUPDB_DIR/results/data/Interactive.77.rdb</simresults>
-			<rawdatadelstrategy>SaveAll
-				<simdatasavemode>All</simdatasavemode>
-			</rawdatadelstrategy>
-			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
-			<netlistdelstrategy>SaveAll</netlistdelstrategy>
-			<uselocalpsfdir>false</uselocalpsfdir>
-			<localpsfdir>/tmp/edatools_saul_125404434</localpsfdir>
-			<psfdir>/home/saul/projects/FIL3601/Sim/DAY7/ex1_small_signal_no_bias/adexl/results/data/Interactive.77</psfdir>
-			<simdir>$AXL_PROJECT_DIR/DAY7/ex1_small_signal_no_bias/adexl/results/data/Interactive.77</simdir>
-			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
-			<runlog>/home/saul/projects/FIL3601/DAY7/ex1_small_signal_no_bias/adexl/results/data/Interactive.77.log</runlog>
-			<runlogfile>$AXL_SETUPDB_DIR/results/data/Interactive.77.log</runlogfile>
-			<schematicpoint></schematicpoint>
-			<test>all</test>
-		</historyentry>
 		<historyentry assemblerOrExplorer="adexl" roOrView="view">Interactive.78
 			<checkpoint>
 				<corners>
@@ -5818,6 +3163,2661 @@
 			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
 			<runlog>/home/saul/projects/FIL3601/DAY7/ex1_small_signal_no_bias/adexl/results/data/Interactive.82.log</runlog>
 			<runlogfile>$AXL_SETUPDB_DIR/results/data/Interactive.82.log</runlogfile>
+			<schematicpoint></schematicpoint>
+			<test>all</test>
+		</historyentry>
+		<historyentry assemblerOrExplorer="adexl" roOrView="view">Interactive.83
+			<checkpoint>
+				<corners>
+					<corner enabled="1">_default</corner>
+				</corners>
+				<extensions>
+					<extension>Parasitics
+						<callback>_parSetupDBExtensionCB</callback>
+						<iconvalue></iconvalue>
+						<icontype></icontype>
+					</extension>
+				</extensions>
+				<currentmode>Single Run, Sweeps and Corners</currentmode>
+				<overwritehistory>0</overwritehistory>
+				<tests>
+					<test enabled="1">Closed_loop
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>ex1_small_signal_no_bias</value>
+							</option>
+							<option>lib
+								<value>DAY7</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>state
+								<value>Closed_loop_spectre_state1_Interactive.83</value>
+							</option>
+						</tooloptions>
+						<origoptions>
+							<option>cell
+								<value>ex1_small_signal_no_bias</value>
+							</option>
+							<option>lib
+								<value>DAY7</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>state
+								<value>spectre_state1</value>
+							</option>
+						</origoptions>
+					</test>
+					<test enabled="1">Asymptotic
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>ex1_small_signal_no_bias</value>
+							</option>
+							<option>lib
+								<value>DAY7</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>Asymptotic_Closed_loop:1_state_Interactive.83</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</tooloptions>
+						<prerunscript>0</prerunscript>
+						<origoptions>
+							<option>cell
+								<value>ex1_small_signal_no_bias</value>
+							</option>
+							<option>lib
+								<value>DAY7</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>Closed_loop:1_state</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+					</test>
+					<test enabled="1">AB
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>ex1_small_signal_no_bias</value>
+							</option>
+							<option>lib
+								<value>DAY7</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>AB_Asymptotic:1_state_Interactive.83</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</tooloptions>
+						<prerunscript>0</prerunscript>
+						<origoptions>
+							<option>cell
+								<value>ex1_small_signal_no_bias</value>
+							</option>
+							<option>lib
+								<value>DAY7</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>Asymptotic:1_state</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+						<outputs>
+							<output>AB
+								<evalType>point</evalType>
+							</output>
+							<output>AB_dB
+								<evalType>point</evalType>
+							</output>
+							<output>AB_Phase
+								<evalType>point</evalType>
+							</output>
+						</outputs>
+					</test>
+					<test enabled="1">root_locus
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>ex1_small_signal_no_bias</value>
+							</option>
+							<option>lib
+								<value>DAY7</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>root_locus_Closed_loop:1_state_Interactive.83</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</tooloptions>
+						<prerunscript>0</prerunscript>
+						<origoptions>
+							<option>cell
+								<value>ex1_small_signal_no_bias</value>
+							</option>
+							<option>lib
+								<value>DAY7</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>Closed_loop:1_state</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+					</test>
+				</tests>
+				<vars>
+					<var>gm3
+						<value>0.319m</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>rds3
+						<value>13.043M</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cgb3
+						<value>84.34f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cgs3
+						<value>372.5f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cgd3
+						<value>13.22f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cdb3
+						<value>79.52f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cds3
+						<value>184.79f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cdb2
+						<value>9.65f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cds2
+						<value>0.02f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cgb2
+						<value>3.61f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cgd2
+						<value>3.2f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cgs2
+						<value>26.9f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>gm2
+						<value>0.227m</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>rds2
+						<value>452599</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cdb4
+						<value>66f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cds4
+						<value>0.77f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cgb4
+						<value>178f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cgd4
+						<value>25.65f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cgs4
+						<value>317f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>gm4
+						<value>97u</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>rds4
+						<value>2.355M</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cdb1
+						<value>32.99f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cds1
+						<value>0.96f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cgb1
+						<value>35f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cgd1
+						<value>13.2f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cgs1
+						<value>14.9f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">gm1
+						<value>0.122m</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="0">Asymptotic</dependentTest>
+							<dependentTest enabled="0">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>rds1
+						<value>4.068M</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">IT
+						<value>0</value>
+						<dependentTests>
+							<dependentTest enabled="0">Closed_loop</dependentTest>
+							<dependentTest enabled="0">Asymptotic</dependentTest>
+							<dependentTest enabled="0">AB</dependentTest>
+							<dependentTest enabled="0">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">VIN
+						<value>1</value>
+						<dependentTests>
+							<dependentTest enabled="0">Closed_loop</dependentTest>
+							<dependentTest enabled="0">Asymptotic</dependentTest>
+							<dependentTest enabled="0">AB</dependentTest>
+							<dependentTest enabled="0">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>gm
+						<value>0.122m</value>
+						<dependentTests>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+				</vars>
+				<distributeoptions></distributeoptions>
+				<overwritehistoryname>Interactive.0</overwritehistoryname>
+				<plottingoptions>
+					<plottingoption>plottingmode
+						<value>New Win</value>
+					</plottingoption>
+					<plottingoption>plottype
+						<value>None</value>
+					</plottingoption>
+					<plottingoption>usewaveformtemplate
+						<value>no</value>
+					</plottingoption>
+					<plottingoption>useMaestroPlottingTemplate
+						<value>yes</value>
+					</plottingoption>
+					<plottingoption>waveformtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>allplottingtemplates
+						<value></value>
+					</plottingoption>
+					<plottingoption>defaultplottingtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>distributedplot_enabled
+						<value>no</value>
+					</plottingoption>
+				</plottingoptions>
+				<jobpolicyname>ADE XL Default</jobpolicyname>
+				<disabledtests></disabledtests>
+				<sortVariableValues>0</sortVariableValues>
+			</checkpoint>
+			<timestamp>Nov 24 12:54:25 2025</timestamp>
+			<uuid>{64c4e2d1-a317-40f4-ae1a-66a1b50789b5}</uuid>
+			<resultsname>/home/saul/projects/FIL3601/DAY7/ex1_small_signal_no_bias/adexl/results/data/Interactive.83.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/data/Interactive.83.rdb</simresults>
+			<rawdatadelstrategy>SaveAll
+				<simdatasavemode>All</simdatasavemode>
+			</rawdatadelstrategy>
+			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
+			<netlistdelstrategy>SaveAll</netlistdelstrategy>
+			<uselocalpsfdir>false</uselocalpsfdir>
+			<localpsfdir>/tmp/edatools_saul_125425377</localpsfdir>
+			<psfdir>/home/saul/projects/FIL3601/Sim/DAY7/ex1_small_signal_no_bias/adexl/results/data/Interactive.83</psfdir>
+			<simdir>$AXL_PROJECT_DIR/DAY7/ex1_small_signal_no_bias/adexl/results/data/Interactive.83</simdir>
+			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
+			<runlog>/home/saul/projects/FIL3601/DAY7/ex1_small_signal_no_bias/adexl/results/data/Interactive.83.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/data/Interactive.83.log</runlogfile>
+			<schematicpoint></schematicpoint>
+			<test>all</test>
+		</historyentry>
+		<historyentry assemblerOrExplorer="adexl" roOrView="view">Interactive.84
+			<checkpoint>
+				<corners>
+					<corner enabled="1">_default</corner>
+				</corners>
+				<extensions>
+					<extension>Parasitics
+						<callback>_parSetupDBExtensionCB</callback>
+						<iconvalue></iconvalue>
+						<icontype></icontype>
+					</extension>
+				</extensions>
+				<currentmode>Single Run, Sweeps and Corners</currentmode>
+				<overwritehistory>0</overwritehistory>
+				<tests>
+					<test enabled="1">Closed_loop
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>ex1_small_signal_no_bias</value>
+							</option>
+							<option>lib
+								<value>DAY7</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>state
+								<value>Closed_loop_spectre_state1_Interactive.84</value>
+							</option>
+						</tooloptions>
+						<origoptions>
+							<option>cell
+								<value>ex1_small_signal_no_bias</value>
+							</option>
+							<option>lib
+								<value>DAY7</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>state
+								<value>spectre_state1</value>
+							</option>
+						</origoptions>
+					</test>
+					<test enabled="1">Asymptotic
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>ex1_small_signal_no_bias</value>
+							</option>
+							<option>lib
+								<value>DAY7</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>Asymptotic_Closed_loop:1_state_Interactive.84</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</tooloptions>
+						<prerunscript>0</prerunscript>
+						<origoptions>
+							<option>cell
+								<value>ex1_small_signal_no_bias</value>
+							</option>
+							<option>lib
+								<value>DAY7</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>Closed_loop:1_state</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+					</test>
+					<test enabled="1">AB
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>ex1_small_signal_no_bias</value>
+							</option>
+							<option>lib
+								<value>DAY7</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>AB_Asymptotic:1_state_Interactive.84</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</tooloptions>
+						<prerunscript>0</prerunscript>
+						<origoptions>
+							<option>cell
+								<value>ex1_small_signal_no_bias</value>
+							</option>
+							<option>lib
+								<value>DAY7</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>Asymptotic:1_state</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+						<outputs>
+							<output>AB
+								<evalType>point</evalType>
+							</output>
+							<output>AB_dB
+								<evalType>point</evalType>
+							</output>
+							<output>AB_Phase
+								<evalType>point</evalType>
+							</output>
+						</outputs>
+					</test>
+					<test enabled="1">root_locus
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>ex1_small_signal_no_bias</value>
+							</option>
+							<option>lib
+								<value>DAY7</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>root_locus_Closed_loop:1_state_Interactive.84</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</tooloptions>
+						<prerunscript>0</prerunscript>
+						<origoptions>
+							<option>cell
+								<value>ex1_small_signal_no_bias</value>
+							</option>
+							<option>lib
+								<value>DAY7</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>Closed_loop:1_state</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+					</test>
+				</tests>
+				<vars>
+					<var>gm3
+						<value>0.319m</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>rds3
+						<value>13.043M</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cgb3
+						<value>84.34f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cgs3
+						<value>372.5f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cgd3
+						<value>13.22f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cdb3
+						<value>79.52f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cds3
+						<value>184.79f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cdb2
+						<value>9.65f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cds2
+						<value>0.02f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cgb2
+						<value>3.61f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cgd2
+						<value>3.2f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cgs2
+						<value>26.9f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>gm2
+						<value>0.227m</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>rds2
+						<value>452599</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cdb4
+						<value>66f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cds4
+						<value>0.77f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cgb4
+						<value>178f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cgd4
+						<value>25.65f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cgs4
+						<value>317f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>gm4
+						<value>97u</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>rds4
+						<value>2.355M</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cdb1
+						<value>32.99f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cds1
+						<value>0.96f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cgb1
+						<value>35f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cgd1
+						<value>13.2f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cgs1
+						<value>14.9f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">gm1
+						<value>0.122m</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="0">Asymptotic</dependentTest>
+							<dependentTest enabled="0">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>rds1
+						<value>4.068M</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">IT
+						<value>0</value>
+						<dependentTests>
+							<dependentTest enabled="0">Closed_loop</dependentTest>
+							<dependentTest enabled="0">Asymptotic</dependentTest>
+							<dependentTest enabled="0">AB</dependentTest>
+							<dependentTest enabled="0">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">VIN
+						<value>1</value>
+						<dependentTests>
+							<dependentTest enabled="0">Closed_loop</dependentTest>
+							<dependentTest enabled="0">Asymptotic</dependentTest>
+							<dependentTest enabled="0">AB</dependentTest>
+							<dependentTest enabled="0">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>gm
+						<value>0.122m</value>
+						<dependentTests>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+				</vars>
+				<distributeoptions></distributeoptions>
+				<overwritehistoryname>Interactive.0</overwritehistoryname>
+				<plottingoptions>
+					<plottingoption>plottingmode
+						<value>New Win</value>
+					</plottingoption>
+					<plottingoption>plottype
+						<value>None</value>
+					</plottingoption>
+					<plottingoption>usewaveformtemplate
+						<value>no</value>
+					</plottingoption>
+					<plottingoption>useMaestroPlottingTemplate
+						<value>yes</value>
+					</plottingoption>
+					<plottingoption>waveformtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>allplottingtemplates
+						<value></value>
+					</plottingoption>
+					<plottingoption>defaultplottingtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>distributedplot_enabled
+						<value>no</value>
+					</plottingoption>
+				</plottingoptions>
+				<jobpolicyname>ADE XL Default</jobpolicyname>
+				<disabledtests></disabledtests>
+				<sortVariableValues>0</sortVariableValues>
+			</checkpoint>
+			<timestamp>Nov 24 12:54:54 2025</timestamp>
+			<uuid>{c1344e8e-3385-4016-b728-b777458d3097}</uuid>
+			<resultsname>/home/saul/projects/FIL3601/DAY7/ex1_small_signal_no_bias/adexl/results/data/Interactive.84.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/data/Interactive.84.rdb</simresults>
+			<rawdatadelstrategy>SaveAll
+				<simdatasavemode>All</simdatasavemode>
+			</rawdatadelstrategy>
+			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
+			<netlistdelstrategy>SaveAll</netlistdelstrategy>
+			<uselocalpsfdir>false</uselocalpsfdir>
+			<localpsfdir>/tmp/edatools_saul_125454175</localpsfdir>
+			<psfdir>/home/saul/projects/FIL3601/Sim/DAY7/ex1_small_signal_no_bias/adexl/results/data/Interactive.84</psfdir>
+			<simdir>$AXL_PROJECT_DIR/DAY7/ex1_small_signal_no_bias/adexl/results/data/Interactive.84</simdir>
+			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
+			<runlog>/home/saul/projects/FIL3601/DAY7/ex1_small_signal_no_bias/adexl/results/data/Interactive.84.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/data/Interactive.84.log</runlogfile>
+			<schematicpoint></schematicpoint>
+			<test>all</test>
+		</historyentry>
+		<historyentry assemblerOrExplorer="adexl" roOrView="view">Interactive.85
+			<checkpoint>
+				<corners>
+					<corner enabled="1">_default</corner>
+				</corners>
+				<extensions>
+					<extension>Parasitics
+						<callback>_parSetupDBExtensionCB</callback>
+						<iconvalue></iconvalue>
+						<icontype></icontype>
+					</extension>
+				</extensions>
+				<currentmode>Single Run, Sweeps and Corners</currentmode>
+				<overwritehistory>0</overwritehistory>
+				<tests>
+					<test enabled="1">Closed_loop
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>ex1_small_signal_no_bias</value>
+							</option>
+							<option>lib
+								<value>DAY7</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>state
+								<value>Closed_loop_spectre_state1_Interactive.85</value>
+							</option>
+						</tooloptions>
+						<origoptions>
+							<option>cell
+								<value>ex1_small_signal_no_bias</value>
+							</option>
+							<option>lib
+								<value>DAY7</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>state
+								<value>spectre_state1</value>
+							</option>
+						</origoptions>
+					</test>
+					<test enabled="1">Asymptotic
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>ex1_small_signal_no_bias</value>
+							</option>
+							<option>lib
+								<value>DAY7</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>Asymptotic_Closed_loop:1_state_Interactive.85</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</tooloptions>
+						<prerunscript>0</prerunscript>
+						<origoptions>
+							<option>cell
+								<value>ex1_small_signal_no_bias</value>
+							</option>
+							<option>lib
+								<value>DAY7</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>Closed_loop:1_state</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+					</test>
+					<test enabled="1">AB
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>ex1_small_signal_no_bias</value>
+							</option>
+							<option>lib
+								<value>DAY7</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>AB_Asymptotic:1_state_Interactive.85</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</tooloptions>
+						<prerunscript>0</prerunscript>
+						<origoptions>
+							<option>cell
+								<value>ex1_small_signal_no_bias</value>
+							</option>
+							<option>lib
+								<value>DAY7</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>Asymptotic:1_state</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+						<outputs>
+							<output>AB
+								<evalType>point</evalType>
+							</output>
+							<output>AB_dB
+								<evalType>point</evalType>
+							</output>
+							<output>AB_Phase
+								<evalType>point</evalType>
+							</output>
+						</outputs>
+					</test>
+					<test enabled="1">root_locus
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>ex1_small_signal_no_bias</value>
+							</option>
+							<option>lib
+								<value>DAY7</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>root_locus_Closed_loop:1_state_Interactive.85</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</tooloptions>
+						<prerunscript>0</prerunscript>
+						<origoptions>
+							<option>cell
+								<value>ex1_small_signal_no_bias</value>
+							</option>
+							<option>lib
+								<value>DAY7</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>Closed_loop:1_state</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+					</test>
+				</tests>
+				<vars>
+					<var>gm3
+						<value>0.319m</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>rds3
+						<value>13.043M</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cgb3
+						<value>84.34f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cgs3
+						<value>372.5f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cgd3
+						<value>13.22f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cdb3
+						<value>79.52f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cds3
+						<value>184.79f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cdb2
+						<value>9.65f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cds2
+						<value>0.02f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cgb2
+						<value>3.61f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cgd2
+						<value>3.2f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cgs2
+						<value>26.9f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>gm2
+						<value>0.227m</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>rds2
+						<value>452599</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cdb4
+						<value>66f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cds4
+						<value>0.77f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cgb4
+						<value>178f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cgd4
+						<value>25.65f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cgs4
+						<value>317f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>gm4
+						<value>97u</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>rds4
+						<value>2.355M</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cdb1
+						<value>32.99f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cds1
+						<value>0.96f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cgb1
+						<value>35f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cgd1
+						<value>13.2f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cgs1
+						<value>14.9f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">gm1
+						<value>0.122m</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="0">Asymptotic</dependentTest>
+							<dependentTest enabled="0">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>rds1
+						<value>4.068M</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">IT
+						<value>0</value>
+						<dependentTests>
+							<dependentTest enabled="0">Closed_loop</dependentTest>
+							<dependentTest enabled="0">Asymptotic</dependentTest>
+							<dependentTest enabled="0">AB</dependentTest>
+							<dependentTest enabled="0">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">VIN
+						<value>1</value>
+						<dependentTests>
+							<dependentTest enabled="0">Closed_loop</dependentTest>
+							<dependentTest enabled="0">Asymptotic</dependentTest>
+							<dependentTest enabled="0">AB</dependentTest>
+							<dependentTest enabled="0">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>gm
+						<value>0.122m</value>
+						<dependentTests>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+				</vars>
+				<distributeoptions></distributeoptions>
+				<overwritehistoryname>Interactive.0</overwritehistoryname>
+				<plottingoptions>
+					<plottingoption>plottingmode
+						<value>New Win</value>
+					</plottingoption>
+					<plottingoption>plottype
+						<value>None</value>
+					</plottingoption>
+					<plottingoption>usewaveformtemplate
+						<value>no</value>
+					</plottingoption>
+					<plottingoption>useMaestroPlottingTemplate
+						<value>yes</value>
+					</plottingoption>
+					<plottingoption>waveformtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>allplottingtemplates
+						<value></value>
+					</plottingoption>
+					<plottingoption>defaultplottingtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>distributedplot_enabled
+						<value>no</value>
+					</plottingoption>
+				</plottingoptions>
+				<jobpolicyname>ADE XL Default</jobpolicyname>
+				<disabledtests></disabledtests>
+				<sortVariableValues>0</sortVariableValues>
+			</checkpoint>
+			<timestamp>Nov 24 13:51:02 2025</timestamp>
+			<uuid>{3320f383-ad48-4f36-a077-92f0c96641d2}</uuid>
+			<resultsname>/home/saul/projects/FIL3601/DAY7/ex1_small_signal_no_bias/adexl/results/data/Interactive.85.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/data/Interactive.85.rdb</simresults>
+			<rawdatadelstrategy>SaveAll
+				<simdatasavemode>All</simdatasavemode>
+			</rawdatadelstrategy>
+			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
+			<netlistdelstrategy>SaveAll</netlistdelstrategy>
+			<uselocalpsfdir>false</uselocalpsfdir>
+			<localpsfdir>/tmp/edatools_saul_135102634</localpsfdir>
+			<psfdir>/home/saul/projects/FIL3601/Sim/DAY7/ex1_small_signal_no_bias/adexl/results/data/Interactive.85</psfdir>
+			<simdir>$AXL_PROJECT_DIR/DAY7/ex1_small_signal_no_bias/adexl/results/data/Interactive.85</simdir>
+			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
+			<runlog>/home/saul/projects/FIL3601/DAY7/ex1_small_signal_no_bias/adexl/results/data/Interactive.85.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/data/Interactive.85.log</runlogfile>
+			<schematicpoint></schematicpoint>
+			<test>all</test>
+		</historyentry>
+		<historyentry assemblerOrExplorer="adexl" roOrView="view">Interactive.86
+			<checkpoint>
+				<corners>
+					<corner enabled="1">_default</corner>
+				</corners>
+				<extensions>
+					<extension>Parasitics
+						<callback>_parSetupDBExtensionCB</callback>
+						<iconvalue></iconvalue>
+						<icontype></icontype>
+					</extension>
+				</extensions>
+				<currentmode>Single Run, Sweeps and Corners</currentmode>
+				<overwritehistory>0</overwritehistory>
+				<tests>
+					<test enabled="1">Closed_loop
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>ex1_small_signal_no_bias</value>
+							</option>
+							<option>lib
+								<value>DAY7</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>state
+								<value>Closed_loop_spectre_state1_Interactive.86</value>
+							</option>
+						</tooloptions>
+						<origoptions>
+							<option>cell
+								<value>ex1_small_signal_no_bias</value>
+							</option>
+							<option>lib
+								<value>DAY7</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>state
+								<value>spectre_state1</value>
+							</option>
+						</origoptions>
+					</test>
+					<test enabled="1">Asymptotic
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>ex1_small_signal_no_bias</value>
+							</option>
+							<option>lib
+								<value>DAY7</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>Asymptotic_Closed_loop:1_state_Interactive.86</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</tooloptions>
+						<prerunscript>0</prerunscript>
+						<origoptions>
+							<option>cell
+								<value>ex1_small_signal_no_bias</value>
+							</option>
+							<option>lib
+								<value>DAY7</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>Closed_loop:1_state</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+					</test>
+					<test enabled="1">AB
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>ex1_small_signal_no_bias</value>
+							</option>
+							<option>lib
+								<value>DAY7</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>AB_Asymptotic:1_state_Interactive.86</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</tooloptions>
+						<prerunscript>0</prerunscript>
+						<origoptions>
+							<option>cell
+								<value>ex1_small_signal_no_bias</value>
+							</option>
+							<option>lib
+								<value>DAY7</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>Asymptotic:1_state</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+						<outputs>
+							<output>AB
+								<evalType>point</evalType>
+							</output>
+							<output>AB_dB
+								<evalType>point</evalType>
+							</output>
+							<output>AB_Phase
+								<evalType>point</evalType>
+							</output>
+						</outputs>
+					</test>
+					<test enabled="1">root_locus
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>ex1_small_signal_no_bias</value>
+							</option>
+							<option>lib
+								<value>DAY7</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>root_locus_Closed_loop:1_state_Interactive.86</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</tooloptions>
+						<prerunscript>0</prerunscript>
+						<origoptions>
+							<option>cell
+								<value>ex1_small_signal_no_bias</value>
+							</option>
+							<option>lib
+								<value>DAY7</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>Closed_loop:1_state</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+					</test>
+				</tests>
+				<vars>
+					<var>gm3
+						<value>0.319m</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>rds3
+						<value>13.043M</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cgb3
+						<value>84.34f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cgs3
+						<value>372.5f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cgd3
+						<value>13.22f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cdb3
+						<value>79.52f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cds3
+						<value>184.79f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cdb2
+						<value>9.65f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cds2
+						<value>0.02f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cgb2
+						<value>3.61f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cgd2
+						<value>3.2f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cgs2
+						<value>26.9f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>gm2
+						<value>0.227m</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>rds2
+						<value>452599</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cdb4
+						<value>66f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cds4
+						<value>0.77f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cgb4
+						<value>178f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cgd4
+						<value>25.65f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cgs4
+						<value>317f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>gm4
+						<value>97u</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>rds4
+						<value>2.355M</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cdb1
+						<value>32.99f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cds1
+						<value>0.96f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cgb1
+						<value>35f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cgd1
+						<value>13.2f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cgs1
+						<value>14.9f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">gm1
+						<value>0.122m</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="0">Asymptotic</dependentTest>
+							<dependentTest enabled="0">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>rds1
+						<value>4.068M</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">IT
+						<value>0</value>
+						<dependentTests>
+							<dependentTest enabled="0">Closed_loop</dependentTest>
+							<dependentTest enabled="0">Asymptotic</dependentTest>
+							<dependentTest enabled="0">AB</dependentTest>
+							<dependentTest enabled="0">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">VIN
+						<value>1</value>
+						<dependentTests>
+							<dependentTest enabled="0">Closed_loop</dependentTest>
+							<dependentTest enabled="0">Asymptotic</dependentTest>
+							<dependentTest enabled="0">AB</dependentTest>
+							<dependentTest enabled="0">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>gm
+						<value>0.122m</value>
+						<dependentTests>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+				</vars>
+				<distributeoptions></distributeoptions>
+				<overwritehistoryname>Interactive.0</overwritehistoryname>
+				<plottingoptions>
+					<plottingoption>plottingmode
+						<value>New Win</value>
+					</plottingoption>
+					<plottingoption>plottype
+						<value>None</value>
+					</plottingoption>
+					<plottingoption>usewaveformtemplate
+						<value>no</value>
+					</plottingoption>
+					<plottingoption>useMaestroPlottingTemplate
+						<value>yes</value>
+					</plottingoption>
+					<plottingoption>waveformtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>allplottingtemplates
+						<value></value>
+					</plottingoption>
+					<plottingoption>defaultplottingtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>distributedplot_enabled
+						<value>no</value>
+					</plottingoption>
+				</plottingoptions>
+				<jobpolicyname>ADE XL Default</jobpolicyname>
+				<disabledtests></disabledtests>
+				<sortVariableValues>0</sortVariableValues>
+			</checkpoint>
+			<timestamp>Nov 24 13:53:10 2025</timestamp>
+			<uuid>{dbcfa808-2db8-4ddb-ae6d-a1ec28c97fa4}</uuid>
+			<resultsname>/home/saul/projects/FIL3601/DAY7/ex1_small_signal_no_bias/adexl/results/data/Interactive.86.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/data/Interactive.86.rdb</simresults>
+			<rawdatadelstrategy>SaveAll
+				<simdatasavemode>All</simdatasavemode>
+			</rawdatadelstrategy>
+			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
+			<netlistdelstrategy>SaveAll</netlistdelstrategy>
+			<uselocalpsfdir>false</uselocalpsfdir>
+			<localpsfdir>/tmp/edatools_saul_135310619</localpsfdir>
+			<psfdir>/home/saul/projects/FIL3601/Sim/DAY7/ex1_small_signal_no_bias/adexl/results/data/Interactive.86</psfdir>
+			<simdir>$AXL_PROJECT_DIR/DAY7/ex1_small_signal_no_bias/adexl/results/data/Interactive.86</simdir>
+			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
+			<runlog>/home/saul/projects/FIL3601/DAY7/ex1_small_signal_no_bias/adexl/results/data/Interactive.86.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/data/Interactive.86.log</runlogfile>
+			<schematicpoint></schematicpoint>
+			<test>all</test>
+		</historyentry>
+		<historyentry assemblerOrExplorer="adexl" roOrView="view">Interactive.87
+			<checkpoint>
+				<corners>
+					<corner enabled="1">_default</corner>
+				</corners>
+				<extensions>
+					<extension>Parasitics
+						<callback>_parSetupDBExtensionCB</callback>
+						<iconvalue></iconvalue>
+						<icontype></icontype>
+					</extension>
+				</extensions>
+				<currentmode>Single Run, Sweeps and Corners</currentmode>
+				<overwritehistory>0</overwritehistory>
+				<tests>
+					<test enabled="1">Closed_loop
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>ex1_small_signal_no_bias</value>
+							</option>
+							<option>lib
+								<value>DAY7</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>state
+								<value>Closed_loop_spectre_state1_Interactive.87</value>
+							</option>
+						</tooloptions>
+						<origoptions>
+							<option>cell
+								<value>ex1_small_signal_no_bias</value>
+							</option>
+							<option>lib
+								<value>DAY7</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>state
+								<value>spectre_state1</value>
+							</option>
+						</origoptions>
+					</test>
+					<test enabled="1">Asymptotic
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>ex1_small_signal_no_bias</value>
+							</option>
+							<option>lib
+								<value>DAY7</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>Asymptotic_Closed_loop:1_state_Interactive.87</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</tooloptions>
+						<prerunscript>0</prerunscript>
+						<origoptions>
+							<option>cell
+								<value>ex1_small_signal_no_bias</value>
+							</option>
+							<option>lib
+								<value>DAY7</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>Closed_loop:1_state</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+					</test>
+					<test enabled="1">AB
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>ex1_small_signal_no_bias</value>
+							</option>
+							<option>lib
+								<value>DAY7</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>AB_Asymptotic:1_state_Interactive.87</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</tooloptions>
+						<prerunscript>0</prerunscript>
+						<origoptions>
+							<option>cell
+								<value>ex1_small_signal_no_bias</value>
+							</option>
+							<option>lib
+								<value>DAY7</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>Asymptotic:1_state</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+						<outputs>
+							<output>AB
+								<evalType>point</evalType>
+							</output>
+							<output>AB_dB
+								<evalType>point</evalType>
+							</output>
+							<output>AB_Phase
+								<evalType>point</evalType>
+							</output>
+						</outputs>
+					</test>
+					<test enabled="1">root_locus
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>ex1_small_signal_no_bias</value>
+							</option>
+							<option>lib
+								<value>DAY7</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>root_locus_Closed_loop:1_state_Interactive.87</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</tooloptions>
+						<prerunscript>0</prerunscript>
+						<origoptions>
+							<option>cell
+								<value>ex1_small_signal_no_bias</value>
+							</option>
+							<option>lib
+								<value>DAY7</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>Closed_loop:1_state</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+					</test>
+				</tests>
+				<vars>
+					<var>gm3
+						<value>0.319m</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>rds3
+						<value>13.043M</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cgb3
+						<value>84.34f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cgs3
+						<value>372.5f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cgd3
+						<value>13.22f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cdb3
+						<value>79.52f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cds3
+						<value>184.79f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cdb2
+						<value>9.65f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cds2
+						<value>0.02f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cgb2
+						<value>3.61f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cgd2
+						<value>3.2f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cgs2
+						<value>26.9f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>gm2
+						<value>0.227m</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>rds2
+						<value>452599</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cdb4
+						<value>66f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cds4
+						<value>0.77f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cgb4
+						<value>178f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cgd4
+						<value>25.65f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cgs4
+						<value>317f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>gm4
+						<value>97u</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>rds4
+						<value>2.355M</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cdb1
+						<value>32.99f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cds1
+						<value>0.96f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cgb1
+						<value>35f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cgd1
+						<value>13.2f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cgs1
+						<value>14.9f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">gm1
+						<value>0.122m</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="0">Asymptotic</dependentTest>
+							<dependentTest enabled="0">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>rds1
+						<value>4.068M</value>
+						<dependentTests>
+							<dependentTest enabled="1">Closed_loop</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">AB</dependentTest>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">IT
+						<value>0</value>
+						<dependentTests>
+							<dependentTest enabled="0">Closed_loop</dependentTest>
+							<dependentTest enabled="0">Asymptotic</dependentTest>
+							<dependentTest enabled="0">AB</dependentTest>
+							<dependentTest enabled="0">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">VIN
+						<value>1</value>
+						<dependentTests>
+							<dependentTest enabled="0">Closed_loop</dependentTest>
+							<dependentTest enabled="0">Asymptotic</dependentTest>
+							<dependentTest enabled="0">AB</dependentTest>
+							<dependentTest enabled="0">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+					<var>gm
+						<value>0.122m</value>
+						<dependentTests>
+							<dependentTest enabled="1">root_locus</dependentTest>
+						</dependentTests>
+					</var>
+				</vars>
+				<distributeoptions></distributeoptions>
+				<overwritehistoryname>Interactive.0</overwritehistoryname>
+				<plottingoptions>
+					<plottingoption>plottingmode
+						<value>New Win</value>
+					</plottingoption>
+					<plottingoption>plottype
+						<value>None</value>
+					</plottingoption>
+					<plottingoption>usewaveformtemplate
+						<value>no</value>
+					</plottingoption>
+					<plottingoption>useMaestroPlottingTemplate
+						<value>yes</value>
+					</plottingoption>
+					<plottingoption>waveformtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>allplottingtemplates
+						<value></value>
+					</plottingoption>
+					<plottingoption>defaultplottingtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>distributedplot_enabled
+						<value>no</value>
+					</plottingoption>
+				</plottingoptions>
+				<jobpolicyname>ADE XL Default</jobpolicyname>
+				<disabledtests></disabledtests>
+				<sortVariableValues>0</sortVariableValues>
+			</checkpoint>
+			<timestamp>Nov 24 13:54:16 2025</timestamp>
+			<uuid>{fd1696c6-6ba8-49e7-ad46-5bb65bfe3c27}</uuid>
+			<resultsname>/home/saul/projects/FIL3601/DAY7/ex1_small_signal_no_bias/adexl/results/data/Interactive.87.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/data/Interactive.87.rdb</simresults>
+			<rawdatadelstrategy>SaveAll
+				<simdatasavemode>All</simdatasavemode>
+			</rawdatadelstrategy>
+			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
+			<netlistdelstrategy>SaveAll</netlistdelstrategy>
+			<uselocalpsfdir>false</uselocalpsfdir>
+			<localpsfdir>/tmp/edatools_saul_135416873</localpsfdir>
+			<psfdir>/home/saul/projects/FIL3601/Sim/DAY7/ex1_small_signal_no_bias/adexl/results/data/Interactive.87</psfdir>
+			<simdir>$AXL_PROJECT_DIR/DAY7/ex1_small_signal_no_bias/adexl/results/data/Interactive.87</simdir>
+			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
+			<runlog>/home/saul/projects/FIL3601/DAY7/ex1_small_signal_no_bias/adexl/results/data/Interactive.87.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/data/Interactive.87.log</runlogfile>
 			<schematicpoint></schematicpoint>
 			<test>all</test>
 		</historyentry>

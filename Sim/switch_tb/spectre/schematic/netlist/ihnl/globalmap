@@ -1,0 +1,9 @@
+CADENCE IHNL11140
+$model
+VERILOG_TUT/switch_tb/schematic switch_tb
+$endmodel
+$net
+gnd! 0
+$endnet
+$param
+$endparam

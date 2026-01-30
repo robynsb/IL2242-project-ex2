@@ -1,0 +1,7 @@
+
+// Library name: VERILOG_TUT
+// Cell name: rlc_series_tb
+// View name: schematic
+V1 (0 VIN) isource type=pulse val0=0 val1=1 period=1 delay=10u rise=1n \
+        fall=1n width=500.0m
+I2 (VIN 0) rlc_parallel r=50 l=1u c=1n

@@ -1,0 +1,18 @@
+// VerilogA for VERILOG_TUT, rlc_series, veriloga
+
+`include "constants.vams"
+`include "disciplines.vams"
+
+module rlc_series(t1, t2);
+electrical t1, t2;
+
+parameter real r=1;
+parameter real l=1;
+parameter real c=1 exclude 0;  // Necessary to avoid div by 0
+
+analog begin
+   V(t1,t2) <+ r*I(t1,t2);
+   V(t1,t2) <+ l*ddt(I(t1,t2));
+   V(t1,t2) <+ idt(I(t1,t2))/c;
+end
+endmodule

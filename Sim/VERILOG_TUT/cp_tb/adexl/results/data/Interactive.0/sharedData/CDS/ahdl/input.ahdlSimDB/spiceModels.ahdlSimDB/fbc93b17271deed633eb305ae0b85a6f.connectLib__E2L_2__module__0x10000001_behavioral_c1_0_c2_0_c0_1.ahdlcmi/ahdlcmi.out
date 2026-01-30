@@ -1,0 +1,91 @@
+ahdlcmicompile: Compiling ahdlcmi in /home/saul/projects/FIL3601/Sim/VERILOG_TUT/cp_tb/adexl/results/data/Interactive.0/sharedData/CDS/ahdl/input.ahdlSimDB/spiceModels.ahdlSimDB//fbc93b17271deed633eb305ae0b85a6f.connectLib__E2L_2__module__0x10000001_behavioral_c1_0_c2_0_c0_1.ahdlcmi/Linux-64/ for Linux-64 with optimize using gcc on Fri Jan 23 20:34:36 UTC 2026 [5.0]
+ahdlcmicompile: Generating makefile
+PATH:  /opt/tools/cadence/installs/SPECTRE241/bin:/opt/tools/cadence/installs/SPECTRE241/tools/bin/64bit:/opt/tools/cadence/installs/SPECTRE241/tools/bin:/opt/tools/cadence/installs/IC618/bin:/opt/tools/cadence/installs/IC618/tools/bin/64bit:/opt/tools/cadence/installs/IC618/tools/bin:/opt/pdk/xfab/XKIT/x_all/cadence/xenv:/usr/share/Modules/bin:/usr/local/bin:/usr/bin:/usr/local/sbin:/usr/sbin:/home/saul/bin:/opt/tools/cadence/installs/IC618/tools/dfII/bin:/opt/tools/cadence/installs/PVS241/tools/bin:/opt/tools/cadence/installs/QUANTUS241/tools/bin:/opt/tools/cadence/installs/XCELIUM2409/tools/bin/64bit:/opt/tools/cadence/installs/XCELIUM2409/tools/bin:/opt/tools/cadence/installs/GENUS211/tools.lnx86/bin:/opt/tools/cadence/installs/INNOVUS211/tools/bin/64bit:/opt/tools/cadence/installs/INNOVUS211/tools/bin:/bin
+LD_LIBRARY_PATH:  /opt/tools/cadence/installs/SPECTRE241/tools/TPtools/libstdc++6/lib/64bit:/opt/tools/cadence/installs/SPECTRE241/tools/TPtools/cuda/lib64:/opt/tools/cadence/installs/SPECTRE241/tools/giganta/lib/64bit:/opt/tools/cadence/installs/SPECTRE241/tools/mdl/lib/64bit:/opt/tools/cadence/installs/SPECTRE241/tools/mmsim/lib/64bit:/opt/tools/cadence/installs/SPECTRE241/tools/hdf/lib/64bit:/opt/tools/cadence/installs/SPECTRE241/tools/python/64bit/lib:/opt/tools/cadence/installs/SPECTRE241/tools/inca/lib/64bit:/opt/tools/cadence/installs/SPECTRE241/tools/awrmwo/lib/64bit:/opt/tools/cadence/installs/SPECTRE241/tools/spectre/lib/64bit:/opt/tools/cadence/installs/SPECTRE241/tools/dfII/lib/64bit:/opt/tools/cadence/installs/SPECTRE241/tools/TPtools/libstdc++/lib64:/opt/tools/cadence/installs/SPECTRE241/tools/TPtools/zlib/lib64:/opt/tools/cadence/installs/SPECTRE241/tools/TPtools/abseil/lib64:/opt/tools/cadence/installs/SPECTRE241/tools/TPtools/grpc/lib64:/opt/tools/cadence/installs/SPECTRE241/tools/TPtools/protobuf/lib64:/opt/tools/cadence/installs/SPECTRE241/tools/TPtools/libffi/lib64:/opt/tools/cadence/installs/SPECTRE241/tools/ithaca/lib/64bit:/opt/tools/cadence/installs/SPECTRE241/tools/fmc/lib/64bit:/opt/tools/cadence/installs/SPECTRE241/tools/lib/64bit:/opt/tools/cadence/installs/SPECTRE241/tools/lib/64bit:/opt/tools/cadence/installs/SPECTRE241/tools/lib:/opt/tools/cadence/installs/SPECTRE241/tools/lib/64bit/RHEL/RHEL8:/opt/tools/cadence/installs/XCELIUM2409/tools/lib/64bit:/opt/tools/cadence/installs/XCELIUM2409/tools/lib/64bit/SuSE:/opt/tools/cadence/installs/IC618/share/oa/lib/lnx86/opt:/opt/tools/cadence/installs/IC618/tools/dfII/lib/64bit:/opt/tools/cadence/installs/IC618/tools/sev/lib/64bit:/opt/tools/cadence/installs/IC618/tools/lib/64bit:/opt/tools/cadence/installs/IC618/tools/lib:/opt/tools/cadence/installs/IC618/tools/hdf5/lib/64bit:/opt/tools/cadence/installs/IC618/tools/lz4/lib/64bit:/opt/tools/cadence/installs/IC618/tools/python/64bit/lib:/opt/tools/cadence/installs/XCELIUM2409/tools.lnx86/lib/64bit:/opt/tools/cadence/installs/IC618/tools/TPtools/grpc/lib64:/opt/tools/cadence/installs/IC618/tools/TPtools/grpc/lib:/opt/tools/cadence/installs/IC618/tools/Qt/v5/64bit/lib
+/opt/tools/cadence/installs/SPECTRE241/tools.lnx86/spectre/ahdlcmi/bin/gnumake -j8 -f GNUmakefile
+Cleaning ./obj/optimize/5.0
+rm -f -rf ./obj/optimize/5.0
+Compiling C file connectLib__E2L_2__module__0x10000001_behavioral_c1_0_c2_0_c0_1_func.c (optimize)
+/opt/tools/cadence/installs/SPECTRE241/tools.lnx86/spectre/ahdlcmi/bin/64bit/ahdlcc 0 /opt/tools/cadence/installs/SPECTRE241/tools.lnx86/cdsgcc/gcc/12.3/bin/gcc  -ffast-math  -fno-unsafe-math-optimizations -Wno-error=int-conversion -O3 -m64 -DSYSV -DSVR4 -D_REENTRANT -fPIC   -DconfigSPECTRE -I. -I/opt/tools/cadence/installs/SPECTRE241/tools.lnx86/spectre/ahdlcmi/include -c connectLib__E2L_2__module__0x10000001_behavioral_c1_0_c2_0_c0_1_func.c -o obj/optimize/5.0/connectLib__E2L_2__module__0x10000001_behavioral_c1_0_c2_0_c0_1_func.o || rm -f -f obj/optimize/5.0/connectLib__E2L_2__module__0x10000001_behavioral_c1_0_c2_0_c0_1_func.o
+Compiling C file connectLib__E2L_2__module__0x10000001_behavioral_c1_0_c2_0_c0_1_DcFuncDerLoad.c (optimize)
+/opt/tools/cadence/installs/SPECTRE241/tools.lnx86/spectre/ahdlcmi/bin/64bit/ahdlcc 0 /opt/tools/cadence/installs/SPECTRE241/tools.lnx86/cdsgcc/gcc/12.3/bin/gcc  -ffast-math  -fno-unsafe-math-optimizations -Wno-error=int-conversion -O3 -m64 -DSYSV -DSVR4 -D_REENTRANT -fPIC   -DconfigSPECTRE -I. -I/opt/tools/cadence/installs/SPECTRE241/tools.lnx86/spectre/ahdlcmi/include -c connectLib__E2L_2__module__0x10000001_behavioral_c1_0_c2_0_c0_1_DcFuncDerLoad.c -o obj/optimize/5.0/connectLib__E2L_2__module__0x10000001_behavioral_c1_0_c2_0_c0_1_DcFuncDerLoad.o || rm -f -f obj/optimize/5.0/connectLib__E2L_2__module__0x10000001_behavioral_c1_0_c2_0_c0_1_DcFuncDerLoad.o
+Compiling C file connectLib__E2L_2__module__0x10000001_behavioral_c1_0_c2_0_c0_1_DcFuncLoad.c (optimize)
+/opt/tools/cadence/installs/SPECTRE241/tools.lnx86/spectre/ahdlcmi/bin/64bit/ahdlcc 0 /opt/tools/cadence/installs/SPECTRE241/tools.lnx86/cdsgcc/gcc/12.3/bin/gcc  -ffast-math  -fno-unsafe-math-optimizations -Wno-error=int-conversion -O3 -m64 -DSYSV -DSVR4 -D_REENTRANT -fPIC   -DconfigSPECTRE -I. -I/opt/tools/cadence/installs/SPECTRE241/tools.lnx86/spectre/ahdlcmi/include -c connectLib__E2L_2__module__0x10000001_behavioral_c1_0_c2_0_c0_1_DcFuncLoad.c -o obj/optimize/5.0/connectLib__E2L_2__module__0x10000001_behavioral_c1_0_c2_0_c0_1_DcFuncLoad.o || rm -f -f obj/optimize/5.0/connectLib__E2L_2__module__0x10000001_behavioral_c1_0_c2_0_c0_1_DcFuncLoad.o
+Compiling C file connectLib__E2L_2__module__0x10000001_behavioral_c1_0_c2_0_c0_1_TranFuncDerLoad.c (optimize)
+/opt/tools/cadence/installs/SPECTRE241/tools.lnx86/spectre/ahdlcmi/bin/64bit/ahdlcc 0 /opt/tools/cadence/installs/SPECTRE241/tools.lnx86/cdsgcc/gcc/12.3/bin/gcc  -ffast-math  -fno-unsafe-math-optimizations -Wno-error=int-conversion -O3 -m64 -DSYSV -DSVR4 -D_REENTRANT -fPIC   -DconfigSPECTRE -I. -I/opt/tools/cadence/installs/SPECTRE241/tools.lnx86/spectre/ahdlcmi/include -c connectLib__E2L_2__module__0x10000001_behavioral_c1_0_c2_0_c0_1_TranFuncDerLoad.c -o obj/optimize/5.0/connectLib__E2L_2__module__0x10000001_behavioral_c1_0_c2_0_c0_1_TranFuncDerLoad.o || rm -f -f obj/optimize/5.0/connectLib__E2L_2__module__0x10000001_behavioral_c1_0_c2_0_c0_1_TranFuncDerLoad.o
+Compiling C file connectLib__E2L_2__module__0x10000001_behavioral_c1_0_c2_0_c0_1_TranFuncLoad.c (optimize)
+/opt/tools/cadence/installs/SPECTRE241/tools.lnx86/spectre/ahdlcmi/bin/64bit/ahdlcc 0 /opt/tools/cadence/installs/SPECTRE241/tools.lnx86/cdsgcc/gcc/12.3/bin/gcc  -ffast-math  -fno-unsafe-math-optimizations -Wno-error=int-conversion -O3 -m64 -DSYSV -DSVR4 -D_REENTRANT -fPIC   -DconfigSPECTRE -I. -I/opt/tools/cadence/installs/SPECTRE241/tools.lnx86/spectre/ahdlcmi/include -c connectLib__E2L_2__module__0x10000001_behavioral_c1_0_c2_0_c0_1_TranFuncLoad.c -o obj/optimize/5.0/connectLib__E2L_2__module__0x10000001_behavioral_c1_0_c2_0_c0_1_TranFuncLoad.o || rm -f -f obj/optimize/5.0/connectLib__E2L_2__module__0x10000001_behavioral_c1_0_c2_0_c0_1_TranFuncLoad.o
+Compiling C file connectLib__E2L_2__module__0x10000001_behavioral_c1_0_c2_0_c0_1_OpPointCalc.c (optimize)
+/opt/tools/cadence/installs/SPECTRE241/tools.lnx86/spectre/ahdlcmi/bin/64bit/ahdlcc 0 /opt/tools/cadence/installs/SPECTRE241/tools.lnx86/cdsgcc/gcc/12.3/bin/gcc  -ffast-math  -fno-unsafe-math-optimizations -Wno-error=int-conversion -O3 -m64 -DSYSV -DSVR4 -D_REENTRANT -fPIC   -DconfigSPECTRE -I. -I/opt/tools/cadence/installs/SPECTRE241/tools.lnx86/spectre/ahdlcmi/include -c connectLib__E2L_2__module__0x10000001_behavioral_c1_0_c2_0_c0_1_OpPointCalc.c -o obj/optimize/5.0/connectLib__E2L_2__module__0x10000001_behavioral_c1_0_c2_0_c0_1_OpPointCalc.o || rm -f -f obj/optimize/5.0/connectLib__E2L_2__module__0x10000001_behavioral_c1_0_c2_0_c0_1_OpPointCalc.o
+Compiling C file connectLib__E2L_2__module__0x10000001_behavioral_c1_0_c2_0_c0_1_cmi_c.c (optimize)
+/opt/tools/cadence/installs/SPECTRE241/tools.lnx86/spectre/ahdlcmi/bin/64bit/ahdlcc 0 /opt/tools/cadence/installs/SPECTRE241/tools.lnx86/cdsgcc/gcc/12.3/bin/gcc  -ffast-math  -fno-unsafe-math-optimizations -Wno-error=int-conversion -O3 -m64 -DSYSV -DSVR4 -D_REENTRANT -fPIC   -DconfigSPECTRE -I. -I/opt/tools/cadence/installs/SPECTRE241/tools.lnx86/spectre/ahdlcmi/include -I/opt/tools/cadence/installs/SPECTRE241/tools.lnx86/cmi/include -c connectLib__E2L_2__module__0x10000001_behavioral_c1_0_c2_0_c0_1_cmi_c.c -o obj/optimize/5.0/connectLib__E2L_2__module__0x10000001_behavioral_c1_0_c2_0_c0_1_cmi_c.o || rm -f -f obj/optimize/5.0/connectLib__E2L_2__module__0x10000001_behavioral_c1_0_c2_0_c0_1_cmi_c.o
+<stdin>: In function 'connectLib__E2L_2__module__0x10000001_behavioral_c1_0_c2_0_c0_1_InitAll':
+<stdin>:573:2: warning: floating constant exceeds range of 'double' [-Woverflow]
+<stdin>:574:2: warning: floating constant exceeds range of 'double' [-Woverflow]
+<stdin>:582:2: warning: floating constant exceeds range of 'double' [-Woverflow]
+<stdin>:583:2: warning: floating constant exceeds range of 'double' [-Woverflow]
+<stdin>:591:2: warning: floating constant exceeds range of 'double' [-Woverflow]
+<stdin>:592:2: warning: floating constant exceeds range of 'double' [-Woverflow]
+<stdin>:600:2: warning: floating constant exceeds range of 'double' [-Woverflow]
+<stdin>:601:2: warning: floating constant exceeds range of 'double' [-Woverflow]
+<stdin>: In function 'connectLib__E2L_2__module__0x10000001_behavioral_c1_0_c2_0_c0_1_pPrintDescription':
+<stdin>:921:3: warning: implicit declaration of function 'msgWrite' [-Wimplicit-function-declaration]
+<stdin>:923:67: warning: implicit declaration of function 'devGetRFinFreqDomain' [-Wimplicit-function-declaration]
+<stdin>: In function 'connectLib__E2L_2__module__0x10000001_behavioral_c1_0_c2_0_c0_1_pGetInstanceParams':
+<stdin>:1147:41: warning: implicit declaration of function 'devGetInstKnotStatus'; did you mean 'devGetInstState'? [-Wimplicit-function-declaration]
+<stdin>: In function 'connectLib__E2L_2__module__0x10000001_behavioral_c1_0_c2_0_c0_1_pDC_Load':
+<stdin>:1433:41: warning: passing argument 1 of 'aslDevFillZeorDiagonalElemet' makes pointer from integer without a cast [-Wint-conversion]
+In file included from <stdin>:24:
+/opt/tools/cadence/installs/SPECTRE241/tools.lnx86/spectre/ahdlcmi/include/ahdlDevLibGlobal.h:2884:63: note: expected 'void *' but argument is of type 'long int'
+ 2884 | ASL_FUNC_DECL_START extern void aslDevFillZeorDiagonalElemet( void *, int, unsigned int, struct ahdlFuncModeParam * );
+      |                                                               ^~~~~~
+<stdin>: In function 'connectLib__E2L_2__module__0x10000001_behavioral_c1_0_c2_0_c0_1_pCompare':
+<stdin>:2078:36: warning: assignment to 'long int' from 'long int *' makes integer from pointer without a cast [-Wint-conversion]
+<stdin>:2079:23: warning: passing argument 1 of 'memcpy' makes pointer from integer without a cast [-Wint-conversion]
+In file included from /opt/tools/cadence/installs/SPECTRE241/tools.lnx86/spectre/ahdlcmi/include/ahdlPiCmi.h:5,
+                 from /opt/tools/cadence/installs/SPECTRE241/tools.lnx86/spectre/ahdlcmi/include/ahdlDevLibGlobal.h:80:
+/usr/include/string.h:43:39: note: expected 'void * restrict' but argument is of type 'long int'
+   43 | extern void *memcpy (void *__restrict __dest, const void *__restrict __src,
+      |                      ~~~~~~~~~~~~~~~~~^~~~~~
+<stdin>:2079:57: warning: passing argument 2 of 'memcpy' makes pointer from integer without a cast [-Wint-conversion]
+/usr/include/string.h:43:70: note: expected 'const void * restrict' but argument is of type 'long int'
+   43 | extern void *memcpy (void *__restrict __dest, const void *__restrict __src,
+      |                                               ~~~~~~~~~~~~~~~~~~~~~~~^~~~~
+<stdin>:2081:36: warning: assignment to 'long int' from 'void *' makes integer from pointer without a cast [-Wint-conversion]
+<stdin>: In function 'connectLib__E2L_2__module__0x10000001_behavioral_c1_0_c2_0_c0_1_pGetMatrixPointers':
+<stdin>:2237:33: warning: assignment to 'long int' from 'void *' makes integer from pointer without a cast [-Wint-conversion]
+rm -f -rf connectLib__E2L_2__module__0x10000001_behavioral_c1_0_c2_0_c0_1_TranFuncLoad.c
+rm -f -rf connectLib__E2L_2__module__0x10000001_behavioral_c1_0_c2_0_c0_1_OpPointCalc.c
+<stdin>: In function 'connectLib__E2L_2__module__0x10000001_behavioral_c1_0_c2_0_c0_1_pAnalTranLoad':
+<stdin>:3175:42: warning: passing argument 1 of 'aslDevFillZeorDiagonalElemet' makes pointer from integer without a cast [-Wint-conversion]
+/opt/tools/cadence/installs/SPECTRE241/tools.lnx86/spectre/ahdlcmi/include/ahdlDevLibGlobal.h:2884:63: note: expected 'void *' but argument is of type 'long int'
+ 2884 | ASL_FUNC_DECL_START extern void aslDevFillZeorDiagonalElemet( void *, int, unsigned int, struct ahdlFuncModeParam * );
+      |                                                               ^~~~~~
+rm -f -rf connectLib__E2L_2__module__0x10000001_behavioral_c1_0_c2_0_c0_1_DcFuncDerLoad.c
+<stdin>: In function 'connectLib__E2L_2__module__0x10000001_behavioral_c1_0_c2_0_c0_1_pSaveRestart':
+<stdin>:3442:13: warning: implicit declaration of function 'mmsThreshSR' [-Wimplicit-function-declaration]
+rm -f -rf connectLib__E2L_2__module__0x10000001_behavioral_c1_0_c2_0_c0_1_DcFuncLoad.c
+<stdin>:3449:4: warning: implicit declaration of function 'pklAccessDouble' [-Wimplicit-function-declaration]
+<stdin>:3450:29: warning: passing argument 2 of 'aslDevAvarSR' from incompatible pointer type [-Wincompatible-pointer-types]
+/opt/tools/cadence/installs/SPECTRE241/tools.lnx86/spectre/ahdlcmi/include/ahdlDevLibGlobal.h:1230:58: note: expected 'struct ahdlAnalogVar *' but argument is of type 'char *'
+ 1230 | ASL_FUNC_DECL_START extern PklError_e aslDevAvarSR( int, struct ahdlAnalogVar *, char *, char *, char *, PklJar_t * );
+      |                                                          ^~~~~~~~~~~~~~~~~~~~~~
+<stdin>: In function 'connectLib__E2L_2__module__0x10000001_behavioral_c1_0_c2_0_c0_1_pSaveRestartInst':
+<stdin>:3529:27: warning: passing argument 2 of 'aslDevAvarSR' from incompatible pointer type [-Wincompatible-pointer-types]
+/opt/tools/cadence/installs/SPECTRE241/tools.lnx86/spectre/ahdlcmi/include/ahdlDevLibGlobal.h:1230:58: note: expected 'struct ahdlAnalogVar *' but argument is of type 'char *'
+ 1230 | ASL_FUNC_DECL_START extern PklError_e aslDevAvarSR( int, struct ahdlAnalogVar *, char *, char *, char *, PklJar_t * );
+      |                                                          ^~~~~~~~~~~~~~~~~~~~~~
+<stdin>: In function 'ahdlconnectLib__E2L_2__module__0x10000001_behavioral_c1_0_c2_0_c0_1DescInstall':
+<stdin>:3714:2: warning: implicit declaration of function 'descSetNominalName'; did you mean 'descSetTerminalNames'? [-Wimplicit-function-declaration]
+rm -f -rf connectLib__E2L_2__module__0x10000001_behavioral_c1_0_c2_0_c0_1_TranFuncDerLoad.c
+<stdin>:3747:2: warning: implicit declaration of function 'descSetDeviceType'; did you mean 'descSetDelete'? [-Wimplicit-function-declaration]
+<stdin>:3749:2: warning: implicit declaration of function 'descSetSetContrInfoPtr' [-Wimplicit-function-declaration]
+<stdin>:3757:2: warning: implicit declaration of function 'descSetCopySignals'; did you mean 'descSetMapSignals'? [-Wimplicit-function-declaration]
+<stdin>:3787:2: warning: implicit declaration of function 'descSetPrintDescription' [-Wimplicit-function-declaration]
+<stdin>:3792:2: warning: implicit declaration of function 'descSetGetDigitalOffset' [-Wimplicit-function-declaration]
+<stdin>:3793:2: warning: implicit declaration of function 'descSetVATermInfo'; did you mean 'descSetGetInfo'? [-Wimplicit-function-declaration]
+<stdin>:3794:2: warning: implicit declaration of function 'descSetGetNodeNamesForBranch' [-Wimplicit-function-declaration]
+rm -f -rf connectLib__E2L_2__module__0x10000001_behavioral_c1_0_c2_0_c0_1_func.c
+rm -f -rf connectLib__E2L_2__module__0x10000001_behavioral_c1_0_c2_0_c0_1_cmi_c.c
+/opt/tools/cadence/installs/SPECTRE241/tools.lnx86/cdsgcc/gcc/12.3/bin/gcc -shared -O3 -m64 -fPIC -o obj/optimize/5.0/libahdlcmi_connectLib__E2L_2__module__0x10000001_behavioral_c1_0_c2_0_c0_1.so ./obj/optimize/5.0/connectLib__E2L_2__module__0x10000001_behavioral_c1_0_c2_0_c0_1_func.o ./obj/optimize/5.0/connectLib__E2L_2__module__0x10000001_behavioral_c1_0_c2_0_c0_1_DcFuncDerLoad.o ./obj/optimize/5.0/connectLib__E2L_2__module__0x10000001_behavioral_c1_0_c2_0_c0_1_DcFuncLoad.o ./obj/optimize/5.0/connectLib__E2L_2__module__0x10000001_behavioral_c1_0_c2_0_c0_1_TranFuncDerLoad.o ./obj/optimize/5.0/connectLib__E2L_2__module__0x10000001_behavioral_c1_0_c2_0_c0_1_TranFuncLoad.o ./obj/optimize/5.0/connectLib__E2L_2__module__0x10000001_behavioral_c1_0_c2_0_c0_1_OpPointCalc.o ./obj/optimize/5.0/connectLib__E2L_2__module__0x10000001_behavioral_c1_0_c2_0_c0_1_cmi_c.o  -Wl,-rpath,/usr/lib -Wl,-rpath,/lib -lm -s 
+rm -f -f ./obj/optimize/5.0/connectLib__E2L_2__module__0x10000001_behavioral_c1_0_c2_0_c0_1_func.o ./obj/optimize/5.0/connectLib__E2L_2__module__0x10000001_behavioral_c1_0_c2_0_c0_1_DcFuncDerLoad.o ./obj/optimize/5.0/connectLib__E2L_2__module__0x10000001_behavioral_c1_0_c2_0_c0_1_DcFuncLoad.o ./obj/optimize/5.0/connectLib__E2L_2__module__0x10000001_behavioral_c1_0_c2_0_c0_1_TranFuncDerLoad.o ./obj/optimize/5.0/connectLib__E2L_2__module__0x10000001_behavioral_c1_0_c2_0_c0_1_TranFuncLoad.o ./obj/optimize/5.0/connectLib__E2L_2__module__0x10000001_behavioral_c1_0_c2_0_c0_1_OpPointCalc.o ./obj/optimize/5.0/connectLib__E2L_2__module__0x10000001_behavioral_c1_0_c2_0_c0_1_cmi_c.o 

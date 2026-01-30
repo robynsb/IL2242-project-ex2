@@ -1,0 +1,91 @@
+( global ( resolution_type basic ) )
+
+( net mux_vams_tb2.out mux_vams_tb2.out analog electrical )
+( net mux_vams_tb2.I0.out mux_vams_tb2.out analog electrical )
+
+( net mux_vams_tb2.in[3] mux_vams_tb2.in[3] analog electrical )
+( net mux_vams_tb2.I0.in[3] mux_vams_tb2.in[3] analog electrical )
+
+( net mux_vams_tb2.in[2] mux_vams_tb2.in[2] analog electrical )
+( net mux_vams_tb2.I0.in[2] mux_vams_tb2.in[2] analog electrical )
+
+( net mux_vams_tb2.in[1] mux_vams_tb2.in[1] analog electrical )
+( net mux_vams_tb2.I0.in[1] mux_vams_tb2.in[1] analog electrical )
+
+( net mux_vams_tb2.in[0] mux_vams_tb2.in[0] analog electrical )
+( net mux_vams_tb2.I0.in[0] mux_vams_tb2.in[0] analog electrical )
+
+( net mux_vams_tb2.sel[3] mux_vams_tb2.sel[3] digital logic )
+( net mux_vams_tb2.I2.out[3] mux_vams_tb2.sel[3] digital logic )
+( net mux_vams_tb2.I0.sel[3] mux_vams_tb2.sel[3] digital logic )
+
+( net mux_vams_tb2.sel[2] mux_vams_tb2.sel[2] digital logic )
+( net mux_vams_tb2.I2.out[2] mux_vams_tb2.sel[2] digital logic )
+( net mux_vams_tb2.I0.sel[2] mux_vams_tb2.sel[2] digital logic )
+
+( net mux_vams_tb2.sel[1] mux_vams_tb2.sel[1] digital logic )
+( net mux_vams_tb2.I2.out[1] mux_vams_tb2.sel[1] digital logic )
+( net mux_vams_tb2.I0.sel[1] mux_vams_tb2.sel[1] digital logic )
+
+( net mux_vams_tb2.sel[0] mux_vams_tb2.sel[0] digital logic )
+( net mux_vams_tb2.I2.out[0] mux_vams_tb2.sel[0] digital logic )
+( net mux_vams_tb2.I0.sel[0] mux_vams_tb2.sel[0] digital logic )
+
+( net mux_vams_tb2.I0.sync mux_vams_tb2.I0.sync digital logic )
+
+( net mux_vams_tb2.dec[1] mux_vams_tb2.dec[1] analog/mixed electrical )
+( net mux_vams_tb2.I2.in[1] mux_vams_tb2.dec[1] digital/mixed logic )
+
+( net mux_vams_tb2.dec[0] mux_vams_tb2.dec[0] analog/mixed electrical )
+( net mux_vams_tb2.I2.in[0] mux_vams_tb2.dec[0] digital/mixed logic )
+
+( net mux_vams_tb2.en mux_vams_tb2.en analog/mixed electrical )
+( net mux_vams_tb2.I2.enable mux_vams_tb2.en digital/mixed logic )
+
+( net cds_globals.\gnd!  cds_globals.\gnd!  analog electrical )
+
+( connect
+   connectLib.E2L_2:module
+   mux_vams_tb2.en
+   electrical
+   analog
+   (
+    ( mux_vams_tb2.I2.enable logic digital )
+   )
+   "connect E2L_2 merged"
+   ( (vsup 1.8) (vthi 1.2) (vtlo 0.6) (tr 2e-10) )
+)
+( connect
+   connectLib.E2L_2:module
+   mux_vams_tb2.dec[1]
+   electrical
+   analog
+   (
+    ( mux_vams_tb2.I2.in[1] logic digital )
+   )
+   "connect E2L_2 merged"
+   ( (vsup 1.8) (vthi 1.2) (vtlo 0.6) (tr 2e-10) )
+)
+( connect
+   connectLib.E2L_2:module
+   mux_vams_tb2.dec[0]
+   electrical
+   analog
+   (
+    ( mux_vams_tb2.I2.in[0] logic digital )
+   )
+   "connect E2L_2 merged"
+   ( (vsup 1.8) (vthi 1.2) (vtlo 0.6) (tr 2e-10) )
+)
+(instance mux_vams_tb2.I0 mixed)
+(instance mux_vams_tb2.I2 digital)
+(instance mux_vams_tb2.V1 analog)
+(instance mux_vams_tb2.V0 analog)
+(instance mux_vams_tb2.V8 analog)
+(instance mux_vams_tb2.V7 analog)
+(instance mux_vams_tb2.V6 analog)
+(instance mux_vams_tb2.V5 analog)
+(instance mux_vams_tb2.V4 analog)
+(instance mux_vams_tb2.C0 analog)
+(instance mux_vams_tb2 mixed)
+(instance cds_globals analog)

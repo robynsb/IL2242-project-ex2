@@ -1,0 +1,7 @@
+    R4 (net8 ampout) resistor r=50k
+    R3 (net6 ampout) resistor r=400k
+    R2 (net5 ampout) resistor r=200k
+    R1 (IN_AN net3) resistor r=100k
+    R0 (net4 ampout) resistor r=100k
+ends core_example
+// End of subcircuit definition.

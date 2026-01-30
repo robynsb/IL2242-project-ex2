@@ -1,0 +1,15 @@
+// VerilogA for VERILOG_TUT, resistor1, veriloga
+
+`include "constants.vams"
+`include "disciplines.vams"
+
+module resistor1(t1, t2);
+electrical t1, t2;
+
+parameter real r=1;
+
+analog begin
+	V(t1,t2) <+ r*I(t1,t2);
+end
+
+endmodule

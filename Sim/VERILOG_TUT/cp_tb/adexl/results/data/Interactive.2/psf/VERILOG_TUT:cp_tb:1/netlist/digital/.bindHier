@@ -1,0 +1,4 @@
+("VERILOG_TUT" "cp_tb" "schematic" "schematic") nil
+("analogLib" "vpulse" "spectre" "spectre") nil
+("VERILOG_TUT" "cp" "verilogams" "verilogams") nil
+("analogLib" "cap" "spectre" "spectre") nil

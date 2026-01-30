@@ -1,0 +1,3 @@
+("VERILOG_TUT" "core_example" "schematic" nil) 2
+("VERILOG_TUT" "stimulus_tb" "schematic" nil) 3
+("VERILOG_TUT" "opamp1" "schematic" nil) 1

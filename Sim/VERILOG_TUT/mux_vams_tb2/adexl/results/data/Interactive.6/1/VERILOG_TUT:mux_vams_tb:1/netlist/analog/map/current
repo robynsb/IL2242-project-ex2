@@ -1,0 +1,18 @@
+( ( nil
+  version "2.1"
+  mapType "incremental"
+  blockName "mux_vams_tb2"
+  repList "spectre spice pspice verilog verilogams behavioral functional systemVerilog schematic veriloga vhdl vhdlams wreal"
+  stopList "spectre"
+  globalList "gnd!"
+  hierDelim "."
+  netlistDir "/home/saul/projects/FIL3601/Sim/VERILOG_TUT/mux_vams_tb2/adexl/results/data/Interactive.6/1/VERILOG_TUT:mux_vams_tb:1/netlist/analog"
+ )
+( net
+( "gnd!" "0" )
+ )
+( model
+( "VERILOG_TUT/mux_vams_tb2/schematic" "mux_vams_tb2" )
+ )
+( "mux_vams_tb2" "ihnl/cds0/map" )
+ )

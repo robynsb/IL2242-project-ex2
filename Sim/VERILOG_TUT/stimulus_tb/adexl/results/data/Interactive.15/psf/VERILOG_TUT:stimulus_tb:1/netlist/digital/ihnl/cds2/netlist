@@ -1,0 +1,28 @@
+// Library - VERILOG_TUT, Cell - stimulus_tb, View - schematic
+// LAST TIME SAVED: Jan 28 08:20:16 2026
+// NETLIST TIME: Jan 28 09:41:49 2026
+`timescale 1ns / 1ps 
+
+`worklib VERILOG_TUT
+`view schematic
+
+(* cds_ams_schematic *) 
+(* dfII_lib="VERILOG_TUT", dfII_cell="stimulus_tb", dfII_view="schematic", worklib_name="VERILOG_TUT", view_name="schematic", last_save_time="Jan 28 08:20:16 2026" *)
+
+module stimulus_tb ();
+
+// Buses in the design
+
+wire  [5:0]  OUT_DIG;
+
+wire  [1:0]  dec;
+
+
+stimulus I0 ( .enable(enable), .clk(clk), .dec(dec));
+
+core_example I5 ( .GND(cds_globals.\gnd! ), .GNDA(cds_globals.\gnd! ), 
+    .VDD(VDD), .VDDA(VDDA), .OUT_DIG(OUT_DIG[5:0]), .VREF(net4), 
+    .SEL(dec[1:0]), .IN_AN(net2), .ENABLE(enable), .CLK(clk), 
+    .BIAS(net1));
+
+endmodule

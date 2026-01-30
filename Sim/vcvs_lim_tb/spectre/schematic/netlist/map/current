@@ -1,0 +1,18 @@
+( ( nil
+  version "2.1"
+  mapType "incremental"
+  blockName "vcvs_lim_tb"
+  repList "spectre cmos_sch cmos.sch schematic veriloga"
+  stopList "spectre"
+  globalList "gnd!"
+  hierDelim "."
+  netlistDir "/home/saul/projects/FIL3601/Sim/vcvs_lim_tb/spectre/schematic/netlist"
+ )
+( net
+( "gnd!" "0" )
+ )
+( model
+( "VERILOG_TUT/vcvs_lim_tb/schematic" "vcvs_lim_tb" )
+ )
+( "vcvs_lim_tb" "ihnl/cds0/map" )
+ )

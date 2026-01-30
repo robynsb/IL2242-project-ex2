@@ -1,0 +1,8 @@
+Begin Incremental Netlisting Jan 24 22:45:29 2026
+WARNING (OSSHNL-159): The primitive, 'VERILOG_TUT/opamp1/veriloga1', has been
+updated since the last netlisting session
+in this current run directory.
+Therefore, re-netlisting all cell views where
+this primitive is instantiated.
+
+End netlisting Jan 24 22:45:29 2026

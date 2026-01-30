@@ -1,0 +1,8 @@
+Begin Incremental Netlisting Jan 24 22:06:54 2026
+WARNING (OSSHNL-335): Design configuration has changed since last netlisting
+session in this run
+directory. Netlist(s) from last session cannot be reused for
+incremental
+netlisting. Therefore, re-netlisting the design.
+
+End netlisting Jan 24 22:06:54 2026

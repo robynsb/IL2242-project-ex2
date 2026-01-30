@@ -1,0 +1,48 @@
+
+// Library name: DAY7
+// Cell name: diff_pair_single_ended_model
+// View name: schematic
+I24 (net12 net12 0) MOS_AC gm=gm4 rds=rds4 cgb=cgb4 cgs=cgs4 cgd=cgd4 \
+        cdb=cdb4 cds=cds4
+I23 (VOUT4P net12 0) MOS_AC gm=gm4 rds=rds4 cgb=cgb4 cgs=cgs4 cgd=cgd4 \
+        cdb=cdb4 cds=cds4
+I20 (net12 net10 S3) MOS_AC gm=gm1 rds=rds1 cgb=cgb1 cgs=cgs1 cgd=cgd1 \
+        cdb=cdb1 cds=cds1
+I18 (VOUT4P net11 S3) MOS_AC gm=gm1 rds=rds1 cgb=cgb1 cgs=cgs1 cgd=cgd1 \
+        cdb=cdb1 cds=cds1
+I12 (net4 net7 S3) MOS_AC gm=gm1 rds=rds1 cgb=cgb1 cgs=cgs1 cgd=cgd1 \
+        cdb=cdb1 cds=cds1
+I10 (VOUT3P net1 S3) MOS_AC gm=gm1 rds=rds1 cgb=cgb1 cgs=cgs1 cgd=cgd1 \
+        cdb=cdb1 cds=cds1
+I6 (0 net5 S2) MOS_AC gm=gm1 rds=rds1 cgb=cgb1 cgs=cgs1 cgd=cgd1 cdb=cdb1 \
+        cds=cds1
+I4 (VOUT2P net6 S2) MOS_AC gm=gm1 rds=rds1 cgb=cgb1 cgs=cgs1 cgd=cgd1 \
+        cdb=cdb1 cds=cds1
+I2 (VOUT1N net3 S1) MOS_AC gm=gm1 rds=rds1 cgb=cgb1 cgs=cgs1 cgd=cgd1 \
+        cdb=cdb1 cds=cds1
+I0 (VOUT1P net2 S1) MOS_AC gm=gm1 rds=rds1 cgb=cgb1 cgs=cgs1 cgd=cgd1 \
+        cdb=cdb1 cds=cds1
+V9 (net14 0) vsource mag=500.0m type=sine
+V8 (0 net8) vsource mag=500.0m type=sine
+V7 (0 net11) vsource mag=500.0m type=sine
+V6 (net10 0) vsource mag=500.0m type=sine
+V5 (0 net1) vsource mag=500.0m type=sine
+V4 (net7 0) vsource mag=500.0m type=sine
+V3 (0 net6) vsource mag=500.0m type=sine
+V2 (net5 0) vsource mag=500.0m type=sine
+V1 (0 net3) vsource mag=500.0m type=sine
+V0 (net2 0) vsource mag=500.0m type=sine
+F0 (0 VOUT3P) cccs gain=1 probe=IPRB0
+IPRB0 (0 net4) iprobe
+R6 (0 VOUT5) resistor r=rds4
+R4 (net9 0) resistor r=rds4
+R5 (0 VOUT5) resistor r=rds1
+R0 (S1 0) resistor r=100M
+C6 (0 VOUT5) capacitor c=cgd4 +cdb4
+C5 (0 VOUT5) capacitor c=cdb1
+C4 (0 VOUT5) capacitor c=cds1
+C3 (net14 net8) capacitor c=cgb1/2
+C2 (net8 VOUT5) capacitor c=cgd1
+C1 (net14 0) capacitor c=cgd1
+C0 (net14 net8) capacitor c=cgs1/2
+G0 (0 VOUT5 net14 net8) vccs gm=gm1

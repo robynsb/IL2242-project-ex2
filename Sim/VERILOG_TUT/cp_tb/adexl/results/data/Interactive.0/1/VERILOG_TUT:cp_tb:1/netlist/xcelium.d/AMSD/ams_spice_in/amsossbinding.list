@@ -1,0 +1,4 @@
+designtop="VERILOG_TUT.cp_tb:schematic"
+cell="cp" lib="VERILOG_TUT" view="verilogams" 
+cell="capacitor" view="analogtext" 
+cell="vsource" view="analogtext" 

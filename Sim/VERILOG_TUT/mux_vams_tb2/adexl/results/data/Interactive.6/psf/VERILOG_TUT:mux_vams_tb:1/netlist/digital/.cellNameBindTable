@@ -1,0 +1,5 @@
+("VERILOG_TUT" "dec_2_4" "functional") "dec_2_4"
+("analogLib" "vpulse" "spectre") "vsource"
+("analogLib" "cap" "spectre") "capacitor"
+("VERILOG_TUT" "mux_vams" "verilogams") "mux_vams"
+("analogLib" "vdc" "spectre") "vsource"

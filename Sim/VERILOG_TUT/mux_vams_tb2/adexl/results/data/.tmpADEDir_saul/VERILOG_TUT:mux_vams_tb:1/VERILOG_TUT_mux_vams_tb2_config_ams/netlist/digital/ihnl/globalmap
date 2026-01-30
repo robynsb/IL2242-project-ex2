@@ -1,0 +1,11 @@
+CADENCE IHNL04120
+$model
+VERILOG_TUT/mux_vams_tb2/schematic VERILOG_TUT/mux_vams_tb2/schematic/schematic/VERILOG_TUT_mux_vams_tb2_config/1 mux_vams_tb2
+$endmodel
+$net
+gnd! cds_globals.\gnd! 
+$endnet
+$param
+temperature cds_globals.\temperature 
+T cds_globals.T
+$endparam

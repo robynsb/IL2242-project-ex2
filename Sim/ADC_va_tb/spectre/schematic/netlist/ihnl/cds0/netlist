@@ -1,0 +1,9 @@
+
+// Library name: VERILOG_TUT
+// Cell name: ADC_va_tb
+// View name: schematic
+I0 (out\<5\> out\<4\> out\<3\> out\<2\> out\<1\> out\<0\> in clk) ADC_va \
+        vh=1.8 tt=1e-07
+V0 (clk 0) vsource type=pulse val0=0 val1=1.8 period=1u delay=500.0n \
+        rise=1n fall=1n width=500.0n
+V1 (in 0) vsource dc=500.0m type=sine ampl=500.0m freq=10K

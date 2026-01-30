@@ -1,0 +1,20 @@
+( ( nil
+  version "2.1"
+  mapType "incremental"
+  blockName "stimulus_tb"
+  repList "spectre spice pspice verilog verilogams behavioral functional systemVerilog schematic veriloga vhdl vhdlams wreal"
+  stopList "spectre"
+  globalList "gnd!"
+  hierDelim "."
+  netlistDir "/home/saul/projects/FIL3601/Sim/VERILOG_TUT/stimulus_tb/adexl/results/data/Interactive.18/1/VERILOG_TUT:stimulus_tb:1/netlist/analog"
+ )
+( net
+( "gnd!" "0" )
+ )
+( model
+( "VERILOG_TUT/stimulus_tb/schematic" "stimulus_tb" )
+( "VERILOG_TUT/core_example/schematic" "core_example" )
+ )
+( "stimulus_tb" "ihnl/cds1/map" )
+( "core_example" "ihnl/cds0/map" )
+ )

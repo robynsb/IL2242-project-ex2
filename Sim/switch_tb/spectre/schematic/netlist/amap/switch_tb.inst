@@ -1,0 +1,6 @@
+HEADER
+"PSFversion" "1.00"
+"C0n" "analogLib_cap_spectre"
+"V0n" "analogLib_vsin_spectre"
+"I2n" "VERILOG_TUT_switch_veriloga"
+"V1n" "analogLib_vpulse_spectre"

@@ -1,0 +1,8 @@
+
+// Library name: VERILOG_TUT
+// Cell name: ADC_vams_tb
+// View name: schematic
+// Inherited view list: schematic
+V0 (clk 0) vsource type=pulse val0=0 val1=1.8 period=1u delay=500.0n \
+        rise=1n fall=1n width=500.0n
+V1 (in 0) vsource dc=500.0m type=sine ampl=500.0m freq=10K

@@ -1,0 +1,104 @@
+Begin Netlisting Jan 28 08:26:01 2026
+INFO (VLOGNET-60): The stimulus name mapped table will not be printed in the
+
+"/home/saul/projects/FIL3601/Sim/VERILOG_TUT/stimulus_tb/adexl/results/data/Interactive.14/1/VERILOG_TUT:stimulus_tb:1/netlist/digital/testfixture.verilog"
+file. To print the stimulus name mapped table, set
+
+simVerilogPrintStimulusNameMappingTable = t either in CIW or the .simrc file
+
+before invoking Verilog netlister.
+ 
+INFO (VLOGNET-62): Database internal net names will be printed for floating
+instance ports. To prevent 
+them from being printed, set
+simVerilogProcessNullPorts = t either in CIW or 
+the .simrc file.
+ 
+INFO (VLOGNET-64): All cellviews in the design will be printed in the Netlist
+Configuration list. 
+If you want to print only those cellviews that need to be
+re-netlisted in the 
+list, set simVerilogIncrementalNetlistConfigList = t either
+in CIW or the 
+.simrc file.
+ 
+INFO (VLOGNET-68): The initial state of stimulus of all inout pins is set to
+"z". To get inout 
+pins with initial state of "0", set
+hnlVerilogIOInitStimulusStr = "0" 
+either in CIW or the .simrc file.
+ 
+WARNING (OSSHNL-941): Failed to open the sameCellNamesInMultipleLibs file
+'/home/saul/projects/FIL3601/Sim/VERILOG_TUT/stimulus_tb/adexl/results/data/Interactive.0/1/VERILOG_TUT:stimulus_tb:1/netlist/digital/ihnl/sameCellNamesInMultipleLibs', in the append mode.
+Ensure that you have the write permission for the
+mentioned file.
+
+INFO (AMS-2150): Generating the 'changedVarsSummary' file in the 'netlist'
+directory. This file prints the values of the netlister control variables, which
+are different from their default values. To disable the file creation, type
+'envSetVal("ams.netlisterOpts" "print_control_vars" 'boolean nil )' in the
+'.cdsinit' file.
+
+INFO (VLOGNET-117): Re-netlisting the entire design.
+
+INFO (VLOGNET-118): Using connection by name (explicit connections) for all
+stopping and 
+non-stopping cells.
+ 
+WARNING (VLOGNET-110): The cell 'VERILOG_TUT/stimulus_tb/schematic' has no
+ports. Make sure that this was the intended 
+design.
+ 
+INFO (VLOGNET-126): ---------- Beginning netlist configuration information
+----------
+
+
+
+LIB NAME                    CELL NAME                   VIEW NAME           
+NOTE             
+---------                   ---------                   ---------           
+----             
+
+VERILOG_TUT                 stimulus                    verilogams          
+*Stopping View*  
+VERILOG_TUT                 dec_2_4                     functional          
+*Stopping View*  
+PRIMLIB                     mosvc                       spectre             
+*Stopping View*  
+PRIMLIB                     nel                         spectre             
+*Stopping View*  
+PRIMLIB                     cmm5t                       spectre             
+*Stopping View*  
+PRIMLIB                     rpp1k1_3                    spectre             
+*Stopping View*  
+PRIMLIB                     pel                         spectre             
+*Stopping View*  
+VERILOG_TUT                 ADC_vams                    verilogams          
+*Stopping View*  
+VERILOG_TUT                 switch                      veriloga            
+*Stopping View*  
+analogLib                   res                         spectre             
+*Stopping View*  
+analogLib                   vdc                         spectre             
+*Stopping View*  
+analogLib                   idc                         spectre             
+*Stopping View*  
+analogLib                   vsin                        spectre             
+*Stopping View*  
+analogLib                   cap                         spectre             
+*Stopping View*  
+VERILOG_TUT                 stimulus_tb                 schematic               
+             
+VERILOG_TUT                 core_example                schematic               
+             
+VERILOG_TUT                 opamp1                      schematic               
+             
+
+---------- End of netlist configuration information   ----------
+WARNING (OSSHNL-941): Failed to open the sameCellNamesInMultipleLibs file
+'/home/saul/projects/FIL3601/Sim/VERILOG_TUT/stimulus_tb/adexl/results/data/Interactive.0/1/VERILOG_TUT:stimulus_tb:1/netlist/digital/ihnl/sameCellNamesInMultipleLibs', in the append mode.
+Ensure that you have the write permission for the
+mentioned file.
+
+Running netlist assembly..
+End netlisting Jan 28 08:26:07 2026

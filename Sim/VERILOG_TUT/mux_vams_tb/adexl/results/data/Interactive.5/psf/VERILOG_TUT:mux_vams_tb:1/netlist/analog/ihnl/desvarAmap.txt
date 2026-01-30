@@ -1,0 +1,2 @@
+desvar,*T,*T,*1u
+desvar,*temperature,*temperature,*27

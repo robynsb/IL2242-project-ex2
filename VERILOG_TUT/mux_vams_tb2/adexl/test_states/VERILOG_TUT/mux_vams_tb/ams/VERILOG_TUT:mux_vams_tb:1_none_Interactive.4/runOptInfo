@@ -1,0 +1,20 @@
+snapShotBaseName "mySnapShot"
+runSimOnly (t)
+saveAllSnapShots nil
+saveStartTime ""
+snapshot ""
+pbsrEnableButton nil
+snapShotNameTimeUnit "us"
+saveTimeInterval ""
+compileVAAsVAMS (nil)
+runElabOnly (t nil)
+runOpts "Batch (normal)"
+strobeTime ""
+snapshotPrefix ""
+maxNumSnapShots 4
+snapshotSaveMode "Time points"
+runCompOnly (t nil)
+saveTimes ""
+restartFlag (nil)
+cleanSnapShot (nil)
+saveStopTime ""

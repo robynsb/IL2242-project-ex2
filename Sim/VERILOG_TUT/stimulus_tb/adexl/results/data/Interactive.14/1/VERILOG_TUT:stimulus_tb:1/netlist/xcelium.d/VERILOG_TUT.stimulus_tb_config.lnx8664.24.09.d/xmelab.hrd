@@ -1,0 +1,38 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
+-timescale
+1ns/1ns
+-DISCIPLINE
+logic
+-DELAY_MODE
+None
+-NOVITALACCL
+-ACCESS
+r
+-AMSPARTINFO
+../psf/partition.info
+-RNM_PARTINFO
+-MODELINCDIR
+/home/saul/projects/FIL3601/
+-SPECTRE_ARGS
+"-ahdllibdir /home/saul/projects/FIL3601/Sim/VERILOG_TUT/stimulus_tb/adexl/results/data/Interactive.14/sharedData/CDS/ahdl/input.ahdlSimDB"
+-SPECTRE_ARGS
++logstatus
+-AMSCONNRULES
+ConnRules_18V_full_fast
+
+VERILOG_TUT.stimulus_tb:schematic
+
+cds_globals
+-AMSCOMPILEFILE
+"file:/home/saul/projects/FIL3601/VERILOG_TUT/switch/veriloga/veriloga.va ftype:va lib:VERILOG_TUT cell:switch view:veriloga"
+-AMSCOMPILEFILE
+"file:/home/saul/projects/FIL3601/VERILOG_TUT/dec_2_4/functional/verilog.v lib:VERILOG_TUT cell:dec_2_4 view:functional"
+-AMSCOMPILEFILE
+"file:/home/saul/projects/FIL3601/VERILOG_TUT/ADC_vams/verilogams/verilog.vams lib:VERILOG_TUT cell:ADC_vams view:verilogams"
+-AMSCOMPILEFILE
+"file:/home/saul/projects/FIL3601/VERILOG_TUT/stimulus/verilogams/verilog.vams lib:VERILOG_TUT cell:stimulus view:verilogams"
+-SPECTRE_ARGS
++aps

@@ -1,0 +1,16 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
+-INCDIR
+/home/saul/projects/FIL3601/
+-VTIMESCALE
+1ns/1ns
+-MODELINCDIR
+/home/saul/projects/FIL3601/
+-DEFINE
+CDS_SELECT_CRS
+-DEFINE
+CONNRULES_18V_FULL_FAST
+-SNAPSHOT
+VERILOG_TUT.cp_tb:config

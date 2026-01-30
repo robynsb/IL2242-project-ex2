@@ -1,0 +1,32 @@
+// VerilogA for VERILOG_TUT, vcvs, veriloga
+
+`include "constants.vams"
+`include "disciplines.vams"
+
+module vcvs_lim(pout, nout, pin, nin);
+electrical pout, nout, pin, nin;
+
+parameter real gain=1;
+parameter real vmin = 0;
+parameter real vmax = 3.3;
+
+real aux = 0;
+
+analog begin
+
+
+	aux = gain*V(pin,nin);
+
+	if (aux > vmax) begin
+		aux = vmax;
+	end else if (aux < vmin) begin
+		aux = vmin;
+	end
+
+	V(pout,nout) <+ aux;
+
+end
+
+endmodule
+
+

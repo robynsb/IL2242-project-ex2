@@ -1,0 +1,4 @@
+
+ahdl_include "/home/saul/projects/FIL3601/VERILOG_TUT/switch/veriloga/veriloga.va"  -skeletonbus "VERILOG_TUT.switch:veriloga" -nclibdir "./xcelium.d/AMSD/ahdl_in" -dont_optimize_vars 
+
+ahdl_include "/home/saul/projects/FIL3601/VERILOG_TUT/opamp1/veriloga1/veriloga.va"  -skeletonbus "VERILOG_TUT.opamp1:veriloga1" -nclibdir "./xcelium.d/AMSD/ahdl_in" -dont_optimize_vars 

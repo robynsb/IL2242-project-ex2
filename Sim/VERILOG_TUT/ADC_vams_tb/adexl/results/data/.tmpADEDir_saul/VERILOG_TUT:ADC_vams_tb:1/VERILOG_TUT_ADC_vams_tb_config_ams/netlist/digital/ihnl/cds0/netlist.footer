@@ -1,0 +1,4 @@
+
+ADC_vams I2 ( .out(out), .clk(clk), .in(in));
+
+endmodule

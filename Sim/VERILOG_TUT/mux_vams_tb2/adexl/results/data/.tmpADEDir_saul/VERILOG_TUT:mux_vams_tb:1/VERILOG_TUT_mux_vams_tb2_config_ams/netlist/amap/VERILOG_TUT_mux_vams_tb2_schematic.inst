@@ -1,0 +1,7 @@
+HEADER
+"PSFversion" "1.00"
+"I2n" "VERILOG_TUT_dec_2_4_functional"
+"I0n" "VERILOG_TUT_mux_vams_verilogams"
+"V4n V5n V6n V7n V8n" "analogLib_vdc_spectre"
+"V0n V1n" "analogLib_vpulse_spectre"
+"C0n" "analogLib_cap_spectre"

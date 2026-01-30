@@ -1,0 +1,15 @@
+netMap,*stimulus_tb,*dec<1>,*dec[1]
+netMap,*stimulus_tb,*dec<0>,*dec[0]
+netMap,*stimulus_tb,*OUT_DIG<5>,*OUT_DIG[5]
+netMap,*stimulus_tb,*OUT_DIG<4>,*OUT_DIG[4]
+netMap,*stimulus_tb,*OUT_DIG<3>,*OUT_DIG[3]
+netMap,*stimulus_tb,*OUT_DIG<2>,*OUT_DIG[2]
+netMap,*stimulus_tb,*OUT_DIG<1>,*OUT_DIG[1]
+netMap,*stimulus_tb,*OUT_DIG<0>,*OUT_DIG[0]
+netMap,*stimulus_tb,*gnd!,*cds_globals.\gnd! 
+instMap,*stimulus_tb,*I0,*I0
+instMaster,*stimulus_tb,*I0,*VERILOG_TUT_stimulus_verilogams
+instMap,*stimulus_tb,*I5,*I5
+instMaster,*stimulus_tb,*I5,*VERILOG_TUT_core_example_schematic
+cellMap,*stimulus_tb,*stimulus_tb,*VERILOG_TUT,*schematic
+topMap,*stimulus_tb

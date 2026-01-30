@@ -1,14 +1,14 @@
-\# Program start time:     UTC 2025.11.22 17:49:43.137
-\# Local time: UTC (UTC+00:00) 2025.11.22 17:49:43.137
+\# Program start time:     UTC 2026.01.23 20:28:15.506
+\# Local time: UTC (UTC+00:00) 2026.01.23 20:28:15.506
 \o Program:		@(#)$CDS: virtuoso version 6.1.8-64b 09/03/2024 19:11 (sjfhw316) $
 \o Hierarchy:		/opt/tools/cadence/installs/IC618/tools.lnx86/dfII/
 \o Sub version:		sub-version  IC6.1.8-64b.500.36  (64-bit addresses)
-\# Command line:	/opt/tools/cadence/installs/IC618/tools.lnx86/dfII/bin/64bit/virtuoso -noautostart -mpssession virtuosoEEUL48Ii08RxP6yEgdARKL_84669 -mpshost 35961@edatools -davinciService DaVinciService_84872_1763833780 -log /home/saul/projects/FIL3601/logs_saul/logs1/Job0.log5 -licenseLockFileName /home/saul/projects/FIL3601/.tmp_saul/.edatools_84872 -interactiveA -interactiveE -interactiveRTT -nostdin -nographE -axlChildIdFlag 0
+\# Command line:	/opt/tools/cadence/installs/IC618/tools.lnx86/dfII/bin/64bit/virtuoso -noautostart -mpssession virtuosoEeUMoZuolo17d7zc0iTN5J_498707 -mpshost 54303@edatools -davinciService DaVinciService_498910_1769200087 -log /home/saul/projects/FIL3601/logs_saul/logs1/Job0.log5 -licenseLockFileName /home/saul/projects/FIL3601/.tmp_saul/.edatools_498910 -interactiveA -interactiveE -interactiveRTT -nostdin -nographE -axlChildIdFlag 0
 \# Host name (type):	edatools (x86_64)
-\# Operating system:	Linux 6.10.14-linuxkit #1 SMP PREEMPT_DYNAMIC Tue Oct 14 07:34:37 UTC 2025
+\# Operating system:	Linux 6.14.0-37-generic #37~24.04.1-Ubuntu SMP PREEMPT_DYNAMIC Thu Nov 20 10:25:38 UTC 2
 \# Linux /etc/issue:	\S
 \# Linux /etc/issue:	Kernel \r on an \m
-\# X display name (WxH):	:739 (1024x868)
+\# X display name (WxH):	:1550 (1024x868)
 \# Available geometry:			TL(0:0) BR(1023:867)
 \# X server:			The X.Org Foundation
 \# Depth of Visual (Root):	24 (24)
@@ -18,20 +18,20 @@
 \# 			current id 0x0, current max 0x1ffffa (2097146)
 \# Max data seg size:	     unlimited
 \# Max process size:	     unlimited
-\# Initial sbrk value:	        979 MB
-\# Available memory:	     21,863 MB
-\# System memory:	     28,093 MB
-\# Maximum memory size:	     27,235 MB
-\# Max mem available:	     21,983 MB
-\# Initial memory used:	        120 MB
-\#        process size:	      1,677 MB
+\# Initial sbrk value:	      1,338 MB
+\# Available memory:	     57,760 MB
+\# System memory:	     72,240 MB
+\# Maximum memory size:	     71,021 MB
+\# Max mem available:	     57,879 MB
+\# Initial memory used:	        119 MB
+\#        process size:	      1,676 MB
 \# Thread usage limits (effective/default):	maxthreads 4294967295/4294967295 maxload 16.00/16.00
 \# Qt version:		5.9.1
 \# Window Manager:	other
 \# User Name:		saul
 \o Working Directory:	edatools:/home/saul/projects/FIL3601
-\# Process Id:		85687
-\# Container Id:	EEUL48Ii08RxP6yEgdARKL
+\# Process Id:		501043
+\# Container Id:	EeUMoZuolo17d7zc0iTN5J
 \o 
 \o COPYRIGHT (C) 1992-2024  CADENCE DESIGN SYSTEMS INC.  ALL RIGHTS RESERVED.
 \o           (C) 1992-2024  UNIX SYSTEMS Laboratories INC.,
@@ -53,6 +53,8 @@
 \o Loading pte2.cxt 
 \o Loading xlUI.cxt 
 \o Loading auCore.cxt 
+\o Loading dal.cxt 
+\o Loading awv.cxt 
 \o Loading vhdl.cxt 
 \o Loading seismic.cxt 
 \o Loading ci.cxt 
@@ -60,8 +62,6 @@
 \o Loading oasis.cxt 
 \o Loading analog.cxt 
 \o Loading asimenv.cxt 
-\o Loading dal.cxt 
-\o Loading awv.cxt 
 \o Loading socket.cxt 
 \o Loading par.cxt 
 \o Loading alvs.cxt 
@@ -75,13 +75,13 @@
 \o Loading cpf.cxt 
 \o Loading cli.cxt 
 \o Loading lp.cxt 
-\o INFO (ELI-00302) Connecting to parent process (session=virtuosoEEUL48Ii08RxP6yEgdARKL_84669, host=35961@edatools). Connection mode is ICRP. Total timeout is 180 seconds. Connection timeout is 90 seconds.
+\o INFO (ELI-00302) Connecting to parent process (session=virtuosoEeUMoZuolo17d7zc0iTN5J_498707, host=54303@edatools). Connection mode is ICRP. Total timeout is 180 seconds. Connection timeout is 90 seconds.
 \o INFO (ELI-00303) Step 1: Connecting to parent. Time spent is 0 seconds.
-\o INFO (ELI-00304) The registration of the child 85687 within 90 seconds is being processed...
+\o INFO (ELI-00304) The registration of the child 501043 within 90 seconds is being processed...
 \o INFO (ELI-00305) The result of registration is true. Time spent is 0 seconds.
 \o INFO (ELI-00308) The connection has ended. Result is true. Total time spent is 0 seconds.
-\# [17:49:43.512481] Configured Lic search path (22.01-s002): 3000@lic08.ug.kth.se
-\# Memory report: using         273 MB, process size 1,960 MB at UTC 2025.11.22 17:49:46.204
+\# [20:28:15.512401] Configured Lic search path (22.01-s002): 3000@lic08.ug.kth.se
+\# Memory report: using         272 MB, process size 1,960 MB at UTC 2026.01.23 20:28:17.049
 \o Loading .cdsinit for the XH018 X-Fab XKit.
 \o     LOAD xh018_1143 SPECIFIC CALL-BACK ROUTINES
 \o     LOAD ALL AVAILABLE P-CELL FUNCTIONS
@@ -112,7 +112,6 @@
 \o Loading msgHandler.cxt 
 \o Loading AMSOSS.cxt 
 \o Loading AMS.cxt 
-\# Memory report: using         374 MB, process size 2,062 MB at UTC 2025.11.22 17:49:47.155
 \o  --> Finished setting the required PDK definitions
 \o  --> Setting the recommended EDA tool defaults...
 \o  --> Finished setting the recommended EDA tool defaults
@@ -124,7 +123,8 @@
 \w *WARNING* could not load font "-*-courier-medium-r-*-*-12-*", using font "fixed"
 \# Loading perfDiag...
 \# (PerfDiag): Set GDB path to environment variable 'gdbPath' (gdb).
-\# Performance Diagnostic tool is installed. You can access PerfDiag from CIW Tools or use the shell command 'cdsPerfDiag -p 85687' to open it when Virtuoso freezes.
+\# Memory report: using         377 MB, process size 2,067 MB at UTC 2026.01.23 20:28:18.064
+\# Performance Diagnostic tool is installed. You can access PerfDiag from CIW Tools or use the shell command 'cdsPerfDiag -p 501043' to open it when Virtuoso freezes.
 \# (PerfDiag): Use backtrace from GLIBC.
 \w *WARNING* _perfPstackCheck: Cannot find pstack/gstack. Please setup PATH environment variable to pstack/gstack executable.
 \o     LOAD GENERIC "X-KIT" SKILL CONTEXT "./.xkit/setup/x_all/cadence/xenv/skill/context6/xkit.cxt" 
@@ -139,122 +139,6 @@
 \o                              setenv CUSTOM_SKILL_PATH /path/to/my/skill/LoadMySkills.il
 \o  loading default key binding 
 \o  -> END LOAD ".cdsinit" FILE
-\# Available memory:         21,511 MB at UTC 2025.11.22 17:49:53.615
-\# Memory report: Maximum memory size now 21,906 MB at UTC 2025.11.22 17:49:53.615
-\# Thread usage report: 22 active threads, active load 1.40 at UTC 2025.11.22 17:49:53.615
-\o Loading vqp.cxt 
-\o Loading hdlPkg.cxt 
-\o 
-\o 
-\o *Info*    Configuring the session ...
-\o 
-\o Loading simui.cxt 
-\o 	Library      = LAB3
-\o 	Cell         = Shunt
-\o 	View         = schematic
-\o 	Simulator    = spectre
-\o 	State Path   = $AXL_SETUPDB_DIR/test_states
-\o 	State Name   = Af_none_Interactive.63
-\o 	Results DB   = /home/saul/projects/FIL3601/LAB3/Shunt/adexl/results/data/Interactive.63.rdb
-\o 	Results Dir  = /home/saul/projects/FIL3601/Sim/LAB3/Shunt/adexl/results/data/Interactive.63/1/Af
-\o 	Results Loc  = /home/saul/projects/FIL3601/Sim/LAB3/Shunt/adexl/results/data
-\o 	Project Dir  = /home/saul/projects/FIL3601/Sim
-\o 	Setup DB loc = /home/saul/projects/FIL3601/LAB3/Shunt/adexl
-\o 	File Encoding = 0
-\o 
-\o 
-\o WARNING (ADE-7017): The Spectre run mode needs to be 'batch' when EM/IR analysis is enabled. Automatically setting the run mode to 'batch'.
-\o 
-\o *Info*    The auto suspension is disabled.
-\o 
-\o Loading monte.cxt 
-\o 
-\o 
-\o 
-\o 
-\o 
-\o *Info*    Run start for Point ID (0 1) on testbench [ Af ].
-\o 
-\o Resetting statistical vars
-\o 
-\o *Info*    Setting parameter values ...
-\o 
-\o Setting var IS = "1"
-\o Setting var IT = "0"
-\o Setting var cdb1 = "160f"
-\o Setting var cdb2 = "36.3f"
-\o Setting var cds1 = "46.01f"
-\o Setting var cds2 = "0"
-\o Setting var cgb1 = "160.37f"
-\o Setting var cgb2 = "36.3f"
-\o Setting var cgd1 = "26.40f"
-\o Setting var cgd2 = "25.6f"
-\o Setting var cgs1 = "112.78f"
-\o Setting var cgs2 = "28.61f"
-\o Setting var gm1 = "0.227m"
-\o Setting var gm2 = "0.2291m"
-\o Setting var rds1 = "23893065.17"
-\o Setting var rds2 = "200823"
-\o Setting var temperature = "27"
-\o Setting temp(T) = 27
-\o 
-\o *Info*    Netlist Directory =
-\o           /home/saul/projects/FIL3601/Sim/LAB3/Shunt/adexl/results/data/Interactive.63/1/Af/netlist
-\o 
-\o 
-\o *Info*    Data Directory    =
-\o           /home/saul/projects/FIL3601/Sim/LAB3/Shunt/adexl/results/data/Interactive.63/1/Af
-\o 
-\o 
-\o *Info*    Creating Netlist for Point ID (0 1)
-\o 
-\o generate netlist...
-\o Loading hnlInit.cxt 
-\o Loading seCore.cxt 
-\o function ansCdlCompPrim redefined
-\o function ansCdlCompPrim redefined
-\# [17:49:57.385666] Periodic Lic check successful
-\# [17:49:57.385667] Feature usage summary:
-\o Begin Incremental Netlisting Nov 22 17:49:57 2025
-\o End netlisting Nov 22 17:49:57 2025
-\o 
-\o 	The netlist is up to date.
-\o 	Time taken to compare the design with netlist:   0.0s
-\o       ...successful.
-\o compose simulator input file...
-\o       ...successful.
-\o 
-\o *Info*    Running simulation on testbench [ Af ] for Point ID (0 1).
-\o 
-\o Delete psf data in /home/saul/projects/FIL3601/Sim/LAB3/Shunt/adexl/results/data/Interactive.63/1/Af/psf.
-\o compose simulator input file...
-\o       ...successful.
-\o start simulator if needed...
-\o       ...successful.
-\o simulate...
-\o To view the simulator output, right-click on the test name, result 
-\o name, or any value in the "Results" tab of the Outputs section and 
-\o choose "Output Log" menu option.
-\o Loading paraplot.cxt 
-\o INFO (ADE-3071): Simulation completed successfully.
-\o reading simulation data...
-\o       ...successful.
-\o *Info*    Client has finished evaluating ... 
-\o 
-\o 
-\o *Info*    Run complete for Point ID (0 1) on testbench [ Af ].
-\o 
-\o 
-\o 
-\o 
-\o 
-\# Memory report: Maximum memory size now 20,854 MB at UTC 2025.11.22 17:50:03.615
-\# Memory report: Maximum memory size now 20,413 MB at UTC 2025.11.22 17:53:23.616
-\o Simulation design variables differ from those on the cellView,
-\o they have been saved in the file "/tmp/saved-design-variables".
-\o To save future changes, copy variables to cellView before exiting.
-\# Lic Summary:
-\# [17:55:12.116979] Cdslmd servers:3000@lic08.ug.kth.se
-\# [17:55:12.117400] Feature usage summary:
-\# Memory report: on exit            458 MB, process size 2,261 MB at UTC 2025.11.22 17:55:12.641
-\# Memory report: peak usage         458 MB, process size 2,261 MB
+\# Available memory:         57,502 MB at UTC 2026.01.23 20:28:25.552
+\# Memory report: Maximum memory size now 57,898 MB at UTC 2026.01.23 20:28:25.552
+\# Thread usage report: 22 active threads, active load 1.40 at UTC 2026.01.23 20:28:25.553

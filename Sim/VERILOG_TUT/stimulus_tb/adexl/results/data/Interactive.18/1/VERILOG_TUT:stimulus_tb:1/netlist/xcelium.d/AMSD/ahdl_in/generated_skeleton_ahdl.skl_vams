@@ -1,0 +1,225 @@
+
+`include "constants.vams"
+nature Current
+  access = I;
+  units = "A";
+  abstol = 1e-12;
+  idt_nature = Charge;
+endnature
+
+
+nature Charge
+  access = Q;
+  units = "coul";
+  abstol = 1e-14;
+  ddt_nature = Current;
+endnature
+
+
+nature Voltage
+  access = V;
+  units = "V";
+  abstol = 1e-06;
+  idt_nature = Flux;
+endnature
+
+
+nature Flux
+  access = Phi;
+  units = "Wb";
+  abstol = 1e-09;
+  ddt_nature = Voltage;
+endnature
+
+
+nature Magneto_Motive_Force
+  access = MMF;
+  units = "A*turn";
+  abstol = 1e-12;
+endnature
+
+
+nature Temperature
+  access = Temp;
+  units = "C";
+  abstol = 0.0001;
+endnature
+
+
+nature Power
+  access = Pwr;
+  units = "W";
+  abstol = 1e-09;
+endnature
+
+
+nature Position
+  access = Pos;
+  units = "m";
+  abstol = 1e-06;
+  ddt_nature = Velocity;
+endnature
+
+
+nature Velocity
+  access = Vel;
+  units = "m/s";
+  abstol = 1e-06;
+  idt_nature = Position;
+  ddt_nature = Acceleration;
+endnature
+
+
+nature Acceleration
+  access = Acc;
+  units = "m/s^2";
+  abstol = 1e-06;
+  idt_nature = Velocity;
+  ddt_nature = Impulse;
+endnature
+
+
+nature Impulse
+  access = Imp;
+  units = "m/s^3";
+  abstol = 1e-06;
+  idt_nature = Acceleration;
+endnature
+
+
+nature Force
+  access = F;
+  units = "N";
+  abstol = 1e-06;
+endnature
+
+
+nature Angle
+  access = Theta;
+  units = "rads";
+  abstol = 1e-06;
+  ddt_nature = Angular_Velocity;
+endnature
+
+
+nature Angular_Velocity
+  access = Omega;
+  units = "rads/s";
+  abstol = 1e-06;
+  idt_nature = Angle;
+  ddt_nature = Angular_Acceleration;
+endnature
+
+
+nature Angular_Acceleration
+  access = Alpha;
+  units = "rads/s^2";
+  abstol = 1e-06;
+  idt_nature = Angular_Velocity;
+endnature
+
+
+nature Angular_Force
+  access = Tau;
+  units = "N*m";
+  abstol = 1e-06;
+endnature
+
+
+discipline logic
+  domain discrete;
+enddiscipline
+
+
+discipline ddiscrete
+  domain discrete;
+enddiscipline
+
+
+discipline electrical
+  potential Voltage;
+  flow Current;
+enddiscipline
+
+
+discipline voltage
+  potential Voltage;
+enddiscipline
+
+
+discipline current
+  potential Current;
+enddiscipline
+
+
+discipline magnetic
+  potential Magneto_Motive_Force;
+  flow Flux;
+enddiscipline
+
+
+discipline thermal
+  potential Temperature;
+  flow Power;
+enddiscipline
+
+
+discipline kinematic
+  potential Position;
+  flow Force;
+enddiscipline
+
+
+discipline kinematic_v
+  potential Velocity;
+  flow Force;
+enddiscipline
+
+
+discipline rotational
+  potential Angle;
+  flow Angular_Force;
+enddiscipline
+
+
+discipline rotational_omega
+  potential Angular_Velocity;
+  flow Angular_Force;
+enddiscipline
+
+
+`worklib \VERILOG_TUT
+`view veriloga
+(* ahdlskeleton, sourcefile="/home/saul/projects/FIL3601/VERILOG_TUT/switch/veriloga/veriloga.va" *)
+module switch(vp, vn, vctrlp, vctrln);
+ input vctrlp, vctrln;
+inout vp, vn;
+electrical vp, vn, vctrlp, vctrln;
+parameter real vth = 0.9;
+parameter real ron = 10.0;
+parameter real roff = 100000000.0;
+parameter real td = 0.0;
+parameter real tt = 1e-10;
+
+endmodule
+
+`worklib \VERILOG_TUT
+`view veriloga1
+(* ahdlskeleton, sourcefile="/home/saul/projects/FIL3601/VERILOG_TUT/opamp1/veriloga1/veriloga.va" *)
+module opamp1(OUT, GNDA, VDDA, BIAS, INN, INP);
+ output OUT;
+inout GNDA;
+inout VDDA;
+input BIAS;
+input INN;
+input INP;
+electrical OUT;
+electrical GNDA;
+electrical VDDA;
+electrical BIAS;
+electrical INN;
+electrical INP;
+parameter real gain = 1000;
+parameter real sigin_offset = 0;
+
+endmodule

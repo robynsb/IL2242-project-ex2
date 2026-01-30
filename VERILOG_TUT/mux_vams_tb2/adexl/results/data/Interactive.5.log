@@ -1,0 +1,14 @@
+Starting Single Run, Sweeps and Corners...
+
+Current time: Mon Jan 26 06:58:14 2026 
+Best design point: 1
+Design specs: 
+	VERILOG_TUT:mux_vams_tb:1	corner	Nominal - 
+Design parameters: 
+	T		1u
+
+Interactive.5
+Number of points completed: 1
+Number of simulation errors: 0
+Interactive.5 completed. 
+Current time: Mon Jan 26 06:58:33 2026 

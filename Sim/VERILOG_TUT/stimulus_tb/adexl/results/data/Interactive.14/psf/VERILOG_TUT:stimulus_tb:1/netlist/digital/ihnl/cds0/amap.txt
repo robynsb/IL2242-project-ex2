@@ -1,0 +1,2 @@
+netMap,*opamp1,*gnd!,*cds_globals.\gnd! 
+cellMap,*opamp1,*opamp1,*VERILOG_TUT,*schematic

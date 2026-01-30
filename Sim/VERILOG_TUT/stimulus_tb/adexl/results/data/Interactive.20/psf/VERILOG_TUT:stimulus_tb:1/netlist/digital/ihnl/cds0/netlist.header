@@ -1,0 +1,23 @@
+// Library - VERILOG_TUT, Cell - core_example, View - schematic
+// LAST TIME SAVED: Jan 28 10:19:21 2026
+// NETLIST TIME: Jan 30 14:15:22 2026
+`timescale 1ns / 1ps 
+
+`worklib VERILOG_TUT
+`view schematic
+
+(* cds_ams_schematic *) 
+(* dfII_lib="VERILOG_TUT", dfII_cell="core_example", dfII_view="schematic", worklib_name="VERILOG_TUT", view_name="schematic", last_save_time="Jan 28 10:19:21 2026" *)
+
+module core_example (BIAS, CLK, ENABLE, GND, GNDA, IN_AN, OUT_DIG, SEL, 
+    VDD, VDDA, VREF);
+
+inout  BIAS, CLK, ENABLE, GND, GNDA, IN_AN, VDD, VDDA, VREF;
+
+inout [5:0]  OUT_DIG;
+inout [1:0]  SEL;
+
+// Buses in the design
+
+wire  [3:0]  DEC;
+

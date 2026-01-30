@@ -1,0 +1,17 @@
+// -----------------------------------------------------------------------------
+// (c) Copyright 2010 Cadence Design Systems, Inc. All rights reserved worldwide.
+// -----------------------------------------------------------------------------
+
+
+// Binding AMSD Control Block for config VERILOG_TUT.cp_tb:config
+// Created On: Jan 23 20:37:06 2026
+// NOTE      : DO NOT change this system generated file.
+
+amsd {
+	config designtop="VERILOG_TUT.cp_tb:schematic"
+
+	config cell="cp" lib="VERILOG_TUT" view="verilogams"
+	config cell="capacitor" view="analogtext"
+	config cell="vsource" view="analogtext"
+
+ }

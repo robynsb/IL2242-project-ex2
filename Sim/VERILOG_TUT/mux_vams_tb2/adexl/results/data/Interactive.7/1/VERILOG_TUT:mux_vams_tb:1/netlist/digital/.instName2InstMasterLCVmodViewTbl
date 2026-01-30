@@ -1,0 +1,8 @@
+("mux_vams_tb2" "V4") ("analogLib" "vdc" "spectre" "spectre" "VERILOG_TUT" "mux_vams_tb2" "schematic")
+("mux_vams_tb2" "V8") ("analogLib" "vdc" "spectre" "spectre" "VERILOG_TUT" "mux_vams_tb2" "schematic")
+("mux_vams_tb2" "V0") ("analogLib" "vpulse" "spectre" "spectre" "VERILOG_TUT" "mux_vams_tb2" "schematic")
+("mux_vams_tb2" "V5") ("analogLib" "vdc" "spectre" "spectre" "VERILOG_TUT" "mux_vams_tb2" "schematic")
+("mux_vams_tb2" "V7") ("analogLib" "vdc" "spectre" "spectre" "VERILOG_TUT" "mux_vams_tb2" "schematic")
+("mux_vams_tb2" "V1") ("analogLib" "vpulse" "spectre" "spectre" "VERILOG_TUT" "mux_vams_tb2" "schematic")
+("mux_vams_tb2" "C0") ("analogLib" "cap" "spectre" "spectre" "VERILOG_TUT" "mux_vams_tb2" "schematic")
+("mux_vams_tb2" "V6") ("analogLib" "vdc" "spectre" "spectre" "VERILOG_TUT" "mux_vams_tb2" "schematic")

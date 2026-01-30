@@ -1,0 +1,6 @@
+HEADER
+"PSFversion" "1.00"
+"I0n" "VERILOG_TUT_DAC_va_veriloga"
+"V2n V0n" "analogLib_vdc_spectre"
+"R1n R0n" "analogLib_res_spectre"
+"V10n V11n V12n V13n V14n V15n V16n V1n" "analogLib_vpulse_spectre"

@@ -1,0 +1,22 @@
+//Verilog-AMS HDL for "VERILOG_TUT", "cp" "verilogams"
+
+`include "constants.vams"
+`include "disciplines.vams"
+
+module cp (out, u, d);
+output out; electrical out;
+input u, d; logic u, d;
+reg sync = 0;
+
+always @(u or d)
+    sync <= !sync;
+
+analog begin
+    @(posedge sync or negedge sync)
+        ;
+    I(out) <+ 10u*(transition(d, 0, 1n) - transition(u, 0, 1n));
+end
+
+endmodule
+
+

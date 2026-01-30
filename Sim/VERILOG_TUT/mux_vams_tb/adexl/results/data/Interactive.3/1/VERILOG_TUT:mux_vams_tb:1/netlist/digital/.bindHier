@@ -1,0 +1,5 @@
+("analogLib" "vpulse" "spectre" "spectre") nil
+("analogLib" "cap" "spectre" "spectre") nil
+("VERILOG_TUT" "mux_vams" "verilogams" "verilogams") nil
+("analogLib" "vdc" "spectre" "spectre") nil
+("VERILOG_TUT" "mux_vams_tb" "schematic" "schematic") nil

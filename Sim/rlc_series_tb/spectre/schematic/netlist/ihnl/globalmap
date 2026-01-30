@@ -1,0 +1,9 @@
+CADENCE IHNL11140
+$model
+VERILOG_TUT/rlc_series_tb/schematic rlc_series_tb
+$endmodel
+$net
+gnd! 0
+$endnet
+$param
+$endparam

@@ -1,0 +1,7 @@
+// Generated for: spectre
+// Design Netlist Generated on: Jan 28 08:22:49 2026
+// Design library name: VERILOG_TUT
+// Design cell name: stimulus_tb
+// Design view name: config
+simulator lang=spectre binding=vlog  
+global 0

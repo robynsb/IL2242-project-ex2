@@ -1,0 +1,4 @@
+
+cp I0 ( .out(out), .d(d), .u(u));
+
+endmodule

@@ -1,0 +1,38 @@
+Begin Netlisting Jan 26 06:51:24 2026
+INFO (VLOGNET-60): The stimulus name mapped table will not be printed in the
+
+"/home/saul/projects/FIL3601/Sim/VERILOG_TUT/mux_vams_tb/adexl/results/data/Interactive.2/1/VERILOG_TUT:mux_vams_tb:1/netlist/digital/testfixture.verilog"
+file. To print the stimulus name mapped table, set
+
+simVerilogPrintStimulusNameMappingTable = t either in CIW or the .simrc file
+
+before invoking Verilog netlister.
+ 
+INFO (VLOGNET-62): Database internal net names will be printed for floating
+instance ports. To prevent 
+them from being printed, set
+simVerilogProcessNullPorts = t either in CIW or 
+the .simrc file.
+ 
+INFO (VLOGNET-64): All cellviews in the design will be printed in the Netlist
+Configuration list. 
+If you want to print only those cellviews that need to be
+re-netlisted in the 
+list, set simVerilogIncrementalNetlistConfigList = t either
+in CIW or the 
+.simrc file.
+ 
+INFO (VLOGNET-68): The initial state of stimulus of all inout pins is set to
+"z". To get inout 
+pins with initial state of "0", set
+hnlVerilogIOInitStimulusStr = "0" 
+either in CIW or the .simrc file.
+ 
+
+
+*ERROR*: Error encountered while registering text designs in the configuration.
+	Refer to the following messages and correct the errors.
+xmvlog: *E,EXPMPA (/home/saul/projects/FIL3601/VERILOG_TUT/mux_vams/verilogams/verilog.vams,25|8): expecting the keyword 'module', 'macromodule' or 'primitive'[A.1].
+xrun: *E,VLGERR: An error occurred during parsing.  Review the log file for errors with the code *E and fix those identified problems to proceed.  Exiting with code (status 1).
+
+

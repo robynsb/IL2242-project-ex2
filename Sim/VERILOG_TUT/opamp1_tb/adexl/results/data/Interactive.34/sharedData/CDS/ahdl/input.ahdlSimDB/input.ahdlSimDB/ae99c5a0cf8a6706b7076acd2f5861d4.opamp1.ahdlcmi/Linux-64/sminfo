@@ -1,0 +1,9 @@
+18841635
+244259
+opamp1_DcFuncDerLoad.c 0 17295
+opamp1_DcFuncLoad.c 17295 14245
+opamp1_OpPointCalc.c 31540 13323
+opamp1_TranFuncDerLoad.c 44863 18489
+opamp1_TranFuncLoad.c 63352 14944
+opamp1_cmi_c.c 78296 119198
+opamp1_func.c 197494 38573

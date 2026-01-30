@@ -1,0 +1,24 @@
+
+dec_2_4 I1 ( .out(DEC), .enable(ENABLE), .in(SEL));
+
+opamp1 #( .slew_rate(500000), .vsoft(0.2), .rout(80), .iin_max(0.0001), .rin(1e+06) 
+    , .vin_offset(0), .freq_unitygain(1e+06), .ibias(0), .gain(835000) ) 
+     I2 ( .GNDA(GNDA), .VDDA(VDDA), .OUT(ampout), .BIAS(BIAS), 
+    .INN(net3), .INP(VREF));
+
+ADC_vams #( .fullscale(1.8) ) I3 ( .out(OUT_DIG), .clk(CLK), 
+    .in(ampout));
+
+switch #( .roff(1e+08), .td(0), .tt(1e-10), .vth(0.9), .ron(10) )  I6 ( 
+    .vn(net8), .vp(net3), .vctrln(GNDA), .vctrlp(DEC[0]));
+
+switch #( .roff(1e+08), .td(0), .tt(1e-10), .vth(0.9), .ron(10) )  I5 ( 
+    .vn(net6), .vp(net3), .vctrln(GNDA), .vctrlp(DEC[3]));
+
+switch #( .roff(1e+08), .td(0), .tt(1e-10), .vth(0.9), .ron(10) )  I0 ( 
+    .vn(net5), .vp(net3), .vctrln(GNDA), .vctrlp(DEC[2]));
+
+switch #( .roff(1e+08), .td(0), .tt(1e-10), .vth(0.9), .ron(10) )  I4 ( 
+    .vn(net4), .vp(net3), .vctrln(GNDA), .vctrlp(DEC[1]));
+
+endmodule

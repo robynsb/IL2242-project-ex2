@@ -1,0 +1,25 @@
+
+// Library name: VERILOG_TUT
+// Cell name: core_example
+// View name: schematic
+// Inherited view list: schematic
+subckt core_example
+    R4 (net8 ampout) resistor r=50k
+    R3 (net6 ampout) resistor r=400k
+    R2 (net5 ampout) resistor r=200k
+    R1 (IN_AN net3) resistor r=100k
+    R0 (net4 ampout) resistor r=100k
+ends core_example
+// End of subcircuit definition.
+
+// Library name: VERILOG_TUT
+// Cell name: stimulus_tb
+// View name: schematic
+// Inherited view list: schematic
+I5 core_example
+V3 (net4 0) vsource dc=900.0m type=dc
+V1 (VDD 0) vsource dc=1.8 type=dc
+V0 (VDDA 0) vsource dc=1.8 type=dc
+I9 (0 net1) isource dc=1u type=dc
+V2 (VIN 0) vsource type=sine ampl=100m freq=2K
+C0 (VIN net2) capacitor c=10u

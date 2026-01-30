@@ -1,0 +1,7 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
+-AMSBIND
+-AMSCOMPILEFILE
+"file:/home/saul/projects/FIL3601/VERILOG_TUT/ADC_vams/verilogams/verilog.vams lib:VERILOG_TUT cell:ADC_vams view:verilogams"

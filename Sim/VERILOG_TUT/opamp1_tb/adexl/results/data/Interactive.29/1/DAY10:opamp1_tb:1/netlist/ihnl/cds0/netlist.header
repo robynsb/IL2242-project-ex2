@@ -1,0 +1,7 @@
+
+// Library name: VERILOG_TUT
+// Cell name: opamp1
+// View name: schematic
+// Inherited view list: spectre spice pspice verilog verilogams behavioral
+// functional systemVerilog schematic veriloga vhdl vhdlams wreal
+subckt opamp1 BIAS GNDA INN INP OUT VDDA

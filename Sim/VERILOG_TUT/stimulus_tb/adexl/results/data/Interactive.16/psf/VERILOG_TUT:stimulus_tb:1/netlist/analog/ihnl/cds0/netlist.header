@@ -1,0 +1,6 @@
+
+// Library name: VERILOG_TUT
+// Cell name: opamp1
+// View name: schematic
+// Inherited view list: schematic
+subckt opamp1

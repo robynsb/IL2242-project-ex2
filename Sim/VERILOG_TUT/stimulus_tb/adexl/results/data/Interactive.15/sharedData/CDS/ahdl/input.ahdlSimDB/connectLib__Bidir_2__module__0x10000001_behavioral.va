@@ -1,0 +1,311 @@
+`include "constants.vams"
+
+nature Power
+  access = Pwr;
+  units = "W";
+  abstol = 1e-09;
+endnature
+
+
+nature Position
+  access = Pos;
+  units = "m";
+  abstol = 1e-06;
+  ddt_nature = Velocity;
+endnature
+
+
+nature Angular_Acceleration
+  access = Alpha;
+  units = "rads/s^2";
+  abstol = 1e-06;
+  idt_nature = Angular_Velocity;
+endnature
+
+
+nature Temperature
+  access = Temp;
+  units = "C";
+  abstol = 0.0001;
+endnature
+
+
+nature Velocity
+  access = Vel;
+  units = "m/s";
+  abstol = 1e-06;
+  idt_nature = Position;
+  ddt_nature = Acceleration;
+endnature
+
+
+nature Acceleration
+  access = Acc;
+  units = "m/s^2";
+  abstol = 1e-06;
+  idt_nature = Velocity;
+  ddt_nature = Impulse;
+endnature
+
+
+nature Flux
+  access = Phi;
+  units = "Wb";
+  abstol = 1e-09;
+  ddt_nature = Voltage;
+endnature
+
+
+nature Charge
+  access = Q;
+  units = "coul";
+  abstol = 1e-14;
+  ddt_nature = Current;
+endnature
+
+
+nature Impulse
+  access = Imp;
+  units = "m/s^3";
+  abstol = 1e-06;
+  idt_nature = Acceleration;
+endnature
+
+
+nature Voltage
+  access = V;
+  units = "V";
+  abstol = 1e-06;
+  idt_nature = Flux;
+endnature
+
+
+nature Angular_Force
+  access = Tau;
+  units = "N*m";
+  abstol = 1e-06;
+endnature
+
+
+nature Magneto_Motive_Force
+  access = MMF;
+  units = "A*turn";
+  abstol = 1e-12;
+endnature
+
+
+nature Force
+  access = F;
+  units = "N";
+  abstol = 1e-06;
+endnature
+
+
+nature Angular_Velocity
+  access = Omega;
+  units = "rads/s";
+  abstol = 1e-06;
+  idt_nature = Angle;
+  ddt_nature = Angular_Acceleration;
+endnature
+
+
+nature Current
+  access = I;
+  units = "A";
+  abstol = 1e-12;
+  idt_nature = Charge;
+endnature
+
+
+nature Angle
+  access = Theta;
+  units = "rads";
+  abstol = 1e-06;
+  ddt_nature = Angular_Velocity;
+endnature
+
+
+discipline kinematic_v
+  domain continuous;
+  potential Velocity;
+  flow Force;
+enddiscipline
+
+
+discipline rotational_omega
+  domain continuous;
+  potential Angular_Velocity;
+  flow Angular_Force;
+enddiscipline
+
+
+discipline electrical
+  domain continuous;
+  potential Voltage;
+  flow Current;
+enddiscipline
+
+
+discipline rotational
+  domain continuous;
+  potential Angle;
+  flow Angular_Force;
+enddiscipline
+
+
+discipline kinematic
+  domain continuous;
+  potential Position;
+  flow Force;
+enddiscipline
+
+
+discipline voltage
+  domain continuous;
+  potential Voltage;
+enddiscipline
+
+
+discipline magnetic
+  domain continuous;
+  potential Magneto_Motive_Force;
+  flow Flux;
+enddiscipline
+
+
+discipline thermal
+  domain continuous;
+  potential Temperature;
+  flow Power;
+enddiscipline
+
+
+discipline current
+  domain continuous;
+  potential Current;
+enddiscipline
+
+(* vams_to_va="/opt/tools/cadence/install/XCELIUM2409/tools.lnx86/affirma_ams/etc/connect_lib/Bidir_2.vams" *)
+(* ams_ie *)
+
+module connectLib__Bidir_2__module__0x10000001_behavioral(Aout);
+ //L=79
+parameter real vsup = 1.8;
+//L=80
+parameter real vlo = 0;
+//L=81
+parameter real vhi = (vlo+vsup);
+//L=82
+parameter real vthi = (vsup/1.5);
+//L=83
+parameter real vtlo = (vthi/2);
+//L=84
+parameter real vx = vlo;
+//L=85
+parameter real tr = 2e-10;
+//L=86
+parameter real tf = tr;
+//L=87
+parameter real ttol_t = ((tr+tf)/20);
+//L=88
+parameter real tdelay = 0;
+//L=89
+parameter real tdeltran_fall = tdelay;
+//L=90
+parameter real rhi = 200;
+//L=91
+parameter real rlo = rhi;
+//L=92
+parameter real rz = 10000000.0;
+//L=93
+parameter real rx = (10*(rlo+rhi));
+//L=94
+parameter real txdel = (4*tr);
+//L=95
+parameter real ttol_c = (tr/4);
+//L=96
+parameter real vtol = (vsup/12);
+//L=97
+parameter real vtlox = (vtlo+vtol);
+//L=98
+parameter real vthix = (vthi-vtol);
+//L=99
+parameter integer debug = 0;
+//L=100
+parameter real vinlimit = ((vsup*4)/3);
+//L=102
+parameter real r_SUPPLY = (((((rhi > rlo)?rlo:rhi)/2.5) < 4)?(((rhi > rlo)?rlo:rhi)/2.5):4);
+//L=103
+parameter real r_STRONG = ((rhi+rlo)/2);
+//L=104
+parameter real r_PULL = 1500.0;
+//L=105
+parameter real r_LARGE = 9000.0;
+//L=106
+parameter real r_WEAK = 55000.0;
+//L=107
+parameter real r_MEDIUM = 320000.0;
+//L=108
+parameter real r_SMALL = 1900000.0;
+//L=111
+parameter integer enable_highz = 0;
+//L=112
+parameter real duration = 5e-09;
+//L=115
+parameter integer nox = 0;
+//L=116
+parameter integer enable_x = (!nox);
+//L=117
+localparam integer has_delay = (((tdelay+tdeltran_fall) > 0)?1:0);
+//L=76
+electrical Aout;
+//L=122
+real rout;
+//L=122
+real vout;
+//L=126
+real highzState;
+//L=121
+(* digital="13" *) parameter real Vstate;
+//L=121
+(* digital="13" *) parameter real Rout;
+//L=125
+(* digital="13" *) parameter real tdelayvar;
+analog
+   begin
+//L=230
+    (rout = (transition(Rout, tdelayvar, tr, tf, ttol_t)));
+//L=231
+    (vout = (transition(Vstate, tdelayvar, tr, tf, ttol_t)));
+//L=232
+    if (((rhi == 0) || (rlo == 0))) //L=233
+    V(Aout)  <+ (vout*rout);
+ else //L=235
+    I(Aout)  <+ ((V(Aout) -vout)/rout);
+//L=236
+    (highzState = (transition(($dyn_highz(Aout, enable_highz)), 0, tr, tf)));
+  end
+analog
+//L=216
+  (above((0.5-highzState), ttol_c, vtol, enable_highz));
+analog
+//L=262
+  (above((V(Aout) -vinlimit), ttol_c, vtol, debug));
+analog
+//L=252
+  (above((V(Aout) -vtlox), ttol_c, vtol, enable_x));
+analog
+//L=250
+  (above((vthix-V(Aout) ), ttol_c, vtol, enable_x));
+analog
+//L=245
+  (above((vtlo-V(Aout) ), ttol_c, vtol));
+analog
+//L=240
+  (above((V(Aout) -vthi), ttol_c, vtol));
+analog
+//L=217
+  (above((highzState-0.5), ttol_c, vtol, enable_highz));
+
+endmodule

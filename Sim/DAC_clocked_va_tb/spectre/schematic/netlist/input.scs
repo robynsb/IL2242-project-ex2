@@ -1,0 +1,59 @@
+// Generated for: spectre
+// Generated on: Jan 30 13:34:23 2026
+// Design library name: VERILOG_TUT
+// Design cell name: DAC_clocked_va_tb
+// Design view name: schematic
+simulator lang=spectre
+global 0
+parameters T=1u
+include "/opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/config.scs" section=default
+include "/opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/param.scs" section=3s
+include "/opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/bip.scs" section=tm
+include "/opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/cap.scs" section=tm
+include "/opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/dio.scs" section=tm
+include "/opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/mos.scs" section=tm
+include "/opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/photo.scs" section=tm
+include "/opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/res.scs" section=tm
+
+// Library name: VERILOG_TUT
+// Cell name: DAC_clocked_va_tb
+// View name: schematic
+V2 (en 0) vsource dc=1.8 type=dc
+V0 (net4 0) vsource dc=1.8 type=dc
+R1 (out_p 0) resistor r=1K
+R0 (out_n 0) resistor r=1K
+V18 (clk 0) vsource type=pulse val0=0 val1=1.8 period=T delay=T/4 rise=1n \
+        fall=1n width=T/2
+V10 (in\<1\> 0) vsource type=pulse val0=0 val1=1.8 period=2*T delay=0 \
+        rise=1n fall=1n width=T
+V11 (in\<2\> 0) vsource type=pulse val0=0 val1=1.8 period=4*T delay=0 \
+        rise=1n fall=1n width=2*T
+V12 (in\<3\> 0) vsource type=pulse val0=0 val1=1.8 period=8*T delay=0 \
+        rise=1n fall=1n width=4*T
+V13 (in\<4\> 0) vsource type=pulse val0=0 val1=1.8 period=16*T delay=0 \
+        rise=1n fall=1n width=8*T
+V14 (in\<5\> 0) vsource type=pulse val0=0 val1=1.8 period=32*T delay=0 \
+        rise=1n fall=1n width=16*T
+V15 (in\<6\> 0) vsource type=pulse val0=0 val1=1.8 period=64*T delay=0 \
+        rise=1n fall=1n width=32*T
+V16 (in\<7\> 0) vsource type=pulse val0=0 val1=1.8 period=128*T delay=0 \
+        rise=1n fall=1n width=64*T
+V1 (in\<0\> 0) vsource type=pulse val0=0 val1=1.8 period=T delay=0 rise=1n \
+        fall=1n width=T/2
+I0 (out_p out_n in\<7\> in\<6\> in\<5\> in\<4\> in\<3\> in\<2\> in\<1\> \
+        in\<0\> clk en net4 0) DAC_clocked_va
+simulatorOptions options psfversion="1.4.0" reltol=1e-3 vabstol=1e-6 \
+    iabstol=1e-12 temp=27 tnom=27 scalem=1.0 scale=1.0 gmin=1e-12 rforce=1 \
+    maxnotes=5 maxwarns=5 digits=5 cols=80 pivrel=1e-3 \
+    sensfile="../psf/sens.output" checklimitdest=psf 
+tran tran stop=200u errpreset=liberal write="spectre.ic" \
+    writefinal="spectre.fc" annotate=status maxiters=5 
+finalTimeOP info what=oppoint where=rawfile
+modelParameter info what=models where=rawfile
+element info what=inst where=rawfile
+outputParameter info what=output where=rawfile
+designParamVals info what=parameters where=rawfile
+primitives info what=primitives where=rawfile
+subckts info what=subckts where=rawfile
+saveOptions options save=allpub
+ahdl_include "/home/saul/projects/FIL3601/VERILOG_TUT/DAC_clocked_va/veriloga/veriloga.va"

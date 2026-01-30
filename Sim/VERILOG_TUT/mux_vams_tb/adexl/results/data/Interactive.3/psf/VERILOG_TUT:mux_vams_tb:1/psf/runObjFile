@@ -1,0 +1,37 @@
+HEADER
+"PSFversion" "1.00"
+"Run Generator" "drlRun rev. 1.0"
+"Run Time Stamp" "Jan 26 06:54:33 2026"
+"date" "Jan 26 06:54:33 2026"
+"simulator" "ams"
+"netlistDir" "../netlist"
+"axlParamFlag" "true"
+ "externalSweepVariableCount" 1
+TYPE
+"runObject" STRUCT(
+"logName" ARRAY( * ) STRING *
+"parent" STRING *
+"sweepVariable" ARRAY( * ) STRING *
+) PROP( "key" "runObject" )
+VALUE
+"Root" "runObject" (
+("")
+""
+("T")
+)
+"T=1e-06" "runObject" (
+(
+"../../../1/VERILOG_TUT:mux_vams_tb:1/psf/logFile"
+"../../../1/VERILOG_TUT:mux_vams_tb:1/psf/artistLogFile"
+)
+"Root"
+()
+) PROP(
+"#maeCorner" "nom"
+ "#pointID" 1
+"netlistDir" "../../../1/VERILOG_TUT:mux_vams_tb:1/netlist"
+"dataDir" "../../../1/VERILOG_TUT:mux_vams_tb:1"
+ "T" 1.000000e-06
+)
+
+END

@@ -1,0 +1,7 @@
+// -----------------------------------------------------------------------------
+// (c) Copyright 2010 Cadence Design Systems, Inc. All rights reserved worldwide.
+// -----------------------------------------------------------------------------
+
+// HDL file for Lib - VERILOG_TUT ,Cell - cp, View - verilogams
+-amscompilefile "file:${IC_INVOKE_DIR}/VERILOG_TUT/cp/verilogams/verilog.vams lib:VERILOG_TUT cell:cp view:verilogams"
+

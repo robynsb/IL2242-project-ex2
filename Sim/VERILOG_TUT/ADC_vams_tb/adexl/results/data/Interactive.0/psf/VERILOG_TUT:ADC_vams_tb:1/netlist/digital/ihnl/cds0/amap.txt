@@ -1,0 +1,11 @@
+netMap,*ADC_vams_tb,*out<5>,*out[5]
+netMap,*ADC_vams_tb,*out<4>,*out[4]
+netMap,*ADC_vams_tb,*out<3>,*out[3]
+netMap,*ADC_vams_tb,*out<2>,*out[2]
+netMap,*ADC_vams_tb,*out<1>,*out[1]
+netMap,*ADC_vams_tb,*out<0>,*out[0]
+netMap,*ADC_vams_tb,*gnd!,*cds_globals.\gnd! 
+instMap,*ADC_vams_tb,*I2,*I2
+instMaster,*ADC_vams_tb,*I2,*VERILOG_TUT_ADC_vams_verilogams
+cellMap,*ADC_vams_tb,*ADC_vams_tb,*VERILOG_TUT,*schematic
+topMap,*ADC_vams_tb

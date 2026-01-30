@@ -1,0 +1,29 @@
+// VerilogA for VERILOG_TUT, adc, veriloga
+
+`include "constants.vams"
+`include "disciplines.vams"
+
+// 6-bit ADC
+
+module ADC_va(out, in, clk);
+output [5:0] out; input in, clk;
+electrical [5:0] out; electrical in, clk;
+parameter real vh = 1.8;
+parameter real vth = vh/2;
+parameter real tt = 100n from (0:inf);
+integer result;
+genvar i;
+
+analog begin
+    @(cross(V(clk) - vth, +1)) begin
+        //result = 64*(V(in)+1)/2; 
+		result = 64*V(in); // Normalized to 0-1V full-scale input
+        if (result > 63) result = 63;
+        else if (result < 0) result = 0;
+    end
+
+    for (i=0; i<6; i=i+1)
+        V(out[i]) <+ transition(result & (1<<i) ? vh : 0, 0, tt);
+end
+endmodule
+

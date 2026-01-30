@@ -1,14 +1,14 @@
-\# Program start time:     UTC 2025.11.22 17:49:58.710
-\# Local time: UTC (UTC+00:00) 2025.11.22 17:49:58.710
+\# Program start time:     UTC 2025.11.24 12:54:29.911
+\# Local time: UTC (UTC+00:00) 2025.11.24 12:54:29.911
 \o Program:		@(#)$CDS: virtuoso version 6.1.8-64b 09/03/2024 19:11 (sjfhw316) $
 \o Hierarchy:		/opt/tools/cadence/installs/IC618/tools.lnx86/dfII/
 \o Sub version:		sub-version  IC6.1.8-64b.500.36  (64-bit addresses)
-\# Command line:	/opt/tools/cadence/installs/IC618/tools.lnx86/dfII/bin/64bit/virtuoso -noautostart -mpssession virtuosoEEUL48Ii08RxP6yEgdARKL_84669 -mpshost 35961@edatools -davinciService DaVinciService_84872_1763833780 -log /home/saul/projects/FIL3601/logs_saul/logs1/Job3.log2 -licenseLockFileName /home/saul/projects/FIL3601/.tmp_saul/.edatools_84872 -interactiveA -interactiveE -interactiveRTT -nostdin -nographE -axlChildIdFlag 3
+\# Command line:	/opt/tools/cadence/installs/IC618/tools.lnx86/dfII/bin/64bit/virtuoso -noautostart -mpssession virtuosoE5T4q5NZQAigiOqLpdre9L_1285 -mpshost 44781@edatools -davinciService DaVinciService_1486_1763988849 -log /home/saul/projects/FIL3601/logs_saul/logs1/Job3.log2 -licenseLockFileName /home/saul/projects/FIL3601/.tmp_saul/.edatools_1486 -interactiveA -interactiveE -interactiveRTT -nostdin -nographE -axlChildIdFlag 3
 \# Host name (type):	edatools (x86_64)
 \# Operating system:	Linux 6.10.14-linuxkit #1 SMP PREEMPT_DYNAMIC Tue Oct 14 07:34:37 UTC 2025
 \# Linux /etc/issue:	\S
 \# Linux /etc/issue:	Kernel \r on an \m
-\# X display name (WxH):	:7542 (1024x868)
+\# X display name (WxH):	:8773 (1024x868)
 \# Available geometry:			TL(0:0) BR(1023:867)
 \# X server:			The X.Org Foundation
 \# Depth of Visual (Root):	24 (24)
@@ -18,11 +18,11 @@
 \# 			current id 0x0, current max 0x1ffffa (2097146)
 \# Max data seg size:	     unlimited
 \# Max process size:	     unlimited
-\# Initial sbrk value:	      1,221 MB
-\# Available memory:	     21,112 MB
+\# Initial sbrk value:	      1,285 MB
+\# Available memory:	     23,319 MB
 \# System memory:	     28,093 MB
-\# Maximum memory size:	     26,992 MB
-\# Max mem available:	     21,233 MB
+\# Maximum memory size:	     26,928 MB
+\# Max mem available:	     23,439 MB
 \# Initial memory used:	        120 MB
 \#        process size:	      1,677 MB
 \# Thread usage limits (effective/default):	maxthreads 4294967295/4294967295 maxload 16.00/16.00
@@ -30,8 +30,8 @@
 \# Window Manager:	other
 \# User Name:		saul
 \o Working Directory:	edatools:/home/saul/projects/FIL3601
-\# Process Id:		86129
-\# Container Id:	EEUL48Ii08RxP6yEgdARKL
+\# Process Id:		4715
+\# Container Id:	E5T4q5NZQAigiOqLpdre9L
 \o 
 \o COPYRIGHT (C) 1992-2024  CADENCE DESIGN SYSTEMS INC.  ALL RIGHTS RESERVED.
 \o           (C) 1992-2024  UNIX SYSTEMS Laboratories INC.,
@@ -68,6 +68,7 @@
 \o Loading caa.cxt 
 \o Loading amps.cxt 
 \o Loading adexlCore.cxt 
+\# Memory report: using         233 MB, process size 1,878 MB at UTC 2025.11.24 12:54:32.032
 \o Loading adexl.cxt 
 \o *Info*    Exporting services from client ... 
 \o 
@@ -75,13 +76,12 @@
 \o Loading cpf.cxt 
 \o Loading cli.cxt 
 \o Loading lp.cxt 
-\o INFO (ELI-00302) Connecting to parent process (session=virtuosoEEUL48Ii08RxP6yEgdARKL_84669, host=35961@edatools). Connection mode is ICRP. Total timeout is 180 seconds. Connection timeout is 90 seconds.
+\o INFO (ELI-00302) Connecting to parent process (session=virtuosoE5T4q5NZQAigiOqLpdre9L_1285, host=44781@edatools). Connection mode is ICRP. Total timeout is 180 seconds. Connection timeout is 90 seconds.
 \o INFO (ELI-00303) Step 1: Connecting to parent. Time spent is 0 seconds.
-\o INFO (ELI-00304) The registration of the child 86129 within 90 seconds is being processed...
+\o INFO (ELI-00304) The registration of the child 4715 within 90 seconds is being processed...
 \o INFO (ELI-00305) The result of registration is true. Time spent is 0 seconds.
 \o INFO (ELI-00308) The connection has ended. Result is true. Total time spent is 0 seconds.
-\# [17:49:58.512529] Configured Lic search path (22.01-s002): 3000@lic08.ug.kth.se
-\# Memory report: using         273 MB, process size 1,960 MB at UTC 2025.11.22 17:50:01.623
+\# [12:54:29.512441] Configured Lic search path (22.01-s002): 3000@lic08.ug.kth.se
 \o Loading .cdsinit for the XH018 X-Fab XKit.
 \o     LOAD xh018_1143 SPECIFIC CALL-BACK ROUTINES
 \o     LOAD ALL AVAILABLE P-CELL FUNCTIONS
@@ -103,6 +103,7 @@
 \o     GDSII OBJECT MAPPING FILE = "./.xkit/setup/xh018/cadence/PDK/TECH_XH018_1143/strmOutObjects.map"
 \o Use model setup from PDK...
 \o Loading spectrei.cxt 
+\# Memory report: using         343 MB, process size 2,030 MB at UTC 2025.11.24 12:54:33.211
 \o Loading devCheck.cxt 
 \o Loading relXpert.cxt 
 \o Loading vdsil.cxt 
@@ -123,8 +124,7 @@
 \w *WARNING* could not load font "-*-courier-medium-r-*-*-12-*", using font "fixed"
 \# Loading perfDiag...
 \# (PerfDiag): Set GDB path to environment variable 'gdbPath' (gdb).
-\# Memory report: using         377 MB, process size 2,067 MB at UTC 2025.11.22 17:50:03.145
-\# Performance Diagnostic tool is installed. You can access PerfDiag from CIW Tools or use the shell command 'cdsPerfDiag -p 86129' to open it when Virtuoso freezes.
+\# Performance Diagnostic tool is installed. You can access PerfDiag from CIW Tools or use the shell command 'cdsPerfDiag -p 4715' to open it when Virtuoso freezes.
 \# (PerfDiag): Use backtrace from GLIBC.
 \w *WARNING* _perfPstackCheck: Cannot find pstack/gstack. Please setup PATH environment variable to pstack/gstack executable.
 \o Loading vqp.cxt 
@@ -134,17 +134,17 @@
 \o *Info*    Configuring the session ...
 \o 
 \o Loading simui.cxt 
-\o 	Library      = LAB3
-\o 	Cell         = Shunt
+\o 	Library      = DAY7
+\o 	Cell         = ex1_small_signal_no_bias
 \o 	View         = schematic
 \o 	Simulator    = spectre
 \o 	State Path   = $AXL_SETUPDB_DIR/test_states
-\o 	State Name   = rootlocus_Af:1_state_Interactive.63
-\o 	Results DB   = /home/saul/projects/FIL3601/LAB3/Shunt/adexl/results/data/Interactive.63.rdb
-\o 	Results Dir  = /home/saul/projects/FIL3601/Sim/LAB3/Shunt/adexl/results/data/Interactive.63/1/rootlocus
-\o 	Results Loc  = /home/saul/projects/FIL3601/Sim/LAB3/Shunt/adexl/results/data
+\o 	State Name   = root_locus_Closed_loop:1_state_Interactive.83
+\o 	Results DB   = /home/saul/projects/FIL3601/DAY7/ex1_small_signal_no_bias/adexl/results/data/Interactive.83.rdb
+\o 	Results Dir  = /home/saul/projects/FIL3601/Sim/DAY7/ex1_small_signal_no_bias/adexl/results/data/Interactive.83/1/root_locus
+\o 	Results Loc  = /home/saul/projects/FIL3601/Sim/DAY7/ex1_small_signal_no_bias/adexl/results/data
 \o 	Project Dir  = /home/saul/projects/FIL3601/Sim
-\o 	Setup DB loc = /home/saul/projects/FIL3601/LAB3/Shunt/adexl
+\o 	Setup DB loc = /home/saul/projects/FIL3601/DAY7/ex1_small_signal_no_bias/adexl
 \o 	File Encoding = 0
 \o 
 \o 
@@ -170,37 +170,52 @@
 \o 
 \o 
 \o 
-\o *Info*    Run start for Point ID (0 1) on testbench [ rootlocus ].
+\o *Info*    Run start for Point ID (0 1) on testbench [ root_locus ].
 \o 
 \o Resetting statistical vars
 \o 
 \o *Info*    Setting parameter values ...
 \o 
-\o Setting var IS = "1"
 \o Setting var IT = "0"
-\o Setting var cdb1 = "160f"
-\o Setting var cdb2 = "36.3f"
-\o Setting var cds1 = "46.01f"
-\o Setting var cds2 = "0"
-\o Setting var cgb1 = "160.37f"
-\o Setting var cgb2 = "36.3f"
-\o Setting var cgd1 = "26.40f"
-\o Setting var cgd2 = "25.6f"
-\o Setting var cgs1 = "112.78f"
-\o Setting var cgs2 = "28.61f"
-\o Setting var gm1 = "0.227m"
-\o Setting var gm2 = "0.2291m"
-\o Setting var rds1 = "23893065.17"
-\o Setting var rds2 = "200823"
+\o Setting var VIN = "1"
+\o Setting var cdb1 = "32.99f"
+\o Setting var cdb2 = "9.65f"
+\o Setting var cdb3 = "79.52f"
+\o Setting var cdb4 = "66f"
+\o Setting var cds1 = "0.96f"
+\o Setting var cds2 = "0.02f"
+\o Setting var cds3 = "184.79f"
+\o Setting var cds4 = "0.77f"
+\o Setting var cgb1 = "35f"
+\o Setting var cgb2 = "3.61f"
+\o Setting var cgb3 = "84.34f"
+\o Setting var cgb4 = "178f"
+\o Setting var cgd1 = "13.2f"
+\o Setting var cgd2 = "3.2f"
+\o Setting var cgd3 = "13.22f"
+\o Setting var cgd4 = "25.65f"
+\o Setting var cgs1 = "14.9f"
+\o Setting var cgs2 = "26.9f"
+\o Setting var cgs3 = "372.5f"
+\o Setting var cgs4 = "317f"
+\o Setting var gm = "0.122m"
+\o Setting var gm1 = "0.122m"
+\o Setting var gm2 = "0.227m"
+\o Setting var gm3 = "0.319m"
+\o Setting var gm4 = "97u"
+\o Setting var rds1 = "4.068M"
+\o Setting var rds2 = "452599"
+\o Setting var rds3 = "13.043M"
+\o Setting var rds4 = "2.355M"
 \o Setting var temperature = "27"
 \o Setting temp(T) = 27
 \o 
 \o *Info*    Netlist Directory =
-\o           /home/saul/projects/FIL3601/Sim/LAB3/Shunt/adexl/results/data/Interactive.63/1/rootlocus/netlist
+\o           /home/saul/projects/FIL3601/Sim/DAY7/ex1_small_signal_no_bias/adexl/results/data/Interactive.83/1/root_locus/netlist
 \o 
 \o 
 \o *Info*    Data Directory    =
-\o           /home/saul/projects/FIL3601/Sim/LAB3/Shunt/adexl/results/data/Interactive.63/1/rootlocus
+\o           /home/saul/projects/FIL3601/Sim/DAY7/ex1_small_signal_no_bias/adexl/results/data/Interactive.83/1/root_locus
 \o 
 \o 
 \o *Info*    Creating Netlist for Point ID (0 1)
@@ -210,10 +225,10 @@
 \o Loading seCore.cxt 
 \o function ansCdlCompPrim redefined
 \o function ansCdlCompPrim redefined
-\# [17:50:04.300544] periodic Lic check successful
-\# [17:50:04.300546] Feature usage summary:
-\o Begin Incremental Netlisting Nov 22 17:50:04 2025
-\o End netlisting Nov 22 17:50:04 2025
+\# [12:54:35.035699] Periodic Lic check successful
+\# [12:54:35.035704] Feature usage summary:
+\o Begin Incremental Netlisting Nov 24 12:54:35 2025
+\o End netlisting Nov 24 12:54:35 2025
 \o 
 \o 	The netlist is up to date.
 \o 	Time taken to compare the design with netlist:   0.0s
@@ -221,10 +236,10 @@
 \o compose simulator input file...
 \o       ...successful.
 \o 
-\o *Info*    Running simulation on testbench [ rootlocus ] for Point ID
+\o *Info*    Running simulation on testbench [ root_locus ] for Point ID
 \o           (0 1).
 \o 
-\o Delete psf data in /home/saul/projects/FIL3601/Sim/LAB3/Shunt/adexl/results/data/Interactive.63/1/rootlocus/psf.
+\o Delete psf data in /home/saul/projects/FIL3601/Sim/DAY7/ex1_small_signal_no_bias/adexl/results/data/Interactive.83/1/root_locus/psf.
 \o compose simulator input file...
 \o       ...successful.
 \o start simulator if needed...
@@ -234,26 +249,143 @@
 \o name, or any value in the "Results" tab of the Outputs section and 
 \o choose "Output Log" menu option.
 \o Loading paraplot.cxt 
+\# Memory report: using         457 MB, process size 2,261 MB at UTC 2025.11.24 12:54:38.464
 \o INFO (ADE-3071): Simulation completed successfully.
 \o reading simulation data...
 \o       ...successful.
 \o *Info*    Client has finished evaluating ... 
 \o 
 \o 
-\o *Info*    Run complete for Point ID (0 1) on testbench [ rootlocus ].
+\o *Info*    Run complete for Point ID (0 1) on testbench [ root_locus ].
 \o 
 \o 
 \o 
 \o 
 \o 
-\# Available memory:         20,160 MB at UTC 2025.11.22 17:50:09.615
-\# Memory report: Maximum memory size now 20,618 MB at UTC 2025.11.22 17:50:09.615
-\# Thread usage report: 22 active threads, active load 1.40 at UTC 2025.11.22 17:50:09.615
+\# Available memory:         22,347 MB at UTC 2025.11.24 12:54:39.932
+\# Memory report: Maximum memory size now 22,807 MB at UTC 2025.11.24 12:54:39.932
+\# Thread usage report: 22 active threads, active load 1.40 at UTC 2025.11.24 12:54:39.932
 \o Simulation design variables differ from those on the cellView,
 \o they have been saved in the file "/tmp/saved-design-variables".
 \o To save future changes, copy variables to cellView before exiting.
-\# Lic Summary:
-\# [17:55:12.117121] Cdslmd servers:3000@lic08.ug.kth.se
-\# [17:55:12.117586] Feature usage summary:
-\# Memory report: on exit            458 MB, process size 2,261 MB at UTC 2025.11.22 17:55:12.642
-\# Memory report: peak usage         458 MB, process size 2,261 MB
+\o 
+\o 
+\o *Info*    Configuring the session ...
+\o 
+\o 	Library      = DAY7
+\o 	Cell         = ex1_small_signal_no_bias
+\o 	View         = schematic
+\o 	Simulator    = spectre
+\o 	State Path   = $AXL_SETUPDB_DIR/test_states
+\o 	State Name   = root_locus_Closed_loop:1_state_Interactive.84
+\o 	Results DB   = /home/saul/projects/FIL3601/DAY7/ex1_small_signal_no_bias/adexl/results/data/Interactive.84.rdb
+\o 	Results Dir  = /home/saul/projects/FIL3601/Sim/DAY7/ex1_small_signal_no_bias/adexl/results/data/Interactive.84/1/root_locus
+\o 	Results Loc  = /home/saul/projects/FIL3601/Sim/DAY7/ex1_small_signal_no_bias/adexl/results/data
+\o 	Project Dir  = /home/saul/projects/FIL3601/Sim
+\o 	Setup DB loc = /home/saul/projects/FIL3601/DAY7/ex1_small_signal_no_bias/adexl
+\o 	File Encoding = 0
+\o 
+\o 
+\o 
+\o *Info*    The auto suspension is disabled.
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o *Info*    Run start for Point ID (1 1) on testbench [ root_locus ].
+\o 
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var IT = "0"
+\o Setting var VIN = "1"
+\o Setting var cdb1 = "32.99f"
+\o Setting var cdb2 = "9.65f"
+\o Setting var cdb3 = "79.52f"
+\o Setting var cdb4 = "66f"
+\o Setting var cds1 = "0.96f"
+\o Setting var cds2 = "0.02f"
+\o Setting var cds3 = "184.79f"
+\o Setting var cds4 = "0.77f"
+\o Setting var cgb1 = "35f"
+\o Setting var cgb2 = "3.61f"
+\o Setting var cgb3 = "84.34f"
+\o Setting var cgb4 = "178f"
+\o Setting var cgd1 = "13.2f"
+\o Setting var cgd2 = "3.2f"
+\o Setting var cgd3 = "13.22f"
+\o Setting var cgd4 = "25.65f"
+\o Setting var cgs1 = "14.9f"
+\o Setting var cgs2 = "26.9f"
+\o Setting var cgs3 = "372.5f"
+\o Setting var cgs4 = "317f"
+\o Setting var gm = "0.122m"
+\o Setting var gm1 = "0.122m"
+\o Setting var gm2 = "0.227m"
+\o Setting var gm3 = "0.319m"
+\o Setting var gm4 = "97u"
+\o Setting var rds1 = "4.068M"
+\o Setting var rds2 = "452599"
+\o Setting var rds3 = "13.043M"
+\o Setting var rds4 = "2.355M"
+\o Setting var temperature = "27"
+\o Setting temp(T) = 27
+\o 
+\o *Info*    Netlist Directory =
+\o           /home/saul/projects/FIL3601/Sim/DAY7/ex1_small_signal_no_bias/adexl/results/data/Interactive.84/1/root_locus/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /home/saul/projects/FIL3601/Sim/DAY7/ex1_small_signal_no_bias/adexl/results/data/Interactive.84/1/root_locus
+\o 
+\o 
+\o *Info*    Creating Netlist for Point ID (1 1)
+\o 
+\o generate netlist...
+\o function ansCdlCompPrim redefined
+\o function ansCdlCompPrim redefined
+\o Begin Incremental Netlisting Nov 24 12:54:57 2025
+\o Loading json.cxt 
+\o End netlisting Nov 24 12:54:57 2025
+\o 
+\o Netlisting Statistics:
+\o 	Number of components:   19
+\o 
+\o 	Elapsed time:          0.0s
+\o Errors: 0	Warnings: 0
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o 
+\o *Info*    Running simulation on testbench [ root_locus ] for Point ID
+\o           (1 1).
+\o 
+\o Delete psf data in /home/saul/projects/FIL3601/Sim/DAY7/ex1_small_signal_no_bias/adexl/results/data/Interactive.84/1/root_locus/psf.
+\o compose simulator input file...
+\o       ...successful.
+\o start simulator if needed...
+\o       ...successful.
+\o simulate...
+\o To view the simulator output, right-click on the test name, result 
+\o name, or any value in the "Results" tab of the Outputs section and 
+\o choose "Output Log" menu option.
+\o INFO (ADE-3071): Simulation completed successfully.
+\o reading simulation data...
+\o       ...successful.
+\o *Info*    Client has finished evaluating ... 
+\o 
+\o 
+\o *Info*    Run complete for Point ID (1 1) on testbench [ root_locus ].
+\o 
+\o 
+\o 
+\o 
+\o 
+\o Simulation design variables differ from those on the cellView,
+\o they have been saved in the file "/tmp/saved-design-variables".
+\o To save future changes, copy variables to cellView before exiting.
+\o 
+\o *Info*    Received signal SIGTERM.

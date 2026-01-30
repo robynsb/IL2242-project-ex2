@@ -1,0 +1,6 @@
+
+// Library name: VERILOG_TUT
+// Cell name: core_example
+// View name: schematic
+// Inherited view list: schematic
+subckt core_example

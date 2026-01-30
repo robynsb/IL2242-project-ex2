@@ -1,0 +1,39 @@
+// VerilogA for VERILOG_TUT, switch, veriloga
+
+`include "constants.vams"
+`include "disciplines.vams"
+
+module switch(vp, vn, vctrlp, vctrln);
+input vctrlp, vctrln;
+inout vp, vn;
+electrical vp, vn, vctrlp, vctrln;
+
+parameter real vth = 0.9;
+parameter real ron = 10.0 from (0:inf) ;
+parameter real roff = 100.0M from (ron:inf);
+
+parameter real td = 0.0;
+parameter real tt = 100e-12;
+
+real R;
+    analog begin
+
+ //     @ (above(V(vctrlp, vctrln) - vth))	R = ron;
+ //     @ (above(vth-V(vctrlp, vctrln) ))         R = roff;
+
+	@(cross( V(vctrlp, vctrln) - vth) )
+		;
+	
+	if (V(vctrlp, vctrln) > vth) 
+		R = ron;
+	else
+		R = roff; 
+
+	
+      I(vp, vn) <+ V(vp, vn) / transition (R, td, tt);
+
+   end
+
+
+endmodule
+

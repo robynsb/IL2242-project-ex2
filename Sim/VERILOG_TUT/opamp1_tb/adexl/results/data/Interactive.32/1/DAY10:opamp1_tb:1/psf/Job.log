@@ -1,0 +1,8 @@
+\o _axlToolCloseTestPointOutputLog("/home/saul/projects/FIL3601/Sim/VERILOG_TUT/opamp1_tb/adexl/results/data/Interactive.31/1/DAY10:opamp1_tb:1/psf/spectre.out")
+\o _axlToolDisplayTestPointOutputLog("session1" "DAY10:opamp1_tb:1" "/home/saul/projects/FIL3601/Sim/VERILOG_TUT/opamp1_tb/adexl/results/data/Interactive.32/1/DAY10:opamp1_tb:1/psf/spectre.out")
+\e *Error* 
+\e  Error in locating poles-zeros. Ensure that poles and zeros exist in this simualtion data.
+\e 
+\e *Error* 
+\e  Error in locating poles-zeros. Ensure that poles and zeros exist in this simualtion data.
+\e 

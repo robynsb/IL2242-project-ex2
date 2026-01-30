@@ -1,0 +1,33 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
+-SPECTRE_ARGS
+"-ahdllibdir /home/saul/projects/FIL3601/Sim/VERILOG_TUT/mux_vams_tb2/adexl/results/data/Interactive.6/1/VERILOG_TUT:mux_vams_tb:1/netlist/.mapi/xcelium.d/AMSD/ahdlSimDB"
+-amsdlibdir
+/home/saul/projects/FIL3601/Sim/VERILOG_TUT/mux_vams_tb2/adexl/results/data/Interactive.6/1/VERILOG_TUT:mux_vams_tb:1/netlist/.mapi/xcelium.d/AMSD
+-NOCOPYRIGHT
+-NOSTDOUT
+-NOWARN
+DLNOHV
+-NOWARN
+DLNOHV
+-NOWARN
+DLCLAP
+-MESSAGES
++EMGRLOG
+/home/saul/projects/FIL3601/Sim/VERILOG_TUT/mux_vams_tb2/adexl/results/data/Interactive.6/1/VERILOG_TUT:mux_vams_tb:1/netlist/.mapi/mapirun.log
+-XLSTIME
+1769413014
+-XLKEEP
+-XLMODE
+/home/saul/projects/FIL3601/Sim/VERILOG_TUT/mux_vams_tb2/adexl/results/data/Interactive.6/1/VERILOG_TUT:mux_vams_tb:1/netlist/.mapi/xcelium.d/run.lnx8664.24.09.d
+-RUNMODE
+-CDSLIB
+/home/saul/projects/FIL3601/Sim/VERILOG_TUT/mux_vams_tb2/adexl/results/data/Interactive.6/1/VERILOG_TUT:mux_vams_tb:1/netlist/.mapi/xcelium.d/run.lnx8664.24.09.d/cds.lib
+-HDLVAR
+/home/saul/projects/FIL3601/Sim/VERILOG_TUT/mux_vams_tb2/adexl/results/data/Interactive.6/1/VERILOG_TUT:mux_vams_tb:1/netlist/.mapi/xcelium.d/run.lnx8664.24.09.d/hdl.var
+-XLNAME
+xrun
+-XLVERSION
+"TOOL:	xrun(64)	24.09-s008"

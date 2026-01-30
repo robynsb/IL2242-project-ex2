@@ -1,0 +1,10 @@
+CADENCE IHNL04120
+$model
+VERILOG_TUT/ADC_vams_tb/schematic VERILOG_TUT/ADC_vams_tb/schematic/schematic/VERILOG_TUT_ADC_vams_tb_config/1 ADC_vams_tb
+$endmodel
+$net
+gnd! 0
+$endnet
+$param
+temperature temperature
+$endparam

@@ -34,7 +34,7 @@ V2 (VIN net11) vsource mag=1 type=sine
 C6 (VOUT 0) capacitor c=1p
 C4 (net8 0) capacitor c=1u
 C3 (net6 net7) capacitor c=150f
-C5 (net12 net5) capacitor c=100f
+C5 (VOUT net5) capacitor c=100f
 V3 (net11 net10) vsource type=pulse val0=0 val1=10m period=1 delay=10u \
         rise=1n fall=1n width=500.0m
 IPRB0 (net7 VOUT) iprobe

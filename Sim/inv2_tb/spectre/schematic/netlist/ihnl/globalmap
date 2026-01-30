@@ -1,0 +1,9 @@
+CADENCE IHNL11140
+$model
+VERILOG_TUT/inv2_tb/schematic inv2_tb
+$endmodel
+$net
+gnd! 0
+$endnet
+$param
+$endparam

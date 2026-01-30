@@ -1,0 +1,20 @@
+( ( nil
+  version "2.1"
+  mapType "incremental"
+  blockName "diff_pair_single_ended_model"
+  repList "spectre cmos_sch cmos.sch schematic veriloga"
+  stopList "spectre"
+  globalList "gnd!"
+  hierDelim "."
+  netlistDir "/home/saul/projects/FIL3601/Sim/diff_pair_single_ended_model/spectre/schematic/netlist"
+ )
+( net
+( "gnd!" "0" )
+ )
+( model
+( "DAY2/MOS_AC/schematic" "MOS_AC" )
+( "DAY7/diff_pair_single_ended_model/schematic" "diff_pair_single_ended_model" )
+ )
+( "MOS_AC" "ihnl/cds0/map" )
+( "diff_pair_single_ended_model" "ihnl/cds1/map" )
+ )

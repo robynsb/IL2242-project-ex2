@@ -1,0 +1,5 @@
+cds.lib: ${AMS_CDS_LIB} 
+lib:  VERILOG_TUT 
+cell: ADC_vams_tb 
+view: config 
+topCellLib: VERILOG_TUT 

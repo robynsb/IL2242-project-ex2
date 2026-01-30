@@ -1,0 +1,3 @@
+("analogLib" "vpulse" "spectre" spectreSrcPrim) t
+("analogLib" "vsin" "spectre" spectreSrcPrim) t
+("VERILOG_TUT" "ADC_vams" "verilogams" nil) nil

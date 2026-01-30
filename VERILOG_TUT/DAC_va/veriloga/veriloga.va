@@ -1,0 +1,49 @@
+// VerilogA for VERILOG_TUT, DAC_va, veriloga
+
+`include "constants.vams"
+`include "disciplines.vams"
+
+module DAC_va( out_p, out_n, in, enable, vdda, gnda);
+output out_p, out_n; electrical out_p, out_n;
+input [7:0] in; electrical [7:0] in;
+
+input enable; electrical enable;
+input vdda; electrical vdda;
+input gnda; electrical gnda;
+
+integer code;
+real value;
+genvar i;
+
+analog begin
+
+    // convert the input to a signed integer
+    code = 0;
+    for (i = 0; i < 8; i = i + 1) begin
+        @(cross(V(in[i]) - V(vdda)/2))
+            ;
+        if (V(in[i]) > V(vdda)/2)
+            code = code + (1 << i);
+	end
+
+    if (code >= 128)
+        code = code - 256;
+
+    // implement enable
+    @(cross(V(enable) - V(vdda)/2))
+        ;
+    if (V(enable) < V(vdda)/2)
+        value = 0;
+    else
+        value = code/256.0;
+	
+
+    // drive the differential output
+    V(out_p) <+ V(vdda)/2 + transition(value/2, 0, 10n);
+    V(out_n) <+ V(vdda)/2 - transition(value/2, 0, 10n);
+
+
+end
+
+endmodule
+

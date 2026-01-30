@@ -1,0 +1,8 @@
+
+// Library name: VERILOG_TUT
+// Cell name: inv2_tb
+// View name: schematic
+I2 (VOUT VIN) inv2 vdd=3.3
+V0 (VIN 0) vsource type=pulse val0=0 val1=3.3 period=10n delay=10n rise=1p \
+        fall=1p width=5n
+R0 (VOUT 0) capacitor c=1p

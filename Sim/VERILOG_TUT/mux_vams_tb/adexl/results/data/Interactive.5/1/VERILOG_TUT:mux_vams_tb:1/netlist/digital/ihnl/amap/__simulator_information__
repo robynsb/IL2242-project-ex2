@@ -1,0 +1,10 @@
+HEADER
+"PSFversion" "1.00"
+"__artInstanceTerminalDelimiter__" "."
+"__artHierarchyDelimiter__" "."
+"__netlister__" "AMS-UNL"
+"__lib__" "VERILOG_TUT"
+"__cell__" "mux_vams_tb"
+"__view__" "config"
+"__topcell__" "mux_vams_tb"
+"__outputformat__" "sst2"

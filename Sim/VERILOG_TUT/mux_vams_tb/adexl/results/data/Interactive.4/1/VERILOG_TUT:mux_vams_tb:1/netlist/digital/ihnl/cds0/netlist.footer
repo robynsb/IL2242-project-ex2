@@ -1,0 +1,4 @@
+
+mux_vams I0 ( .out(out), .in(in), .sel(sel));
+
+endmodule

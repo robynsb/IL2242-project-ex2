@@ -1,0 +1,54 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
+-XLMODE
+./xcelium.d/VERILOG_TUT.mux_vams_tb2_config.lnx8664.24.09.d
+-RUNMODE
+-amsossirunbind
+.amsbind.scs
+-CDSLIB
+./xcelium.d/VERILOG_TUT.mux_vams_tb2_config.lnx8664.24.09.d/cdsrun.lib
+-ERRORMAX
+50
+-STATUS
+-NOWARN
+DLNOHV
+-NOWARN
+DLCLAP
+-INCDIR
+/home/saul/projects/FIL3601/
+-VTIMESCALE
+1ns/1ns
+-MODELINCDIR
+/home/saul/projects/FIL3601/
+-AUTO_USE_REFFILE
+-AMSINPUT
+-AUTO_USE_REFFILE
+-AMSINPUT
+-DEFINE
+CDS_SELECT_CRS
+-DEFINE
+CONNRULES_18V_FULL_FAST
+-ALLOWREDEFINITION
+./netlist.vams
+./cds_globals.vams
+-SNAPSHOT
+VERILOG_TUT.mux_vams_tb2:config
+-HDLVAR
+./xcelium.d/VERILOG_TUT.mux_vams_tb2_config.lnx8664.24.09.d/hdlrun.var
+/home/saul/projects/FIL3601/VERILOG_TUT/dec_2_4/functional/verilog.v
+/home/saul/projects/FIL3601/VERILOG_TUT/mux_vams/verilogams/verilog.vams
+-amscompilefile
+"file:/home/saul/projects/FIL3601/VERILOG_TUT/mux_vams/verilogams/verilog.vams lib:VERILOG_TUT cell:mux_vams view:verilogams"
+-amscompilefile
+"file:/home/saul/projects/FIL3601/VERILOG_TUT/dec_2_4/functional/verilog.v lib:VERILOG_TUT cell:dec_2_4 view:functional"
+-MESSAGES
+-UPDATE
+-XLLIBSTORE
+./xcelium.d/VERILOG_TUT.mux_vams_tb2_config.lnx8664.24.09.d/xllibs
+-ALLOWUNBOUND
+-HASVLOGAMSINPUT
+-hastop
+-amscommfile
+./xcelium.d/AMSD/ams_spice_in/amscomm.list

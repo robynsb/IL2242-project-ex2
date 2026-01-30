@@ -1,0 +1,9 @@
+// VerilogA for VERILOG_TUT, rlc_parallel, veriloga
+
+`include "constants.vams"
+`include "disciplines.vams"
+
+module rlc_parallel;
+
+
+endmodule

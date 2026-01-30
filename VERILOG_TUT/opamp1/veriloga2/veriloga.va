@@ -1,0 +1,102 @@
+// VerilogA for VERILOG_TUT, opamp1, veriloga1
+
+`include "constants.vams"
+`include "disciplines.vams"
+
+// INSTANCE parameters
+//    gain           = gain []
+//    freq_unitygain = unity gain frequency [Hz]
+//    rin            = input resistance [Ohms]
+//    vin_offset     = input offset voltage referred to negative [V]
+//    ibias          = input current [A]
+//    iin_max           = maximum current [A]
+//    slew_rate      = slew rate [A/F]
+//    rout           = output resistance [Ohms]
+//    vsoft          = soft output limiting value [V]
+
+module opamp1(OUT, GNDA, VDDA, BIAS, INN, INP);
+output OUT;
+electrical OUT;
+inout GNDA;
+electrical GNDA;
+inout VDDA;
+electrical VDDA;
+input BIAS;
+electrical BIAS;
+input INN;
+electrical INN;
+input INP;
+electrical INP;
+
+parameter real gain = 835e3;
+parameter real freq_unitygain  = 1.0e6;
+parameter real rin = 1e6;
+parameter real vin_offset = 0.0;
+parameter real ibias = 0.0;
+parameter real iin_max = 100e-6;
+parameter real slew_rate = 0.5e6;
+parameter real rout = 80;
+parameter real vsoft = 0.2;
+   
+real c1;
+real gm_nom;
+real r1;
+real vmax_in;
+real vin_val;
+
+electrical cout;
+
+ 
+analog begin
+
+      @ ( initial_step or initial_step("dc") ) begin
+		c1 = iin_max/(slew_rate);
+	//	gm_nom = 2 * `PI * freq_unitygain * c1;
+		gm_nom = 2 * 3.141592 * freq_unitygain * c1;
+	 	r1 = gain/gm_nom;
+	 	vmax_in = iin_max/gm_nom;
+      end
+ 
+      vin_val = V(INP,INN) + vin_offset;
+
+      //
+      // Input stage.
+      //
+      I(INP, INN) <+ (V(INP, INN) + vin_offset)/ rin;
+      I(GNDA, INP) <+ ibias;
+      I(GNDA, INN) <+ ibias;
+
+      //
+      // GM stage with slewing
+      //
+      I(GNDA, cout) <+ V(GNDA, cout)/100e6;
+
+      if (vin_val > vmax_in)
+         I(GNDA, cout) <+ iin_max;
+      else if (vin_val < -vmax_in)
+         I(GNDA, cout) <+ -iin_max;
+      else 
+         I(GNDA, cout) <+ gm_nom*vin_val ;
+
+      //
+      // Dominant Pole.
+      //
+      I(cout, GNDA) <+ ddt(c1*V(cout, GNDA));
+      I(cout, GNDA) <+ V(cout, GNDA)/r1;
+
+      //
+      // Output Stage.
+      //
+      I(GNDA, OUT) <+ V(cout, GNDA)/rout;
+      I(OUT, GNDA) <+ V(OUT, GNDA)/rout;
+
+      //
+      // Soft Output Limiting.
+      //
+      if (V(OUT) > (V(VDDA) - vsoft))
+         I(cout, GNDA) <+ gm_nom*(V(OUT, VDDA)+vsoft);
+      else if (V(OUT) < (V(GNDA) + vsoft))
+         I(cout, GNDA) <+ gm_nom*(V(OUT, GNDA)-vsoft); 
+   end
+
+endmodule

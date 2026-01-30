@@ -1,0 +1,13 @@
+netMap,*mux_vams_tb,*sel<3>,*sel[3]
+netMap,*mux_vams_tb,*sel<2>,*sel[2]
+netMap,*mux_vams_tb,*sel<1>,*sel[1]
+netMap,*mux_vams_tb,*sel<0>,*sel[0]
+netMap,*mux_vams_tb,*in<3>,*in[3]
+netMap,*mux_vams_tb,*in<2>,*in[2]
+netMap,*mux_vams_tb,*in<1>,*in[1]
+netMap,*mux_vams_tb,*in<0>,*in[0]
+netMap,*mux_vams_tb,*gnd!,*cds_globals.\gnd! 
+instMap,*mux_vams_tb,*I0,*I0
+instMaster,*mux_vams_tb,*I0,*VERILOG_TUT_mux_vams_verilogams
+cellMap,*mux_vams_tb,*mux_vams_tb,*VERILOG_TUT,*schematic
+topMap,*mux_vams_tb

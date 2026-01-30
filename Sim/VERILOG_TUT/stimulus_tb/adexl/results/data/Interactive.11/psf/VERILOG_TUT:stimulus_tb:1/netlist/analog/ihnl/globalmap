@@ -1,0 +1,11 @@
+CADENCE IHNL04120
+$model
+VERILOG_TUT/stimulus_tb/schematic VERILOG_TUT/stimulus_tb/schematic/schematic/VERILOG_TUT_stimulus_tb_config/1 stimulus_tb
+VERILOG_TUT/core_example/schematic VERILOG_TUT/core_example/schematic/schematic/VERILOG_TUT_stimulus_tb_config/0 core_example
+$endmodel
+$net
+gnd! 0
+$endnet
+$param
+temperature temperature
+$endparam

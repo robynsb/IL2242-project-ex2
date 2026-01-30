@@ -1,0 +1,16 @@
+( ( defbus
+( "sel" 3 0  "sel" 3 0  )
+( "in" 3 0  "in" 3 0  )
+ )
+( net
+( "sel<1>" "sel[1]" )
+( "sel<0>" "sel[0]" )
+( "gnd!" "cds_globals.\\gnd! " )
+( "sel<3>" "sel[3]" )
+( "in<3>" "in[3]" )
+( "sel<2>" "sel[2]" )
+( "in<2>" "in[2]" )
+( "in<1>" "in[1]" )
+( "in<0>" "in[0]" )
+ )
+ )

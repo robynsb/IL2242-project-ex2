@@ -1,0 +1,38 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
+-SPECTRE_ARGS
+"-ahdllibdir /home/saul/projects/FIL3601/Sim/VERILOG_TUT/stimulus_tb/adexl/results/data/Interactive.11/1/VERILOG_TUT:stimulus_tb:1/netlist/.mapi/xcelium.d/AMSD/ahdlSimDB"
+-amsdlibdir
+/home/saul/projects/FIL3601/Sim/VERILOG_TUT/stimulus_tb/adexl/results/data/Interactive.11/1/VERILOG_TUT:stimulus_tb:1/netlist/.mapi/xcelium.d/AMSD
+-NOCOPYRIGHT
+-NOSTDOUT
+-NOWARN
+DLNOHV
+-NOWARN
+DLNOHV
+-NOWARN
+DLCLAP
+-V93
+-AMSCOMPILEFILE
+"file:/home/saul/projects/FIL3601/VERILOG_TUT/ADC_vams/verilogams/verilog.vams lib:VERILOG_TUT cell:ADC_vams view:verilogams"
+-AMSCOMPILEFILE
+"file:/home/saul/projects/FIL3601/VERILOG_TUT/dec_2_4/functional/verilog.v lib:VERILOG_TUT cell:dec_2_4 view:functional"
+-AMSCOMPILEFILE
+"file:/home/saul/projects/FIL3601/VERILOG_TUT/stimulus/verilogams/verilog.vams lib:VERILOG_TUT cell:stimulus view:verilogams"
+-MESSAGES
+-AMSELAB
+-DMS_ELAB_REPORT
+3
+-dms_perf
+-XLMODE
+/home/saul/projects/FIL3601/Sim/VERILOG_TUT/stimulus_tb/adexl/results/data/Interactive.11/1/VERILOG_TUT:stimulus_tb:1/netlist/.mapi/xcelium.d/run.lnx8664.24.09.d
+-RUNMODE
+-CDSLIB
+/home/saul/projects/FIL3601/Sim/VERILOG_TUT/stimulus_tb/adexl/results/data/Interactive.11/1/VERILOG_TUT:stimulus_tb:1/netlist/.mapi/xcelium.d/run.lnx8664.24.09.d/cds.lib
+-HDLVAR
+/home/saul/projects/FIL3601/Sim/VERILOG_TUT/stimulus_tb/adexl/results/data/Interactive.11/1/VERILOG_TUT:stimulus_tb:1/netlist/.mapi/xcelium.d/run.lnx8664.24.09.d/hdl.var
+-WORK
+worklib
+-HASXLMODE

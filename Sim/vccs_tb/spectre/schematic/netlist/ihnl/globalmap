@@ -1,0 +1,9 @@
+CADENCE IHNL11140
+$model
+VERILOG_TUT/vccs_tb/schematic vccs_tb
+$endmodel
+$net
+gnd! 0
+$endnet
+$param
+$endparam

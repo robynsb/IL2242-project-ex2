@@ -1,0 +1,16 @@
+( ( defbus
+( "dec" 1 0  "dec" 1 0  )
+( "OUT_DIG" 5 0  "OUT_DIG" 5 0  )
+ )
+( net
+( "OUT_DIG<5>" "OUT_DIG[5]" )
+( "OUT_DIG<0>" "OUT_DIG[0]" )
+( "gnd!" "cds_globals.\\gnd! " )
+( "dec<0>" "dec[0]" )
+( "OUT_DIG<4>" "OUT_DIG[4]" )
+( "OUT_DIG<3>" "OUT_DIG[3]" )
+( "OUT_DIG<2>" "OUT_DIG[2]" )
+( "OUT_DIG<1>" "OUT_DIG[1]" )
+( "dec<1>" "dec[1]" )
+ )
+ )

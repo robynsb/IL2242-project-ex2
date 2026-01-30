@@ -1,0 +1,10 @@
+HEADER
+"PSFversion" "1.00"
+"design" "(\"VERILOG_TUT\" \"ADC_vams_tb\" \"config\" \"\")"
+"simulator" "ams"
+"temperature" "27"
+"host" ""
+"date" "Jan 30 14:00:23 2026"
+"title" ""
+"analysisList" "()"
+END

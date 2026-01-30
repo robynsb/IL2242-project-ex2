@@ -1,0 +1,43 @@
+( global ( resolution_type basic ) )
+
+( net cp_tb.out cp_tb.out analog electrical )
+( net cp_tb.I0.out cp_tb.out analog electrical )
+
+( net cp_tb.u cp_tb.u analog/mixed electrical )
+( net cp_tb.I0.u cp_tb.u digital/mixed logic )
+
+( net cp_tb.d cp_tb.d analog/mixed electrical )
+( net cp_tb.I0.d cp_tb.d digital/mixed logic )
+
+( net cp_tb.I0.sync cp_tb.I0.sync digital logic )
+
+( net cds_globals.\gnd!  cds_globals.\gnd!  analog electrical )
+
+( connect
+   connectLib.E2L_2:module
+   cp_tb.d
+   electrical
+   analog
+   (
+    ( cp_tb.I0.d logic digital )
+   )
+   "connect E2L_2 merged"
+   ( (vsup 1.8) (vthi 1.2) (vtlo 0.6) (tr 2e-10) )
+)
+( connect
+   connectLib.E2L_2:module
+   cp_tb.u
+   electrical
+   analog
+   (
+    ( cp_tb.I0.u logic digital )
+   )
+   "connect E2L_2 merged"
+   ( (vsup 1.8) (vthi 1.2) (vtlo 0.6) (tr 2e-10) )
+)
+(instance cp_tb.I0 mixed)
+(instance cp_tb.C0 analog)
+(instance cp_tb.V1 analog)
+(instance cp_tb.V0 analog)
+(instance cp_tb mixed)
+(instance cds_globals analog)

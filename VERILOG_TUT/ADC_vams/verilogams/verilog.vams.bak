@@ -1,0 +1,22 @@
+//Verilog-AMS HDL for "VERILOG_TUT", "ADC_vams" "verilogams"
+
+`include "constants.vams"
+`include "disciplines.vams"
+
+module ADC_vams(out, in, clk);
+output [5:0] out; input in, clk;
+electrical in;
+integer result;
+
+always @(posedge clk) begin
+    //result = 64*(V(in)+1)/2;
+	result = 64*V(in);  // Fullscale 0-1V
+    if (result > 63) result = 63;
+    else if (result < 0) result = 0;
+end
+
+assign out = result;
+
+endmodule
+
+

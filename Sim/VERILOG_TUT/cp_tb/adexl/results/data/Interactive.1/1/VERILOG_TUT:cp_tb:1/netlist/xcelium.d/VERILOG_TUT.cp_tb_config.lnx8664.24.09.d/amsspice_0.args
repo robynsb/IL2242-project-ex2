@@ -1,0 +1,25 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
+-ahdllibdir
+/home/saul/projects/FIL3601/Sim/VERILOG_TUT/cp_tb/adexl/results/data/Interactive.1/sharedData/CDS/ahdl/input.ahdlSimDB
+-outdir
+./xcelium.d/AMSD/ams_spice_in
+-runmode
+-cdslib
+./xcelium.d/VERILOG_TUT.cp_tb_config.lnx8664.24.09.d/cdsrun.lib
+-hdlvar
+./xcelium.d/VERILOG_TUT.cp_tb_config.lnx8664.24.09.d/hdlrun.var
+-work
+worklib
+-64bit
+-AMSOSSIRUNBIND
+-amscommfile
+./xcelium.d/AMSD/ams_spice_in/amsossbinding.list
+-amsspice-errfile
+./xcelium.d/AMSD/ams_spice_in/amsspice_binding.log
+-amsi
+./.amsbind.scs
+-modelincdir
+"/home/saul/projects/FIL3601/"

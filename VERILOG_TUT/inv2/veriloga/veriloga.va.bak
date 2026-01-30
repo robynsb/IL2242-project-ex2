@@ -1,0 +1,30 @@
+// VerilogA for VERILOG_TUT, inv, veriloga
+
+`include "constants.vams"
+`include "disciplines.vams"
+
+module inv2(out, in);
+output out;
+input in;
+electrical out, in;
+
+parameter vdd = 3.3;
+
+real aux = 0;
+
+analog begin
+    @(cross(V(in) - 0.5*vdd))
+	;
+        
+
+	//Abrupt change at the output!!!
+    if (V(in) > 0.5*vdd)
+        aux= 0;
+    else
+        aux = vdd;
+
+	V(out) <+ transition(aux, 0, 1n);
+
+end
+
+endmodule

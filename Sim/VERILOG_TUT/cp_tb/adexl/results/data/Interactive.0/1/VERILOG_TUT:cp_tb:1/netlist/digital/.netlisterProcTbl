@@ -1,0 +1,2 @@
+("analogLib" "vpulse" "spectre") spectreSrcPrim
+("analogLib" "cap" "spectre") _spectreCap

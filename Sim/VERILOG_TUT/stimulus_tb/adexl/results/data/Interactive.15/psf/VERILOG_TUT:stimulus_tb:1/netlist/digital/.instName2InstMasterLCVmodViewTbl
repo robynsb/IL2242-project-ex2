@@ -1,0 +1,6 @@
+("stimulus_tb" "C0") ("analogLib" "cap" "spectre" "spectre" "VERILOG_TUT" "stimulus_tb" "schematic")
+("stimulus_tb" "V2") ("analogLib" "vsin" "spectre" "spectre" "VERILOG_TUT" "stimulus_tb" "schematic")
+("stimulus_tb" "V1") ("analogLib" "vdc" "spectre" "spectre" "VERILOG_TUT" "stimulus_tb" "schematic")
+("stimulus_tb" "I9") ("analogLib" "idc" "spectre" "spectre" "VERILOG_TUT" "stimulus_tb" "schematic")
+("stimulus_tb" "V3") ("analogLib" "vdc" "spectre" "spectre" "VERILOG_TUT" "stimulus_tb" "schematic")
+("stimulus_tb" "V0") ("analogLib" "vdc" "spectre" "spectre" "VERILOG_TUT" "stimulus_tb" "schematic")

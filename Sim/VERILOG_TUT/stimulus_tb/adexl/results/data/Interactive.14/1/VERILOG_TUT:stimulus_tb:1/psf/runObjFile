@@ -1,0 +1,29 @@
+HEADER
+"PSFversion" "1.00"
+"Run Generator" "drlRun rev. 1.0"
+"Run Time Stamp" "Jan 28 08:26:09 2026"
+"simulator" "ams"
+"solver" "Spectre"
+"date" "Jan 28 08:26:09 2026"
+ "externalSweepVariableCount" 0
+"#maeTestName" "VERILOG_TUT:stimulus_tb:1"
+"#maeHistoryName" "Interactive.14"
+"#maeCorner" "nom"
+ "#maeDesignPoint" 1
+"netlistDir" "../netlist"
+TYPE
+"runObject" STRUCT(
+"logName" ARRAY( * ) STRING *
+"parent" STRING *
+"sweepVariable" ARRAY( * ) STRING *
+) PROP( "key" "runObject" )
+VALUE
+"Run1" "runObject" (
+(
+"logFile"
+"artistLogFile"
+)
+""
+()
+)
+END

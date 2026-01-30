@@ -1,0 +1,5 @@
+CADENCE IHNL04123
+
+VERILOG_TUT opamp1 schematic nil schematic VERILOG_TUT stimulus_tb config 0 cds0
+VERILOG_TUT core_example schematic nil schematic VERILOG_TUT stimulus_tb config 0 cds1
+VERILOG_TUT stimulus_tb schematic nil schematic VERILOG_TUT stimulus_tb config 1 cds2

@@ -1,0 +1,19 @@
+// VerilogA for VERILOG_TUT, rlc_parallel, veriloga
+
+`include "constants.vams"
+`include "disciplines.vams"
+
+module rlc_parallel(t1, t2);
+electrical t1, t2;
+
+parameter real r=1 exclude 0;
+parameter real l=1 exclude 0;
+parameter real c=1;
+
+analog begin
+   I(t1,t2) <+ V(t1,t2)/r;
+   I(t1,t2) <+ idt(V(t1,t2))/l;
+   I(t1,t2) <+ c*ddt(V(t1,t2));
+end
+
+endmodule

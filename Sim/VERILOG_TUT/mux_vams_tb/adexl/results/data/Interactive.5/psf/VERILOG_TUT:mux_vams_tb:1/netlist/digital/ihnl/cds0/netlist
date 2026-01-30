@@ -1,0 +1,23 @@
+// Library - VERILOG_TUT, Cell - mux_vams_tb, View - schematic
+// LAST TIME SAVED: Jan 26 06:58:12 2026
+// NETLIST TIME: Jan 26 06:58:16 2026
+`timescale 1ns / 1ps 
+
+`worklib VERILOG_TUT
+`view schematic
+
+(* cds_ams_schematic *) 
+(* dfII_lib="VERILOG_TUT", dfII_cell="mux_vams_tb", dfII_view="schematic", worklib_name="VERILOG_TUT", view_name="schematic", last_save_time="Jan 26 06:58:12 2026" *)
+
+module mux_vams_tb ();
+
+// Buses in the design
+
+wire  [3:0]  in;
+
+wire  [3:0]  sel;
+
+
+mux_vams I0 ( .out(out), .in(in), .sel(sel));
+
+endmodule

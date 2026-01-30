@@ -1,0 +1,24 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
+-ahdllibdir
+/home/saul/projects/FIL3601/Sim/VERILOG_TUT/mux_vams_tb2/adexl/results/data/Interactive.6/1/VERILOG_TUT:mux_vams_tb:1/netlist/.mapi/xcelium.d/AMSD/ams_spice_in/ahdlSimDB
+-outdir
+/home/saul/projects/FIL3601/Sim/VERILOG_TUT/mux_vams_tb2/adexl/results/data/Interactive.6/1/VERILOG_TUT:mux_vams_tb:1/netlist/.mapi/xcelium.d/AMSD/ams_spice_in
+-outamsddir
+/home/saul/projects/FIL3601/Sim/VERILOG_TUT/mux_vams_tb2/adexl/results/data/Interactive.6/1/VERILOG_TUT:mux_vams_tb:1/netlist/.mapi/xcelium.d/AMSD
+-runmode
+-compile
+-cdslib
+/home/saul/projects/FIL3601/Sim/VERILOG_TUT/mux_vams_tb2/adexl/results/data/Interactive.6/1/VERILOG_TUT:mux_vams_tb:1/netlist/.mapi/xcelium.d/run.lnx8664.24.09.d/cdsrun.lib
+-hdlvar
+/home/saul/projects/FIL3601/Sim/VERILOG_TUT/mux_vams_tb2/adexl/results/data/Interactive.6/1/VERILOG_TUT:mux_vams_tb:1/netlist/.mapi/xcelium.d/run.lnx8664.24.09.d/hdlrun.var
+-work
+worklib
+-64bit
+-amscommfile
+/home/saul/projects/FIL3601/Sim/VERILOG_TUT/mux_vams_tb2/adexl/results/data/Interactive.6/1/VERILOG_TUT:mux_vams_tb:1/netlist/.mapi/xcelium.d/AMSD/ams_spice_in/amscomm.list
+-amsspice-errfile
+/home/saul/projects/FIL3601/Sim/VERILOG_TUT/mux_vams_tb2/adexl/results/data/Interactive.6/1/VERILOG_TUT:mux_vams_tb:1/netlist/.mapi/xcelium.d/AMSD/ams_spice_in/amsspice_pre.log
+-dumpprim

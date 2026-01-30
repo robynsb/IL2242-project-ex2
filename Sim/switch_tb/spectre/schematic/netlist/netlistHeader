@@ -1,0 +1,7 @@
+// Generated for: spectre
+// Generated on: Jan 30 13:10:39 2026
+// Design library name: VERILOG_TUT
+// Design cell name: switch_tb
+// Design view name: schematic
+simulator lang=spectre
+global 0

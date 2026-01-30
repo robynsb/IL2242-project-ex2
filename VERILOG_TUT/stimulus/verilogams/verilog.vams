@@ -1,0 +1,35 @@
+//Verilog-AMS HDL for "VERILOG_TUT", "stimulus" "verilogams"
+
+`include "constants.vams"
+`include "disciplines.vams"
+
+`timescale 1 ns/ 1ps
+
+module stimulus ( output reg clk, output reg enable,  output reg [1:0] dec);
+
+parameter cycle = 10000; //10000ns -> 0.1 MHz
+
+always #(cycle/2)
+begin
+	clk = ~clk;
+end
+
+initial begin
+	clk = 0;
+	dec = 0;
+	enable = 1;
+	
+	#1000000 dec = 1;
+	#1000000 dec = 2;
+	#1000000 dec = 3;
+	#1000000 dec = 0;
+
+	//Uncomment the following line to show a bug in the system!
+	#1000000 enable = 0;  
+
+
+ 
+
+end
+
+endmodule

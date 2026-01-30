@@ -1,0 +1,56 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
++define+CDS_SELECT_CRS
++define+CONNRULES_18V_FULL_FAST
+-AMSINPUT
+-UNBUFFERED
+-ERRORMAX
+50
+-STATUS
+-NOWARN
+DLNOHV
+-NOWARN
+DLCLAP
+-ADE
+-AMSINPUT
+-ANALOGCONTROL
+./spiceModels.scs
+-AMSINPUT
+-ANALOGCONTROL
+./amsControlSpectre.scs
+-INPUT
+./probe.tcl
+-RUN
+-EXIT
++amsrawdir
+../psf
+-SPECTRE_ARGS
+"-ahdllibdir /home/saul/projects/FIL3601/Sim/VERILOG_TUT/stimulus_tb/adexl/results/data/Interactive.18/sharedData/CDS/ahdl/input.ahdlSimDB"
+-SPECTRE_ARGS
++logstatus
+-SIMCOMPATIBLE_AMS
+spectre
+-amsossva
+-SPECTRE_ARGS
++aps
+-ANALOGCONTROL
+.amsbind.scs
+-MESSAGES
++EMGRLOG
+../psf/xrun.log
+-XLSTIME
+1769594988
+-XLKEEP
+-XLMODE
+./xcelium.d/VERILOG_TUT.stimulus_tb_config.lnx8664.24.09.d
+-RUNMODE
+-CDSLIB
+./xcelium.d/VERILOG_TUT.stimulus_tb_config.lnx8664.24.09.d/cds.lib
+-HDLVAR
+./xcelium.d/VERILOG_TUT.stimulus_tb_config.lnx8664.24.09.d/hdl.var
+-XLNAME
+xrun
+-XLVERSION
+"TOOL:	xrun(64)	24.09-s008"

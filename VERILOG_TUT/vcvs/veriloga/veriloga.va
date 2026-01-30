@@ -1,0 +1,14 @@
+// VerilogA for VERILOG_TUT, vcvs, veriloga
+
+`include "constants.vams"
+`include "disciplines.vams"
+
+module vcvs(pout, nout, pin, nin);
+electrical pout, nout, pin, nin;
+
+parameter real gain=1;
+
+analog V(pout,nout) <+ gain*V(pin,nin);
+endmodule
+
+

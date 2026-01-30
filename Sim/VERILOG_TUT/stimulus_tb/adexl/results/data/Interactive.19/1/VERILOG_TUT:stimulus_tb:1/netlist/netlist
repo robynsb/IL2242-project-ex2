@@ -1,0 +1,5 @@
+cds.lib: ${AMS_CDS_LIB} 
+lib:  VERILOG_TUT 
+cell: stimulus_tb 
+view: config 
+topCellLib: VERILOG_TUT 

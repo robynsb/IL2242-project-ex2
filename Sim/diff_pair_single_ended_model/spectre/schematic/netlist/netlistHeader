@@ -1,0 +1,7 @@
+// Generated for: spectre
+// Generated on: Nov 24 12:45:48 2025
+// Design library name: DAY7
+// Design cell name: diff_pair_single_ended_model
+// Design view name: schematic
+simulator lang=spectre
+global 0

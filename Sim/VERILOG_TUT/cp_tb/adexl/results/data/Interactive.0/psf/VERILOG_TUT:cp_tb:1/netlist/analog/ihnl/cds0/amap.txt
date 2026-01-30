@@ -1,0 +1,9 @@
+cellMap,*cp_tb,*cp_tb,*null,*null
+topMap,*cp_tb
+netMap,*cp_tb,*gnd!,*0
+instMap,*cp_tb,*C0,*C0
+instMaster,*cp_tb,*C0,*analogLib_cap_spectre,*capacitor
+instMap,*cp_tb,*V1,*V1
+instMaster,*cp_tb,*V1,*analogLib_vpulse_spectre,*vsource
+instMap,*cp_tb,*V0,*V0
+instMaster,*cp_tb,*V0,*analogLib_vpulse_spectre,*vsource

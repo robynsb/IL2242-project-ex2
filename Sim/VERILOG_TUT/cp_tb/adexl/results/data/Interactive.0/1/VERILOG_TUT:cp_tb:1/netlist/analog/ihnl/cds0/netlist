@@ -1,0 +1,10 @@
+
+// Library name: VERILOG_TUT
+// Cell name: cp_tb
+// View name: schematic
+// Inherited view list: schematic
+C0 (out 0) capacitor c=1p
+V1 (u 0) vsource type=pulse val0=0 val1=3.3 period=10u delay=5u rise=1n \
+        fall=1n width=2u
+V0 (d 0) vsource type=pulse val0=0 val1=3.3 period=10u delay=1u rise=1n \
+        fall=1n width=2u

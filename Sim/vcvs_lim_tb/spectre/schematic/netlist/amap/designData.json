@@ -1,0 +1,1 @@
+{"hierarchy":{"top_level":1,"1":{"insts":{"V0":2,"R0":3,"I2":4}}},"modelMap":{"vsource":[2],"resistor":[3],"vcvs_lim":[4]},"cellviews":[["VERILOG_TUT","vcvs_lim_tb","schematic"],["analogLib","vdc","spectre"],["analogLib","res","spectre"],["VERILOG_TUT","vcvs_lim","veriloga"]]}

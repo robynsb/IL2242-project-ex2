@@ -1,0 +1,6 @@
+libName ""
+libFiles ""
+langName "Verilog"
+extDirs ".v"
+libDirs ""
+viewName "module"

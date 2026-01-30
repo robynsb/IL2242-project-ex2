@@ -1,0 +1,8 @@
+whenStartMatlab "no"
+simInitTimeOut 10
+matlabDesignName ""
+matlabStartDir ""
+couplerInst ""
+couplerFilePath ""
+autoCreatePcellFile t
+matlabStartCmd "matlab"

@@ -1,0 +1,31 @@
+( global ( resolution_type basic ) )
+
+( net ADC_vams_tb.out ADC_vams_tb.out digital logic )
+( net ADC_vams_tb.I2.out ADC_vams_tb.out digital logic )
+
+( net ADC_vams_tb.in ADC_vams_tb.in analog electrical )
+( net ADC_vams_tb.I2.in ADC_vams_tb.in analog electrical )
+
+( net ADC_vams_tb.clk ADC_vams_tb.clk analog/mixed electrical )
+( net ADC_vams_tb.I2.clk ADC_vams_tb.clk digital/mixed logic )
+
+( net ADC_vams_tb.I2.result ADC_vams_tb.I2.result digital logic )
+
+( net cds_globals.\gnd!  cds_globals.\gnd!  analog electrical )
+
+( connect
+   connectLib.E2L_2:module
+   ADC_vams_tb.clk
+   electrical
+   analog
+   (
+    ( ADC_vams_tb.I2.clk logic digital )
+   )
+   "connect E2L_2 merged"
+   ( (vsup 1.8) (vthi 1.2) (vtlo 0.6) (tr 2e-10) )
+)
+(instance ADC_vams_tb.I2 mixed)
+(instance ADC_vams_tb.V0 analog)
+(instance ADC_vams_tb.V1 analog)
+(instance ADC_vams_tb mixed)
+(instance cds_globals analog)

@@ -1,0 +1,19 @@
+// -----------------------------------------------------------------------------
+// (c) Copyright 2010 Cadence Design Systems, Inc. All rights reserved worldwide.
+// -----------------------------------------------------------------------------
+
+// HDL file for Lib - VERILOG_TUT ,Cell - switch, View - veriloga
+-amscompilefile "file:${IC_INVOKE_DIR}/VERILOG_TUT/switch/veriloga/veriloga.va ftype:va lib:VERILOG_TUT cell:switch view:veriloga"
+
+// HDL file for Lib - VERILOG_TUT ,Cell - opamp1, View - veriloga1
+-amscompilefile "file:${IC_INVOKE_DIR}/VERILOG_TUT/opamp1/veriloga1/veriloga.va ftype:va lib:VERILOG_TUT cell:opamp1 view:veriloga1"
+
+// HDL file for Lib - VERILOG_TUT ,Cell - dec_2_4, View - functional
+-amscompilefile "file:${IC_INVOKE_DIR}/VERILOG_TUT/dec_2_4/functional/verilog.v lib:VERILOG_TUT cell:dec_2_4 view:functional"
+
+// HDL file for Lib - VERILOG_TUT ,Cell - ADC_vams, View - verilogams
+-amscompilefile "file:${IC_INVOKE_DIR}/VERILOG_TUT/ADC_vams/verilogams/verilog.vams lib:VERILOG_TUT cell:ADC_vams view:verilogams"
+
+// HDL file for Lib - VERILOG_TUT ,Cell - stimulus, View - verilogams
+-amscompilefile "file:${IC_INVOKE_DIR}/VERILOG_TUT/stimulus/verilogams/verilog.vams lib:VERILOG_TUT cell:stimulus view:verilogams"
+
