@@ -1,0 +1,14 @@
+HEADER
+"PSFversion" "1.00"
+"Time Stamp" "Feb  4 06:57:26 2026"
+TYPE
+"variable" STRUCT(
+"value" FLOAT DOUBLE
+) PROP( "key" "element" )
+VALUE
+"PULSE_CMFB" "variable" ( 10e-3 ) PROP( )
+"CMFB_AC" "variable" ( 0 ) PROP( )
+"AC_VIN" "variable" ( 0 ) PROP( )
+"AC_CM" "variable" ( 1 ) PROP( )
+"temp" "variable" ( 27 ) PROP( )
+END

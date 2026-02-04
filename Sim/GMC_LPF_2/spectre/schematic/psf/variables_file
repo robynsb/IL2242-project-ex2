@@ -1,0 +1,14 @@
+HEADER
+"PSFversion" "1.00"
+"Time Stamp" "Feb  1 22:06:52 2026"
+TYPE
+"variable" STRUCT(
+"value" FLOAT DOUBLE
+) PROP( "key" "element" )
+VALUE
+"GM4" "variable" ( 100e-9 ) PROP( )
+"GM3" "variable" ( 100e-9 ) PROP( )
+"GM2" "variable" ( 100e-9 ) PROP( )
+"GM1" "variable" ( 500e-9 ) PROP( )
+"temp" "variable" ( 27 ) PROP( )
+END

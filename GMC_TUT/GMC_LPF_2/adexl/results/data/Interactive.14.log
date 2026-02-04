@@ -1,0 +1,21 @@
+Starting Single Run, Sweeps and Corners...
+
+Current time: Wed Feb  4 07:05:00 2026 
+Best design point: 1
+Design specs: 
+	GMC_TUT:GMC_LPF_2:1	corner	Nominal - 
+Design parameters: 
+	GM1		500n
+	GM2		500n
+	GM3		500n
+	GM4		500n
+	VIN_AC		1
+	CMFB_AC		0
+	VIN_DC		0
+	VDD		1.8
+
+Interactive.14
+Number of points completed: 1
+Number of simulation errors: 0
+Interactive.14 completed. 
+Current time: Wed Feb  4 07:05:03 2026 

@@ -1,0 +1,7 @@
+Begin Incremental Netlisting Feb  2 07:26:53 2026
+WARNING (OSSHNL-941): Failed to open the sameCellNamesInMultipleLibs file
+'/home/saul/projects/FIL3601/Sim/GMC_TUT/GM_tb2/adexl/results/data/Interactive.0/1/GMC_TUT:GM_tb2:1/netlist/ihnl/sameCellNamesInMultipleLibs', in the append
+mode.
+Ensure that you have the write permission for the mentioned file.
+
+End netlisting Feb  2 07:26:53 2026

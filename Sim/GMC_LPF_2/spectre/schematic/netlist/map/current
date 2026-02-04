@@ -1,0 +1,18 @@
+( ( nil
+  version "2.1"
+  mapType "incremental"
+  blockName "GMC_LPF_2"
+  repList "spectre cmos_sch cmos.sch schematic veriloga"
+  stopList "spectre"
+  globalList "gnd!"
+  hierDelim "."
+  netlistDir "/home/saul/projects/FIL3601/Sim/GMC_LPF_2/spectre/schematic/netlist"
+ )
+( net
+( "gnd!" "0" )
+ )
+( model
+( "GMC_TUT/GMC_LPF_2/schematic" "GMC_LPF_2" )
+ )
+( "GMC_LPF_2" "ihnl/cds0/map" )
+ )

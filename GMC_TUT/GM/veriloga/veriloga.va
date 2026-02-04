@@ -1,0 +1,21 @@
+// VerilogA for GMC_TUT, GM, veriloga
+
+`include "constants.vams"
+`include "disciplines.vams"
+
+module GM(inp, inn, outp, outn, vdda, gnda, bias );
+electrical inp, inn, outp, outn, vdda, gnda, bias;
+
+parameter real gm = 1e-3;
+parameter real ro = 100e6;
+
+analog begin
+	I(outn,outp) <+ gm*V(inp,inn);
+	I(outp,outn) <+ V(outp,outn)/ro;
+
+	V(bias,gnda) <+ 1e6*I(bias,gnda);
+
+
+end
+
+endmodule

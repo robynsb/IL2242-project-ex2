@@ -1,0 +1,7 @@
+HEADER
+"PSFversion" "1.00"
+"I8n I6n I4n I0n" "GMC_TUT_GM_veriloga"
+"I7n I5n I3n I2n" "analogLib_idc_spectre"
+"V0n" "analogLib_vdc_spectre"
+"V1n" "analogLib_vsin_spectre"
+"C3n C2n C1n C0n" "analogLib_cap_spectre"

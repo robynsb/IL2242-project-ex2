@@ -1,0 +1,20 @@
+( ( nil
+  version "2.1"
+  mapType "incremental"
+  blockName "GM_tb2"
+  repList "spectre spice pspice verilog verilogams behavioral functional systemVerilog schematic veriloga vhdl vhdlams wreal"
+  stopList "spectre"
+  globalList "gnd!"
+  hierDelim "."
+  netlistDir "/home/saul/projects/FIL3601/Sim/GMC_TUT/GM_tb2/adexl/results/data/Interactive.29/1/GMC_TUT:GM_tb2:1/netlist"
+ )
+( net
+( "gnd!" "0" )
+ )
+( model
+( "GMC_TUT/GM/schematic" "GM" )
+( "GMC_TUT/GM_tb2/schematic" "GM_tb2" )
+ )
+( "GM" "ihnl/cds0/map" )
+( "GM_tb2" "ihnl/cds1/map" )
+ )

@@ -1,0 +1,100 @@
+*Info*    Exporting services from client ... 
+
+*Info*    Client has finished starting ... 
+
+
+
+*Info*    Configuring the session ...
+
+	Library      = GMC_TUT
+	Cell         = GM_tb2
+	View         = config
+	Simulator    = spectre
+	State Path   = $AXL_SETUPDB_DIR/test_states
+	State Name   = GMC_TUT:GM_tb2:1_none_Interactive.32
+	Results DB   = /home/saul/projects/FIL3601/GMC_TUT/GM_tb2/adexl/results/data/Interactive.32.rdb
+	Results Dir  = /home/saul/projects/FIL3601/Sim/GMC_TUT/GM_tb2/adexl/results/data/Interactive.32/1/GMC_TUT:GM_tb2:1
+	Results Loc  = /home/saul/projects/FIL3601/Sim/GMC_TUT/GM_tb2/adexl/results/data
+	Project Dir  = /home/saul/projects/FIL3601/Sim
+	Setup DB loc = /home/saul/projects/FIL3601/GMC_TUT/GM_tb2/adexl
+	File Encoding = 0
+
+
+
+*Info*    The auto suspension is disabled.
+
+
+
+
+
+
+*Info*    Run start for Point ID (32 1) on testbench [
+          GMC_TUT:GM_tb2:1 ].
+
+Resetting statistical vars
+
+*Info*    Setting parameter values ...
+
+Setting var CMFB_AC = "1"
+Setting var PULSE_CMFB = "10m"
+Setting var VIN = "0"
+Setting var VIN_AC = "0"
+Setting var temperature = "27"
+Setting temp(T) = 27
+
+*Info*    Netlist Directory =
+          /home/saul/projects/FIL3601/Sim/GMC_TUT/GM_tb2/adexl/results/data/Interactive.32/1/GMC_TUT:GM_tb2:1/netlist
+
+
+*Info*    Data Directory    =
+          /home/saul/projects/FIL3601/Sim/GMC_TUT/GM_tb2/adexl/results/data/Interactive.32/1/GMC_TUT:GM_tb2:1
+
+
+*Info*    Creating Netlist for Point ID (32 1)
+
+generate netlist...
+function ansCdlCompPrim redefined
+function ansCdlCompPrim redefined
+Begin Incremental Netlisting Feb  2 06:32:29 2026
+WARNING (OSSHNL-941): Failed to open the sameCellNamesInMultipleLibs file '/home/saul/projects/FIL3601/Sim/GMC_TUT/GM_tb2/adexl/results/data/Interactive.0/1/GMC_TUT:GM_tb2:1/netlist/ihnl/sameCellNamesInMultipleLibs', in the append mode.
+Ensure that you have the write permission for the mentioned file.
+
+End netlisting Feb  2 06:32:29 2026
+
+Netlisting Statistics:
+	Number of components:   35
+
+	Elapsed time:          0.0s
+Errors: 0	Warnings: 0
+      ...successful.
+compose simulator input file...
+      ...successful.
+
+*Info*    Running simulation on testbench [ GMC_TUT:GM_tb2:1 ] for
+          Point ID (32 1).
+
+Delete psf data in /home/saul/projects/FIL3601/Sim/GMC_TUT/GM_tb2/adexl/results/data/Interactive.32/1/GMC_TUT:GM_tb2:1/psf.
+compose simulator input file...
+      ...successful.
+start simulator if needed...
+      ...successful.
+simulate...
+To view the simulator output, right-click on the test name, result 
+name, or any value in the "Results" tab of the Outputs section and 
+choose "Output Log" menu option.
+INFO (ADE-3071): Simulation completed successfully.
+reading simulation data...
+      ...successful.
+*Info*    Client has finished evaluating ... 
+
+
+*Info*    Run complete for Point ID (32 1) on testbench [
+          GMC_TUT:GM_tb2:1 ].
+
+
+
+
+
+Simulation design variables differ from those on the cellView,
+they have been saved in the file "/tmp/saved-design-variables".
+To save future changes, copy variables to cellView before exiting.

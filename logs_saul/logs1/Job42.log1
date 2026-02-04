@@ -6,17 +6,17 @@
 
 *Info*    Configuring the session ...
 
-	Library      = LAB4
-	Cell         = final_amp_tb
-	View         = schematic
+	Library      = GMC_TUT
+	Cell         = GM_tb
+	View         = config
 	Simulator    = spectre
 	State Path   = $AXL_SETUPDB_DIR/test_states
-	State Name   = DC_AC_none_Interactive.21
-	Results DB   = /home/saul/projects/FIL3601/LAB4/final_amp_tb/adexl/results/data/Interactive.21.rdb
-	Results Dir  = /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/Interactive.21/1/DC_AC
-	Results Loc  = /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data
+	State Name   = GMC_TUT:GM_tb:1_none_Interactive.21
+	Results DB   = /home/saul/projects/FIL3601/GMC_TUT/GM_tb/adexl/results/data/Interactive.21.rdb
+	Results Dir  = /home/saul/projects/FIL3601/Sim/GMC_TUT/GM_tb/adexl/results/data/Interactive.21/1/GMC_TUT:GM_tb:1
+	Results Loc  = /home/saul/projects/FIL3601/Sim/GMC_TUT/GM_tb/adexl/results/data
 	Project Dir  = /home/saul/projects/FIL3601/Sim
-	Setup DB loc = /home/saul/projects/FIL3601/LAB4/final_amp_tb/adexl
+	Setup DB loc = /home/saul/projects/FIL3601/GMC_TUT/GM_tb/adexl
 	File Encoding = 0
 
 
@@ -28,47 +28,49 @@
 
 
 
-*Info*    Run start for Point ID (2 1) on testbench [ DC_AC ].
+*Info*    Run start for Point ID (21 1) on testbench [
+          GMC_TUT:GM_tb:1 ].
 
 Resetting statistical vars
 
 *Info*    Setting parameter values ...
 
-Setting var IS = "1"
-Setting var IS_AMP = "0.7u"
-Setting var IS_FREQ = "1M"
-Setting var IS_PULSE = "0"
-Setting var VDD = "1.8"
-Setting var VDD_PULSE = "0"
+Setting var AC_CM = "0"
+Setting var AC_VIN = "1"
+Setting var CMFB_AC = "0"
+Setting var PULSE_CMFB = "10m"
 Setting var temperature = "27"
 Setting temp(T) = 27
 
 *Info*    Netlist Directory =
-          /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/Interactive.21/1/DC_AC/netlist
+          /home/saul/projects/FIL3601/Sim/GMC_TUT/GM_tb/adexl/results/data/Interactive.21/1/GMC_TUT:GM_tb:1/netlist
 
 
 *Info*    Data Directory    =
-          /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/Interactive.21/1/DC_AC
+          /home/saul/projects/FIL3601/Sim/GMC_TUT/GM_tb/adexl/results/data/Interactive.21/1/GMC_TUT:GM_tb:1
 
 
-*Info*    Creating Netlist for Point ID (2 1)
+*Info*    Creating Netlist for Point ID (21 1)
 
 generate netlist...
 function ansCdlCompPrim redefined
 function ansCdlCompPrim redefined
-Begin Incremental Netlisting Nov 22 11:47:43 2025
-End netlisting Nov 22 11:47:43 2025
+Begin Incremental Netlisting Feb  4 06:36:58 2026
+End netlisting Feb  4 06:36:58 2026
 
-	The netlist is up to date.
-	Time taken to compare the design with netlist:   0.0s
+Netlisting Statistics:
+	Number of components:   10
+
+	Elapsed time:          1.0s (10.00/s)
+Errors: 0	Warnings: 0
       ...successful.
 compose simulator input file...
       ...successful.
 
-*Info*    Running simulation on testbench [ DC_AC ] for Point ID (2
-          1).
+*Info*    Running simulation on testbench [ GMC_TUT:GM_tb:1 ] for
+          Point ID (21 1).
 
-Delete psf data in /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/Interactive.21/1/DC_AC/psf.
+Delete psf data in /home/saul/projects/FIL3601/Sim/GMC_TUT/GM_tb/adexl/results/data/Interactive.21/1/GMC_TUT:GM_tb:1/psf.
 compose simulator input file...
       ...successful.
 start simulator if needed...
@@ -82,20 +84,9 @@ reading simulation data...
       ...successful.
 *Info*    Client has finished evaluating ... 
 
-WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/Interactive.21/1/DC_AC. Use results() for a list of available results.
-WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/Interactive.21/1/DC_AC. Use results() for a list of available results.
-ERROR (ADEXL-2709): Evaluation of output 'Zeros' returned 'nil' for point:'1' test:'DC_AC'
-	Expression:'pzFrequencyAndRealFilter(getData("zeros" ?result "pz"))'.
-Ensure that the definition of output is correct.
 
-WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/Interactive.21/1/DC_AC. Use results() for a list of available results.
-WARNING (OCN-6038): Results pz are not available for /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl/results/data/Interactive.21/1/DC_AC. Use results() for a list of available results.
-ERROR (ADEXL-2709): Evaluation of output 'Poles' returned 'nil' for point:'1' test:'DC_AC'
-	Expression:'pzFrequencyAndRealFilter(getData("poles" ?result "pz"))'.
-Ensure that the definition of output is correct.
-
-
-*Info*    Run complete for Point ID (2 1) on testbench [ DC_AC ].
+*Info*    Run complete for Point ID (21 1) on testbench [
+          GMC_TUT:GM_tb:1 ].
 
 
 

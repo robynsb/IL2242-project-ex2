@@ -1,0 +1,4 @@
+ #!/bin/sh
+xargs cat > netlist <<End-Of-List
+ ihnl/cds4/netlist.header ihnl/cds4/netlist ihnl/cds5/netlist.header ihnl/cds5/netlist ihnl/cds0/netlist 
+End-Of-List

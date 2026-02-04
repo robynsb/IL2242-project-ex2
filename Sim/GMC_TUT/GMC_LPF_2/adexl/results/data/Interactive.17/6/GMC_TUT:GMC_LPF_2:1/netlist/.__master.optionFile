@@ -1,0 +1,15 @@
+"hnlProcessDifferentPmAndInstTerminalRepresentation" nil
+"_dspfFullDesignInfo" nil
+"dspfBindingToCell" "bindToAll"
+"issueInfoMsgOnCellRename" nil
+"printComments" (nil nil)
+"setTopLevelAsSubckt" nil
+"preserveSubcktTermNamesByOrder" nil
+"supportDspfMasterOption" nil
+"dspfBindingSummary" nil
+"termMismatch" "default"
+"srcFileMappingInfo" nil
+"_dspfFileToEnvOptionsMapInfo" nil
+"dutlcv" "slotUnbound/slotUnbound/slotUnbound"
+"changedSubcktNames" (("GM_CMFB_schematic2" ("GMC_TUT" "GM_CMFB" "schematic2")) ("GM_schematic2" ("GMC_TUT" "GM" "schematic2")))
+"termDirectionMismatch" "default"

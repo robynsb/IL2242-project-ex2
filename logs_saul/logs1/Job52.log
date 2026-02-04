@@ -1,0 +1,120 @@
+*Info*    Exporting services from client ... 
+
+*Info*    Client has finished starting ... 
+
+
+
+*Info*    Configuring the session ...
+
+	Library      = GMC_TUT
+	Cell         = GM_tb2
+	View         = config
+	Simulator    = spectre
+	State Path   = $AXL_SETUPDB_DIR/test_states
+	State Name   = GMC_TUT:GM_tb2:1_none_Interactive.26
+	Results DB   = /home/saul/projects/FIL3601/GMC_TUT/GM_tb2/adexl/results/data/Interactive.26.rdb
+	Results Dir  = /home/saul/projects/FIL3601/Sim/GMC_TUT/GM_tb2/adexl/results/data/Interactive.26/1/GMC_TUT:GM_tb2:1
+	Results Loc  = /home/saul/projects/FIL3601/Sim/GMC_TUT/GM_tb2/adexl/results/data
+	Project Dir  = /home/saul/projects/FIL3601/Sim
+	Setup DB loc = /home/saul/projects/FIL3601/GMC_TUT/GM_tb2/adexl
+	File Encoding = 0
+
+
+
+*Info*    The auto suspension is disabled.
+
+
+
+
+
+
+*Info*    Run start for Point ID (26 1) on testbench [
+          GMC_TUT:GM_tb2:1 ].
+
+Resetting statistical vars
+
+*Info*    Setting parameter values ...
+
+Setting var CMFB_AC = "1"
+Setting var PULSE_CMFB = "10m"
+Setting var VIN = "0"
+Setting var VIN_AC = "0"
+Setting var temperature = "27"
+Setting temp(T) = 27
+
+*Info*    Netlist Directory =
+          /home/saul/projects/FIL3601/Sim/GMC_TUT/GM_tb2/adexl/results/data/Interactive.26/1/GMC_TUT:GM_tb2:1/netlist
+
+
+*Info*    Data Directory    =
+          /home/saul/projects/FIL3601/Sim/GMC_TUT/GM_tb2/adexl/results/data/Interactive.26/1/GMC_TUT:GM_tb2:1
+
+
+*Info*    Creating Netlist for Point ID (26 1)
+
+generate netlist...
+function ansCdlCompPrim redefined
+function ansCdlCompPrim redefined
+Begin Incremental Netlisting Feb  2 06:27:37 2026
+ERROR (OSSHNL-109): The cellview 'GMC_TUT/GM/schematic' has been modified since the last extraction. Validate
+that the schematic is correct and run Check and Save to correct this error.
+
+End netlisting Feb  2 06:27:37 2026
+ERROR (OSSHNL-514): Netlist generation failed because of the errors reported above. The netlist might not have been generated at all, or the generated netlist could be corrupt. Fix the reported errors and regenerate the netlist.
+      ...unsuccessful.
+
+*Error*   Error ID  = 5012
+*Error*   Error Msg = Failed to create netlist.
+
+
+
+
+
+
+
+
+
+*Info*    Run start for Point ID (26 1) on testbench [
+          GMC_TUT:GM_tb2:1 ].
+
+Resetting statistical vars
+
+*Info*    Setting parameter values ...
+
+Setting var CMFB_AC = "1"
+Setting var PULSE_CMFB = "10m"
+Setting var VIN = "0"
+Setting var VIN_AC = "0"
+Setting var temperature = "27"
+Setting temp(T) = 27
+
+*Info*    Netlist Directory =
+          /home/saul/projects/FIL3601/Sim/GMC_TUT/GM_tb2/adexl/results/data/Interactive.26/1/GMC_TUT:GM_tb2:1/netlist
+
+
+*Info*    Data Directory    =
+          /home/saul/projects/FIL3601/Sim/GMC_TUT/GM_tb2/adexl/results/data/Interactive.26/1/GMC_TUT:GM_tb2:1
+
+
+*Info*    Creating Netlist for Point ID (26 1)
+
+generate netlist...
+function ansCdlCompPrim redefined
+function ansCdlCompPrim redefined
+Begin Incremental Netlisting Feb  2 06:27:37 2026
+ERROR (OSSHNL-109): The cellview 'GMC_TUT/GM/schematic' has been modified since the last extraction. Validate
+that the schematic is correct and run Check and Save to correct this error.
+
+End netlisting Feb  2 06:27:37 2026
+ERROR (OSSHNL-514): Netlist generation failed because of the errors reported above. The netlist might not have been generated at all, or the generated netlist could be corrupt. Fix the reported errors and regenerate the netlist.
+      ...unsuccessful.
+
+*Error*   Error ID  = 5012
+*Error*   Error Msg = Failed to create netlist.
+
+
+
+
+Simulation design variables differ from those on the cellView,
+they have been saved in the file "/tmp/saved-design-variables".
+To save future changes, copy variables to cellView before exiting.

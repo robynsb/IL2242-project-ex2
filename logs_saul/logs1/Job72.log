@@ -1,1409 +1,265 @@
-\# Program start time:     UTC 2025.11.22 21:29:12.938
-\# Local time: UTC (UTC+00:00) 2025.11.22 21:29:12.938
-\o Program:		@(#)$CDS: virtuoso version 6.1.8-64b 09/03/2024 19:11 (sjfhw316) $
-\o Hierarchy:		/opt/tools/cadence/installs/IC618/tools.lnx86/dfII/
-\o Sub version:		sub-version  IC6.1.8-64b.500.36  (64-bit addresses)
-\# Command line:	/opt/tools/cadence/installs/IC618/tools.lnx86/dfII/bin/64bit/virtuoso -noautostart -mpssession virtuosoEEUL48Ii08RxP6yEgdARKL_84669 -mpshost 35961@edatools -davinciService DaVinciService_84872_1763833780 -log /home/saul/projects/FIL3601/logs_saul/logs1/Job72.log -licenseLockFileName /home/saul/projects/FIL3601/.tmp_saul/.edatools_84872 -interactiveA -interactiveE -interactiveRTT -nostdin -nographE -axlChildIdFlag 72
-\# Host name (type):	edatools (x86_64)
-\# Operating system:	Linux 6.10.14-linuxkit #1 SMP PREEMPT_DYNAMIC Tue Oct 14 07:34:37 UTC 2025
-\# Linux /etc/issue:	\S
-\# Linux /etc/issue:	Kernel \r on an \m
-\# X display name (WxH):	:7730 (1024x868)
-\# Available geometry:			TL(0:0) BR(1023:867)
-\# X server:			The X.Org Foundation
-\# Depth of Visual (Root):	24 (24)
-\# Number of Planes Used:	24
-\# X version:		11.0 (vendor release 12011000)
-\# X resource pool:	base 0x400000, mask 0x1fffff (2097151), shift 0
-\# 			current id 0x0, current max 0x1ffffa (2097146)
-\# Max data seg size:	     unlimited
-\# Max process size:	     unlimited
-\# Initial sbrk value:	      1,360 MB
-\# Available memory:	     20,584 MB
-\# System memory:	     28,093 MB
-\# Maximum memory size:	     26,854 MB
-\# Max mem available:	     20,705 MB
-\# Initial memory used:	        120 MB
-\#        process size:	      1,677 MB
-\# Thread usage limits (effective/default):	maxthreads 4294967295/4294967295 maxload 16.00/16.00
-\# Qt version:		5.9.1
-\# Window Manager:	other
-\# User Name:		saul
-\o Working Directory:	edatools:/home/saul/projects/FIL3601
-\# Process Id:		40505
-\# Container Id:	EEUL48Ii08RxP6yEgdARKL
-\o 
-\o COPYRIGHT (C) 1992-2024  CADENCE DESIGN SYSTEMS INC.  ALL RIGHTS RESERVED.
-\o           (C) 1992-2024  UNIX SYSTEMS Laboratories INC.,
-\o                          Reproduced with permission.
-\o 
-\o This Cadence Design Systems program and online documentation are
-\o proprietary/confidential information and may be disclosed/used only
-\o as authorized in a license agreement controlling such use and disclosure.
-\o 
-\o           RESTRICTED RIGHTS NOTICE (SHORT FORM)
-\o Use/reproduction/disclosure is subject to restriction
-\o set forth at FAR 1252.227-19 or its equivalent.
-\o Loading geView.cxt 
-\o Loading menuBuilder.cxt 
-\o Loading schView.cxt 
-\o Loading selectSv.cxt 
-\o Loading pvsui.cxt
-\o Loading wireEdit.cxt 
-\o Loading pte2.cxt 
-\o Loading xlUI.cxt 
-\o Loading auCore.cxt 
-\o Loading vhdl.cxt 
-\o Loading seismic.cxt 
-\o Loading ci.cxt 
-\o Loading ams.cxt 
-\o Loading oasis.cxt 
-\o Loading analog.cxt 
-\o Loading asimenv.cxt 
-\o Loading dal.cxt 
-\o Loading awv.cxt 
-\o Loading socket.cxt 
-\o Loading par.cxt 
-\o Loading alvs.cxt 
-\o Loading caa.cxt 
-\o Loading amps.cxt 
-\o Loading adexlCore.cxt 
-\o Loading adexl.cxt 
-\o *Info*    Exporting services from client ... 
-\o 
-\o Loading adexlDM.cxt 
-\o Loading cpf.cxt 
-\o Loading cli.cxt 
-\o Loading lp.cxt 
-\o INFO (ELI-00302) Connecting to parent process (session=virtuosoEEUL48Ii08RxP6yEgdARKL_84669, host=35961@edatools). Connection mode is ICRP. Total timeout is 180 seconds. Connection timeout is 90 seconds.
-\o INFO (ELI-00303) Step 1: Connecting to parent. Time spent is 0 seconds.
-\o INFO (ELI-00304) The registration of the child 40505 within 90 seconds is being processed...
-\o INFO (ELI-00305) The result of registration is true. Time spent is 0 seconds.
-\o INFO (ELI-00308) The connection has ended. Result is true. Total time spent is 0 seconds.
-\# [21:29:12.512393] Configured Lic search path (22.01-s002): 3000@lic08.ug.kth.se
-\# Memory report: using         273 MB, process size 1,960 MB at UTC 2025.11.22 21:29:16.706
-\o Loading .cdsinit for the XH018 X-Fab XKit.
-\o     LOAD xh018_1143 SPECIFIC CALL-BACK ROUTINES
-\o     LOAD ALL AVAILABLE P-CELL FUNCTIONS
-\o ** Info: PDK loadpath is "/opt/pdk/xfab/XKIT/xh018/cadence/v10_0/PDK/IC61/v10_0_3"
-\o Loading XfSktTools.cxt
-\o Loading XfMenu.cxt
-\o Loading XfTechXh018.cxt
-\o Loading XfPcellCore.cxt
-\o function ansiSpicePrintProperties_subcircuit redefined
-\o Loading XfSkillExt.cxt
-\o Initializing library.
-\o Finished Initializing Library .
-\o     Generic PcellKit: 'production' loaded.
-\o     Generic Pcell Skill Tools: 'production' loaded.
-\o Loading Circuit Prospector Setup (XfCircuitProspSetup.il)
-\o     LOAD THE ENVIRONMENT FILE
-\o  --> Setting the required PDK definitions...
-\o     GDSII LAYER MAPPING FILE = "./.xkit/setup/xh018/cadence/PDK/TECH_XH018_1143/strmInOut.layertable"
-\o     GDSII OBJECT MAPPING FILE = "./.xkit/setup/xh018/cadence/PDK/TECH_XH018_1143/strmOutObjects.map"
-\o Use model setup from PDK...
-\o Loading spectrei.cxt 
-\o Loading devCheck.cxt 
-\o Loading relXpert.cxt 
-\o Loading vdsil.cxt 
-\o Loading hspiceD.cxt 
-\o Loading spectreinl.cxt 
-\o Loading UltraSim.cxt 
-\o Loading msgHandler.cxt 
-\o Loading AMSOSS.cxt 
-\o Loading AMS.cxt 
-\# Memory report: using         375 MB, process size 2,062 MB at UTC 2025.11.22 21:29:18.152
-\o  --> Finished setting the required PDK definitions
-\o  --> Setting the recommended EDA tool defaults...
-\o  --> Finished setting the recommended EDA tool defaults
-\o     LOAD DEFAULT BINDKEYS
-\o Loading viva.cxt 
-\o *Info*    Client has finished starting ... 
-\o 
-\p > 
-\w *WARNING* could not load font "-*-courier-medium-r-*-*-12-*", using font "fixed"
-\# Loading perfDiag...
-\# (PerfDiag): Set GDB path to environment variable 'gdbPath' (gdb).
-\# Performance Diagnostic tool is installed. You can access PerfDiag from CIW Tools or use the shell command 'cdsPerfDiag -p 40505' to open it when Virtuoso freezes.
-\# (PerfDiag): Use backtrace from GLIBC.
-\w *WARNING* _perfPstackCheck: Cannot find pstack/gstack. Please setup PATH environment variable to pstack/gstack executable.
-\o Loading vqp.cxt 
-\o Loading hdlPkg.cxt 
-\o 
-\o 
-\o *Info*    Configuring the session ...
-\o 
-\o Loading simui.cxt 
-\o 	Library      = LAB4
-\o 	Cell         = final_amp_tb
-\o 	View         = schematic
-\o 	Simulator    = spectre
-\o 	State Path   = $AXL_SETUPDB_DIR/test_states
-\o 	State Name   = DC_AC_none_Interactive.40
-\o 	Results DB   = /home/saul/projects/FIL3601/LAB4/final_amp_tb/adexl_1/results/data/Interactive.40.rdb
-\o 	Results Dir  = /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl_1/results/data/Interactive.40/1/DC_AC
-\o 	Results Loc  = /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl_1/results/data
-\o 	Project Dir  = /home/saul/projects/FIL3601/Sim
-\o 	Setup DB loc = /home/saul/projects/FIL3601/LAB4/final_amp_tb/adexl_1
-\o 	File Encoding = 0
-\o 
-\o 
-\o WARNING (ADE-7017): The Spectre run mode needs to be 'batch' when EM/IR analysis is enabled. Automatically setting the run mode to 'batch'.
-\o 
-\o *Info*    The auto suspension is disabled.
-\o 
-\o     LOAD GENERIC "X-KIT" SKILL CONTEXT "./.xkit/setup/x_all/cadence/xenv/skill/context6/xkit.cxt" 
-\o  - Menu "XKit Utilities" installed to CIW.
-\o     LOAD ".cdsinit_personal" FILE FROM THE WORKING DIRECTORY.
-\o     INFO: To customize this setup, please use the following environment variables:
-\o           CUSTOM_SCRIPT_PATH - should point to the master shell or perl script
-\o                              e.g.:
-\o                              setenv CUSTOM_SCRIPT_PATH /path/to/my/script/LoadMyScripts.csh
-\o           CUSTOM_SKILL_PATH - should point to your master skill load file
-\o                              e.g.:
-\o                              setenv CUSTOM_SKILL_PATH /path/to/my/skill/LoadMySkills.il
-\o  loading default key binding 
-\o  -> END LOAD ".cdsinit" FILE
-\o Loading monte.cxt 
-\o 
-\o 
-\o 
-\o 
-\o 
-\o *Info*    Run start for Point ID (7 6) on testbench [ DC_AC ].
-\o 
-\o Resetting statistical vars
-\o 
-\o *Info*    Setting parameter values ...
-\o 
-\o Setting var IS = "1"
-\o Setting var IS_AMP = "0"
-\o Setting var IS_FREQ = "1M"
-\o Setting var IS_PULSE = "0"
-\o Setting var VDD = "1.62"
-\o Setting var VDD_PULSE = "0"
-\o Setting var temperature = "27"
-\o Setting temp(T) = 27
-\o 
-\o *Info*    Netlist Directory =
-\o           /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl_1/results/data/Interactive.40/6/DC_AC/netlist
-\o 
-\o 
-\o *Info*    Data Directory    =
-\o           /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl_1/results/data/Interactive.40/6/DC_AC
-\o 
-\o 
-\o *Info*    Creating Netlist for Point ID (7 6)
-\o 
-\o generate netlist...
-\o Loading hnlInit.cxt 
-\o Loading seCore.cxt 
-\o function ansCdlCompPrim redefined
-\o function ansCdlCompPrim redefined
-\# [21:29:20.430082] Periodic Lic check successful
-\# [21:29:20.430083] Feature usage summary:
-\o Begin Incremental Netlisting Nov 22 21:29:20 2025
-\o Loading json.cxt 
-\o End netlisting Nov 22 21:29:20 2025
-\o 
-\o Netlisting Statistics:
-\o 	Number of components:   18
-\o 
-\o 	Elapsed time:          0.0s
-\o Errors: 0	Warnings: 0
-\o       ...successful.
-\o compose simulator input file...
-\o       ...successful.
-\o 
-\o *Info*    Running simulation on testbench [ DC_AC ] for Point ID (7
-\o           6).
-\o 
-\o Delete psf data in /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl_1/results/data/Interactive.40/6/DC_AC/psf.
-\o compose simulator input file...
-\o       ...successful.
-\o start simulator if needed...
-\o       ...successful.
-\o simulate...
-\o To view the simulator output, right-click on the test name, result 
-\o name, or any value in the "Results" tab of the Outputs section and 
-\o choose "Output Log" menu option.
-\o Loading paraplot.cxt 
-\# Available memory:         18,476 MB at UTC 2025.11.22 21:29:23.494
-\# Memory report: Maximum memory size now 18,936 MB at UTC 2025.11.22 21:29:23.494
-\# Thread usage report: 22 active threads, active load 1.40 at UTC 2025.11.22 21:29:23.494
-\o INFO (ADE-3071): Simulation completed successfully.
-\o reading simulation data...
-\o       ...successful.
-\o *Info*    Client has finished evaluating ... 
-\o 
-\o 
-\o *Info*    Run complete for Point ID (7 6) on testbench [ DC_AC ].
-\o 
-\o 
-\o 
-\o 
-\o 
-\o Simulation design variables differ from those on the cellView,
-\o they have been saved in the file "/tmp/saved-design-variables".
-\o To save future changes, copy variables to cellView before exiting.
-\o 
-\o 
-\o *Info*    Configuring the session ...
-\o 
-\o 	Library      = LAB4
-\o 	Cell         = final_amp_tb
-\o 	View         = schematic
-\o 	Simulator    = spectre
-\o 	State Path   = $AXL_SETUPDB_DIR/test_states
-\o 	State Name   = DC_AC_none_Interactive.41
-\o 	Results DB   = /home/saul/projects/FIL3601/LAB4/final_amp_tb/adexl_1/results/data/Interactive.41.rdb
-\o 	Results Dir  = /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl_1/results/data/Interactive.41/1/DC_AC
-\o 	Results Loc  = /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl_1/results/data
-\o 	Project Dir  = /home/saul/projects/FIL3601/Sim
-\o 	Setup DB loc = /home/saul/projects/FIL3601/LAB4/final_amp_tb/adexl_1
-\o 	File Encoding = 0
-\o 
-\o 
-\o 
-\o *Info*    The auto suspension is disabled.
-\o 
-\o 
-\o 
-\o 
-\o 
-\o 
-\o *Info*    Run start for Point ID (8 8) on testbench [ DC_AC ].
-\o 
-\o Resetting statistical vars
-\o 
-\o *Info*    Setting parameter values ...
-\o 
-\o Setting var IS = "1"
-\o Setting var IS_AMP = "0"
-\o Setting var IS_FREQ = "1M"
-\o Setting var IS_PULSE = "0"
-\o Setting var VDD = "1.98"
-\o Setting var VDD_PULSE = "0"
-\o Setting var temperature = "-40"
-\o Setting temp(T) = -40
-\o 
-\o *Info*    Netlist Directory =
-\o           /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl_1/results/data/Interactive.41/8/DC_AC/netlist
-\o 
-\o 
-\o *Info*    Data Directory    =
-\o           /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl_1/results/data/Interactive.41/8/DC_AC
-\o 
-\o 
-\o *Info*    Creating Netlist for Point ID (8 8)
-\o 
-\o generate netlist...
-\o function ansCdlCompPrim redefined
-\o function ansCdlCompPrim redefined
-\o Begin Incremental Netlisting Nov 22 21:31:12 2025
-\o End netlisting Nov 22 21:31:12 2025
-\o 
-\o 	The netlist is up to date.
-\o 	Time taken to compare the design with netlist:   1.0s
-\o       ...successful.
-\o compose simulator input file...
-\o       ...successful.
-\o 
-\o *Info*    Running simulation on testbench [ DC_AC ] for Point ID (8
-\o           8).
-\o 
-\o Delete psf data in /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl_1/results/data/Interactive.41/8/DC_AC/psf.
-\o compose simulator input file...
-\o       ...successful.
-\o start simulator if needed...
-\o       ...successful.
-\o simulate...
-\o To view the simulator output, right-click on the test name, result 
-\o name, or any value in the "Results" tab of the Outputs section and 
-\o choose "Output Log" menu option.
-\o INFO (ADE-3071): Simulation completed successfully.
-\o reading simulation data...
-\o       ...successful.
-\o *Info*    Client has finished evaluating ... 
-\o 
-\o 
-\o *Info*    Run complete for Point ID (8 8) on testbench [ DC_AC ].
-\o 
-\o 
-\o 
-\o 
-\o 
-\o 
-\o 
-\o 
-\o 
-\o 
-\o *Info*    Run start for Point ID (8 14) on testbench [ DC_AC ].
-\o 
-\o Resetting statistical vars
-\o 
-\o *Info*    Setting parameter values ...
-\o 
-\o Setting var VDD = "1.62"
-\o 
-\o *Info*    Netlist Directory =
-\o           /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl_1/results/data/Interactive.41/14/DC_AC/netlist
-\o 
-\o 
-\o *Info*    Data Directory    =
-\o           /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl_1/results/data/Interactive.41/14/DC_AC
-\o 
-\o 
-\o *Info*    Creating Netlist for Point ID (8 14)
-\o 
-\o generate netlist...
-\o function ansCdlCompPrim redefined
-\o function ansCdlCompPrim redefined
-\o Begin Incremental Netlisting Nov 22 21:31:17 2025
-\o End netlisting Nov 22 21:31:17 2025
-\o 
-\o 	The netlist is up to date.
-\o 	Time taken to compare the design with netlist:   0.0s
-\o       ...successful.
-\o compose simulator input file...
-\o       ...successful.
-\o 
-\o *Info*    Running simulation on testbench [ DC_AC ] for Point ID (8
-\o           14).
-\o 
-\o Delete psf data in /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl_1/results/data/Interactive.41/14/DC_AC/psf.
-\o compose simulator input file...
-\o       ...successful.
-\o start simulator if needed...
-\o       ...successful.
-\o simulate...
-\o To view the simulator output, right-click on the test name, result 
-\o name, or any value in the "Results" tab of the Outputs section and 
-\o choose "Output Log" menu option.
-\o INFO (ADE-3071): Simulation completed successfully.
-\o reading simulation data...
-\o       ...successful.
-\o *Info*    Client has finished evaluating ... 
-\o 
-\o 
-\o *Info*    Run complete for Point ID (8 14) on testbench [ DC_AC ].
-\o 
-\o 
-\o 
-\o 
-\o 
-\o Simulation design variables differ from those on the cellView,
-\o they have been saved in the file "/tmp/saved-design-variables".
-\o To save future changes, copy variables to cellView before exiting.
-\o 
-\o 
-\o *Info*    Configuring the session ...
-\o 
-\o 	Library      = LAB4
-\o 	Cell         = final_amp_tb
-\o 	View         = schematic
-\o 	Simulator    = spectre
-\o 	State Path   = $AXL_SETUPDB_DIR/test_states
-\o 	State Name   = DC_AC_none_Interactive.42
-\o 	Results DB   = /home/saul/projects/FIL3601/LAB4/final_amp_tb/adexl_1/results/data/Interactive.42.rdb
-\o 	Results Dir  = /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl_1/results/data/Interactive.42/1/DC_AC
-\o 	Results Loc  = /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl_1/results/data
-\o 	Project Dir  = /home/saul/projects/FIL3601/Sim
-\o 	Setup DB loc = /home/saul/projects/FIL3601/LAB4/final_amp_tb/adexl_1
-\o 	File Encoding = 0
-\o 
-\o 
-\o 
-\o *Info*    The auto suspension is disabled.
-\o 
-\o 
-\o 
-\o 
-\o 
-\o 
-\o *Info*    Run start for Point ID (9 8) on testbench [ DC_AC ].
-\o 
-\o Resetting statistical vars
-\o 
-\o *Info*    Setting parameter values ...
-\o 
-\o Setting var IS = "1"
-\o Setting var IS_AMP = "0"
-\o Setting var IS_FREQ = "1M"
-\o Setting var IS_PULSE = "0"
-\o Setting var VDD = "1.98"
-\o Setting var VDD_PULSE = "0"
-\o Setting var temperature = "-40"
-\o Setting temp(T) = -40
-\o 
-\o *Info*    Netlist Directory =
-\o           /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl_1/results/data/Interactive.42/8/DC_AC/netlist
-\o 
-\o 
-\o *Info*    Data Directory    =
-\o           /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl_1/results/data/Interactive.42/8/DC_AC
-\o 
-\o 
-\o *Info*    Creating Netlist for Point ID (9 8)
-\o 
-\o generate netlist...
-\o function ansCdlCompPrim redefined
-\o function ansCdlCompPrim redefined
-\o Begin Incremental Netlisting Nov 22 21:36:26 2025
-\o End netlisting Nov 22 21:36:26 2025
-\o 
-\o 	The netlist is up to date.
-\o 	Time taken to compare the design with netlist:   0.0s
-\o       ...successful.
-\o compose simulator input file...
-\o       ...successful.
-\# Memory report: using         475 MB, process size 2,278 MB at UTC 2025.11.22 21:36:27.482
-\o 
-\o *Info*    Running simulation on testbench [ DC_AC ] for Point ID (9
-\o           8).
-\o 
-\o Delete psf data in /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl_1/results/data/Interactive.42/8/DC_AC/psf.
-\o compose simulator input file...
-\o       ...successful.
-\o start simulator if needed...
-\o       ...successful.
-\o simulate...
-\o To view the simulator output, right-click on the test name, result 
-\o name, or any value in the "Results" tab of the Outputs section and 
-\o choose "Output Log" menu option.
-\o INFO (ADE-3071): Simulation completed successfully.
-\o reading simulation data...
-\o       ...successful.
-\o *Info*    Client has finished evaluating ... 
-\o 
-\o 
-\o *Info*    Run complete for Point ID (9 8) on testbench [ DC_AC ].
-\o 
-\o 
-\o 
-\o 
-\o 
-\o 
-\o 
-\o 
-\o 
-\o 
-\o *Info*    Run start for Point ID (9 12) on testbench [ DC_AC ].
-\o 
-\o Resetting statistical vars
-\o 
-\o *Info*    Setting parameter values ...
-\o 
-\o 
-\o *Info*    Netlist Directory =
-\o           /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl_1/results/data/Interactive.42/12/DC_AC/netlist
-\o 
-\o 
-\o *Info*    Data Directory    =
-\o           /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl_1/results/data/Interactive.42/12/DC_AC
-\o 
-\o 
-\o *Info*    Creating Netlist for Point ID (9 12)
-\o 
-\o generate netlist...
-\o function ansCdlCompPrim redefined
-\o function ansCdlCompPrim redefined
-\o Begin Incremental Netlisting Nov 22 21:36:32 2025
-\o End netlisting Nov 22 21:36:32 2025
-\o 
-\o 	The netlist is up to date.
-\o 	Time taken to compare the design with netlist:   0.0s
-\o       ...successful.
-\o compose simulator input file...
-\o       ...successful.
-\o 
-\o *Info*    Running simulation on testbench [ DC_AC ] for Point ID (9
-\o           12).
-\o 
-\o Delete psf data in /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl_1/results/data/Interactive.42/12/DC_AC/psf.
-\o compose simulator input file...
-\o       ...successful.
-\o start simulator if needed...
-\o       ...successful.
-\o simulate...
-\o To view the simulator output, right-click on the test name, result 
-\o name, or any value in the "Results" tab of the Outputs section and 
-\o choose "Output Log" menu option.
-\o INFO (ADE-3071): Simulation completed successfully.
-\o reading simulation data...
-\o       ...successful.
-\o *Info*    Client has finished evaluating ... 
-\o 
-\o 
-\o *Info*    Run complete for Point ID (9 12) on testbench [ DC_AC ].
-\o 
-\o 
-\o 
-\o 
-\o 
-\o 
-\o 
-\o 
-\o 
-\o 
-\o *Info*    Run start for Point ID (9 20) on testbench [ DC_AC ].
-\o 
-\o Resetting statistical vars
-\o 
-\o *Info*    Setting parameter values ...
-\o 
-\o 
-\o *Info*    Netlist Directory =
-\o           /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl_1/results/data/Interactive.42/20/DC_AC/netlist
-\o 
-\o 
-\o *Info*    Data Directory    =
-\o           /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl_1/results/data/Interactive.42/20/DC_AC
-\o 
-\o 
-\o *Info*    Creating Netlist for Point ID (9 20)
-\o 
-\o generate netlist...
-\o function ansCdlCompPrim redefined
-\o function ansCdlCompPrim redefined
-\o Begin Incremental Netlisting Nov 22 21:36:37 2025
-\o End netlisting Nov 22 21:36:37 2025
-\o 
-\o 	The netlist is up to date.
-\o 	Time taken to compare the design with netlist:   0.0s
-\o       ...successful.
-\o compose simulator input file...
-\o       ...successful.
-\o 
-\o *Info*    Running simulation on testbench [ DC_AC ] for Point ID (9
-\o           20).
-\o 
-\o Delete psf data in /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl_1/results/data/Interactive.42/20/DC_AC/psf.
-\o compose simulator input file...
-\o       ...successful.
-\o start simulator if needed...
-\o       ...successful.
-\o simulate...
-\o To view the simulator output, right-click on the test name, result 
-\o name, or any value in the "Results" tab of the Outputs section and 
-\o choose "Output Log" menu option.
-\o INFO (ADE-3071): Simulation completed successfully.
-\o reading simulation data...
-\o       ...successful.
-\o *Info*    Client has finished evaluating ... 
-\o 
-\o 
-\o *Info*    Run complete for Point ID (9 20) on testbench [ DC_AC ].
-\o 
-\o 
-\o 
-\o 
-\o 
-\o 
-\o 
-\o 
-\o 
-\o 
-\o *Info*    Run start for Point ID (9 27) on testbench [ DC_AC ].
-\o 
-\o Resetting statistical vars
-\o 
-\o *Info*    Setting parameter values ...
-\o 
-\o Setting var VDD = "1.62"
-\o Setting var temperature = "85"
-\o Setting temp(T) = 85
-\o 
-\o *Info*    Netlist Directory =
-\o           /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl_1/results/data/Interactive.42/27/DC_AC/netlist
-\o 
-\o 
-\o *Info*    Data Directory    =
-\o           /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl_1/results/data/Interactive.42/27/DC_AC
-\o 
-\o 
-\o *Info*    Creating Netlist for Point ID (9 27)
-\o 
-\o generate netlist...
-\o function ansCdlCompPrim redefined
-\o function ansCdlCompPrim redefined
-\o Begin Incremental Netlisting Nov 22 21:36:42 2025
-\o End netlisting Nov 22 21:36:42 2025
-\o 
-\o 	The netlist is up to date.
-\o 	Time taken to compare the design with netlist:   0.0s
-\o       ...successful.
-\o compose simulator input file...
-\o       ...successful.
-\o 
-\o *Info*    Running simulation on testbench [ DC_AC ] for Point ID (9
-\o           27).
-\o 
-\o Delete psf data in /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl_1/results/data/Interactive.42/27/DC_AC/psf.
-\o compose simulator input file...
-\o       ...successful.
-\o start simulator if needed...
-\o       ...successful.
-\o simulate...
-\o To view the simulator output, right-click on the test name, result 
-\o name, or any value in the "Results" tab of the Outputs section and 
-\o choose "Output Log" menu option.
-\o INFO (ADE-3071): Simulation completed successfully.
-\o reading simulation data...
-\o       ...successful.
-\o *Info*    Client has finished evaluating ... 
-\o 
-\o 
-\o *Info*    Run complete for Point ID (9 27) on testbench [ DC_AC ].
-\o 
-\o 
-\o 
-\o 
-\o 
-\o 
-\o 
-\o 
-\o 
-\o 
-\o *Info*    Run start for Point ID (9 35) on testbench [ DC_AC ].
-\o 
-\o Resetting statistical vars
-\o 
-\o *Info*    Setting parameter values ...
-\o 
-\o 
-\o *Info*    Netlist Directory =
-\o           /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl_1/results/data/Interactive.42/35/DC_AC/netlist
-\o 
-\o 
-\o *Info*    Data Directory    =
-\o           /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl_1/results/data/Interactive.42/35/DC_AC
-\o 
-\o 
-\o *Info*    Creating Netlist for Point ID (9 35)
-\o 
-\o generate netlist...
-\o function ansCdlCompPrim redefined
-\o function ansCdlCompPrim redefined
-\o Begin Incremental Netlisting Nov 22 21:36:47 2025
-\o End netlisting Nov 22 21:36:47 2025
-\o 
-\o 	The netlist is up to date.
-\o 	Time taken to compare the design with netlist:   0.0s
-\o       ...successful.
-\o compose simulator input file...
-\o       ...successful.
-\o 
-\o *Info*    Running simulation on testbench [ DC_AC ] for Point ID (9
-\o           35).
-\o 
-\o Delete psf data in /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl_1/results/data/Interactive.42/35/DC_AC/psf.
-\o compose simulator input file...
-\o       ...successful.
-\o start simulator if needed...
-\o       ...successful.
-\o simulate...
-\o To view the simulator output, right-click on the test name, result 
-\o name, or any value in the "Results" tab of the Outputs section and 
-\o choose "Output Log" menu option.
-\o INFO (ADE-3071): Simulation completed successfully.
-\o reading simulation data...
-\o       ...successful.
-\o *Info*    Client has finished evaluating ... 
-\o 
-\o 
-\o *Info*    Run complete for Point ID (9 35) on testbench [ DC_AC ].
-\o 
-\o 
-\o 
-\o 
-\o 
-\o 
-\o 
-\o 
-\o 
-\o 
-\o *Info*    Run start for Point ID (9 47) on testbench [ DC_AC ].
-\o 
-\o Resetting statistical vars
-\o 
-\o *Info*    Setting parameter values ...
-\o 
-\o 
-\o *Info*    Netlist Directory =
-\o           /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl_1/results/data/Interactive.42/47/DC_AC/netlist
-\o 
-\o 
-\o *Info*    Data Directory    =
-\o           /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl_1/results/data/Interactive.42/47/DC_AC
-\o 
-\o 
-\o *Info*    Creating Netlist for Point ID (9 47)
-\o 
-\o generate netlist...
-\o function ansCdlCompPrim redefined
-\o function ansCdlCompPrim redefined
-\o Begin Incremental Netlisting Nov 22 21:36:53 2025
-\o End netlisting Nov 22 21:36:53 2025
-\o 
-\o 	The netlist is up to date.
-\o 	Time taken to compare the design with netlist:   0.0s
-\o       ...successful.
-\o compose simulator input file...
-\o       ...successful.
-\o 
-\o *Info*    Running simulation on testbench [ DC_AC ] for Point ID (9
-\o           47).
-\o 
-\o Delete psf data in /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl_1/results/data/Interactive.42/47/DC_AC/psf.
-\o compose simulator input file...
-\o       ...successful.
-\o start simulator if needed...
-\o       ...successful.
-\o simulate...
-\o To view the simulator output, right-click on the test name, result 
-\o name, or any value in the "Results" tab of the Outputs section and 
-\o choose "Output Log" menu option.
-\o INFO (ADE-3071): Simulation completed successfully.
-\o reading simulation data...
-\o       ...successful.
-\o *Info*    Client has finished evaluating ... 
-\o 
-\o 
-\o *Info*    Run complete for Point ID (9 47) on testbench [ DC_AC ].
-\o 
-\o 
-\o 
-\o 
-\o 
-\o 
-\o 
-\o 
-\o 
-\o 
-\o *Info*    Run start for Point ID (9 55) on testbench [ DC_AC ].
-\o 
-\o Resetting statistical vars
-\o 
-\o *Info*    Setting parameter values ...
-\o 
-\o 
-\o *Info*    Netlist Directory =
-\o           /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl_1/results/data/Interactive.42/55/DC_AC/netlist
-\o 
-\o 
-\o *Info*    Data Directory    =
-\o           /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl_1/results/data/Interactive.42/55/DC_AC
-\o 
-\o 
-\o *Info*    Creating Netlist for Point ID (9 55)
-\o 
-\o generate netlist...
-\o function ansCdlCompPrim redefined
-\o function ansCdlCompPrim redefined
-\o Begin Incremental Netlisting Nov 22 21:36:58 2025
-\o End netlisting Nov 22 21:36:58 2025
-\o 
-\o 	The netlist is up to date.
-\o 	Time taken to compare the design with netlist:   0.0s
-\o       ...successful.
-\o compose simulator input file...
-\o       ...successful.
-\o 
-\o *Info*    Running simulation on testbench [ DC_AC ] for Point ID (9
-\o           55).
-\o 
-\o Delete psf data in /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl_1/results/data/Interactive.42/55/DC_AC/psf.
-\o compose simulator input file...
-\o       ...successful.
-\o start simulator if needed...
-\o       ...successful.
-\o simulate...
-\o To view the simulator output, right-click on the test name, result 
-\o name, or any value in the "Results" tab of the Outputs section and 
-\o choose "Output Log" menu option.
-\o INFO (ADE-3071): Simulation completed successfully.
-\o reading simulation data...
-\o       ...successful.
-\o *Info*    Client has finished evaluating ... 
-\o 
-\o 
-\o *Info*    Run complete for Point ID (9 55) on testbench [ DC_AC ].
-\o 
-\o 
-\o 
-\o 
-\o 
-\o 
-\o 
-\o 
-\o 
-\o 
-\o *Info*    Run start for Point ID (9 63) on testbench [ DC_AC ].
-\o 
-\o Resetting statistical vars
-\o 
-\o *Info*    Setting parameter values ...
-\o 
-\o 
-\o *Info*    Netlist Directory =
-\o           /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl_1/results/data/Interactive.42/63/DC_AC/netlist
-\o 
-\o 
-\o *Info*    Data Directory    =
-\o           /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl_1/results/data/Interactive.42/63/DC_AC
-\o 
-\o 
-\o *Info*    Creating Netlist for Point ID (9 63)
-\o 
-\o generate netlist...
-\o function ansCdlCompPrim redefined
-\o function ansCdlCompPrim redefined
-\o Begin Incremental Netlisting Nov 22 21:37:03 2025
-\o End netlisting Nov 22 21:37:03 2025
-\o 
-\o 	The netlist is up to date.
-\o 	Time taken to compare the design with netlist:   0.0s
-\o       ...successful.
-\o compose simulator input file...
-\o       ...successful.
-\o 
-\o *Info*    Running simulation on testbench [ DC_AC ] for Point ID (9
-\o           63).
-\o 
-\o Delete psf data in /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl_1/results/data/Interactive.42/63/DC_AC/psf.
-\o compose simulator input file...
-\o       ...successful.
-\o start simulator if needed...
-\o       ...successful.
-\o simulate...
-\o To view the simulator output, right-click on the test name, result 
-\o name, or any value in the "Results" tab of the Outputs section and 
-\o choose "Output Log" menu option.
-\o INFO (ADE-3071): Simulation completed successfully.
-\o reading simulation data...
-\o       ...successful.
-\o *Info*    Client has finished evaluating ... 
-\o 
-\o 
-\o *Info*    Run complete for Point ID (9 63) on testbench [ DC_AC ].
-\o 
-\o 
-\o 
-\o 
-\o 
-\# Memory report: Maximum memory size now 18,534 MB at UTC 2025.11.22 21:37:23.489
-\o Simulation design variables differ from those on the cellView,
-\o they have been saved in the file "/tmp/saved-design-variables".
-\o To save future changes, copy variables to cellView before exiting.
-\o 
-\o 
-\o *Info*    Configuring the session ...
-\o 
-\o 	Library      = LAB4
-\o 	Cell         = final_amp_tb
-\o 	View         = schematic
-\o 	Simulator    = spectre
-\o 	State Path   = $AXL_SETUPDB_DIR/test_states
-\o 	State Name   = DC_AC_none_Interactive.43
-\o 	Results DB   = /home/saul/projects/FIL3601/LAB4/final_amp_tb/adexl_1/results/data/Interactive.43.rdb
-\o 	Results Dir  = /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl_1/results/data/Interactive.43/1/DC_AC
-\o 	Results Loc  = /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl_1/results/data
-\o 	Project Dir  = /home/saul/projects/FIL3601/Sim
-\o 	Setup DB loc = /home/saul/projects/FIL3601/LAB4/final_amp_tb/adexl_1
-\o 	File Encoding = 0
-\o 
-\o 
-\o 
-\o *Info*    The auto suspension is disabled.
-\o 
-\o 
-\o 
-\o 
-\o 
-\o 
-\o *Info*    Run start for Point ID (10 8) on testbench [ DC_AC ].
-\o 
-\o Resetting statistical vars
-\o 
-\o *Info*    Setting parameter values ...
-\o 
-\o Setting var IS = "1"
-\o Setting var IS_AMP = "0"
-\o Setting var IS_FREQ = "1M"
-\o Setting var IS_PULSE = "0"
-\o Setting var VDD = "1.98"
-\o Setting var VDD_PULSE = "0"
-\o Setting var temperature = "-40"
-\o Setting temp(T) = -40
-\o 
-\o *Info*    Netlist Directory =
-\o           /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl_1/results/data/Interactive.43/8/DC_AC/netlist
-\o 
-\o 
-\o *Info*    Data Directory    =
-\o           /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl_1/results/data/Interactive.43/8/DC_AC
-\o 
-\o 
-\o *Info*    Creating Netlist for Point ID (10 8)
-\o 
-\o generate netlist...
-\o function ansCdlCompPrim redefined
-\o function ansCdlCompPrim redefined
-\o Begin Incremental Netlisting Nov 22 21:39:17 2025
-\o End netlisting Nov 22 21:39:17 2025
-\o 
-\o Netlisting Statistics:
-\o 	Number of components:   18
-\o 
-\o 	Elapsed time:          0.0s
-\o Errors: 0	Warnings: 0
-\o       ...successful.
-\o compose simulator input file...
-\o       ...successful.
-\o 
-\o *Info*    Running simulation on testbench [ DC_AC ] for Point ID (10
-\o           8).
-\o 
-\o Delete psf data in /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl_1/results/data/Interactive.43/8/DC_AC/psf.
-\o compose simulator input file...
-\o       ...successful.
-\o start simulator if needed...
-\o       ...successful.
-\o simulate...
-\o To view the simulator output, right-click on the test name, result 
-\o name, or any value in the "Results" tab of the Outputs section and 
-\o choose "Output Log" menu option.
-\o INFO (ADE-3071): Simulation completed successfully.
-\o reading simulation data...
-\o       ...successful.
-\o *Info*    Client has finished evaluating ... 
-\o 
-\o 
-\o *Info*    Run complete for Point ID (10 8) on testbench [ DC_AC ].
-\o 
-\o 
-\o 
-\o 
-\o 
-\o 
-\o 
-\o 
-\o 
-\o 
-\o *Info*    Run start for Point ID (10 14) on testbench [ DC_AC ].
-\o 
-\o Resetting statistical vars
-\o 
-\o *Info*    Setting parameter values ...
-\o 
-\o Setting var VDD = "1.62"
-\o 
-\o *Info*    Netlist Directory =
-\o           /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl_1/results/data/Interactive.43/14/DC_AC/netlist
-\o 
-\o 
-\o *Info*    Data Directory    =
-\o           /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl_1/results/data/Interactive.43/14/DC_AC
-\o 
-\o 
-\o *Info*    Creating Netlist for Point ID (10 14)
-\o 
-\o generate netlist...
-\o function ansCdlCompPrim redefined
-\o function ansCdlCompPrim redefined
-\o Begin Incremental Netlisting Nov 22 21:39:23 2025
-\o End netlisting Nov 22 21:39:23 2025
-\o 
-\o 	The netlist is up to date.
-\o 	Time taken to compare the design with netlist:   0.0s
-\o       ...successful.
-\o compose simulator input file...
-\o       ...successful.
-\o 
-\o *Info*    Running simulation on testbench [ DC_AC ] for Point ID (10
-\o           14).
-\o 
-\o Delete psf data in /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl_1/results/data/Interactive.43/14/DC_AC/psf.
-\o compose simulator input file...
-\o       ...successful.
-\o start simulator if needed...
-\o       ...successful.
-\o simulate...
-\o To view the simulator output, right-click on the test name, result 
-\o name, or any value in the "Results" tab of the Outputs section and 
-\o choose "Output Log" menu option.
-\o INFO (ADE-3071): Simulation completed successfully.
-\o reading simulation data...
-\o       ...successful.
-\o *Info*    Client has finished evaluating ... 
-\o 
-\o 
-\o *Info*    Run complete for Point ID (10 14) on testbench [ DC_AC ].
-\o 
-\o 
-\o 
-\o 
-\o 
-\o 
-\o 
-\o 
-\o 
-\o 
-\o *Info*    Run start for Point ID (10 21) on testbench [ DC_AC ].
-\o 
-\o Resetting statistical vars
-\o 
-\o *Info*    Setting parameter values ...
-\o 
-\o Setting var VDD = "1.98"
-\o Setting var temperature = "85"
-\o Setting temp(T) = 85
-\o 
-\o *Info*    Netlist Directory =
-\o           /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl_1/results/data/Interactive.43/21/DC_AC/netlist
-\o 
-\o 
-\o *Info*    Data Directory    =
-\o           /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl_1/results/data/Interactive.43/21/DC_AC
-\o 
-\o 
-\o *Info*    Creating Netlist for Point ID (10 21)
-\o 
-\o generate netlist...
-\o function ansCdlCompPrim redefined
-\o function ansCdlCompPrim redefined
-\o Begin Incremental Netlisting Nov 22 21:39:28 2025
-\o End netlisting Nov 22 21:39:28 2025
-\o 
-\o 	The netlist is up to date.
-\o 	Time taken to compare the design with netlist:   0.0s
-\o       ...successful.
-\o compose simulator input file...
-\o       ...successful.
-\o 
-\o *Info*    Running simulation on testbench [ DC_AC ] for Point ID (10
-\o           21).
-\o 
-\o Delete psf data in /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl_1/results/data/Interactive.43/21/DC_AC/psf.
-\o compose simulator input file...
-\o       ...successful.
-\o start simulator if needed...
-\o       ...successful.
-\o simulate...
-\o To view the simulator output, right-click on the test name, result 
-\o name, or any value in the "Results" tab of the Outputs section and 
-\o choose "Output Log" menu option.
-\o INFO (ADE-3071): Simulation completed successfully.
-\o reading simulation data...
-\o       ...successful.
-\o *Info*    Client has finished evaluating ... 
-\o 
-\o 
-\o *Info*    Run complete for Point ID (10 21) on testbench [ DC_AC ].
-\o 
-\o 
-\o 
-\o 
-\o 
-\o 
-\o 
-\o 
-\o 
-\o 
-\o *Info*    Run start for Point ID (10 27) on testbench [ DC_AC ].
-\o 
-\o Resetting statistical vars
-\o 
-\o *Info*    Setting parameter values ...
-\o 
-\o Setting var VDD = "1.62"
-\o 
-\o *Info*    Netlist Directory =
-\o           /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl_1/results/data/Interactive.43/27/DC_AC/netlist
-\o 
-\o 
-\o *Info*    Data Directory    =
-\o           /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl_1/results/data/Interactive.43/27/DC_AC
-\o 
-\o 
-\o *Info*    Creating Netlist for Point ID (10 27)
-\o 
-\o generate netlist...
-\o function ansCdlCompPrim redefined
-\o function ansCdlCompPrim redefined
-\o Begin Incremental Netlisting Nov 22 21:39:33 2025
-\o End netlisting Nov 22 21:39:33 2025
-\o 
-\o 	The netlist is up to date.
-\o 	Time taken to compare the design with netlist:   0.0s
-\o       ...successful.
-\o compose simulator input file...
-\o       ...successful.
-\o 
-\o *Info*    Running simulation on testbench [ DC_AC ] for Point ID (10
-\o           27).
-\o 
-\o Delete psf data in /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl_1/results/data/Interactive.43/27/DC_AC/psf.
-\o compose simulator input file...
-\o       ...successful.
-\o start simulator if needed...
-\o       ...successful.
-\o simulate...
-\o To view the simulator output, right-click on the test name, result 
-\o name, or any value in the "Results" tab of the Outputs section and 
-\o choose "Output Log" menu option.
-\o INFO (ADE-3071): Simulation completed successfully.
-\o reading simulation data...
-\o       ...successful.
-\o *Info*    Client has finished evaluating ... 
-\o 
-\o 
-\o *Info*    Run complete for Point ID (10 27) on testbench [ DC_AC ].
-\o 
-\o 
-\o 
-\o 
-\o 
-\o 
-\o 
-\o 
-\o 
-\o 
-\o *Info*    Run start for Point ID (10 35) on testbench [ DC_AC ].
-\o 
-\o Resetting statistical vars
-\o 
-\o *Info*    Setting parameter values ...
-\o 
-\o 
-\o *Info*    Netlist Directory =
-\o           /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl_1/results/data/Interactive.43/35/DC_AC/netlist
-\o 
-\o 
-\o *Info*    Data Directory    =
-\o           /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl_1/results/data/Interactive.43/35/DC_AC
-\o 
-\o 
-\o *Info*    Creating Netlist for Point ID (10 35)
-\o 
-\o generate netlist...
-\o function ansCdlCompPrim redefined
-\o function ansCdlCompPrim redefined
-\o Begin Incremental Netlisting Nov 22 21:39:38 2025
-\o End netlisting Nov 22 21:39:38 2025
-\o 
-\o 	The netlist is up to date.
-\o 	Time taken to compare the design with netlist:   0.0s
-\o       ...successful.
-\o compose simulator input file...
-\o       ...successful.
-\o 
-\o *Info*    Running simulation on testbench [ DC_AC ] for Point ID (10
-\o           35).
-\o 
-\o Delete psf data in /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl_1/results/data/Interactive.43/35/DC_AC/psf.
-\o compose simulator input file...
-\o       ...successful.
-\o start simulator if needed...
-\o       ...successful.
-\o simulate...
-\o To view the simulator output, right-click on the test name, result 
-\o name, or any value in the "Results" tab of the Outputs section and 
-\o choose "Output Log" menu option.
-\o INFO (ADE-3071): Simulation completed successfully.
-\o reading simulation data...
-\o       ...successful.
-\o *Info*    Client has finished evaluating ... 
-\o 
-\o 
-\o *Info*    Run complete for Point ID (10 35) on testbench [ DC_AC ].
-\o 
-\o 
-\o 
-\o 
-\o 
-\o 
-\o 
-\o 
-\o 
-\o 
-\o *Info*    Run start for Point ID (10 41) on testbench [ DC_AC ].
-\o 
-\o Resetting statistical vars
-\o 
-\o *Info*    Setting parameter values ...
-\o 
-\o Setting var VDD = "1.98"
-\o 
-\o *Info*    Netlist Directory =
-\o           /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl_1/results/data/Interactive.43/41/DC_AC/netlist
-\o 
-\o 
-\o *Info*    Data Directory    =
-\o           /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl_1/results/data/Interactive.43/41/DC_AC
-\o 
-\o 
-\o *Info*    Creating Netlist for Point ID (10 41)
-\o 
-\o generate netlist...
-\o function ansCdlCompPrim redefined
-\o function ansCdlCompPrim redefined
-\o Begin Incremental Netlisting Nov 22 21:39:43 2025
-\o End netlisting Nov 22 21:39:43 2025
-\o 
-\o 	The netlist is up to date.
-\o 	Time taken to compare the design with netlist:   0.0s
-\o       ...successful.
-\o compose simulator input file...
-\o       ...successful.
-\o 
-\o *Info*    Running simulation on testbench [ DC_AC ] for Point ID (10
-\o           41).
-\o 
-\o Delete psf data in /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl_1/results/data/Interactive.43/41/DC_AC/psf.
-\o compose simulator input file...
-\o       ...successful.
-\o start simulator if needed...
-\o       ...successful.
-\o simulate...
-\o To view the simulator output, right-click on the test name, result 
-\o name, or any value in the "Results" tab of the Outputs section and 
-\o choose "Output Log" menu option.
-\o INFO (ADE-3071): Simulation completed successfully.
-\o reading simulation data...
-\o       ...successful.
-\o *Info*    Client has finished evaluating ... 
-\o 
-\o 
-\o *Info*    Run complete for Point ID (10 41) on testbench [ DC_AC ].
-\o 
-\o 
-\o 
-\o 
-\o 
-\o 
-\o 
-\o 
-\o 
-\o 
-\o *Info*    Run start for Point ID (10 49) on testbench [ DC_AC ].
-\o 
-\o Resetting statistical vars
-\o 
-\o *Info*    Setting parameter values ...
-\o 
-\o 
-\o *Info*    Netlist Directory =
-\o           /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl_1/results/data/Interactive.43/49/DC_AC/netlist
-\o 
-\o 
-\o *Info*    Data Directory    =
-\o           /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl_1/results/data/Interactive.43/49/DC_AC
-\o 
-\o 
-\o *Info*    Creating Netlist for Point ID (10 49)
-\o 
-\o generate netlist...
-\o function ansCdlCompPrim redefined
-\o function ansCdlCompPrim redefined
-\o Begin Incremental Netlisting Nov 22 21:39:48 2025
-\o End netlisting Nov 22 21:39:48 2025
-\o 
-\o 	The netlist is up to date.
-\o 	Time taken to compare the design with netlist:   0.0s
-\o       ...successful.
-\o compose simulator input file...
-\o       ...successful.
-\o 
-\o *Info*    Running simulation on testbench [ DC_AC ] for Point ID (10
-\o           49).
-\o 
-\o Delete psf data in /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl_1/results/data/Interactive.43/49/DC_AC/psf.
-\o compose simulator input file...
-\o       ...successful.
-\o start simulator if needed...
-\o       ...successful.
-\o simulate...
-\o To view the simulator output, right-click on the test name, result 
-\o name, or any value in the "Results" tab of the Outputs section and 
-\o choose "Output Log" menu option.
-\o INFO (ADE-3071): Simulation completed successfully.
-\o reading simulation data...
-\o       ...successful.
-\o *Info*    Client has finished evaluating ... 
-\o 
-\o 
-\o *Info*    Run complete for Point ID (10 49) on testbench [ DC_AC ].
-\o 
-\o 
-\o 
-\o 
-\o 
-\o 
-\o 
-\o 
-\o 
-\o 
-\o *Info*    Run start for Point ID (10 63) on testbench [ DC_AC ].
-\o 
-\o Resetting statistical vars
-\o 
-\o *Info*    Setting parameter values ...
-\o 
-\o Setting var VDD = "1.62"
-\o 
-\o *Info*    Netlist Directory =
-\o           /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl_1/results/data/Interactive.43/63/DC_AC/netlist
-\o 
-\o 
-\o *Info*    Data Directory    =
-\o           /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl_1/results/data/Interactive.43/63/DC_AC
-\o 
-\o 
-\o *Info*    Creating Netlist for Point ID (10 63)
-\o 
-\o generate netlist...
-\o function ansCdlCompPrim redefined
-\o function ansCdlCompPrim redefined
-\o Begin Incremental Netlisting Nov 22 21:39:53 2025
-\o End netlisting Nov 22 21:39:53 2025
-\o 
-\o 	The netlist is up to date.
-\o 	Time taken to compare the design with netlist:   0.0s
-\o       ...successful.
-\o compose simulator input file...
-\o       ...successful.
-\o 
-\o *Info*    Running simulation on testbench [ DC_AC ] for Point ID (10
-\o           63).
-\o 
-\o Delete psf data in /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl_1/results/data/Interactive.43/63/DC_AC/psf.
-\o compose simulator input file...
-\o       ...successful.
-\o start simulator if needed...
-\o       ...successful.
-\o simulate...
-\o To view the simulator output, right-click on the test name, result 
-\o name, or any value in the "Results" tab of the Outputs section and 
-\o choose "Output Log" menu option.
-\o INFO (ADE-3071): Simulation completed successfully.
-\o reading simulation data...
-\o       ...successful.
-\o *Info*    Client has finished evaluating ... 
-\o 
-\o 
-\o *Info*    Run complete for Point ID (10 63) on testbench [ DC_AC ].
-\o 
-\o 
-\o 
-\o 
-\o 
-\o Simulation design variables differ from those on the cellView,
-\o they have been saved in the file "/tmp/saved-design-variables".
-\o To save future changes, copy variables to cellView before exiting.
-\# Lic Summary:
-\# [21:45:05.502746] Cdslmd servers:3000@lic08.ug.kth.se
-\# [21:45:05.503424] Feature usage summary:
-\# Memory report: on exit            494 MB, process size 2,297 MB at UTC 2025.11.22 21:45:05.503
-\# Memory report: peak usage         494 MB, process size 2,297 MB
+*Info*    Exporting services from client ... 
+
+*Info*    Client has finished starting ... 
+
+
+
+*Info*    Configuring the session ...
+
+	Library      = GMC_TUT
+	Cell         = GMC_LPF_2
+	View         = config
+	Simulator    = spectre
+	State Path   = $AXL_SETUPDB_DIR/test_states
+	State Name   = GMC_TUT:GMC_LPF_2:1_none_Interactive.2
+	Results DB   = /home/saul/projects/FIL3601/GMC_TUT/GMC_LPF_2/adexl/results/data/Interactive.2.rdb
+	Results Dir  = /home/saul/projects/FIL3601/Sim/GMC_TUT/GMC_LPF_2/adexl/results/data/Interactive.2/1/GMC_TUT:GMC_LPF_2:1
+	Results Loc  = /home/saul/projects/FIL3601/Sim/GMC_TUT/GMC_LPF_2/adexl/results/data
+	Project Dir  = /home/saul/projects/FIL3601/Sim
+	Setup DB loc = /home/saul/projects/FIL3601/GMC_TUT/GMC_LPF_2/adexl
+	File Encoding = 0
+
+
+
+*Info*    The auto suspension is disabled.
+
+
+
+
+
+
+*Info*    Run start for Point ID (2 1) on testbench [
+          GMC_TUT:GMC_LPF_2:1 ].
+
+Resetting statistical vars
+
+*Info*    Setting parameter values ...
+
+Setting var GM1 = "0.5u"
+Setting var GM2 = "500n"
+Setting var GM3 = "500n"
+Setting var GM4 = "500n"
+Setting var VIN_AC = "1"
+Setting var temperature = "27"
+Setting temp(T) = 27
+
+*Info*    Netlist Directory =
+          /home/saul/projects/FIL3601/Sim/GMC_TUT/GMC_LPF_2/adexl/results/data/Interactive.2/1/GMC_TUT:GMC_LPF_2:1/netlist
+
+
+*Info*    Data Directory    =
+          /home/saul/projects/FIL3601/Sim/GMC_TUT/GMC_LPF_2/adexl/results/data/Interactive.2/1/GMC_TUT:GMC_LPF_2:1
+
+
+*Info*    Creating Netlist for Point ID (2 1)
+
+generate netlist...
+function ansCdlCompPrim redefined
+function ansCdlCompPrim redefined
+Begin Incremental Netlisting Feb  2 07:06:32 2026
+WARNING (OSSHNL-160): The primitive, 'analogLib/res/spectre', was not used in the last netlisting session in this
+current run directory. Therefore, re-netlisting all cell views where this
+primitive is instantiated.
+
+WARNING (OSSHNL-160): The primitive, 'PRIMLIB/neli/spectre', was not used in the last netlisting session in this
+current run directory. Therefore, re-netlisting all cell views where this
+primitive is instantiated.
+
+WARNING (OSSHNL-160): The primitive, 'PRIMLIB/pel/spectre', was not used in the last netlisting session in this
+current run directory. Therefore, re-netlisting all cell views where this
+primitive is instantiated.
+
+WARNING (OSSHNL-160): The primitive, 'PRIMLIB/nel/spectre', was not used in the last netlisting session in this
+current run directory. Therefore, re-netlisting all cell views where this
+primitive is instantiated.
+
+WARNING (OSSHNL-160): The primitive, 'analogLib/vpulse/spectre', was not used in the last netlisting session in this
+current run directory. Therefore, re-netlisting all cell views where this
+primitive is instantiated.
+
+WARNING (OSSHNL-941): Failed to open the sameCellNamesInMultipleLibs file '/home/saul/projects/FIL3601/Sim/GMC_TUT/GM_tb2/adexl/results/data/Interactive.0/1/GMC_TUT:GM_tb2:1/netlist/ihnl/sameCellNamesInMultipleLibs', in the append mode.
+Ensure that you have the write permission for the mentioned file.
+
+End netlisting Feb  2 07:06:32 2026
+
+Netlisting Statistics:
+	Number of components:   39
+
+	Elapsed time:          0.0s
+Errors: 0	Warnings: 0
+*Warning*	Additional design variables have been found during netlisting.
+ 		A value is necessary for successful simulation.
+		To simulate, assign values to all design variables with 
+		the Variables->Edit... menu, and use "Netlist and Run".
+      ...successful.
+compose simulator input file...
+      ...successful.
+
+*Info*    Running simulation on testbench [ GMC_TUT:GMC_LPF_2:1 ] for
+          Point ID (2 1).
+
+Delete psf data in /home/saul/projects/FIL3601/Sim/GMC_TUT/GMC_LPF_2/adexl/results/data/Interactive.2/1/GMC_TUT:GMC_LPF_2:1/psf.
+compose simulator input file...
+      ...successful.
+start simulator if needed...
+      ...successful.
+simulate...
+To view the simulator output, right-click on the test name, result 
+name, or any value in the "Results" tab of the Outputs section and 
+choose "Output Log" menu option.
+INFO (ADE-3067): Errors encountered during simulation. For more information, right-click
+        on a test name in the 'Results' tab of the Outputs pane and choose 'Output Log'
+        to view the simulation run log.
+
+*Error*   Error ID  = 5011
+*Error*   Error Msg = Simulator failed to complete the simulation.
+
+          Error found by spectre in `GM_CMFB':`I13', during hierarchy
+          flattening.
+Error found by spectre in `GM_CMFB':`I13',
+          during hierarchy flattening.
+ERROR (SFE-1997): "input.scs"
+          62: Cannot run the simulation, because I13.V1 in parameter
+          `mag': No value has been assigned to parameter `CMFB_AC'.
+          Ass
+ign a value to the parameter.
+ERROR (SFE-1997):
+          "input.scs" 63: Cannot run the simulation, because I13.V3
+          in parameter `val1': No value has been assigned to
+          parameter `PULSE_CMFB'.
+ Assign a value to the
+          parameter.
+Error found by spectre in `GM_CMFB':`I10',
+          during hierarchy flattening.
+Error found by spectre in
+          `GM_CMFB':`I10', during hierarchy flattening.
+ERROR
+          (SFE-1997): "input.scs" 62: Cannot run the simulation,
+          because I10.V1 in parameter `mag': No value has been
+          assigned to parameter `CMFB_AC'. Ass
+ign a value to the
+          parameter.
+ERROR (SFE-1997): "input.scs" 63: Cannot run the
+          simulation, because I10.V3 in parameter `val1': No value
+          has been assigned to parameter `PULSE_CMFB'.
+ Assign a
+          value to the parameter.
+
+
+
+
+
+
+
+
+
+
+*Info*    Run start for Point ID (2 1) on testbench [
+          GMC_TUT:GMC_LPF_2:1 ].
+
+Resetting statistical vars
+
+*Info*    Setting parameter values ...
+
+Setting var GM1 = "0.5u"
+Setting var GM2 = "500n"
+Setting var GM3 = "500n"
+Setting var GM4 = "500n"
+Setting var VIN_AC = "1"
+Setting var temperature = "27"
+Setting temp(T) = 27
+
+*Info*    Netlist Directory =
+          /home/saul/projects/FIL3601/Sim/GMC_TUT/GMC_LPF_2/adexl/results/data/Interactive.2/1/GMC_TUT:GMC_LPF_2:1/netlist
+
+
+*Info*    Data Directory    =
+          /home/saul/projects/FIL3601/Sim/GMC_TUT/GMC_LPF_2/adexl/results/data/Interactive.2/1/GMC_TUT:GMC_LPF_2:1
+
+
+*Info*    Creating Netlist for Point ID (2 1)
+
+generate netlist...
+function ansCdlCompPrim redefined
+function ansCdlCompPrim redefined
+Begin Incremental Netlisting Feb  2 07:06:33 2026
+WARNING (OSSHNL-225): The design variable 'CMFB_AC', used in the last netlisting session in the current
+run directory is not used in this netlisting session. The netlist(s) generated
+in the last netlisting session cannot be reused for incremental netlisting.
+Therefore re-netlisting the design.
+
+WARNING (OSSHNL-941): Failed to open the sameCellNamesInMultipleLibs file '/home/saul/projects/FIL3601/Sim/GMC_TUT/GM_tb2/adexl/results/data/Interactive.0/1/GMC_TUT:GM_tb2:1/netlist/ihnl/sameCellNamesInMultipleLibs', in the append mode.
+Ensure that you have the write permission for the mentioned file.
+
+End netlisting Feb  2 07:06:33 2026
+
+Netlisting Statistics:
+	Number of components:   39
+
+	Elapsed time:          1.0s (39.00/s)
+Errors: 0	Warnings: 0
+*Warning*	Additional design variables have been found during netlisting.
+ 		A value is necessary for successful simulation.
+		To simulate, assign values to all design variables with 
+		the Variables->Edit... menu, and use "Netlist and Run".
+      ...successful.
+compose simulator input file...
+      ...successful.
+
+*Info*    Running simulation on testbench [ GMC_TUT:GMC_LPF_2:1 ] for
+          Point ID (2 1).
+
+Delete psf data in /home/saul/projects/FIL3601/Sim/GMC_TUT/GMC_LPF_2/adexl/results/data/Interactive.2/1/GMC_TUT:GMC_LPF_2:1/psf.
+compose simulator input file...
+      ...successful.
+start simulator if needed...
+      ...successful.
+simulate...
+To view the simulator output, right-click on the test name, result 
+name, or any value in the "Results" tab of the Outputs section and 
+choose "Output Log" menu option.
+INFO (ADE-3067): Errors encountered during simulation. For more information, right-click
+        on a test name in the 'Results' tab of the Outputs pane and choose 'Output Log'
+        to view the simulation run log.
+
+*Error*   Error ID  = 5011
+*Error*   Error Msg = Simulator failed to complete the simulation.
+
+          Error found by spectre in `GM_CMFB':`I13', during hierarchy
+          flattening.
+Error found by spectre in `GM_CMFB':`I13',
+          during hierarchy flattening.
+ERROR (SFE-1997): "input.scs"
+          62: Cannot run the simulation, because I13.V1 in parameter
+          `mag': No value has been assigned to parameter `CMFB_AC'.
+          Ass
+ign a value to the parameter.
+ERROR (SFE-1997):
+          "input.scs" 63: Cannot run the simulation, because I13.V3
+          in parameter `val1': No value has been assigned to
+          parameter `PULSE_CMFB'.
+ Assign a value to the
+          parameter.
+Error found by spectre in `GM_CMFB':`I10',
+          during hierarchy flattening.
+Error found by spectre in
+          `GM_CMFB':`I10', during hierarchy flattening.
+ERROR
+          (SFE-1997): "input.scs" 62: Cannot run the simulation,
+          because I10.V1 in parameter `mag': No value has been
+          assigned to parameter `CMFB_AC'. Ass
+ign a value to the
+          parameter.
+ERROR (SFE-1997): "input.scs" 63: Cannot run the
+          simulation, because I10.V3 in parameter `val1': No value
+          has been assigned to parameter `PULSE_CMFB'.
+ Assign a
+          value to the parameter.
+
+
+
+
+
+Simulation design variables differ from those on the cellView,
+they have been saved in the file "/tmp/saved-design-variables".
+To save future changes, copy variables to cellView before exiting.

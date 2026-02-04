@@ -1,0 +1,18 @@
+
+// Library name: GMC_TUT
+// Cell name: GMC_LPF_2
+// View name: schematic
+I8 (VOUTP VOUTN net4 net3 VDDA 0 net6) GM gm=1*GM3 ro=1e9
+I6 (VOUTP VOUTN VOUTN VOUTP VDDA 0 net5) GM gm=GM4 ro=1e9
+I4 (net3 net4 VOUTP VOUTN VDDA 0 net2) GM gm=GM2 ro=1e9
+I0 (VIN 0 net3 net4 VDDA 0 net1) GM gm=GM1 ro=1e9
+I7 (0 net6) isource dc=100.0n type=dc
+I5 (0 net5) isource dc=100.0n type=dc
+I3 (0 net2) isource dc=100.0n type=dc
+I2 (0 net1) isource dc=100.0n type=dc
+V0 (VDDA 0) vsource dc=1.8 type=dc
+V1 (VIN 0) vsource mag=1 type=sine
+C3 (VOUTP 0) capacitor c=10p
+C2 (VOUTN 0) capacitor c=10p
+C1 (net3 0) capacitor c=10p
+C0 (net4 0) capacitor c=10p

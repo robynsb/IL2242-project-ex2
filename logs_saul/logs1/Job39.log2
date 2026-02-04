@@ -6,17 +6,17 @@
 
 *Info*    Configuring the session ...
 
-	Library      = LAB4
-	Cell         = final_amp_tb
-	View         = schematic
+	Library      = GMC_TUT
+	Cell         = GM_tb2
+	View         = config
 	Simulator    = spectre
 	State Path   = $AXL_SETUPDB_DIR/test_states
-	State Name   = TRANSIENT_DC_AC:1_state_Interactive.21
-	Results DB   = /home/saul/projects/FIL3601/LAB4/final_amp_tb/adexl_1/results/data/Interactive.21.rdb
-	Results Dir  = /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl_1/results/data/Interactive.21/1/TRANSIENT
-	Results Loc  = /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl_1/results/data
+	State Name   = GMC_TUT:GM_tb2:1_none_Interactive.19
+	Results DB   = /home/saul/projects/FIL3601/GMC_TUT/GM_tb2/adexl/results/data/Interactive.19.rdb
+	Results Dir  = /home/saul/projects/FIL3601/Sim/GMC_TUT/GM_tb2/adexl/results/data/Interactive.19/1/GMC_TUT:GM_tb2:1
+	Results Loc  = /home/saul/projects/FIL3601/Sim/GMC_TUT/GM_tb2/adexl/results/data
 	Project Dir  = /home/saul/projects/FIL3601/Sim
-	Setup DB loc = /home/saul/projects/FIL3601/LAB4/final_amp_tb/adexl_1
+	Setup DB loc = /home/saul/projects/FIL3601/GMC_TUT/GM_tb2/adexl
 	File Encoding = 0
 
 
@@ -28,47 +28,49 @@
 
 
 
-*Info*    Run start for Point ID (2 1) on testbench [ TRANSIENT ].
+*Info*    Run start for Point ID (19 1) on testbench [
+          GMC_TUT:GM_tb2:1 ].
 
 Resetting statistical vars
 
 *Info*    Setting parameter values ...
 
-Setting var IS = "1"
-Setting var IS_AMP = "0.7u"
-Setting var IS_FREQ = "1M"
-Setting var IS_PULSE = "1"
-Setting var VDD = "1.8"
-Setting var VDD_PULSE = "10m"
+Setting var VIN = "0"
 Setting var temperature = "27"
 Setting temp(T) = 27
 
 *Info*    Netlist Directory =
-          /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl_1/results/data/Interactive.21/1/TRANSIENT/netlist
+          /home/saul/projects/FIL3601/Sim/GMC_TUT/GM_tb2/adexl/results/data/Interactive.19/1/GMC_TUT:GM_tb2:1/netlist
 
 
 *Info*    Data Directory    =
-          /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl_1/results/data/Interactive.21/1/TRANSIENT
+          /home/saul/projects/FIL3601/Sim/GMC_TUT/GM_tb2/adexl/results/data/Interactive.19/1/GMC_TUT:GM_tb2:1
 
 
-*Info*    Creating Netlist for Point ID (2 1)
+*Info*    Creating Netlist for Point ID (19 1)
 
 generate netlist...
 function ansCdlCompPrim redefined
 function ansCdlCompPrim redefined
-Begin Incremental Netlisting Nov 22 19:18:50 2025
-End netlisting Nov 22 19:18:50 2025
+Begin Incremental Netlisting Feb  2 06:16:07 2026
+WARNING (OSSHNL-941): Failed to open the sameCellNamesInMultipleLibs file '/home/saul/projects/FIL3601/Sim/GMC_TUT/GM_tb2/adexl/results/data/Interactive.0/1/GMC_TUT:GM_tb2:1/netlist/ihnl/sameCellNamesInMultipleLibs', in the append mode.
+Ensure that you have the write permission for the mentioned file.
 
-	The netlist is up to date.
-	Time taken to compare the design with netlist:   0.0s
+End netlisting Feb  2 06:16:07 2026
+
+Netlisting Statistics:
+	Number of components:   10
+
+	Elapsed time:          0.0s
+Errors: 0	Warnings: 0
       ...successful.
 compose simulator input file...
       ...successful.
 
-*Info*    Running simulation on testbench [ TRANSIENT ] for Point ID
-          (2 1).
+*Info*    Running simulation on testbench [ GMC_TUT:GM_tb2:1 ] for
+          Point ID (19 1).
 
-Delete psf data in /home/saul/projects/FIL3601/Sim/LAB4/final_amp_tb/adexl_1/results/data/Interactive.21/1/TRANSIENT/psf.
+Delete psf data in /home/saul/projects/FIL3601/Sim/GMC_TUT/GM_tb2/adexl/results/data/Interactive.19/1/GMC_TUT:GM_tb2:1/psf.
 compose simulator input file...
       ...successful.
 start simulator if needed...
@@ -83,7 +85,8 @@ reading simulation data...
 *Info*    Client has finished evaluating ... 
 
 
-*Info*    Run complete for Point ID (2 1) on testbench [ TRANSIENT ].
+*Info*    Run complete for Point ID (19 1) on testbench [
+          GMC_TUT:GM_tb2:1 ].
 
 
 

@@ -1,0 +1,28 @@
+HEADER
+"PSFversion" "1.00"
+"Run Generator" "drlRun rev. 1.0"
+"Run Time Stamp" "Feb  4 07:07:28 2026"
+"simulator" "spectre"
+"date" "Feb  4 07:07:28 2026"
+ "externalSweepVariableCount" 0
+"#maeTestName" "GMC_TUT:GMC_LPF_2:1"
+"#maeHistoryName" "Interactive.15"
+"#maeCorner" "C0_3"
+ "#maeDesignPoint" 1
+"netlistDir" "../netlist"
+TYPE
+"runObject" STRUCT(
+"logName" ARRAY( * ) STRING *
+"parent" STRING *
+"sweepVariable" ARRAY( * ) STRING *
+) PROP( "key" "runObject" )
+VALUE
+"Run1" "runObject" (
+(
+"logFile"
+"artistLogFile"
+)
+""
+()
+)
+END

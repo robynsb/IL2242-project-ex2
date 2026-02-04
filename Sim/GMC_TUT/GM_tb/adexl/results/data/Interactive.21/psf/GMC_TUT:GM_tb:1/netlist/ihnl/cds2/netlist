@@ -1,0 +1,16 @@
+
+// Library name: GMC_TUT
+// Cell name: GM_tb
+// View name: schematic
+// Inherited view list: spectre spice pspice verilog verilogams behavioral
+// functional systemVerilog schematic veriloga vhdl vhdlams wreal
+I0 (net4 net3 outp outn net2 net1 0) GM
+I4 (0 net6) isource dc=100.0n type=dc
+I2 (0 net1) isource dc=100.0n type=dc
+V3 (net5 0) vsource dc=900.0m mag=AC_CM xfmag=1 type=dc
+V0 (net2 0) vsource dc=1.8 xfmag=1 type=dc
+V2 (net5 net3) vsource mag=AC_VIN/2 type=sine
+V1 (net4 net5) vsource mag=AC_VIN/2 type=sine
+C1 (outn 0) capacitor c=4p
+C0 (outp 0) capacitor c=4p
+I3 (net6 0 outn outp net2) GM_CMFB_1_schematic2

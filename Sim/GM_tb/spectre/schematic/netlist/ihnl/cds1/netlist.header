@@ -1,0 +1,5 @@
+
+// Library name: GMC_TUT
+// Cell name: GM
+// View name: schematic
+subckt GM inp inn outp outn vdda bias gnda

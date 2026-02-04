@@ -1,0 +1,222 @@
+// Point Netlist Generated on: Feb  4 07:08:40 2026
+// Generated for: spectre
+// Design Netlist Generated on: Feb  4 07:05:01 2026
+// Design library name: GMC_TUT
+// Design cell name: GMC_LPF_2
+// Design view name: config
+simulator lang=spectre
+global 0
+parameters temperature=27 VDD=1.62 VIN_DC=0 VIN_PULSE=10m CM_PULSE=0 \
+    CMFB_AC=0 PULSE_CMFB=0 VIN_AC=1 GM1=0.5u GM2=500n GM3=500n GM4=500n
+include "/opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/config.scs" section=default
+include "/opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/param.scs" section=3s
+include "/opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/bip.scs" section=tm
+include "/opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/cap.scs" section=tm
+include "/opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/dio.scs" section=tm
+include "/opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/mos.scs" section=wp
+include "/opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/photo.scs" section=tm
+include "/opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/res.scs" section=tm
+
+// Library name: GMC_TUT
+// Cell name: GM
+// View name: schematic2
+// Inherited view list: spectre spice pspice verilog verilogams behavioral
+// functional systemVerilog schematic veriloga vhdl vhdlams wreal
+subckt GM_schematic2 inp inn outp outn vdda bias gnda
+    M1 (net3 inn net6 net6) neli w=10u l=1u as=3.12e-12 ad=2.7e-12 \
+        ps=1.2624e-05 pd=1.054e-05 nrs=0.027 nrd=0.027 m=(1)*(10) \
+        par1=(1)*(10)
+    M0 (net1 inp net5 net5) neli w=10u l=1u as=3.12e-12 ad=2.7e-12 \
+        ps=1.2624e-05 pd=1.054e-05 nrs=0.027 nrd=0.027 m=(1)*(10) \
+        par1=(1)*(10)
+    R0 (net5 net6) resistor r=200k
+    M22 (net15 net15 net14 vdda) pel w=1u l=180.0n as=4.8e-13 ad=4.8e-13 \
+        ps=2.96e-06 pd=2.96e-06 nrs=0.27 nrd=0.27 m=(1)*(1) par1=(1)*(1)
+    M21 (net14 net14 vdda vdda) pel w=1u l=180.0n as=4.8e-13 ad=4.8e-13 \
+        ps=2.96e-06 pd=2.96e-06 nrs=0.27 nrd=0.27 m=(1)*(1) par1=(1)*(1)
+    M18 (net3 net11 vdda vdda) pel w=4u l=8u as=1.92e-12 ad=1.92e-12 \
+        ps=8.96e-06 pd=8.96e-06 nrs=0.0675 nrd=0.0675 m=(10)*(1) \
+        par1=(10)*(1)
+    M17 (net1 net11 vdda vdda) pel w=4u l=8u as=1.92e-12 ad=1.92e-12 \
+        ps=8.96e-06 pd=8.96e-06 nrs=0.0675 nrd=0.0675 m=(10)*(1) \
+        par1=(10)*(1)
+    M16 (net11 net11 vdda vdda) pel w=4u l=8u as=1.92e-12 ad=1.92e-12 \
+        ps=8.96e-06 pd=8.96e-06 nrs=0.0675 nrd=0.0675 m=(1)*(1) \
+        par1=(1)*(1)
+    M9 (outp net15 net8 vdda) pel w=10u l=1u as=4.8e-12 ad=4.8e-12 \
+        ps=2.096e-05 pd=2.096e-05 nrs=0.027 nrd=0.027 m=(1)*(1) \
+        par1=(1)*(1)
+    M8 (net5 net15 net2 vdda) pel w=10u l=1u as=3.12e-12 ad=2.7e-12 \
+        ps=1.2624e-05 pd=1.054e-05 nrs=0.027 nrd=0.027 m=(1)*(10) \
+        par1=(1)*(10)
+    M7 (outn net15 net7 vdda) pel w=10u l=1u as=4.8e-12 ad=4.8e-12 \
+        ps=2.096e-05 pd=2.096e-05 nrs=0.027 nrd=0.027 m=(1)*(1) \
+        par1=(1)*(1)
+    M6 (net6 net15 net4 vdda) pel w=10u l=1u as=3.12e-12 ad=2.7e-12 \
+        ps=1.2624e-05 pd=1.054e-05 nrs=0.027 nrd=0.027 m=(1)*(10) \
+        par1=(1)*(10)
+    M5 (net8 net1 vdda vdda) pel w=10u l=1u as=4.8e-12 ad=4.8e-12 \
+        ps=2.096e-05 pd=2.096e-05 nrs=0.027 nrd=0.027 m=(1)*(1) \
+        par1=(1)*(1)
+    M4 (net7 net3 vdda vdda) pel w=10u l=1u as=4.8e-12 ad=4.8e-12 \
+        ps=2.096e-05 pd=2.096e-05 nrs=0.027 nrd=0.027 m=(1)*(1) \
+        par1=(1)*(1)
+    M3 (net2 net1 vdda vdda) pel w=10u l=1u as=4.8e-12 ad=4.8e-12 \
+        ps=2.096e-05 pd=2.096e-05 nrs=0.027 nrd=0.027 m=(10)*(1) \
+        par1=(10)*(1)
+    M2 (net4 net3 vdda vdda) pel w=10u l=1u as=4.8e-12 ad=4.8e-12 \
+        ps=2.096e-05 pd=2.096e-05 nrs=0.027 nrd=0.027 m=(10)*(1) \
+        par1=(10)*(1)
+    M20 (net15 bias net13 gnda) nel w=4u l=8u as=1.92e-12 ad=1.92e-12 \
+        ps=8.96e-06 pd=8.96e-06 nrs=0.0675 nrd=0.0675 m=(1)*(1) \
+        par1=(1)*(1) xf_subext=0
+    M19 (net13 net10 gnda gnda) nel w=4u l=8u as=1.92e-12 ad=1.92e-12 \
+        ps=8.96e-06 pd=8.96e-06 nrs=0.0675 nrd=0.0675 m=(1)*(1) \
+        par1=(1)*(1) xf_subext=0
+    M15 (net11 bias net12 gnda) nel w=4u l=8u as=1.92e-12 ad=1.92e-12 \
+        ps=8.96e-06 pd=8.96e-06 nrs=0.0675 nrd=0.0675 m=(1)*(1) \
+        par1=(1)*(1) xf_subext=0
+    M14 (net12 net10 gnda gnda) nel w=4u l=8u as=1.92e-12 ad=1.92e-12 \
+        ps=8.96e-06 pd=8.96e-06 nrs=0.0675 nrd=0.0675 m=(1)*(1) \
+        par1=(1)*(1) xf_subext=0
+    M13 (net6 net10 gnda gnda) nel w=4u l=8u as=1.92e-12 ad=1.92e-12 \
+        ps=8.96e-06 pd=8.96e-06 nrs=0.0675 nrd=0.0675 m=(20)*(1) \
+        par1=(20)*(1) xf_subext=0
+    M12 (net5 net10 gnda gnda) nel w=4u l=8u as=1.92e-12 ad=1.92e-12 \
+        ps=8.96e-06 pd=8.96e-06 nrs=0.0675 nrd=0.0675 m=(20)*(1) \
+        par1=(20)*(1) xf_subext=0
+    M11 (bias bias net10 gnda) nel w=4u l=8u as=1.92e-12 ad=1.92e-12 \
+        ps=8.96e-06 pd=8.96e-06 nrs=0.0675 nrd=0.0675 m=(1)*(1) \
+        par1=(1)*(1) xf_subext=0
+    M10 (net10 net10 gnda gnda) nel w=4u l=8u as=1.92e-12 ad=1.92e-12 \
+        ps=8.96e-06 pd=8.96e-06 nrs=0.0675 nrd=0.0675 m=(1)*(1) \
+        par1=(1)*(1) xf_subext=0
+ends GM_schematic2
+// End of subcircuit definition.
+
+// Library name: GMC_TUT
+// Cell name: GM_CMFB
+// View name: schematic2
+// Inherited view list: spectre spice pspice verilog verilogams behavioral
+// functional systemVerilog schematic veriloga vhdl vhdlams wreal
+subckt GM_CMFB_schematic2 bias gnda outn outp vdda
+    M11 (vdda outn net2 net2) neli w=10u l=1u as=3.12e-12 ad=2.7e-12 \
+        ps=1.2624e-05 pd=1.054e-05 nrs=0.027 nrd=0.027 m=(1)*(10) \
+        par1=(1)*(10)
+    M10 (vdda outp net96 net96) neli w=10u l=1u as=3.12e-12 ad=2.7e-12 \
+        ps=1.2624e-05 pd=1.054e-05 nrs=0.027 nrd=0.027 m=(1)*(10) \
+        par1=(1)*(10)
+    C0 (net3 gnda) capacitor c=1p
+    R2 (net3 net2) resistor r=200k
+    R1 (net96 net3) resistor r=200k
+    M3 (net95 bias net97 gnda) nel w=4u l=8u as=1.92e-12 ad=1.92e-12 \
+        ps=8.96e-06 pd=8.96e-06 nrs=0.0675 nrd=0.0675 m=(1)*(1) \
+        par1=(1)*(1) xf_subext=0
+    M17 (net98 net13 gnda gnda) nel w=10u l=8u as=4.8e-12 ad=4.8e-12 \
+        ps=2.096e-05 pd=2.096e-05 nrs=0.027 nrd=0.027 m=(8)*(1) \
+        par1=(8)*(1) xf_subext=0
+    M16 (net12 net13 gnda gnda) nel w=10u l=8u as=4.8e-12 ad=4.8e-12 \
+        ps=2.096e-05 pd=2.096e-05 nrs=0.027 nrd=0.027 m=(8)*(1) \
+        par1=(8)*(1) xf_subext=0
+    M19 (outn net11 net98 gnda) nel w=10u l=8u as=3.225e-12 ad=2.7e-12 \
+        ps=1.3145e-05 pd=1.054e-05 nrs=0.027 nrd=0.027 m=(1)*(8) \
+        par1=(1)*(8) xf_subext=0
+    M2 (net97 net5 gnda gnda) nel w=4u l=8u as=1.92e-12 ad=1.92e-12 \
+        ps=8.96e-06 pd=8.96e-06 nrs=0.0675 nrd=0.0675 m=(1)*(1) \
+        par1=(1)*(1) xf_subext=0
+    M6 (net96 net5 gnda gnda) nel w=4u l=8u as=1.92e-12 ad=1.92e-12 \
+        ps=8.96e-06 pd=8.96e-06 nrs=0.0675 nrd=0.0675 m=(20)*(1) \
+        par1=(20)*(1) xf_subext=0
+    M7 (net2 net5 gnda gnda) nel w=4u l=8u as=1.92e-12 ad=1.92e-12 \
+        ps=8.96e-06 pd=8.96e-06 nrs=0.0675 nrd=0.0675 m=(20)*(1) \
+        par1=(20)*(1) xf_subext=0
+    M1 (bias bias net5 gnda) nel w=4u l=8u as=1.92e-12 ad=1.92e-12 \
+        ps=8.96e-06 pd=8.96e-06 nrs=0.0675 nrd=0.0675 m=(1)*(1) \
+        par1=(1)*(1) xf_subext=0
+    M0 (net5 net5 gnda gnda) nel w=4u l=8u as=1.92e-12 ad=1.92e-12 \
+        ps=8.96e-06 pd=8.96e-06 nrs=0.0675 nrd=0.0675 m=(1)*(1) \
+        par1=(1)*(1) xf_subext=0
+    M15 (net7 net7 gnda gnda) nel w=10u l=8u as=4.8e-12 ad=4.8e-12 \
+        ps=2.096e-05 pd=2.096e-05 nrs=0.027 nrd=0.027 m=(2)*(1) \
+        par1=(2)*(1) xf_subext=0
+    M14 (net13 net13 gnda gnda) nel w=10u l=8u as=4.8e-12 ad=4.8e-12 \
+        ps=2.096e-05 pd=2.096e-05 nrs=0.027 nrd=0.027 m=(2)*(1) \
+        par1=(2)*(1) xf_subext=0
+    M18 (outp net11 net12 gnda) nel w=10u l=8u as=3.225e-12 ad=2.7e-12 \
+        ps=1.3145e-05 pd=1.054e-05 nrs=0.027 nrd=0.027 m=(1)*(8) \
+        par1=(1)*(8) xf_subext=0
+    M20 (net11 net11 net18 gnda) nel w=10u l=500n as=4.8e-12 ad=4.8e-12 \
+        ps=2.096e-05 pd=2.096e-05 nrs=0.027 nrd=0.027 m=(1)*(1) \
+        par1=(1)*(1) xf_subext=0
+    M9 (net18 net18 gnda gnda) nel w=10u l=500n as=4.8e-12 ad=4.8e-12 \
+        ps=2.096e-05 pd=2.096e-05 nrs=0.027 nrd=0.027 m=(1)*(1) \
+        par1=(1)*(1) xf_subext=0
+    M13 (net13 net10 net4 vdda) pel w=10u l=1u as=4.8e-12 ad=4.8e-12 \
+        ps=2.096e-05 pd=2.096e-05 nrs=0.027 nrd=0.027 m=(1)*(1) \
+        par1=(1)*(1)
+    M12 (net7 net3 net4 vdda) pel w=10u l=1u as=4.8e-12 ad=4.8e-12 \
+        ps=2.096e-05 pd=2.096e-05 nrs=0.027 nrd=0.027 m=(1)*(1) \
+        par1=(1)*(1)
+    M4 (net95 net95 vdda vdda) pel w=4u l=8u as=1.92e-12 ad=1.92e-12 \
+        ps=8.96e-06 pd=8.96e-06 nrs=0.0675 nrd=0.0675 m=(1)*(1) \
+        par1=(1)*(1)
+    M5 (net4 net95 vdda vdda) pel w=4u l=8u as=1.92e-12 ad=1.92e-12 \
+        ps=8.96e-06 pd=8.96e-06 nrs=0.0675 nrd=0.0675 m=(1)*(1) \
+        par1=(1)*(1)
+    M8 (net11 net95 vdda vdda) pel w=4u l=8u as=1.92e-12 ad=1.92e-12 \
+        ps=8.96e-06 pd=8.96e-06 nrs=0.0675 nrd=0.0675 m=(1)*(1) \
+        par1=(1)*(1)
+    V3 (net10 net9) vsource type=pulse val0=0 val1=PULSE_CMFB period=1 \
+        delay=10u rise=1n fall=1n width=500.0m
+    V1 (net9 gnda) vsource dc=800m mag=CMFB_AC type=dc
+ends GM_CMFB_schematic2
+// End of subcircuit definition.
+
+// Library name: GMC_TUT
+// Cell name: GMC_LPF_2
+// View name: schematic
+// Inherited view list: spectre spice pspice verilog verilogams behavioral
+// functional systemVerilog schematic veriloga vhdl vhdlams wreal
+I8 (VOUTP VOUTN net4 net3 VDDA net6 0) GM_schematic2
+I6 (VOUTP VOUTN VOUTN VOUTP VDDA net5 0) GM_schematic2
+I4 (net3 net4 VOUTP VOUTN VDDA net2 0) GM_schematic2
+I0 (VINP VINN net3 net4 VDDA net1 0) GM_schematic2
+I15 (0 net9) isource dc=100.0n type=dc
+I12 (0 net8) isource dc=100.0n type=dc
+I7 (0 net6) isource dc=100.0n type=dc
+I5 (0 net5) isource dc=100.0n type=dc
+I3 (0 net2) isource dc=100.0n type=dc
+I2 (0 net1) isource dc=100.0n type=dc
+V2 (net7 net10) vsource dc=900.0m type=dc
+V0 (VDDA 0) vsource dc=VDD type=dc
+V3 (net7 net12) vsource dc=VIN_DC/2 mag=VIN_AC/2 type=sine
+V1 (net11 net7) vsource dc=VIN_DC/2 mag=VIN_AC/2 type=sine
+C3 (VOUTP 0) capacitor c=10p
+C2 (VOUTN 0) capacitor c=10p
+C1 (net3 0) capacitor c=10p
+C0 (net4 0) capacitor c=10p
+I13 (net9 0 VOUTN VOUTP VDDA) GM_CMFB_schematic2
+I10 (net8 0 net4 net3 VDDA) GM_CMFB_schematic2
+V6 (net12 VINN) vsource type=pulse val0=0 val1=VIN_PULSE/2 period=1 \
+        delay=10u rise=1n fall=1n width=500.0m
+V5 (VINP net11) vsource type=pulse val0=0 val1=VIN_PULSE/2 period=1 \
+        delay=10u rise=1n fall=1n width=500.0m
+V4 (net10 0) vsource type=pulse val0=0 val1=CM_PULSE period=1 delay=10u \
+        rise=1n fall=1n width=500.0m
+simulatorOptions options psfversion="1.4.0" reltol=1e-3 vabstol=1e-6 \
+    iabstol=1e-12 temp=27 tnom=27 scalem=1.0 scale=1.0 gmin=1e-12 rforce=1 \
+    maxnotes=5 maxwarns=5 digits=5 cols=80 pivrel=1e-3 \
+    sensfile="../psf/sens.output" checklimitdest=psf 
+ac ac start=0.01 stop=1G dec=30 annotate=status 
+dcOp dc write="spectre.dc" maxiters=150 maxsteps=10000 annotate=status
+dcOpInfo info what=oppoint where=rawfile
+tran tran stop=500u errpreset=conservative write="spectre.ic" \
+    writefinal="spectre.fc" annotate=status maxiters=5 
+finalTimeOP info what=oppoint where=rawfile
+modelParameter info what=models where=rawfile
+element info what=inst where=rawfile
+outputParameter info what=output where=rawfile
+designParamVals info what=parameters where=rawfile
+primitives info what=primitives where=rawfile
+subckts info what=subckts where=rawfile
+saveOptions options save=allpub

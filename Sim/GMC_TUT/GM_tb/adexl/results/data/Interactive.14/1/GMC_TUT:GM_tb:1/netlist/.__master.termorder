@@ -1,0 +1,3 @@
+"GMC_TUT.GM.schematic2.GMC_TUT.GM_tb.config.path.termorder" (("inp" "inn" "outp" "outn" "vdda" "bias" "gnda") ("bias" "gnda" "inn" "inp" "outn" "outp" "vdda"))
+"GMC_TUT.GM_CMFB_1.schematic.GMC_TUT.GM_tb.config.path.termorder" (("bias" "gnda" "outn" "outp" "vdda") ("bias" "gnda" "outn" "outp" "vdda"))
+"GMC_TUT.GM_CMFB_1.schematic2.GMC_TUT.GM_tb.config.path.termorder" (("bias" "gnda" "outn" "outp" "vdda") ("bias" "gnda" "outn" "outp" "vdda"))

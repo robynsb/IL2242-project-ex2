@@ -1,0 +1,7 @@
+
+// Library name: GMC_TUT
+// Cell name: GM
+// View name: schematic2
+// Inherited view list: spectre spice pspice verilog verilogams behavioral
+// functional systemVerilog schematic veriloga vhdl vhdlams wreal
+subckt GM inp inn outp outn vdda bias gnda

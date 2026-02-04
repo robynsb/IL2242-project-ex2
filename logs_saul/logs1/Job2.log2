@@ -6,17 +6,17 @@
 
 *Info*    Configuring the session ...
 
-	Library      = VERILOG_TUT
-	Cell         = mux_vams_tb
+	Library      = GMC_TUT
+	Cell         = GM_tb
 	View         = config
-	Simulator    = ams
+	Simulator    = spectre
 	State Path   = $AXL_SETUPDB_DIR/test_states
-	State Name   = VERILOG_TUT:mux_vams_tb:1_none_Interactive.0
-	Results DB   = /home/saul/projects/FIL3601/VERILOG_TUT/mux_vams_tb/adexl/results/data/Interactive.0.rdb
-	Results Dir  = /home/saul/projects/FIL3601/Sim/VERILOG_TUT/mux_vams_tb/adexl/results/data/Interactive.0/1/VERILOG_TUT:mux_vams_tb:1
-	Results Loc  = /home/saul/projects/FIL3601/Sim/VERILOG_TUT/mux_vams_tb/adexl/results/data
+	State Name   = GMC_TUT:GM_tb:1_none_Interactive.1
+	Results DB   = /home/saul/projects/FIL3601/GMC_TUT/GM_tb/adexl/results/data/Interactive.1.rdb
+	Results Dir  = /home/saul/projects/FIL3601/Sim/GMC_TUT/GM_tb/adexl/results/data/Interactive.1/1/GMC_TUT:GM_tb:1
+	Results Loc  = /home/saul/projects/FIL3601/Sim/GMC_TUT/GM_tb/adexl/results/data
 	Project Dir  = /home/saul/projects/FIL3601/Sim
-	Setup DB loc = /home/saul/projects/FIL3601/VERILOG_TUT/mux_vams_tb/adexl
+	Setup DB loc = /home/saul/projects/FIL3601/GMC_TUT/GM_tb/adexl
 	File Encoding = 0
 
 
@@ -28,139 +28,64 @@
 
 
 
-*Info*    Run start for Point ID (0 1) on testbench [
-          VERILOG_TUT:mux_vams_tb:1 ].
+*Info*    Run start for Point ID (1 1) on testbench [ GMC_TUT:GM_tb:1
+          ].
 
 Resetting statistical vars
 
 *Info*    Setting parameter values ...
 
-Setting var T = "1u"
+Setting var CMFB_AC = "0"
+Setting var PULSE_CMFB = "10m"
 Setting var temperature = "27"
 Setting temp(T) = 27
 
 *Info*    Netlist Directory =
-          /home/saul/projects/FIL3601/Sim/VERILOG_TUT/mux_vams_tb/adexl/results/data/Interactive.0/1/VERILOG_TUT:mux_vams_tb:1/netlist
+          /home/saul/projects/FIL3601/Sim/GMC_TUT/GM_tb/adexl/results/data/Interactive.1/1/GMC_TUT:GM_tb:1/netlist
 
 
 *Info*    Data Directory    =
-          /home/saul/projects/FIL3601/Sim/VERILOG_TUT/mux_vams_tb/adexl/results/data/Interactive.0/1/VERILOG_TUT:mux_vams_tb:1
+          /home/saul/projects/FIL3601/Sim/GMC_TUT/GM_tb/adexl/results/data/Interactive.1/1/GMC_TUT:GM_tb:1
 
 
-*Info*    Creating Netlist for Point ID (0 1)
-
-generate netlist...
-INFO (AMS-2142): The AMS Unified Netlisting (AMS UNL) flow has been enabled.
-INFO (AMS-2031): The instances bound to the views specified in the 'Netlist using spectre CDF simInfo'
- field in the Netlister form (Simulation->Options->Netlister) will be netlisted as
- analog primitives using the Spectre CDF simulation information.
-function ansCdlCompPrim redefined
-function ansCdlCompPrim redefined
-Initializing the control file using cp:
-    cp /opt/tools/cadence/installs/IC618/tools.lnx86/dfII/etc/si/control.ver /home/saul/projects/FIL3601/Sim/VERILOG_TUT/mux_vams_tb/adexl/results/data/Interactive.0/1/VERILOG_TUT:mux_vams_tb:1/netlist/digital/control
-Begin Netlisting Jan 26 06:49:13 2026
-INFO (VLOGNET-60): The stimulus name mapped table will not be printed in the 
-"/home/saul/projects/FIL3601/Sim/VERILOG_TUT/mux_vams_tb/adexl/results/data/Interactive.0/1/VERILOG_TUT:mux_vams_tb:1/netlist/digital/testfixture.verilog" file. To print the stimulus name mapped table, set 
-simVerilogPrintStimulusNameMappingTable = t either in CIW or the .simrc file 
-before invoking Verilog netlister.
- 
-INFO (VLOGNET-62): Database internal net names will be printed for floating instance ports. To prevent 
-them from being printed, set simVerilogProcessNullPorts = t either in CIW or 
-the .simrc file.
- 
-INFO (VLOGNET-64): All cellviews in the design will be printed in the Netlist Configuration list. 
-If you want to print only those cellviews that need to be re-netlisted in the 
-list, set simVerilogIncrementalNetlistConfigList = t either in CIW or the 
-.simrc file.
- 
-INFO (VLOGNET-68): The initial state of stimulus of all inout pins is set to "z". To get inout 
-pins with initial state of "0", set hnlVerilogIOInitStimulusStr = "0" 
-either in CIW or the .simrc file.
- 
-
-
-*ERROR*: Error encountered while registering text designs in the configuration.
-	Refer to the following messages and correct the errors.
-xmvlog: *E,EXPMPA (/home/saul/projects/FIL3601/VERILOG_TUT/mux_vams/verilogams/verilog.vams,25|8): expecting the keyword 'module', 'macromodule' or 'primitive'[A.1].
-xrun: *E,VLGERR: An error occurred during parsing.  Review the log file for errors with the code *E and fix those identified problems to proceed.  Exiting with code (status 1).
-
-
-ERROR (OSSHNL-514): Netlist generation failed because of the errors reported above. The netlist might not have been generated at all, or the generated netlist could be corrupt. Fix the reported errors and regenerate the netlist.
-      ...unsuccessful.
-
-*Error*   Error ID  = 5012
-*Error*   Error Msg = Failed to create netlist.
-
-
-
-
-
-
-
-
-
-*Info*    Run start for Point ID (0 1) on testbench [
-          VERILOG_TUT:mux_vams_tb:1 ].
-
-Resetting statistical vars
-
-*Info*    Setting parameter values ...
-
-Setting var T = "1u"
-Setting var temperature = "27"
-Setting temp(T) = 27
-
-*Info*    Netlist Directory =
-          /home/saul/projects/FIL3601/Sim/VERILOG_TUT/mux_vams_tb/adexl/results/data/Interactive.0/1/VERILOG_TUT:mux_vams_tb:1/netlist
-
-
-*Info*    Data Directory    =
-          /home/saul/projects/FIL3601/Sim/VERILOG_TUT/mux_vams_tb/adexl/results/data/Interactive.0/1/VERILOG_TUT:mux_vams_tb:1
-
-
-*Info*    Creating Netlist for Point ID (0 1)
+*Info*    Creating Netlist for Point ID (1 1)
 
 generate netlist...
-INFO (AMS-2142): The AMS Unified Netlisting (AMS UNL) flow has been enabled.
-INFO (AMS-2031): The instances bound to the views specified in the 'Netlist using spectre CDF simInfo'
- field in the Netlister form (Simulation->Options->Netlister) will be netlisted as
- analog primitives using the Spectre CDF simulation information.
 function ansCdlCompPrim redefined
 function ansCdlCompPrim redefined
-Initializing the control file using cp:
-    cp /opt/tools/cadence/installs/IC618/tools.lnx86/dfII/etc/si/control.ver /home/saul/projects/FIL3601/Sim/VERILOG_TUT/mux_vams_tb/adexl/results/data/Interactive.0/1/VERILOG_TUT:mux_vams_tb:1/netlist/digital/control
-Begin Netlisting Jan 26 06:49:14 2026
-INFO (VLOGNET-60): The stimulus name mapped table will not be printed in the 
-"/home/saul/projects/FIL3601/Sim/VERILOG_TUT/mux_vams_tb/adexl/results/data/Interactive.0/1/VERILOG_TUT:mux_vams_tb:1/netlist/digital/testfixture.verilog" file. To print the stimulus name mapped table, set 
-simVerilogPrintStimulusNameMappingTable = t either in CIW or the .simrc file 
-before invoking Verilog netlister.
- 
-INFO (VLOGNET-62): Database internal net names will be printed for floating instance ports. To prevent 
-them from being printed, set simVerilogProcessNullPorts = t either in CIW or 
-the .simrc file.
- 
-INFO (VLOGNET-64): All cellviews in the design will be printed in the Netlist Configuration list. 
-If you want to print only those cellviews that need to be re-netlisted in the 
-list, set simVerilogIncrementalNetlistConfigList = t either in CIW or the 
-.simrc file.
- 
-INFO (VLOGNET-68): The initial state of stimulus of all inout pins is set to "z". To get inout 
-pins with initial state of "0", set hnlVerilogIOInitStimulusStr = "0" 
-either in CIW or the .simrc file.
- 
+Begin Incremental Netlisting Feb  4 05:47:39 2026
+End netlisting Feb  4 05:47:39 2026
+
+Netlisting Statistics:
+	Number of components:   47
+
+	Elapsed time:          0.0s
+Errors: 0	Warnings: 0
+      ...successful.
+compose simulator input file...
+      ...successful.
+
+*Info*    Running simulation on testbench [ GMC_TUT:GM_tb:1 ] for
+          Point ID (1 1).
+
+Delete psf data in /home/saul/projects/FIL3601/Sim/GMC_TUT/GM_tb/adexl/results/data/Interactive.1/1/GMC_TUT:GM_tb:1/psf.
+compose simulator input file...
+      ...successful.
+start simulator if needed...
+      ...successful.
+simulate...
+To view the simulator output, right-click on the test name, result 
+name, or any value in the "Results" tab of the Outputs section and 
+choose "Output Log" menu option.
+INFO (ADE-3071): Simulation completed successfully.
+reading simulation data...
+      ...successful.
+*Info*    Client has finished evaluating ... 
 
 
-*ERROR*: Error encountered while registering text designs in the configuration.
-	Refer to the following messages and correct the errors.
-xmvlog: *E,EXPMPA (/home/saul/projects/FIL3601/VERILOG_TUT/mux_vams/verilogams/verilog.vams,25|8): expecting the keyword 'module', 'macromodule' or 'primitive'[A.1].
-xrun: *E,VLGERR: An error occurred during parsing.  Review the log file for errors with the code *E and fix those identified problems to proceed.  Exiting with code (status 1).
+*Info*    Run complete for Point ID (1 1) on testbench [
+          GMC_TUT:GM_tb:1 ].
 
-
-ERROR (OSSHNL-514): Netlist generation failed because of the errors reported above. The netlist might not have been generated at all, or the generated netlist could be corrupt. Fix the reported errors and regenerate the netlist.
-      ...unsuccessful.
-
-*Error*   Error ID  = 5012
-*Error*   Error Msg = Failed to create netlist.
 
 
 

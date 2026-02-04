@@ -1,0 +1,13 @@
+CADENCE IHNL11140
+$model
+GMC_TUT/GM/schematic GM
+GMC_TUT/GM_tb/schematic GM_tb
+GMC_TUT/GM_CMFB_1/schematic GM_CMFB_1
+$endmodel
+$net
+gnd! 0
+$endnet
+$param
+PULSE_CMFB PULSE_CMFB
+CMFB_AC CMFB_AC
+$endparam

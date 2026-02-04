@@ -1,0 +1,7 @@
+// Generated for: spectre
+// Design Netlist Generated on: Feb  4 06:30:23 2026
+// Design library name: GMC_TUT
+// Design cell name: GM_tb
+// Design view name: config
+simulator lang=spectre
+global 0

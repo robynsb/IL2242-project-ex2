@@ -1,0 +1,22 @@
+( ( nil
+  version "2.1"
+  mapType "incremental"
+  blockName "GM_tb"
+  repList "spectre cmos_sch cmos.sch schematic veriloga"
+  stopList "spectre"
+  globalList "gnd!"
+  hierDelim "."
+  netlistDir "/home/saul/projects/FIL3601/Sim/GM_tb/spectre/schematic/netlist"
+ )
+( net
+( "gnd!" "0" )
+ )
+( model
+( "GMC_TUT/GM_CMFB_1/schematic" "GM_CMFB_1" )
+( "GMC_TUT/GM_tb/schematic" "GM_tb" )
+( "GMC_TUT/GM/schematic" "GM" )
+ )
+( "GM" "ihnl/cds1/map" )
+( "GM_tb" "ihnl/cds0/map" )
+( "GM_CMFB_1" "ihnl/cds2/map" )
+ )

@@ -6,17 +6,17 @@
 
 *Info*    Configuring the session ...
 
-	Library      = VERILOG_TUT
-	Cell         = stimulus_tb
+	Library      = GMC_TUT
+	Cell         = GM_tb2
 	View         = config
-	Simulator    = ams
+	Simulator    = spectre
 	State Path   = $AXL_SETUPDB_DIR/test_states
-	State Name   = VERILOG_TUT:stimulus_tb:1_none_Interactive.16
-	Results DB   = /home/saul/projects/FIL3601/VERILOG_TUT/stimulus_tb/adexl/results/data/Interactive.16.rdb
-	Results Dir  = /home/saul/projects/FIL3601/Sim/VERILOG_TUT/stimulus_tb/adexl/results/data/Interactive.16/1/VERILOG_TUT:stimulus_tb:1
-	Results Loc  = /home/saul/projects/FIL3601/Sim/VERILOG_TUT/stimulus_tb/adexl/results/data
+	State Name   = GMC_TUT:GM_tb2:1_none_Interactive.16
+	Results DB   = /home/saul/projects/FIL3601/GMC_TUT/GM_tb2/adexl/results/data/Interactive.16.rdb
+	Results Dir  = /home/saul/projects/FIL3601/Sim/GMC_TUT/GM_tb2/adexl/results/data/Interactive.16/1/GMC_TUT:GM_tb2:1
+	Results Loc  = /home/saul/projects/FIL3601/Sim/GMC_TUT/GM_tb2/adexl/results/data
 	Project Dir  = /home/saul/projects/FIL3601/Sim
-	Setup DB loc = /home/saul/projects/FIL3601/VERILOG_TUT/stimulus_tb/adexl
+	Setup DB loc = /home/saul/projects/FIL3601/GMC_TUT/GM_tb2/adexl
 	File Encoding = 0
 
 
@@ -29,129 +29,56 @@
 
 
 *Info*    Run start for Point ID (16 1) on testbench [
-          VERILOG_TUT:stimulus_tb:1 ].
+          GMC_TUT:GM_tb2:1 ].
 
 Resetting statistical vars
 
 *Info*    Setting parameter values ...
 
+Setting var VIN = "0"
 Setting var temperature = "27"
 Setting temp(T) = 27
 
 *Info*    Netlist Directory =
-          /home/saul/projects/FIL3601/Sim/VERILOG_TUT/stimulus_tb/adexl/results/data/Interactive.16/1/VERILOG_TUT:stimulus_tb:1/netlist
+          /home/saul/projects/FIL3601/Sim/GMC_TUT/GM_tb2/adexl/results/data/Interactive.16/1/GMC_TUT:GM_tb2:1/netlist
 
 
 *Info*    Data Directory    =
-          /home/saul/projects/FIL3601/Sim/VERILOG_TUT/stimulus_tb/adexl/results/data/Interactive.16/1/VERILOG_TUT:stimulus_tb:1
+          /home/saul/projects/FIL3601/Sim/GMC_TUT/GM_tb2/adexl/results/data/Interactive.16/1/GMC_TUT:GM_tb2:1
 
 
 *Info*    Creating Netlist for Point ID (16 1)
 
 generate netlist...
-INFO (AMS-2142): The AMS Unified Netlisting (AMS UNL) flow has been enabled.
-INFO (AMS-2031): The instances bound to the views specified in the 'Netlist using spectre CDF simInfo'
- field in the Netlister form (Simulation->Options->Netlister) will be netlisted as
- analog primitives using the Spectre CDF simulation information.
 function ansCdlCompPrim redefined
 function ansCdlCompPrim redefined
-Begin Netlisting Jan 28 10:06:57 2026
-INFO (VLOGNET-60): The stimulus name mapped table will not be printed in the 
-"/home/saul/projects/FIL3601/Sim/VERILOG_TUT/stimulus_tb/adexl/results/data/Interactive.16/1/VERILOG_TUT:stimulus_tb:1/netlist/digital/testfixture.verilog" file. To print the stimulus name mapped table, set 
-simVerilogPrintStimulusNameMappingTable = t either in CIW or the .simrc file 
-before invoking Verilog netlister.
- 
-INFO (VLOGNET-62): Database internal net names will be printed for floating instance ports. To prevent 
-them from being printed, set simVerilogProcessNullPorts = t either in CIW or 
-the .simrc file.
- 
-INFO (VLOGNET-64): All cellviews in the design will be printed in the Netlist Configuration list. 
-If you want to print only those cellviews that need to be re-netlisted in the 
-list, set simVerilogIncrementalNetlistConfigList = t either in CIW or the 
-.simrc file.
- 
-INFO (VLOGNET-68): The initial state of stimulus of all inout pins is set to "z". To get inout 
-pins with initial state of "0", set hnlVerilogIOInitStimulusStr = "0" 
-either in CIW or the .simrc file.
- 
-WARNING (OSSHNL-941): Failed to open the sameCellNamesInMultipleLibs file '/home/saul/projects/FIL3601/Sim/VERILOG_TUT/stimulus_tb/adexl/results/data/Interactive.0/1/VERILOG_TUT:stimulus_tb:1/netlist/digital/ihnl/sameCellNamesInMultipleLibs', in the append mode.
+Begin Incremental Netlisting Feb  2 06:14:06 2026
+WARNING (OSSHNL-941): Failed to open the sameCellNamesInMultipleLibs file '/home/saul/projects/FIL3601/Sim/GMC_TUT/GM_tb2/adexl/results/data/Interactive.0/1/GMC_TUT:GM_tb2:1/netlist/ihnl/sameCellNamesInMultipleLibs', in the append mode.
 Ensure that you have the write permission for the mentioned file.
 
-INFO (AMS-2150): Generating the 'changedVarsSummary' file in the 'netlist' directory. This file prints the values of the netlister control variables, which are different from their default values. To disable the file creation, type 'envSetVal("ams.netlisterOpts" "print_control_vars" 'boolean nil )' in the '.cdsinit' file.
-INFO (VLOGNET-117): Re-netlisting the entire design.
+End netlisting Feb  2 06:14:06 2026
 
-INFO (VLOGNET-118): Using connection by name (explicit connections) for all stopping and 
-non-stopping cells.
- 
-WARNING (VLOGNET-110): The cell 'VERILOG_TUT/stimulus_tb/schematic' has no ports. Make sure that this was the intended 
-design.
- 
-INFO (VLOGNET-126): ---------- Beginning netlist configuration information ----------
+Netlisting Statistics:
+	Number of components:   33
 
-
-
-LIB NAME                    CELL NAME                   VIEW NAME            NOTE             
----------                   ---------                   ---------            ----             
-
-VERILOG_TUT                 stimulus                    verilogams           *Stopping View*  
-VERILOG_TUT                 dec_2_4                     functional           *Stopping View*  
-PRIMLIB                     mosvc                       spectre              *Stopping View*  
-PRIMLIB                     nel                         spectre              *Stopping View*  
-PRIMLIB                     cmm5t                       spectre              *Stopping View*  
-PRIMLIB                     rpp1k1_3                    spectre              *Stopping View*  
-PRIMLIB                     pel                         spectre              *Stopping View*  
-VERILOG_TUT                 ADC_vams                    verilogams           *Stopping View*  
-VERILOG_TUT                 switch                      veriloga             *Stopping View*  
-analogLib                   res                         spectre              *Stopping View*  
-analogLib                   vdc                         spectre              *Stopping View*  
-analogLib                   idc                         spectre              *Stopping View*  
-analogLib                   vsin                        spectre              *Stopping View*  
-analogLib                   cap                         spectre              *Stopping View*  
-VERILOG_TUT                 stimulus_tb                 schematic                             
-VERILOG_TUT                 core_example                schematic                             
-VERILOG_TUT                 opamp1                      schematic                             
-
----------- End of netlist configuration information   ----------
-function ansCdlCompPrim redefined
-function ansCdlCompPrim redefined
-function ansCdlCompPrim redefined
-Initializing the control file using cp:
-    cp /opt/tools/cadence/installs/IC618/tools.lnx86/dfII/etc/si/control.spectre /home/saul/projects/FIL3601/Sim/VERILOG_TUT/stimulus_tb/adexl/results/data/Interactive.16/1/VERILOG_TUT:stimulus_tb:1/netlist/analog/control
-Copying Spectre source file 'spectre.inp'
-Copying Spectre command file 'spectre.sim'
-WARNING (OSSHNL-159): The primitive, 'VERILOG_TUT/stimulus/verilogams', has been updated since the last netlisting session
-in this current run directory. Therefore, re-netlisting all cell views where
-this primitive is instantiated.
-
-WARNING (OSSHNL-941): Failed to open the sameCellNamesInMultipleLibs file '/home/saul/projects/FIL3601/Sim/VERILOG_TUT/stimulus_tb/adexl/results/data/Interactive.0/1/VERILOG_TUT:stimulus_tb:1/netlist/digital/ihnl/sameCellNamesInMultipleLibs', in the append mode.
-Ensure that you have the write permission for the mentioned file.
-
-Running netlist assembly..
-.........
-End netlisting Jan 28 10:07:03 2026
-INFO (AMS-1241): AMS UNL netlisting has completed successfully.
-To view the modules, right-click the test name on the Tests and Analyses 
-assistant pane and choose Netlist->Display menu option.
-      ...successful.
-create cds_globals...
+	Elapsed time:          0.0s
+Errors: 0	Warnings: 0
       ...successful.
 compose simulator input file...
       ...successful.
 
-*Info*    Running simulation on testbench [ VERILOG_TUT:stimulus_tb:1
-          ] for Point ID (16 1).
+*Info*    Running simulation on testbench [ GMC_TUT:GM_tb2:1 ] for
+          Point ID (16 1).
 
-Delete simulation data in /home/saul/projects/FIL3601/Sim/VERILOG_TUT/stimulus_tb/adexl/results/data/Interactive.16/1/VERILOG_TUT:stimulus_tb:1/psf.
-create cds_globals...
-      ...successful.
+Delete psf data in /home/saul/projects/FIL3601/Sim/GMC_TUT/GM_tb2/adexl/results/data/Interactive.16/1/GMC_TUT:GM_tb2:1/psf.
 compose simulator input file...
       ...successful.
-validating simulator hierarchy...
+start simulator if needed...
       ...successful.
-running...
-To check for output from compilation, elaboration and simulation run, 
-right-click on the test name, result name, or any value in the "Results" 
-tab of the Outputs section and choose "Output Log" menu option.
+simulate...
+To view the simulator output, right-click on the test name, result 
+name, or any value in the "Results" tab of the Outputs section and 
+choose "Output Log" menu option.
 INFO (ADE-3071): Simulation completed successfully.
 reading simulation data...
       ...successful.
@@ -159,7 +86,7 @@ reading simulation data...
 
 
 *Info*    Run complete for Point ID (16 1) on testbench [
-          VERILOG_TUT:stimulus_tb:1 ].
+          GMC_TUT:GM_tb2:1 ].
 
 
 
