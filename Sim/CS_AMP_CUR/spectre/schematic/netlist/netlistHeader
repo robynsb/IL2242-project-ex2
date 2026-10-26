@@ -1,0 +1,7 @@
+// Generated for: spectre
+// Generated on: Oct 21 06:41:10 2026
+// Design library name: LAB1
+// Design cell name: CS_AMP_CUR
+// Design view name: schematic
+simulator lang=spectre
+global 0

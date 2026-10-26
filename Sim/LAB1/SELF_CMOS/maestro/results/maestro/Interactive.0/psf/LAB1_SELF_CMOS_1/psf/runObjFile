@@ -1,0 +1,41 @@
+HEADER
+"PSFversion" "1.00"
+"Run Generator" "drlRun rev. 1.0"
+"Run Time Stamp" "Oct 21 05:32:40 2026"
+"date" "Oct 21 05:32:40 2026"
+"simulator" "spectre"
+"netlistDir" "../netlist"
+"axlParamFlag" "true"
+"#maeHistoryName" "Interactive.0"
+"#maeTestName" "LAB1_SELF_CMOS_1"
+ "externalSweepVariableCount" 1
+TYPE
+"runObject" STRUCT(
+"logName" ARRAY( * ) STRING *
+"parent" STRING *
+"sweepVariable" ARRAY( * ) STRING *
+) PROP( "key" "runObject" )
+VALUE
+"Root" "runObject" (
+("")
+""
+("Design_Point")
+)
+"Design_Point=1.0" "runObject" (
+(
+"../../../1/LAB1_SELF_CMOS_1/psf/logFile"
+"../../../1/LAB1_SELF_CMOS_1/psf/artistLogFile"
+"../../../1/LAB1_SELF_CMOS_1/psf/matlabLogFile"
+)
+"Root"
+()
+) PROP(
+ "#maeDesignPoint" 1
+"#maeCorner" "nom"
+ "#pointID" 1
+"netlistDir" "../../../1/LAB1_SELF_CMOS_1/netlist"
+"dataDir" "../../../1/LAB1_SELF_CMOS_1"
+ "Design_Point" 1.000000e+00
+)
+
+END

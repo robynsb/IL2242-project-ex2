@@ -1,36 +1,22 @@
 \o Program:		@(#)$CDS: libManager version 6.1.8 - CAT37 04/25/2024 14:34 (csvcm36c-7) $
 \o Sub version:		sub-version  s364 
-\o Arguments:		-mpssession virtuosoEWLLJ9rG9gsDp_nQetHsuJ_70632 -mpshost 36245@edatools 
-\o Working Directory:	edatools:/home/saul/projects/FIL3601
+\o Arguments:		-mpssession virtuoso30378 -mpshost ees_research_saul 
+\o Working Directory:	ees_research_saul:/home/saul/projects/FIL3601
 \o 64-bit offsets
 \o Qt version: 		5.9.1
 \o Log file is "/home/saul/projects/FIL3601/libManager.log".
 \o Opening libManager window.
 \a nrSetCurrentWindow(cdsLibManager)
+\a nrResizeWindow(cdsLibManager list(629 110 1064 834))
 \o MPS virtuoso types registered: 68
-\a nrResizeWindow(cdsLibManager list(184 185 1160 1233))
 \o changeWorkingDir("/home/saul/projects/FIL3601") unnecessary.
 \o ddSetForcedLib("") unnecessary.
 \o MPS service: map window
 \o Library Manager customization server connected.
-\a nrSetCurrentWindow(cdsLibManager)
-\a nrSetCurrentWindow(cdsLibManager)
-\a nrResizeWindow(cdsLibManager list(343 353 1160 1233))
-\a nrSetCurrentWindow(cdsLibManager)
-\a nrSetCurrentWindow(cdsLibManager)
-\a nrResizeWindow(cdsLibManager list(990 413 1160 1233))
-\a nrResizeWindow(cdsLibManager list(1046 395 1160 1233))
-\a nrSetCurrentWindow(cdsLibManager)
-\a cdsLibManager->libListBox->value = "FIL3601_1"
-\a cdsLibManager->libLineEdit->value = "FIL3601_1"
-\a cdsLibManager->cellListBox->value = "noise1"
-\a cdsLibManager->cellLineEdit->value = "noise1"
-\a cdsLibManager->libListBox->value = "GMC_TUT"
-\a cdsLibManager->libLineEdit->value = "GMC_TUT"
-\a cdsLibManager->cellLineEdit->value = ""
-\a cdsLibManager->cellListBox->value = nil
-\a cdsLibManager->cellListBox->value = "GM"
-\a cdsLibManager->cellLineEdit->value = "GM"
+\a cdsLibManager->libListBox->value = "LAB1"
+\a cdsLibManager->libLineEdit->value = "LAB1"
+\a cdsLibManager->cellListBox->value = "CS_AMP_CUR"
+\a cdsLibManager->cellLineEdit->value = "CS_AMP_CUR"
 \a cdsLibManager->viewListBox->value = "schematic"
 \a cdsLibManager->viewLineEdit->value = "schematic"
 \o MPS request: edit design
@@ -43,10 +29,10 @@
 \a cdsLibManager->viewLineEdit->value = ""
 \a cdsLibManager->viewListBox->value = nil
 \a cdsLibManager->cellLineEdit->value = ""
-\a cdsLibManager->libListBox->value = "GMC_TUT"
-\a cdsLibManager->libLineEdit->value = "GMC_TUT"
-\a cdsLibManager->cellListBox->value = "GM"
-\a cdsLibManager->cellLineEdit->value = "GM"
+\a cdsLibManager->libListBox->value = "LAB1"
+\a cdsLibManager->libLineEdit->value = "LAB1"
+\a cdsLibManager->cellListBox->value = "CS_AMP_CUR"
+\a cdsLibManager->cellLineEdit->value = "CS_AMP_CUR"
 \a cdsLibManager->viewListBox->value = "schematic"
 \a cdsLibManager->viewLineEdit->value = "schematic"
 \a cdsLibManager->viewLineEdit->value = ""
@@ -54,442 +40,152 @@
 \a cdsLibManager->viewListBox->value = "schematic"
 \a cdsLibManager->viewLineEdit->value = "schematic"
 \a nrSetCurrentWindow(cdsLibManager)
-\a lmgrLogShowPopup("mainListPopup2" 35 10 2 "schematic")
-\a cdsLibManager->copySimpleButton->value = t
-\a copyViewForm->SkipLibrariesEdit->value = "*"
-\a copyViewForm->SkipLibrariesEdit->value = "*"
-\a copyViewForm->CopyFromLibrary->value = "AUXLIB"
-\a copyViewForm->CopyToLibrary->value = "AUXLIB"
-\a copyViewForm->CopyFromLibrary->value = "GMC_TUT"
-\a copyViewForm->CopyFromCell->value = "GM"
-\a copyViewForm->CopyFromView->value = "schematic"
-\a copyViewForm->CopyToLibrary->value = "GMC_TUT"
-\a copyViewForm->CopyToCell->value = "GM"
-\a copyViewForm->CopyToView->value = "schematic"
-\a copyViewForm->ViewsToCopy->value = "schematic"
-\a copyViewForm->SkipLibrariesEdit->value = ""
-\a copyViewForm->SkipLibrariesEdit->value = "AUXLIB AnalogLibs CadenceLibs DAY1 DAY2 DAY4 DAY5 DAY6 DAY7 DAY8 DAY10 D_CELLS_3V D_CELLS_HD D_CELLS_HDLL D_CELLS_HDLVT D_CELLS_HDMV D_CELLS_HDSVT D_CELLS_JI3V D_CELLS_JIHD D_CELLS_JIHDLL D_CELLS_JIHDLVT D_CELLS_JIHDMV D_CELLS_JIHDSVT D_CELLS_JIM3V D_CELLS_M3V DigitalLibs EX1 EsdLibs FIL3601_1 GATES_3V GATES_HD GATES_JI3V GATES_JIHD GATES_JILVT GATES_JISVT GATES_LVT GATES_PCELL GATES_SVT HV_CELLS IO_CELLS_3V IO_CELLS_C1V8 IO_CELLS_C3V IO_CELLS_F3V IO_CELLS_FC1V8 IO_CELLS_FC3V IO_CELLS_JI3V IO_CELLS_JIC1V8 IO_CELLS_JIC3V IO_CELLS_JIF3V IO_CELLS_JIFC1V8\\nIO_CELLS_JIFC3V IO_CELLS_NVM_3V IO_CELLS_NVM_C1V8 IO_CELLS_NVM_F3V IO_CELLS_NVM_FC1V8 LAB1 LAB2 LAB3 LAB4 PRIMLIB TECH_XH018 TECH_XH018_HD TEST US_8ths VERILOG_TUT VLG_PRIMITIVES XFABLibs ahdlLib ambit analogLib basic cdsDefTechLib connectLib functional ieee sample sbaLib std synopsys xfab_connectLib"
-\a nrSetWindowVisibility(copyViewForm "show")
-\a nrSetCurrentWindow(copyViewForm)
-\a nrResizeWindow(copyViewForm list(1387 647 468 671))
-\a copyViewForm->CopyToView->value = "schematic2"
-\a copyViewForm->OK->value = t
-\o Beginning simple copy to library "GMC_TUT".
-\o Processing files to be copied...
-\a nrSetWindowVisibility(workingDialogForm "show")
-\a nrSetCurrentWindow(workingDialogForm)
-\a nrSetCurrentWindow(cdsLibManager)
-\a nrSetCurrentWindow(workingDialogForm)
-\o Copy succeeded.
-\a cdsLibManager->libListBox->value = nil
-\a cdsLibManager->libLineEdit->value = ""
+\a cdsLibManager->libListBox->value = "DAY1"
+\a cdsLibManager->libLineEdit->value = "DAY1"
+\a cdsLibManager->cellLineEdit->value = ""
 \a cdsLibManager->cellListBox->value = nil
 \a cdsLibManager->viewLineEdit->value = ""
 \a cdsLibManager->viewListBox->value = nil
-\a cdsLibManager->cellLineEdit->value = ""
-\a cdsLibManager->libListBox->value = "GMC_TUT"
-\a cdsLibManager->libLineEdit->value = "GMC_TUT"
-\a cdsLibManager->cellListBox->value = "GM"
-\a cdsLibManager->cellLineEdit->value = "GM"
+\a cdsLibManager->cellListBox->value = "op_example"
+\a cdsLibManager->cellLineEdit->value = "op_example"
 \a cdsLibManager->viewListBox->value = "schematic"
 \a cdsLibManager->viewLineEdit->value = "schematic"
-\a cdsLibManager->viewLineEdit->value = ""
 \a cdsLibManager->viewListBox->value = nil
+\a cdsLibManager->viewLineEdit->value = ""
 \a cdsLibManager->viewListBox->value = "schematic"
 \a cdsLibManager->viewLineEdit->value = "schematic"
-\a nrSetCurrentWindow(cdsLibManager)
-\a copyViewForm->SkipLibrariesEdit->value = "*"
-\a nrResizeWindow(workingDialogForm list(1490 945 273 133))
-\a cdsLibManager->viewListBox->value = "schematic2"
-\a cdsLibManager->viewLineEdit->value = "schematic2"
 \o MPS request: edit design
 \a nrListItemAction(cdsLibManager->gdmXTView 1 0)
 \a nrSetCurrentWindow(cdsLibManager)
 \a nrSetCurrentWindow(cdsLibManager)
 \a nrSetCurrentWindow(cdsLibManager)
-\a cdsLibManager->cellListBox->value = "GM_tb"
-\a cdsLibManager->cellLineEdit->value = "GM_tb"
-\a cdsLibManager->viewLineEdit->value = ""
-\a cdsLibManager->viewListBox->value = nil
-\a cdsLibManager->cellListBox->value = "GM_tb2"
-\a cdsLibManager->cellLineEdit->value = "GM_tb2"
-\a cdsLibManager->viewListBox->value = "config"
-\a cdsLibManager->viewLineEdit->value = "config"
-\o MPS request: edit design
-\a nrListItemAction(cdsLibManager->gdmXTView 1 0)
-\a nrSetCurrentWindow(cdsLibManager)
-\a nrSetCurrentWindow(cdsLibManager)
-\a cdsLibManager->cellListBox->value = "GM_tb"
-\a cdsLibManager->cellLineEdit->value = "GM_tb"
-\a cdsLibManager->viewLineEdit->value = ""
-\a cdsLibManager->viewListBox->value = nil
-\a cdsLibManager->cellListBox->value = "GM_tb2"
-\a cdsLibManager->cellLineEdit->value = "GM_tb2"
-\a cdsLibManager->viewListBox->value = "config"
-\a cdsLibManager->viewLineEdit->value = "config"
-\a nrSetCurrentWindow(cdsLibManager)
-\a cdsLibManager->cellListBox->value = "GMC_LPF_2"
-\a cdsLibManager->cellLineEdit->value = "GMC_LPF_2"
-\a cdsLibManager->viewLineEdit->value = ""
-\a cdsLibManager->viewListBox->value = nil
-\a cdsLibManager->viewListBox->value = "config"
-\a cdsLibManager->viewLineEdit->value = "config"
-\a cdsLibManager->viewListBox->value = nil
-\a cdsLibManager->viewLineEdit->value = ""
-\a cdsLibManager->viewListBox->value = "config"
-\a cdsLibManager->viewLineEdit->value = "config"
-\o MPS request: edit design
-\a nrListItemAction(cdsLibManager->gdmXTView 1 0)
-\a nrSetCurrentWindow(cdsLibManager)
-\a nrSetCurrentWindow(cdsLibManager)
-\a cdsLibManager->cellListBox->value = "GM_CMFB_1"
-\a cdsLibManager->cellLineEdit->value = "GM_CMFB_1"
-\a cdsLibManager->viewLineEdit->value = ""
-\a cdsLibManager->viewListBox->value = nil
-\a cdsLibManager->viewListBox->value = "schematic"
-\a cdsLibManager->viewLineEdit->value = "schematic"
-\o MPS request: edit design
-\a nrListItemAction(cdsLibManager->gdmXTView 0 0)
-\a nrSetCurrentWindow(cdsLibManager)
-\a nrSetCurrentWindow(cdsLibManager)
-\a nrSetCurrentWindow(cdsLibManager)
-\a cdsLibManager->cellListBox->value = "GM_CMFB"
-\a cdsLibManager->cellLineEdit->value = "GM_CMFB"
-\a cdsLibManager->viewLineEdit->value = ""
-\a cdsLibManager->viewListBox->value = nil
-\a cdsLibManager->viewListBox->value = "schematic"
-\a cdsLibManager->viewLineEdit->value = "schematic"
-\a cdsLibManager->viewListBox->value = nil
-\a cdsLibManager->viewLineEdit->value = ""
-\a cdsLibManager->viewListBox->value = "schematic"
-\a cdsLibManager->viewLineEdit->value = "schematic"
-\o MPS request: edit design
-\a nrListItemAction(cdsLibManager->gdmXTView 0 0)
-\a nrSetCurrentWindow(cdsLibManager)
-\a nrSetCurrentWindow(cdsLibManager)
-\a nrSetCurrentWindow(cdsLibManager)
-\a nrSetCurrentWindow(cdsLibManager)
-\a cdsLibManager->cellListBox->value = "GM_tb"
-\a cdsLibManager->cellLineEdit->value = "GM_tb"
-\a cdsLibManager->viewLineEdit->value = ""
-\a cdsLibManager->viewListBox->value = nil
-\a cdsLibManager->viewListBox->value = "schematic"
-\a cdsLibManager->viewLineEdit->value = "schematic"
-\a cdsLibManager->viewListBox->value = nil
-\a cdsLibManager->viewLineEdit->value = ""
-\a cdsLibManager->viewListBox->value = "schematic"
-\a cdsLibManager->viewLineEdit->value = "schematic"
-\o MPS request: edit design
-\a nrListItemAction(cdsLibManager->gdmXTView 0 0)
-\a nrSetCurrentWindow(cdsLibManager)
-\a nrSetCurrentWindow(cdsLibManager)
-\a nrSetCurrentWindow(cdsLibManager)
-\a cdsLibManager->libListBox->value = nil
-\a cdsLibManager->libLineEdit->value = ""
+\a cdsLibManager->libListBox->value = "DAY2"
+\a cdsLibManager->libLineEdit->value = "DAY2"
+\a cdsLibManager->cellLineEdit->value = ""
 \a cdsLibManager->cellListBox->value = nil
 \a cdsLibManager->viewLineEdit->value = ""
 \a cdsLibManager->viewListBox->value = nil
+\a cdsLibManager->cellListBox->value = "BIAS_NMOS"
+\a cdsLibManager->cellLineEdit->value = "BIAS_NMOS"
+\a cdsLibManager->viewListBox->value = "schematic"
+\a cdsLibManager->viewLineEdit->value = "schematic"
+\a cdsLibManager->cellListBox->value = "FT"
+\a cdsLibManager->cellLineEdit->value = "FT"
+\a cdsLibManager->viewLineEdit->value = ""
+\a cdsLibManager->viewListBox->value = nil
+\a cdsLibManager->viewListBox->value = "schematic"
+\a cdsLibManager->viewLineEdit->value = "schematic"
+\a cdsLibManager->cellListBox->value = "GM_ID"
+\a cdsLibManager->cellLineEdit->value = "GM_ID"
+\a cdsLibManager->viewLineEdit->value = ""
+\a cdsLibManager->viewListBox->value = nil
+\a cdsLibManager->viewListBox->value = "schematic"
+\a cdsLibManager->viewLineEdit->value = "schematic"
+\a cdsLibManager->cellListBox->value = "MOS_AC"
+\a cdsLibManager->cellLineEdit->value = "MOS_AC"
+\a cdsLibManager->viewLineEdit->value = ""
+\a cdsLibManager->viewListBox->value = nil
+\a cdsLibManager->viewListBox->value = "schematic"
+\a cdsLibManager->viewLineEdit->value = "schematic"
+\a cdsLibManager->cellListBox->value = "SELF_CMOS"
+\a cdsLibManager->cellLineEdit->value = "SELF_CMOS"
+\a cdsLibManager->viewLineEdit->value = ""
+\a cdsLibManager->viewListBox->value = nil
+\a cdsLibManager->viewListBox->value = "schematic"
+\a cdsLibManager->viewLineEdit->value = "schematic"
+\a cdsLibManager->cellListBox->value = "SELF_NMOS"
+\a cdsLibManager->cellLineEdit->value = "SELF_NMOS"
+\a cdsLibManager->viewLineEdit->value = ""
+\a cdsLibManager->viewListBox->value = nil
+\a cdsLibManager->viewListBox->value = "schematic"
+\a cdsLibManager->viewLineEdit->value = "schematic"
+\a cdsLibManager->cellListBox->value = "SELF_PMOS"
+\a cdsLibManager->cellLineEdit->value = "SELF_PMOS"
+\a cdsLibManager->viewLineEdit->value = ""
+\a cdsLibManager->viewListBox->value = nil
+\a cdsLibManager->viewListBox->value = "schematic"
+\a cdsLibManager->viewLineEdit->value = "schematic"
+\a nrResizeWindow(cdsLibManager list(629 110 1795 1086))
+\a nrSetCurrentWindow(cdsLibManager)
+\a nrResizeWindow(cdsLibManager list(629 110 1814 1118))
+\a cdsLibManager->libListBox->value = "LAB1"
+\a cdsLibManager->libLineEdit->value = "LAB1"
 \a cdsLibManager->cellLineEdit->value = ""
-\a cdsLibManager->libListBox->value = "GMC_TUT"
-\a cdsLibManager->libLineEdit->value = "GMC_TUT"
-\a cdsLibManager->cellListBox->value = "GM_tb"
-\a cdsLibManager->cellLineEdit->value = "GM_tb"
-\a cdsLibManager->viewListBox->value = "schematic"
-\a cdsLibManager->viewLineEdit->value = "schematic"
-\a cdsLibManager->viewLineEdit->value = ""
-\a cdsLibManager->viewListBox->value = nil
-\a cdsLibManager->viewListBox->value = "schematic"
-\a cdsLibManager->viewLineEdit->value = "schematic"
-\a nrSetCurrentWindow(cdsLibManager)
-\a cdsLibManager->viewListBox->value = nil
-\a cdsLibManager->viewLineEdit->value = ""
-\a cdsLibManager->viewListBox->value = "schematic"
-\a cdsLibManager->viewLineEdit->value = "schematic"
-\o MPS request: edit design
-\a nrListItemAction(cdsLibManager->gdmXTView 0 0)
-\a nrSetCurrentWindow(cdsLibManager)
-\a nrSetCurrentWindow(cdsLibManager)
-\a nrSetCurrentWindow(cdsLibManager)
-\a cdsLibManager->cellListBox->value = "GM"
-\a cdsLibManager->cellLineEdit->value = "GM"
-\a cdsLibManager->viewLineEdit->value = ""
-\a cdsLibManager->viewListBox->value = nil
-\a cdsLibManager->viewListBox->value = "schematic"
-\a cdsLibManager->viewLineEdit->value = "schematic"
-\a cdsLibManager->cellListBox->value = "GM_tb"
-\a cdsLibManager->cellLineEdit->value = "GM_tb"
-\a cdsLibManager->viewLineEdit->value = ""
-\a cdsLibManager->viewListBox->value = nil
-\a cdsLibManager->viewListBox->value = "schematic"
-\a cdsLibManager->viewLineEdit->value = "schematic"
-\a nrSetCurrentWindow(cdsLibManager)
-\a cdsLibManager->FileNewCVButton->value = t
-\a cdsLibManager->libListBox->value = nil
-\a cdsLibManager->libLineEdit->value = ""
 \a cdsLibManager->cellListBox->value = nil
 \a cdsLibManager->viewLineEdit->value = ""
 \a cdsLibManager->viewListBox->value = nil
+\a cdsLibManager->libListBox->value = "DAY1"
+\a cdsLibManager->libLineEdit->value = "DAY1"
+\a cdsLibManager->cellListBox->value = "op_example"
+\a cdsLibManager->cellLineEdit->value = "op_example"
+\a cdsLibManager->viewListBox->value = "schematic"
+\a cdsLibManager->viewLineEdit->value = "schematic"
 \a cdsLibManager->cellLineEdit->value = ""
-\a cdsLibManager->libListBox->value = "GMC_TUT"
-\a cdsLibManager->libLineEdit->value = "GMC_TUT"
-\a cdsLibManager->cellListBox->value = "GM_tb"
-\a cdsLibManager->cellLineEdit->value = "GM_tb"
-\a cdsLibManager->viewListBox->value = "schematic"
-\a cdsLibManager->viewLineEdit->value = "schematic"
-\a cdsLibManager->viewLineEdit->value = ""
-\a cdsLibManager->viewListBox->value = nil
-\a cdsLibManager->viewListBox->value = "schematic"
-\a cdsLibManager->viewLineEdit->value = "schematic"
-\a nrSetCurrentWindow(cdsLibManager)
-\a nrSetCurrentWindow(cdsLibManager)
-\a nrSetCurrentWindow(cdsLibManager)
-\a nrSetCurrentWindow(cdsLibManager)
-\a cdsLibManager->viewListBox->value = "config"
-\a cdsLibManager->viewLineEdit->value = "config"
-\a nrSetCurrentWindow(cdsLibManager)
-\a cdsLibManager->cellListBox->value = "GM_tb2"
-\a cdsLibManager->cellLineEdit->value = "GM_tb2"
-\a cdsLibManager->viewLineEdit->value = ""
-\a cdsLibManager->viewListBox->value = nil
-\a cdsLibManager->viewListBox->value = "config"
-\a cdsLibManager->viewLineEdit->value = "config"
-\a cdsLibManager->cellListBox->value = "GM_tb"
-\a cdsLibManager->cellLineEdit->value = "GM_tb"
-\a cdsLibManager->viewLineEdit->value = ""
-\a cdsLibManager->viewListBox->value = nil
-\a cdsLibManager->viewListBox->value = "config"
-\a cdsLibManager->viewLineEdit->value = "config"
-\a cdsLibManager->viewListBox->value = nil
-\a cdsLibManager->viewLineEdit->value = ""
-\a cdsLibManager->viewListBox->value = "config"
-\a cdsLibManager->viewLineEdit->value = "config"
-\o MPS request: edit design
-\a nrListItemAction(cdsLibManager->gdmXTView 0 0)
-\a nrSetCurrentWindow(cdsLibManager)
-\a cdsLibManager->libListBox->value = nil
-\a cdsLibManager->libLineEdit->value = ""
 \a cdsLibManager->cellListBox->value = nil
 \a cdsLibManager->viewLineEdit->value = ""
 \a cdsLibManager->viewListBox->value = nil
-\a cdsLibManager->cellLineEdit->value = ""
-\a cdsLibManager->libListBox->value = "GMC_TUT"
-\a cdsLibManager->libLineEdit->value = "GMC_TUT"
-\a cdsLibManager->cellListBox->value = "GM_tb"
-\a cdsLibManager->cellLineEdit->value = "GM_tb"
-\a cdsLibManager->viewListBox->value = "config"
-\a cdsLibManager->viewLineEdit->value = "config"
-\a cdsLibManager->viewLineEdit->value = ""
-\a cdsLibManager->viewListBox->value = nil
-\a cdsLibManager->viewListBox->value = "config"
-\a cdsLibManager->viewLineEdit->value = "config"
-\a nrSetCurrentWindow(cdsLibManager)
-\a cdsLibManager->cellListBox->value = "GM_CMFB_1"
-\a cdsLibManager->cellLineEdit->value = "GM_CMFB_1"
-\a cdsLibManager->viewLineEdit->value = ""
-\a cdsLibManager->viewListBox->value = nil
+\a cdsLibManager->libLineEdit->value = ""
+\a cdsLibManager->libListBox->value = nil
+\a cdsLibManager->libListBox->value = "DAY1"
+\a cdsLibManager->libLineEdit->value = "DAY1"
+\a cdsLibManager->cellListBox->value = "op_example"
+\a cdsLibManager->cellLineEdit->value = "op_example"
 \a cdsLibManager->viewListBox->value = "schematic"
 \a cdsLibManager->viewLineEdit->value = "schematic"
-\a lmgrLogShowPopup("mainListPopup2" 35 7 2 "schematic")
-\a cdsLibManager->copySimpleButton->value = t
-\a copyViewForm->SkipLibrariesEdit->value = "*"
-\a copyViewForm->ViewsToCopy->value = ""
-\a copyViewForm->CopyFromCell->value = ""
-\a copyViewForm->CopyFromView->value = ""
-\a copyViewForm->CopyToCell->value = ""
-\a copyViewForm->CopyToView->value = ""
-\a copyViewForm->CopyFromLibrary->value = ""
-\a copyViewForm->CopyToLibrary->value = ""
-\a copyViewForm->CopyFromLibrary->value = "AUXLIB"
-\a copyViewForm->CopyToLibrary->value = "AUXLIB"
-\a copyViewForm->CopyFromLibrary->value = "GMC_TUT"
-\a copyViewForm->CopyFromCell->value = "GM_CMFB_1"
-\a copyViewForm->CopyFromView->value = "schematic"
-\a copyViewForm->CopyToLibrary->value = "GMC_TUT"
-\a copyViewForm->CopyToCell->value = "GM_CMFB_1"
-\a copyViewForm->CopyToView->value = "schematic"
-\a copyViewForm->ViewsToCopy->value = "schematic"
-\a copyViewForm->SkipLibrariesEdit->value = ""
-\a copyViewForm->SkipLibrariesEdit->value = "AUXLIB AnalogLibs CadenceLibs DAY1 DAY2 DAY4 DAY5 DAY6 DAY7 DAY8 DAY10 D_CELLS_3V D_CELLS_HD D_CELLS_HDLL D_CELLS_HDLVT D_CELLS_HDMV D_CELLS_HDSVT D_CELLS_JI3V D_CELLS_JIHD D_CELLS_JIHDLL D_CELLS_JIHDLVT D_CELLS_JIHDMV D_CELLS_JIHDSVT D_CELLS_JIM3V D_CELLS_M3V DigitalLibs EX1 EsdLibs FIL3601_1 GATES_3V GATES_HD GATES_JI3V GATES_JIHD GATES_JILVT GATES_JISVT GATES_LVT GATES_PCELL GATES_SVT HV_CELLS IO_CELLS_3V IO_CELLS_C1V8 IO_CELLS_C3V IO_CELLS_F3V IO_CELLS_FC1V8 IO_CELLS_FC3V IO_CELLS_JI3V IO_CELLS_JIC1V8 IO_CELLS_JIC3V IO_CELLS_JIF3V IO_CELLS_JIFC1V8\\nIO_CELLS_JIFC3V IO_CELLS_NVM_3V IO_CELLS_NVM_C1V8 IO_CELLS_NVM_F3V IO_CELLS_NVM_FC1V8 LAB1 LAB2 LAB3 LAB4 PRIMLIB TECH_XH018 TECH_XH018_HD TEST US_8ths VERILOG_TUT VLG_PRIMITIVES XFABLibs ahdlLib ambit analogLib basic cdsDefTechLib connectLib functional ieee sample sbaLib std synopsys xfab_connectLib"
-\a nrSetCurrentWindow(copyViewForm)
-\a nrResizeWindow(copyViewForm list(1387 647 468 671))
-\a copyViewForm->CopyToView->value = "schematic2"
-\a copyViewForm->OK->value = t
-\o Beginning simple copy to library "GMC_TUT".
-\o Processing files to be copied...
-\a nrSetCurrentWindow(workingDialogForm)
-\a nrSetCurrentWindow(cdsLibManager)
-\a nrSetCurrentWindow(workingDialogForm)
-\o Copy succeeded.
-\a cdsLibManager->libListBox->value = nil
-\a cdsLibManager->libLineEdit->value = ""
+\a cdsLibManager->libListBox->value = "DAY2"
+\a cdsLibManager->libLineEdit->value = "DAY2"
+\a cdsLibManager->cellLineEdit->value = ""
 \a cdsLibManager->cellListBox->value = nil
 \a cdsLibManager->viewLineEdit->value = ""
 \a cdsLibManager->viewListBox->value = nil
+\a cdsLibManager->cellListBox->value = "BIAS_NMOS"
+\a cdsLibManager->cellLineEdit->value = "BIAS_NMOS"
+\a cdsLibManager->viewListBox->value = "schematic"
+\a cdsLibManager->viewLineEdit->value = "schematic"
+\a cdsLibManager->cellListBox->value = "FT"
+\a cdsLibManager->cellLineEdit->value = "FT"
+\a cdsLibManager->viewLineEdit->value = ""
+\a cdsLibManager->viewListBox->value = nil
+\a cdsLibManager->viewListBox->value = "schematic"
+\a cdsLibManager->viewLineEdit->value = "schematic"
+\a cdsLibManager->cellListBox->value = "GM_ID"
+\a cdsLibManager->cellLineEdit->value = "GM_ID"
+\a cdsLibManager->viewLineEdit->value = ""
+\a cdsLibManager->viewListBox->value = nil
+\a cdsLibManager->viewListBox->value = "schematic"
+\a cdsLibManager->viewLineEdit->value = "schematic"
+\a cdsLibManager->cellListBox->value = "MOS_AC"
+\a cdsLibManager->cellLineEdit->value = "MOS_AC"
+\a cdsLibManager->viewLineEdit->value = ""
+\a cdsLibManager->viewListBox->value = nil
+\a cdsLibManager->viewListBox->value = "schematic"
+\a cdsLibManager->viewLineEdit->value = "schematic"
+\a cdsLibManager->cellListBox->value = "SELF_CMOS"
+\a cdsLibManager->cellLineEdit->value = "SELF_CMOS"
+\a cdsLibManager->viewLineEdit->value = ""
+\a cdsLibManager->viewListBox->value = nil
+\a cdsLibManager->viewListBox->value = "schematic"
+\a cdsLibManager->viewLineEdit->value = "schematic"
+\a cdsLibManager->cellListBox->value = "SELF_NMOS"
+\a cdsLibManager->cellLineEdit->value = "SELF_NMOS"
+\a cdsLibManager->viewLineEdit->value = ""
+\a cdsLibManager->viewListBox->value = nil
+\a cdsLibManager->viewListBox->value = "schematic"
+\a cdsLibManager->viewLineEdit->value = "schematic"
+\a cdsLibManager->cellListBox->value = "SELF_PMOS"
+\a cdsLibManager->cellLineEdit->value = "SELF_PMOS"
+\a cdsLibManager->viewLineEdit->value = ""
+\a cdsLibManager->viewListBox->value = nil
+\a cdsLibManager->viewListBox->value = "schematic"
+\a cdsLibManager->viewLineEdit->value = "schematic"
+\a cdsLibManager->libListBox->value = "DAY4"
+\a cdsLibManager->libLineEdit->value = "DAY4"
 \a cdsLibManager->cellLineEdit->value = ""
-\a cdsLibManager->libListBox->value = "GMC_TUT"
-\a cdsLibManager->libLineEdit->value = "GMC_TUT"
-\a cdsLibManager->cellListBox->value = "GM_CMFB_1"
-\a cdsLibManager->cellLineEdit->value = "GM_CMFB_1"
-\a cdsLibManager->viewListBox->value = "schematic"
-\a cdsLibManager->viewLineEdit->value = "schematic"
-\a cdsLibManager->viewLineEdit->value = ""
-\a cdsLibManager->viewListBox->value = nil
-\a cdsLibManager->viewListBox->value = "schematic"
-\a cdsLibManager->viewLineEdit->value = "schematic"
-\a nrSetCurrentWindow(cdsLibManager)
-\a copyViewForm->SkipLibrariesEdit->value = "*"
-\a nrResizeWindow(workingDialogForm list(1490 945 273 133))
-\a nrSetCurrentWindow(cdsLibManager)
-\a cdsLibManager->cellListBox->value = "GM"
-\a cdsLibManager->cellLineEdit->value = "GM"
-\a cdsLibManager->viewLineEdit->value = ""
-\a cdsLibManager->viewListBox->value = nil
-\a cdsLibManager->viewListBox->value = "schematic"
-\a cdsLibManager->viewLineEdit->value = "schematic"
-\a cdsLibManager->viewListBox->value = "schematic2"
-\a cdsLibManager->viewLineEdit->value = "schematic2"
-\a lmgrLogShowPopup("mainListPopup2" 31 25 2 "schematic2")
-\a cdsLibManager->FileOpenROButton->value = t
-\o MPS request: open design readonly
-\a nrSetCurrentWindow(cdsLibManager)
-\a nrSetCurrentWindow(cdsLibManager)
-\a nrSetCurrentWindow(cdsLibManager)
-\a nrSetCurrentWindow(cdsLibManager)
-\a nrSetCurrentWindow(cdsLibManager)
-\a cdsLibManager->cellListBox->value = "GM_CMFB_1"
-\a cdsLibManager->cellLineEdit->value = "GM_CMFB_1"
-\a cdsLibManager->viewLineEdit->value = ""
-\a cdsLibManager->viewListBox->value = nil
-\a cdsLibManager->viewListBox->value = "schematic2"
-\a cdsLibManager->viewLineEdit->value = "schematic2"
-\a cdsLibManager->cellListBox->value = "GM_CMFB"
-\a cdsLibManager->cellLineEdit->value = "GM_CMFB"
-\a cdsLibManager->viewLineEdit->value = ""
-\a cdsLibManager->viewListBox->value = nil
-\a cdsLibManager->viewListBox->value = "schematic"
-\a cdsLibManager->viewLineEdit->value = "schematic"
-\a lmgrLogShowPopup("mainListPopup2" 68 8 2 "schematic")
-\a cdsLibManager->copySimpleButton->value = t
-\a copyViewForm->SkipLibrariesEdit->value = "*"
-\a copyViewForm->ViewsToCopy->value = ""
-\a copyViewForm->CopyFromCell->value = ""
-\a copyViewForm->CopyFromView->value = ""
-\a copyViewForm->CopyToCell->value = ""
-\a copyViewForm->CopyToView->value = ""
-\a copyViewForm->CopyFromLibrary->value = ""
-\a copyViewForm->CopyToLibrary->value = ""
-\a copyViewForm->CopyFromLibrary->value = "AUXLIB"
-\a copyViewForm->CopyToLibrary->value = "AUXLIB"
-\a copyViewForm->CopyFromLibrary->value = "GMC_TUT"
-\a copyViewForm->CopyFromCell->value = "GM_CMFB"
-\a copyViewForm->CopyFromView->value = "schematic"
-\a copyViewForm->CopyToLibrary->value = "GMC_TUT"
-\a copyViewForm->CopyToCell->value = "GM_CMFB"
-\a copyViewForm->CopyToView->value = "schematic"
-\a copyViewForm->ViewsToCopy->value = "schematic"
-\a copyViewForm->SkipLibrariesEdit->value = ""
-\a copyViewForm->SkipLibrariesEdit->value = "AUXLIB AnalogLibs CadenceLibs DAY1 DAY2 DAY4 DAY5 DAY6 DAY7 DAY8 DAY10 D_CELLS_3V D_CELLS_HD D_CELLS_HDLL D_CELLS_HDLVT D_CELLS_HDMV D_CELLS_HDSVT D_CELLS_JI3V D_CELLS_JIHD D_CELLS_JIHDLL D_CELLS_JIHDLVT D_CELLS_JIHDMV D_CELLS_JIHDSVT D_CELLS_JIM3V D_CELLS_M3V DigitalLibs EX1 EsdLibs FIL3601_1 GATES_3V GATES_HD GATES_JI3V GATES_JIHD GATES_JILVT GATES_JISVT GATES_LVT GATES_PCELL GATES_SVT HV_CELLS IO_CELLS_3V IO_CELLS_C1V8 IO_CELLS_C3V IO_CELLS_F3V IO_CELLS_FC1V8 IO_CELLS_FC3V IO_CELLS_JI3V IO_CELLS_JIC1V8 IO_CELLS_JIC3V IO_CELLS_JIF3V IO_CELLS_JIFC1V8\\nIO_CELLS_JIFC3V IO_CELLS_NVM_3V IO_CELLS_NVM_C1V8 IO_CELLS_NVM_F3V IO_CELLS_NVM_FC1V8 LAB1 LAB2 LAB3 LAB4 PRIMLIB TECH_XH018 TECH_XH018_HD TEST US_8ths VERILOG_TUT VLG_PRIMITIVES XFABLibs ahdlLib ambit analogLib basic cdsDefTechLib connectLib functional ieee sample sbaLib std synopsys xfab_connectLib"
-\a nrSetCurrentWindow(copyViewForm)
-\a copyViewForm->CopyToView->value = "schematic2"
-\a copyViewForm->Cancel->value = t
-\a nrSetCurrentWindow(cdsLibManager)
-\a cdsLibManager->cellListBox->value = "GM_CMFB_1"
-\a cdsLibManager->cellLineEdit->value = "GM_CMFB_1"
-\a cdsLibManager->viewLineEdit->value = ""
-\a cdsLibManager->viewListBox->value = nil
-\a cdsLibManager->viewListBox->value = "schematic"
-\a cdsLibManager->viewLineEdit->value = "schematic"
-\a cdsLibManager->cellListBox->value = "GM_CMFB"
-\a cdsLibManager->cellLineEdit->value = "GM_CMFB"
-\a cdsLibManager->viewLineEdit->value = ""
-\a cdsLibManager->viewListBox->value = nil
-\a cdsLibManager->viewListBox->value = "schematic"
-\a cdsLibManager->viewLineEdit->value = "schematic"
-\a lmgrLogShowPopup("mainListPopup2" 44 8 2 "schematic")
-\a cdsLibManager->copySimpleButton->value = t
-\a copyViewForm->SkipLibrariesEdit->value = "*"
-\a copyViewForm->ViewsToCopy->value = ""
-\a copyViewForm->CopyFromCell->value = ""
-\a copyViewForm->CopyFromView->value = ""
-\a copyViewForm->CopyToCell->value = ""
-\a copyViewForm->CopyToView->value = ""
-\a copyViewForm->CopyFromLibrary->value = ""
-\a copyViewForm->CopyToLibrary->value = ""
-\a copyViewForm->CopyFromLibrary->value = "AUXLIB"
-\a copyViewForm->CopyToLibrary->value = "AUXLIB"
-\a copyViewForm->CopyFromLibrary->value = "GMC_TUT"
-\a copyViewForm->CopyFromCell->value = "GM_CMFB"
-\a copyViewForm->CopyFromView->value = "schematic"
-\a copyViewForm->CopyToLibrary->value = "GMC_TUT"
-\a copyViewForm->CopyToCell->value = "GM_CMFB"
-\a copyViewForm->CopyToView->value = "schematic"
-\a copyViewForm->ViewsToCopy->value = "schematic"
-\a copyViewForm->SkipLibrariesEdit->value = ""
-\a copyViewForm->SkipLibrariesEdit->value = "AUXLIB AnalogLibs CadenceLibs DAY1 DAY2 DAY4 DAY5 DAY6 DAY7 DAY8 DAY10 D_CELLS_3V D_CELLS_HD D_CELLS_HDLL D_CELLS_HDLVT D_CELLS_HDMV D_CELLS_HDSVT D_CELLS_JI3V D_CELLS_JIHD D_CELLS_JIHDLL D_CELLS_JIHDLVT D_CELLS_JIHDMV D_CELLS_JIHDSVT D_CELLS_JIM3V D_CELLS_M3V DigitalLibs EX1 EsdLibs FIL3601_1 GATES_3V GATES_HD GATES_JI3V GATES_JIHD GATES_JILVT GATES_JISVT GATES_LVT GATES_PCELL GATES_SVT HV_CELLS IO_CELLS_3V IO_CELLS_C1V8 IO_CELLS_C3V IO_CELLS_F3V IO_CELLS_FC1V8 IO_CELLS_FC3V IO_CELLS_JI3V IO_CELLS_JIC1V8 IO_CELLS_JIC3V IO_CELLS_JIF3V IO_CELLS_JIFC1V8\\nIO_CELLS_JIFC3V IO_CELLS_NVM_3V IO_CELLS_NVM_C1V8 IO_CELLS_NVM_F3V IO_CELLS_NVM_FC1V8 LAB1 LAB2 LAB3 LAB4 PRIMLIB TECH_XH018 TECH_XH018_HD TEST US_8ths VERILOG_TUT VLG_PRIMITIVES XFABLibs ahdlLib ambit analogLib basic cdsDefTechLib connectLib functional ieee sample sbaLib std synopsys xfab_connectLib"
-\a nrSetCurrentWindow(copyViewForm)
-\a copyViewForm->CopyToView->value = "schematic2"
-\a copyViewForm->OK->value = t
-\o Beginning simple copy to library "GMC_TUT".
-\o Processing files to be copied...
-\a nrSetCurrentWindow(workingDialogForm)
-\a nrSetCurrentWindow(cdsLibManager)
-\a nrSetCurrentWindow(workingDialogForm)
-\o Copy succeeded.
-\a cdsLibManager->libListBox->value = nil
-\a cdsLibManager->libLineEdit->value = ""
 \a cdsLibManager->cellListBox->value = nil
 \a cdsLibManager->viewLineEdit->value = ""
 \a cdsLibManager->viewListBox->value = nil
-\a cdsLibManager->cellLineEdit->value = ""
-\a cdsLibManager->libListBox->value = "GMC_TUT"
-\a cdsLibManager->libLineEdit->value = "GMC_TUT"
-\a cdsLibManager->cellListBox->value = "GM_CMFB"
-\a cdsLibManager->cellLineEdit->value = "GM_CMFB"
-\a cdsLibManager->viewListBox->value = "schematic"
-\a cdsLibManager->viewLineEdit->value = "schematic"
-\a cdsLibManager->viewLineEdit->value = ""
-\a cdsLibManager->viewListBox->value = nil
-\a cdsLibManager->viewListBox->value = "schematic"
-\a cdsLibManager->viewLineEdit->value = "schematic"
-\a nrSetCurrentWindow(cdsLibManager)
-\a copyViewForm->SkipLibrariesEdit->value = "*"
-\a nrResizeWindow(workingDialogForm list(1490 945 273 133))
-\a cdsLibManager->viewListBox->value = "schematic2"
-\a cdsLibManager->viewLineEdit->value = "schematic2"
-\a cdsLibManager->viewListBox->value = nil
-\a cdsLibManager->viewLineEdit->value = ""
-\a cdsLibManager->viewListBox->value = "schematic2"
-\a cdsLibManager->viewLineEdit->value = "schematic2"
-\o MPS request: edit design
-\a nrListItemAction(cdsLibManager->gdmXTView 1 0)
-\a nrSetCurrentWindow(cdsLibManager)
-\a nrSetCurrentWindow(cdsLibManager)
-\a nrSetCurrentWindow(cdsLibManager)
-\a cdsLibManager->cellListBox->value = "GMC_LPF_2"
-\a cdsLibManager->cellLineEdit->value = "GMC_LPF_2"
-\a cdsLibManager->viewLineEdit->value = ""
-\a cdsLibManager->viewListBox->value = nil
-\a cdsLibManager->viewListBox->value = "config"
-\a cdsLibManager->viewLineEdit->value = "config"
-\o MPS request: edit design
-\a nrListItemAction(cdsLibManager->gdmXTView 1 0)
-\a nrSetCurrentWindow(cdsLibManager)
-\a cdsLibManager->libListBox->value = nil
-\a cdsLibManager->libLineEdit->value = ""
-\a cdsLibManager->cellListBox->value = nil
-\a cdsLibManager->viewLineEdit->value = ""
-\a cdsLibManager->viewListBox->value = nil
-\a cdsLibManager->cellLineEdit->value = ""
-\a cdsLibManager->libListBox->value = "GMC_TUT"
-\a cdsLibManager->libLineEdit->value = "GMC_TUT"
-\a cdsLibManager->cellListBox->value = "GMC_LPF_2"
-\a cdsLibManager->cellLineEdit->value = "GMC_LPF_2"
-\a cdsLibManager->viewListBox->value = "config"
-\a cdsLibManager->viewLineEdit->value = "config"
-\a cdsLibManager->viewLineEdit->value = ""
-\a cdsLibManager->viewListBox->value = nil
-\a cdsLibManager->viewListBox->value = "config"
-\a cdsLibManager->viewLineEdit->value = "config"
+\a cdsLibManager->libListBox->value = "DAY2"
+\a cdsLibManager->libLineEdit->value = "DAY2"
 \a nrSetCurrentWindow(cdsLibManager)
 \a nrSetWindowVisibility(cdsLibManager "hide")
 \a _lmgrCloseIconify("cdsLibManager" 1)

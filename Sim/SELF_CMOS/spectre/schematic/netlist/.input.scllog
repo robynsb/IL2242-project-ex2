@@ -1,0 +1,9 @@
+Spectre (R) Circuit Simulator
+Version 24.1.0.288.isr5 64bit -- 3 Apr 2025
+Simulating `input.scs' on ees_research_saul at 5:55:56 AM, Wed Oct 21, 2026 (process id: 10768).
+H = mpsImport( "spectre" "ipi" "v0.0" ?session "spectre4_9049_4" )
+H->sclSetResultDir( "../psf" )
+H->sclRun( "all" )
+H->sclEcho( "@-@" )
+sclCkt0x29fee000 = H->sclGetCircuit(  "" )
+H->sclQuit(  )

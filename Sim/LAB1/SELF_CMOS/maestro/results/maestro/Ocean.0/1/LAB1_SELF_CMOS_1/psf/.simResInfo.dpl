@@ -1,0 +1,9 @@
+nodes=7
+jobId=7
+idInRun=1
+host=ees_research_saul
+jobLog=logs1/Job7.log3
+Memory=201 M
+startTime=5:34:11 AM, Wed Oct 21, 2026
+endTime=5:34:12 AM, Wed Oct 21, 2026
+elapsedTime=1.04 s

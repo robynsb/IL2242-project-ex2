@@ -1,0 +1,7 @@
+// Generated for: spectre
+// Design Netlist Generated on: Oct 21 05:28:50 2026
+// Design library name: LAB1
+// Design cell name: SELF_CMOS
+// Design view name: schematic
+simulator lang=spectre
+global 0

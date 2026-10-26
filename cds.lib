@@ -1,4 +1,4 @@
-# File Created by  at Thu Nov 13 19:10:23 2025
+# File Created by  at Wed Oct 21 05:26:52 2026
 # assisted by CdsLibEditor
 # ------------------------------------------------------------------------------
 # XKIT library definition files
@@ -40,6 +40,6 @@ DEFINE LAB2 ./LAB2
 DEFINE LAB3 ./LAB3
 #Removed by ddDeleteObj: DEFINE LIB4 /home/saul/projects/FIL3601/LIB4
 #Removed by ddDeleteObj: DEFINE LIB4 /home/saul/projects/FIL3601/LIB4
-DEFINE LAB4 /home/saul/projects/FIL3601/LAB4
-DEFINE VERILOG_TUT /home/saul/projects/FIL3601/VERILOG_TUT
-DEFINE GMC_TUT /home/saul/projects/FIL3601/GMC_TUT
+DEFINE LAB4 ./LAB4
+DEFINE VERILOG_TUT ./VERILOG_TUT
+DEFINE GMC_TUT ./GMC_TUT

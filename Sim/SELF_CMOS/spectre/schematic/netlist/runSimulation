@@ -1,2 +1,2 @@
 # runSimulation scripts generated for spectre interactive are not intended to be used for command line.
- spectre  input.scs +escchars +log ../psf/spectre.out +inter=mpsc +mpssession=spectre5_4107_1  -format psfxl -raw ../psf  +aps +mt +lqtimeout 900 -maxw 5 -maxn 5 -env ade +adespetkn=adespe   
+ spectre  input.scs +escchars +log ../psf/spectre.out +inter=mpsc +mpssession=spectre4_9049_4  -format psfxl -raw ../psf  +aps +mt +lqtimeout 900 -maxw 5 -maxn 5 -env ade +adespetkn=adespe   

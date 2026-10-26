@@ -1,0 +1,8 @@
+HEADER
+"PSFversion" "1.00"
+"C4n C3n C0n C6n C5n" "analogLib_cap_spectre"
+"R0n" "analogLib_res_spectre"
+"G0n" "analogLib_vccs_spectre"
+"Dv" ":1v"
+"Gv" ":2v"
+"Sv" ":3v"

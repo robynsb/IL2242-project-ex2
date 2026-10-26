@@ -1,0 +1,24 @@
+
+// Library name: LAB1
+// Cell name: MOS_AC
+// View name: schematic
+subckt MOS_AC D G S
+parameters cgd cdb cds cgb cgs rds gm
+    C4 (G D) capacitor c=cgd
+    C3 (D S) capacitor c=cdb
+    C0 (D S) capacitor c=cds
+    C6 (G S) capacitor c=cgb
+    C5 (G S) capacitor c=cgs
+    R0 (D S) resistor r=rds
+    G0 (D S G S) vccs gm=gm
+ends MOS_AC
+// End of subcircuit definition.
+
+// Library name: LAB1
+// Cell name: CS_AMP_CUR
+// View name: schematic
+I0 (VOUT VIN 0) MOS_AC cgd=50f cdb=0 cds=0 cgb=0 cgs=0 rds=10k gm=1m
+R0 (0 VIN) resistor r=100k
+C1 (VOUT 0) capacitor c=100f
+C0 (VIN 0) capacitor c=50f
+V0 (0 VIN) isource mag=1 type=sine

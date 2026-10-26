@@ -1,0 +1,1 @@
+ spectre  input.scs  +escchars +log ../psf/spectre.out  -format psfxl -raw ../psf   +aps +mt +lqtimeout 900 -maxw 5 -maxn 5 -env ade +adespetkn=adespe  -ahdllibdir /home/saul/projects/FIL3601/Sim/LAB1/SELF_CMOS/maestro/results/maestro/Interactive.0/sharedData/CDS/ahdl/input.ahdlSimDB +logstatus  

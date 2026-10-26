@@ -1,0 +1,6 @@
+
+// Library name: LAB1
+// Cell name: MOS_AC
+// View name: schematic
+subckt MOS_AC D G S
+parameters cgd cdb cds cgb cgs rds gm

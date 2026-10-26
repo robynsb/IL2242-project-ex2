@@ -1,0 +1,2 @@
+parameters temperature=27 IDS=1u IDSP=1u L=1u LP=1u NF=1 NFP=1 VDS=1 \
+    VDSP=1 WF=2u WFP=2u

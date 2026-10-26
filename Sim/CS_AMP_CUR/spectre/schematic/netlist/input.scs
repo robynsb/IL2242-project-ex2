@@ -1,0 +1,52 @@
+// Generated for: spectre
+// Generated on: Oct 21 06:41:10 2026
+// Design library name: LAB1
+// Design cell name: CS_AMP_CUR
+// Design view name: schematic
+simulator lang=spectre
+global 0
+include "/opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/config.scs" section=default
+include "/opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/param.scs" section=3s
+include "/opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/bip.scs" section=tm
+include "/opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/cap.scs" section=tm
+include "/opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/dio.scs" section=tm
+include "/opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/mos.scs" section=tm
+include "/opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/photo.scs" section=tm
+include "/opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/res.scs" section=tm
+
+// Library name: LAB1
+// Cell name: MOS_AC
+// View name: schematic
+subckt MOS_AC D G S
+parameters cgd cdb cds cgb cgs rds gm
+    C4 (G D) capacitor c=cgd
+    C3 (D S) capacitor c=cdb
+    C0 (D S) capacitor c=cds
+    C6 (G S) capacitor c=cgb
+    C5 (G S) capacitor c=cgs
+    R0 (D S) resistor r=rds
+    G0 (D S G S) vccs gm=gm
+ends MOS_AC
+// End of subcircuit definition.
+
+// Library name: LAB1
+// Cell name: CS_AMP_CUR
+// View name: schematic
+I0 (VOUT VIN 0) MOS_AC cgd=50f cdb=0 cds=0 cgb=0 cgs=0 rds=10k gm=1m
+R0 (0 VIN) resistor r=100k
+C1 (VOUT 0) capacitor c=100f
+C0 (VIN 0) capacitor c=50f
+V0 (0 VIN) isource mag=1 type=sine
+simulatorOptions options psfversion="1.4.0" reltol=1e-3 vabstol=1e-6 \
+    iabstol=1e-12 temp=27 tnom=27 scalem=1.0 scale=1.0 gmin=1e-12 rforce=1 \
+    maxnotes=5 maxwarns=5 digits=5 cols=80 pivrel=1e-3 \
+    sensfile="../psf/sens.output" checklimitdest=psf 
+ac ac start=0.01 stop=1G dec=30 annotate=status 
+pz ( VOUT ) pz iprobe=V0 freq=1 
+modelParameter info what=models where=rawfile
+element info what=inst where=rawfile
+outputParameter info what=output where=rawfile
+designParamVals info what=parameters where=rawfile
+primitives info what=primitives where=rawfile
+subckts info what=subckts where=rawfile
+saveOptions options save=allpub

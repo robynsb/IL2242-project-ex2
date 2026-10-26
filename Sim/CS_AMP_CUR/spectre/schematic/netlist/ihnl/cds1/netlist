@@ -1,0 +1,9 @@
+
+// Library name: LAB1
+// Cell name: CS_AMP_CUR
+// View name: schematic
+I0 (VOUT VIN 0) MOS_AC cgd=50f cdb=0 cds=0 cgb=0 cgs=0 rds=10k gm=1m
+R0 (0 VIN) resistor r=100k
+C1 (VOUT 0) capacitor c=100f
+C0 (VIN 0) capacitor c=50f
+V0 (0 VIN) isource mag=1 type=sine

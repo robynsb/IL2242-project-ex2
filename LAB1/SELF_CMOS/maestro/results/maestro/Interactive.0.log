@@ -1,0 +1,14 @@
+Starting Single Run, Sweeps and Corners...
+
+Current time: Wed Oct 21 05:32:34 2026 
+Best design point: 1
+Design specs: 
+	LAB1_SELF_CMOS_1	corner	Nominal - 
+	pv("M0.m1" "gm" ?result "dcOpInfo")		18.21u
+Design parameters: 
+
+Interactive.0
+Number of points completed: 1
+Number of simulation errors: 0
+Interactive.0 completed. 
+Current time: Wed Oct 21 05:32:40 2026 

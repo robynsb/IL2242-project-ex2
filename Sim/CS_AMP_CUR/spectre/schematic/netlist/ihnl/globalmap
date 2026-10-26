@@ -1,0 +1,10 @@
+CADENCE IHNL11140
+$model
+LAB1/CS_AMP_CUR/schematic CS_AMP_CUR
+LAB1/MOS_AC/schematic MOS_AC
+$endmodel
+$net
+gnd! 0
+$endnet
+$param
+$endparam

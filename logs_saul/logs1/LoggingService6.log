@@ -1,0 +1,6 @@
+[Logging Service: 6]
+[2026-10-21 05:34:11.364 Z] [INFO] [cadence.virtuoso.ade.loggingservice] - HistoryRecorderManager init {"dbBasePath": "/home/saul/projects/FIL3601/LAB1/SELF_CMOS/maestro/results/maestro"}
+[2026-10-21 05:34:11.365 Z] [PROCESS] [cadence.virtuoso.ade.loggingservice] - Logging Service has successfully started. Waiting for incoming messages ... {"hostname": "ees_research_saul", "processid": 8487, "logfile": "/home/saul/projects/FIL3601/logs_saul/logs1/LoggingService6.log"}
+[2026-10-21 05:34:20.784 Z] [PROCESS] [cadence.virtuoso.ade.loggingservice] - Current memory used: 59.5820 MBytes, peak memory used: 59.5820 MBytes {"hostname": "ees_research_saul", "processid": 8487, "logfile": "/home/saul/projects/FIL3601/logs_saul/logs1/LoggingService6.log"}
+[2026-10-21 05:34:20.784 Z] [PROCESS] [cadence.virtuoso.ade.loggingservice] - Stopping Logging Service process. {"hostname": "ees_research_saul", "processid": 8487, "logfile": "/home/saul/projects/FIL3601/logs_saul/logs1/LoggingService6.log"}
+[2026-10-21 05:34:20.784 Z] [PROCESS] [cadence.virtuoso.ade.loggingservice] - Logging Service stop!!!! {"hostname": "ees_research_saul", "processid": 8487, "logfile": "/home/saul/projects/FIL3601/logs_saul/logs1/LoggingService6.log"}

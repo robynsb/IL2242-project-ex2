@@ -1,0 +1,9 @@
+    C4 (G D) capacitor c=cgd
+    C3 (D S) capacitor c=cdb
+    C0 (D S) capacitor c=cds
+    C6 (G S) capacitor c=cgb
+    C5 (G S) capacitor c=cgs
+    R0 (D S) resistor r=rds
+    G0 (D S G S) vccs gm=gm
+ends MOS_AC
+// End of subcircuit definition.

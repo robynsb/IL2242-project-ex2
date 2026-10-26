@@ -1,0 +1,20 @@
+( ( nil
+  version "2.1"
+  mapType "incremental"
+  blockName "CS_AMP_CUR"
+  repList "spectre cmos_sch cmos.sch schematic veriloga"
+  stopList "spectre"
+  globalList "gnd!"
+  hierDelim "."
+  netlistDir "/home/saul/projects/FIL3601/Sim/CS_AMP_CUR/spectre/schematic/netlist"
+ )
+( net
+( "gnd!" "0" )
+ )
+( model
+( "LAB1/MOS_AC/schematic" "MOS_AC" )
+( "LAB1/CS_AMP_CUR/schematic" "CS_AMP_CUR" )
+ )
+( "CS_AMP_CUR" "ihnl/cds1/map" )
+( "MOS_AC" "ihnl/cds0/map" )
+ )
