@@ -1,0 +1,11 @@
+Begin Incremental Netlisting Feb  4 13:21:32 2026
+ERROR (OSSHNL-381): Missing or corrupt .oa file in cellview
+'GMC_TUT/GM_CMFB_1/veriloga'. The OSS netlister can only
+process cellviews that
+have a valid .oa file. This file can be created by
+either importing the cellview
+using tools like 'Verilog In' or 'VHDL IN', or by
+opening and writing the text
+file in the Library Manager.
+
+End netlisting Feb  4 13:21:32 2026

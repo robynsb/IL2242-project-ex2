@@ -1,0 +1,71 @@
+\o 
+\o 
+\o 
+\o 
+\o 
+\o *Info*    Run start for Point ID (0 8) on testbench [ DC ].
+\o 
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var VDD = "1.62"
+\o 
+\o *Info*    Netlist Directory =
+\o           /home/saul/projects/FIL3601/Sim/GMC_TUT/GMC_LPF_2/adexl/results/data/Interactive.28/8/DC/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /home/saul/projects/FIL3601/Sim/GMC_TUT/GMC_LPF_2/adexl/results/data/Interactive.28/8/DC
+\o 
+\o 
+\o *Info*    Creating Netlist for Point ID (0 8)
+\o 
+\o generate netlist...
+\o function ansCdlCompPrim redefined
+\o function ansCdlCompPrim redefined
+\o Begin Incremental Netlisting Feb  5 07:45:54 2026
+\o End netlisting Feb  5 07:45:54 2026
+\o 
+\o 	The netlist is up to date.
+\o 	Time taken to compare the design with netlist:   0.0s
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o 
+\o *Info*    Running simulation on testbench [ DC ] for Point ID (0 8).
+\o 
+\o Delete psf data in /home/saul/projects/FIL3601/Sim/GMC_TUT/GMC_LPF_2/adexl/results/data/Interactive.28/8/DC/psf.
+\o compose simulator input file...
+\o       ...successful.
+\o start simulator if needed...
+\o       ...successful.
+\o simulate...
+\o To view the simulator output, right-click on the test name, result 
+\o name, or any value in the "Results" tab of the Outputs section and 
+\o choose "Output Log" menu option.
+\o INFO (ADE-3071): Simulation completed successfully.
+\o reading simulation data...
+\o       ...successful.
+\o *Info*    Client has finished evaluating ... 
+\o 
+\o WARNING (OCN-6038): Results ac are not available for /home/saul/projects/FIL3601/Sim/GMC_TUT/GMC_LPF_2/adexl/results/data/Interactive.28/8/DC/psf. Use results() for a list of available results.
+\o WARNING (OCN-6038): Results ac are not available for /home/saul/projects/FIL3601/Sim/GMC_TUT/GMC_LPF_2/adexl/results/data/Interactive.28/8/DC/psf. Use results() for a list of available results.
+\o WARNING (OCN-6038): Results ac are not available for /home/saul/projects/FIL3601/Sim/GMC_TUT/GMC_LPF_2/adexl/results/data/Interactive.28/8/DC/psf. Use results() for a list of available results.
+\o WARNING (OCN-6038): Results ac are not available for /home/saul/projects/FIL3601/Sim/GMC_TUT/GMC_LPF_2/adexl/results/data/Interactive.28/8/DC/psf. Use results() for a list of available results.
+\e *Error* ("difference" 0 t nil ("*Error* difference: can't handle (nil - nil)"))
+\e 
+\e 
+\o ERROR (ADE-2708): Evaluation of output 'Gain' failed for point:'8' test:'DC'
+\o 	Expression:'(VF("/VOUTP") - VF("/VOUTN"))'
+\o 	because of the following error(s)
+\o 	*Error* difference: can't handle (nil - nil).
+\o Ensure that the definition of output is correct.
+\o 
+\o 
+\o *Info*    Run complete for Point ID (0 8) on testbench [ DC ].
+\o 
+\o 
+\o 
+\o 
+\o 

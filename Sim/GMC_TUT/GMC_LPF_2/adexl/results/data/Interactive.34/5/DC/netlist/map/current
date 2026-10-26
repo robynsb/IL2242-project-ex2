@@ -1,0 +1,22 @@
+( ( nil
+  version "2.1"
+  mapType "incremental"
+  blockName "GMC_LPF_2"
+  repList "spectre spice pspice verilog verilogams behavioral functional systemVerilog schematic veriloga vhdl vhdlams wreal"
+  stopList "spectre"
+  globalList "gnd!"
+  hierDelim "."
+  netlistDir "/home/saul/projects/FIL3601/Sim/GMC_TUT/GMC_LPF_2/adexl/results/data/Interactive.34/5/DC/netlist"
+ )
+( net
+( "gnd!" "0" )
+ )
+( model
+( "GMC_TUT/GM/schematic2" "GM_schematic2" )
+( "GMC_TUT/GMC_LPF_2/schematic" "GMC_LPF_2" )
+( "GMC_TUT/GM_CMFB/schematic2" "GM_CMFB_schematic2" )
+ )
+( "GM_CMFB_schematic2" "ihnl/cds4/map" )
+( "GM_schematic2" "ihnl/cds3/map" )
+( "GMC_LPF_2" "ihnl/cds2/map" )
+ )

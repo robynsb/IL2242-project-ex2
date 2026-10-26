@@ -1,0 +1,172 @@
+( global ( resolution_type basic ) )
+
+( net DAC_clocked_vams_tb.out_p DAC_clocked_vams_tb.out_p analog electrical )
+( net DAC_clocked_vams_tb.I2.out_p DAC_clocked_vams_tb.out_p analog electrical )
+
+( net DAC_clocked_vams_tb.out_n DAC_clocked_vams_tb.out_n analog electrical )
+( net DAC_clocked_vams_tb.I2.out_n DAC_clocked_vams_tb.out_n analog electrical )
+
+( net DAC_clocked_vams_tb.in[7] DAC_clocked_vams_tb.in[7] analog/mixed electrical )
+( net DAC_clocked_vams_tb.I2.in[7] DAC_clocked_vams_tb.in[7] digital/mixed logic )
+
+( net DAC_clocked_vams_tb.in[6] DAC_clocked_vams_tb.in[6] analog/mixed electrical )
+( net DAC_clocked_vams_tb.I2.in[6] DAC_clocked_vams_tb.in[6] digital/mixed logic )
+
+( net DAC_clocked_vams_tb.in[5] DAC_clocked_vams_tb.in[5] analog/mixed electrical )
+( net DAC_clocked_vams_tb.I2.in[5] DAC_clocked_vams_tb.in[5] digital/mixed logic )
+
+( net DAC_clocked_vams_tb.in[4] DAC_clocked_vams_tb.in[4] analog/mixed electrical )
+( net DAC_clocked_vams_tb.I2.in[4] DAC_clocked_vams_tb.in[4] digital/mixed logic )
+
+( net DAC_clocked_vams_tb.in[3] DAC_clocked_vams_tb.in[3] analog/mixed electrical )
+( net DAC_clocked_vams_tb.I2.in[3] DAC_clocked_vams_tb.in[3] digital/mixed logic )
+
+( net DAC_clocked_vams_tb.in[2] DAC_clocked_vams_tb.in[2] analog/mixed electrical )
+( net DAC_clocked_vams_tb.I2.in[2] DAC_clocked_vams_tb.in[2] digital/mixed logic )
+
+( net DAC_clocked_vams_tb.in[1] DAC_clocked_vams_tb.in[1] analog/mixed electrical )
+( net DAC_clocked_vams_tb.I2.in[1] DAC_clocked_vams_tb.in[1] digital/mixed logic )
+
+( net DAC_clocked_vams_tb.in[0] DAC_clocked_vams_tb.in[0] analog/mixed electrical )
+( net DAC_clocked_vams_tb.I2.in[0] DAC_clocked_vams_tb.in[0] digital/mixed logic )
+
+( net DAC_clocked_vams_tb.clk DAC_clocked_vams_tb.clk analog/mixed electrical )
+( net DAC_clocked_vams_tb.I2.clock DAC_clocked_vams_tb.clk digital/mixed logic )
+
+( net DAC_clocked_vams_tb.en DAC_clocked_vams_tb.en analog/mixed electrical )
+( net DAC_clocked_vams_tb.I2.enable DAC_clocked_vams_tb.en digital/mixed logic )
+
+( net DAC_clocked_vams_tb.net4 DAC_clocked_vams_tb.net4 analog electrical )
+( net DAC_clocked_vams_tb.I2.vdda DAC_clocked_vams_tb.net4 analog electrical )
+
+( net DAC_clocked_vams_tb.I2.gnda DAC_clocked_vams_tb.I2.gnda analog electrical )
+( net cds_globals.\gnd!  DAC_clocked_vams_tb.I2.gnda analog electrical )
+
+( net DAC_clocked_vams_tb.I2.value DAC_clocked_vams_tb.I2.value digital logic (type rnm) )
+
+( connect
+   connectLib.E2L_2:module
+   DAC_clocked_vams_tb.clk
+   electrical
+   analog
+   (
+    ( DAC_clocked_vams_tb.I2.clock logic digital )
+   )
+   "connect E2L_2 merged"
+   ( (vsup 1.8) (vthi 1.2) (vtlo 0.6) (tr 2e-10) )
+)
+( connect
+   connectLib.E2L_2:module
+   DAC_clocked_vams_tb.en
+   electrical
+   analog
+   (
+    ( DAC_clocked_vams_tb.I2.enable logic digital )
+   )
+   "connect E2L_2 merged"
+   ( (vsup 1.8) (vthi 1.2) (vtlo 0.6) (tr 2e-10) )
+)
+( connect
+   connectLib.E2L_2:module
+   DAC_clocked_vams_tb.in[7]
+   electrical
+   analog
+   (
+    ( DAC_clocked_vams_tb.I2.in[7] logic digital )
+   )
+   "connect E2L_2 merged"
+   ( (vsup 1.8) (vthi 1.2) (vtlo 0.6) (tr 2e-10) )
+)
+( connect
+   connectLib.E2L_2:module
+   DAC_clocked_vams_tb.in[6]
+   electrical
+   analog
+   (
+    ( DAC_clocked_vams_tb.I2.in[6] logic digital )
+   )
+   "connect E2L_2 merged"
+   ( (vsup 1.8) (vthi 1.2) (vtlo 0.6) (tr 2e-10) )
+)
+( connect
+   connectLib.E2L_2:module
+   DAC_clocked_vams_tb.in[5]
+   electrical
+   analog
+   (
+    ( DAC_clocked_vams_tb.I2.in[5] logic digital )
+   )
+   "connect E2L_2 merged"
+   ( (vsup 1.8) (vthi 1.2) (vtlo 0.6) (tr 2e-10) )
+)
+( connect
+   connectLib.E2L_2:module
+   DAC_clocked_vams_tb.in[4]
+   electrical
+   analog
+   (
+    ( DAC_clocked_vams_tb.I2.in[4] logic digital )
+   )
+   "connect E2L_2 merged"
+   ( (vsup 1.8) (vthi 1.2) (vtlo 0.6) (tr 2e-10) )
+)
+( connect
+   connectLib.E2L_2:module
+   DAC_clocked_vams_tb.in[3]
+   electrical
+   analog
+   (
+    ( DAC_clocked_vams_tb.I2.in[3] logic digital )
+   )
+   "connect E2L_2 merged"
+   ( (vsup 1.8) (vthi 1.2) (vtlo 0.6) (tr 2e-10) )
+)
+( connect
+   connectLib.E2L_2:module
+   DAC_clocked_vams_tb.in[2]
+   electrical
+   analog
+   (
+    ( DAC_clocked_vams_tb.I2.in[2] logic digital )
+   )
+   "connect E2L_2 merged"
+   ( (vsup 1.8) (vthi 1.2) (vtlo 0.6) (tr 2e-10) )
+)
+( connect
+   connectLib.E2L_2:module
+   DAC_clocked_vams_tb.in[1]
+   electrical
+   analog
+   (
+    ( DAC_clocked_vams_tb.I2.in[1] logic digital )
+   )
+   "connect E2L_2 merged"
+   ( (vsup 1.8) (vthi 1.2) (vtlo 0.6) (tr 2e-10) )
+)
+( connect
+   connectLib.E2L_2:module
+   DAC_clocked_vams_tb.in[0]
+   electrical
+   analog
+   (
+    ( DAC_clocked_vams_tb.I2.in[0] logic digital )
+   )
+   "connect E2L_2 merged"
+   ( (vsup 1.8) (vthi 1.2) (vtlo 0.6) (tr 2e-10) )
+)
+(instance DAC_clocked_vams_tb.I2 mixed/dmixed (type rnm))
+(instance DAC_clocked_vams_tb.V2 analog)
+(instance DAC_clocked_vams_tb.V0 analog)
+(instance DAC_clocked_vams_tb.R1 analog)
+(instance DAC_clocked_vams_tb.R0 analog)
+(instance DAC_clocked_vams_tb.V18 analog)
+(instance DAC_clocked_vams_tb.V10 analog)
+(instance DAC_clocked_vams_tb.V11 analog)
+(instance DAC_clocked_vams_tb.V12 analog)
+(instance DAC_clocked_vams_tb.V13 analog)
+(instance DAC_clocked_vams_tb.V14 analog)
+(instance DAC_clocked_vams_tb.V15 analog)
+(instance DAC_clocked_vams_tb.V16 analog)
+(instance DAC_clocked_vams_tb.V1 analog)
+(instance DAC_clocked_vams_tb mixed/dmixed (type rnm))
+(instance cds_globals analog)

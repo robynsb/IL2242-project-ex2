@@ -1,0 +1,22 @@
+Starting Single Run, Sweeps and Corners...
+
+Current time: Wed Feb  4 14:06:18 2026 
+Best design point: 1
+Design specs: 
+	DC	corner	Nominal - 
+	Gain		Error	No
+Design parameters: 
+	GM1		500n
+	GM2		500n
+	GM3		500n
+	GM4		500n
+	VIN_AC		1
+	CMFB_AC		0
+	VIN_DC		0
+	VDD		1.8
+
+Interactive.26
+Number of points completed: 1
+Number of simulation errors: 0
+Interactive.26 completed. 
+Current time: Wed Feb  4 14:06:21 2026 

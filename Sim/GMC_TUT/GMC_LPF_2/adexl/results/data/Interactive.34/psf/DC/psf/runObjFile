@@ -1,0 +1,413 @@
+HEADER
+"PSFversion" "1.00"
+"Run Generator" "drlRun rev. 1.0"
+"Run Time Stamp" "Feb  5 09:46:28 2026"
+"date" "Feb  5 09:46:28 2026"
+"simulator" "spectre"
+"netlistDir" "../netlist"
+"axlParamFlag" "true"
+ "externalSweepVariableCount" 3
+"axlDependentVarFlag" "true"
+"paramName" "#maeCorner"
+ "#maeCorner_num" 17
+"#maeCorner_name_1" "nom"
+"#maeCorner_name_2" "C0_0"
+"#maeCorner_name_3" "C0_1"
+"#maeCorner_name_4" "C0_2"
+"#maeCorner_name_5" "C0_3"
+"#maeCorner_name_6" "C0_4"
+"#maeCorner_name_7" "C0_5"
+"#maeCorner_name_8" "C0_6"
+"#maeCorner_name_9" "C0_7"
+"#maeCorner_name_10" "C0_8"
+"#maeCorner_name_11" "C0_9"
+"#maeCorner_name_12" "C0_10"
+"#maeCorner_name_13" "C0_11"
+"#maeCorner_name_14" "C0_12"
+"#maeCorner_name_15" "C0_13"
+"#maeCorner_name_16" "C0_14"
+"#maeCorner_name_17" "C0_15"
+ "#maeCorner_param_set_num" 3
+"#maeCorner_param_name_1" "modelFiles"
+"#maeCorner_param_name_2" "VDD"
+"#maeCorner_param_name_3" "temperature"
+TYPE
+"runObject" STRUCT(
+"logName" ARRAY( * ) STRING *
+"parent" STRING *
+"sweepVariable" ARRAY( * ) STRING *
+) PROP( "key" "runObject" )
+VALUE
+"Root" "runObject" (
+("")
+""
+("modelFiles")
+)
+"modelFiles=config.scs:default,param.scs:3s,bip.scs:tm,cap.scs:tm,dio.scs:tm,mos.scs:wz,photo.scs:tm,res.scs:tm" "runObject" (
+("")
+"Root"
+("VDD")
+) PROP(
+"modelFiles" "config.scs:default,param.scs:3s,bip.scs:tm,cap.scs:tm,dio.scs:tm,mos.scs:wz,photo.scs:tm,res.scs:tm"
+)
+
+"modelFiles=config.scs:default,param.scs:3s,bip.scs:tm,cap.scs:tm,dio.scs:tm,mos.scs:wz,photo.scs:tm,res.scs:tm,VDD=1.62" "runObject" (
+("")
+"modelFiles=config.scs:default,param.scs:3s,bip.scs:tm,cap.scs:tm,dio.scs:tm,mos.scs:wz,photo.scs:tm,res.scs:tm"
+("temperature")
+) PROP(
+ "VDD" 1.620000e+00
+)
+
+"modelFiles=config.scs:default,param.scs:3s,bip.scs:tm,cap.scs:tm,dio.scs:tm,mos.scs:wz,photo.scs:tm,res.scs:tm,VDD=1.62,temperature=-40.0" "runObject" (
+(
+"../../../14/DC/psf/logFile"
+"../../../14/DC/psf/artistLogFile"
+)
+"modelFiles=config.scs:default,param.scs:3s,bip.scs:tm,cap.scs:tm,dio.scs:tm,mos.scs:wz,photo.scs:tm,res.scs:tm,VDD=1.62"
+()
+) PROP(
+"#maeCorner" "C0_12"
+ "#pointID" 14
+"netlistDir" "../../../14/DC/netlist"
+"dataDir" "../../../14/DC"
+ "temperature" -4.000000e+01
+)
+
+"modelFiles=config.scs:default,param.scs:3s,bip.scs:tm,cap.scs:tm,dio.scs:tm,mos.scs:ws,photo.scs:tm,res.scs:tm" "runObject" (
+("")
+"Root"
+("VDD")
+) PROP(
+"modelFiles" "config.scs:default,param.scs:3s,bip.scs:tm,cap.scs:tm,dio.scs:tm,mos.scs:ws,photo.scs:tm,res.scs:tm"
+)
+
+"modelFiles=config.scs:default,param.scs:3s,bip.scs:tm,cap.scs:tm,dio.scs:tm,mos.scs:ws,photo.scs:tm,res.scs:tm,VDD=1.62" "runObject" (
+("")
+"modelFiles=config.scs:default,param.scs:3s,bip.scs:tm,cap.scs:tm,dio.scs:tm,mos.scs:ws,photo.scs:tm,res.scs:tm"
+("temperature")
+) PROP(
+ "VDD" 1.620000e+00
+)
+
+"modelFiles=config.scs:default,param.scs:3s,bip.scs:tm,cap.scs:tm,dio.scs:tm,mos.scs:ws,photo.scs:tm,res.scs:tm,VDD=1.62,temperature=-40.0" "runObject" (
+(
+"../../../10/DC/psf/logFile"
+"../../../10/DC/psf/artistLogFile"
+)
+"modelFiles=config.scs:default,param.scs:3s,bip.scs:tm,cap.scs:tm,dio.scs:tm,mos.scs:ws,photo.scs:tm,res.scs:tm,VDD=1.62"
+()
+) PROP(
+"#maeCorner" "C0_8"
+ "#pointID" 10
+"netlistDir" "../../../10/DC/netlist"
+"dataDir" "../../../10/DC"
+ "temperature" -4.000000e+01
+)
+
+"modelFiles=config.scs:default,param.scs:3s,bip.scs:tm,cap.scs:tm,dio.scs:tm,mos.scs:wp,photo.scs:tm,res.scs:tm" "runObject" (
+("")
+"Root"
+("VDD")
+) PROP(
+"modelFiles" "config.scs:default,param.scs:3s,bip.scs:tm,cap.scs:tm,dio.scs:tm,mos.scs:wp,photo.scs:tm,res.scs:tm"
+)
+
+"modelFiles=config.scs:default,param.scs:3s,bip.scs:tm,cap.scs:tm,dio.scs:tm,mos.scs:wp,photo.scs:tm,res.scs:tm,VDD=1.62" "runObject" (
+("")
+"modelFiles=config.scs:default,param.scs:3s,bip.scs:tm,cap.scs:tm,dio.scs:tm,mos.scs:wp,photo.scs:tm,res.scs:tm"
+("temperature")
+) PROP(
+ "VDD" 1.620000e+00
+)
+
+"modelFiles=config.scs:default,param.scs:3s,bip.scs:tm,cap.scs:tm,dio.scs:tm,mos.scs:wp,photo.scs:tm,res.scs:tm,VDD=1.62,temperature=-40.0" "runObject" (
+(
+"../../../6/DC/psf/logFile"
+"../../../6/DC/psf/artistLogFile"
+)
+"modelFiles=config.scs:default,param.scs:3s,bip.scs:tm,cap.scs:tm,dio.scs:tm,mos.scs:wp,photo.scs:tm,res.scs:tm,VDD=1.62"
+()
+) PROP(
+"#maeCorner" "C0_4"
+ "#pointID" 6
+"netlistDir" "../../../6/DC/netlist"
+"dataDir" "../../../6/DC"
+ "temperature" -4.000000e+01
+)
+
+"modelFiles=config.scs:default,param.scs:3s,bip.scs:tm,cap.scs:tm,dio.scs:tm,mos.scs:wo,photo.scs:tm,res.scs:tm" "runObject" (
+("")
+"Root"
+("VDD")
+) PROP(
+"modelFiles" "config.scs:default,param.scs:3s,bip.scs:tm,cap.scs:tm,dio.scs:tm,mos.scs:wo,photo.scs:tm,res.scs:tm"
+)
+
+"modelFiles=config.scs:default,param.scs:3s,bip.scs:tm,cap.scs:tm,dio.scs:tm,mos.scs:wo,photo.scs:tm,res.scs:tm,VDD=1.62" "runObject" (
+("")
+"modelFiles=config.scs:default,param.scs:3s,bip.scs:tm,cap.scs:tm,dio.scs:tm,mos.scs:wo,photo.scs:tm,res.scs:tm"
+("temperature")
+) PROP(
+ "VDD" 1.620000e+00
+)
+
+"modelFiles=config.scs:default,param.scs:3s,bip.scs:tm,cap.scs:tm,dio.scs:tm,mos.scs:wo,photo.scs:tm,res.scs:tm,VDD=1.62,temperature=-40.0" "runObject" (
+(
+"../../../2/DC/psf/logFile"
+"../../../2/DC/psf/artistLogFile"
+)
+"modelFiles=config.scs:default,param.scs:3s,bip.scs:tm,cap.scs:tm,dio.scs:tm,mos.scs:wo,photo.scs:tm,res.scs:tm,VDD=1.62"
+()
+) PROP(
+"#maeCorner" "C0_0"
+ "#pointID" 2
+"netlistDir" "../../../2/DC/netlist"
+"dataDir" "../../../2/DC"
+ "temperature" -4.000000e+01
+)
+
+"modelFiles=config.scs:default,param.scs:3s,bip.scs:tm,cap.scs:tm,dio.scs:tm,mos.scs:wz,photo.scs:tm,res.scs:tm,VDD=1.98" "runObject" (
+("")
+"modelFiles=config.scs:default,param.scs:3s,bip.scs:tm,cap.scs:tm,dio.scs:tm,mos.scs:wz,photo.scs:tm,res.scs:tm"
+("temperature")
+) PROP(
+ "VDD" 1.980000e+00
+)
+
+"modelFiles=config.scs:default,param.scs:3s,bip.scs:tm,cap.scs:tm,dio.scs:tm,mos.scs:wz,photo.scs:tm,res.scs:tm,VDD=1.98,temperature=-40.0" "runObject" (
+(
+"../../../16/DC/psf/logFile"
+"../../../16/DC/psf/artistLogFile"
+)
+"modelFiles=config.scs:default,param.scs:3s,bip.scs:tm,cap.scs:tm,dio.scs:tm,mos.scs:wz,photo.scs:tm,res.scs:tm,VDD=1.98"
+()
+) PROP(
+"#maeCorner" "C0_14"
+ "#pointID" 16
+"netlistDir" "../../../16/DC/netlist"
+"dataDir" "../../../16/DC"
+ "temperature" -4.000000e+01
+)
+
+"modelFiles=config.scs:default,param.scs:3s,bip.scs:tm,cap.scs:tm,dio.scs:tm,mos.scs:ws,photo.scs:tm,res.scs:tm,VDD=1.98" "runObject" (
+("")
+"modelFiles=config.scs:default,param.scs:3s,bip.scs:tm,cap.scs:tm,dio.scs:tm,mos.scs:ws,photo.scs:tm,res.scs:tm"
+("temperature")
+) PROP(
+ "VDD" 1.980000e+00
+)
+
+"modelFiles=config.scs:default,param.scs:3s,bip.scs:tm,cap.scs:tm,dio.scs:tm,mos.scs:ws,photo.scs:tm,res.scs:tm,VDD=1.98,temperature=-40.0" "runObject" (
+(
+"../../../12/DC/psf/logFile"
+"../../../12/DC/psf/artistLogFile"
+)
+"modelFiles=config.scs:default,param.scs:3s,bip.scs:tm,cap.scs:tm,dio.scs:tm,mos.scs:ws,photo.scs:tm,res.scs:tm,VDD=1.98"
+()
+) PROP(
+"#maeCorner" "C0_10"
+ "#pointID" 12
+"netlistDir" "../../../12/DC/netlist"
+"dataDir" "../../../12/DC"
+ "temperature" -4.000000e+01
+)
+
+"modelFiles=config.scs:default,param.scs:3s,bip.scs:tm,cap.scs:tm,dio.scs:tm,mos.scs:wp,photo.scs:tm,res.scs:tm,VDD=1.98" "runObject" (
+("")
+"modelFiles=config.scs:default,param.scs:3s,bip.scs:tm,cap.scs:tm,dio.scs:tm,mos.scs:wp,photo.scs:tm,res.scs:tm"
+("temperature")
+) PROP(
+ "VDD" 1.980000e+00
+)
+
+"modelFiles=config.scs:default,param.scs:3s,bip.scs:tm,cap.scs:tm,dio.scs:tm,mos.scs:wp,photo.scs:tm,res.scs:tm,VDD=1.98,temperature=-40.0" "runObject" (
+(
+"../../../8/DC/psf/logFile"
+"../../../8/DC/psf/artistLogFile"
+)
+"modelFiles=config.scs:default,param.scs:3s,bip.scs:tm,cap.scs:tm,dio.scs:tm,mos.scs:wp,photo.scs:tm,res.scs:tm,VDD=1.98"
+()
+) PROP(
+"#maeCorner" "C0_6"
+ "#pointID" 8
+"netlistDir" "../../../8/DC/netlist"
+"dataDir" "../../../8/DC"
+ "temperature" -4.000000e+01
+)
+
+"modelFiles=config.scs:default,param.scs:3s,bip.scs:tm,cap.scs:tm,dio.scs:tm,mos.scs:wo,photo.scs:tm,res.scs:tm,VDD=1.98" "runObject" (
+("")
+"modelFiles=config.scs:default,param.scs:3s,bip.scs:tm,cap.scs:tm,dio.scs:tm,mos.scs:wo,photo.scs:tm,res.scs:tm"
+("temperature")
+) PROP(
+ "VDD" 1.980000e+00
+)
+
+"modelFiles=config.scs:default,param.scs:3s,bip.scs:tm,cap.scs:tm,dio.scs:tm,mos.scs:wo,photo.scs:tm,res.scs:tm,VDD=1.98,temperature=-40.0" "runObject" (
+(
+"../../../4/DC/psf/logFile"
+"../../../4/DC/psf/artistLogFile"
+)
+"modelFiles=config.scs:default,param.scs:3s,bip.scs:tm,cap.scs:tm,dio.scs:tm,mos.scs:wo,photo.scs:tm,res.scs:tm,VDD=1.98"
+()
+) PROP(
+"#maeCorner" "C0_2"
+ "#pointID" 4
+"netlistDir" "../../../4/DC/netlist"
+"dataDir" "../../../4/DC"
+ "temperature" -4.000000e+01
+)
+
+"modelFiles=config.scs:default,param.scs:3s,bip.scs:tm,cap.scs:tm,dio.scs:tm,mos.scs:tm,photo.scs:tm,res.scs:tm" "runObject" (
+("")
+"Root"
+("VDD")
+) PROP(
+"modelFiles" "config.scs:default,param.scs:3s,bip.scs:tm,cap.scs:tm,dio.scs:tm,mos.scs:tm,photo.scs:tm,res.scs:tm"
+)
+
+"modelFiles=config.scs:default,param.scs:3s,bip.scs:tm,cap.scs:tm,dio.scs:tm,mos.scs:tm,photo.scs:tm,res.scs:tm,VDD=1.8" "runObject" (
+("")
+"modelFiles=config.scs:default,param.scs:3s,bip.scs:tm,cap.scs:tm,dio.scs:tm,mos.scs:tm,photo.scs:tm,res.scs:tm"
+("temperature")
+) PROP(
+ "VDD" 1.800000e+00
+)
+
+"modelFiles=config.scs:default,param.scs:3s,bip.scs:tm,cap.scs:tm,dio.scs:tm,mos.scs:tm,photo.scs:tm,res.scs:tm,VDD=1.8,temperature=27.0" "runObject" (
+(
+"../../../1/DC/psf/logFile"
+"../../../1/DC/psf/artistLogFile"
+)
+"modelFiles=config.scs:default,param.scs:3s,bip.scs:tm,cap.scs:tm,dio.scs:tm,mos.scs:tm,photo.scs:tm,res.scs:tm,VDD=1.8"
+()
+) PROP(
+"#maeCorner" "nom"
+ "#pointID" 1
+"netlistDir" "../../../1/DC/netlist"
+"dataDir" "../../../1/DC"
+ "temperature" 2.700000e+01
+)
+
+"modelFiles=config.scs:default,param.scs:3s,bip.scs:tm,cap.scs:tm,dio.scs:tm,mos.scs:wz,photo.scs:tm,res.scs:tm,VDD=1.62,temperature=85.0" "runObject" (
+(
+"../../../15/DC/psf/logFile"
+"../../../15/DC/psf/artistLogFile"
+)
+"modelFiles=config.scs:default,param.scs:3s,bip.scs:tm,cap.scs:tm,dio.scs:tm,mos.scs:wz,photo.scs:tm,res.scs:tm,VDD=1.62"
+()
+) PROP(
+"#maeCorner" "C0_13"
+ "#pointID" 15
+"netlistDir" "../../../15/DC/netlist"
+"dataDir" "../../../15/DC"
+ "temperature" 8.500000e+01
+)
+
+"modelFiles=config.scs:default,param.scs:3s,bip.scs:tm,cap.scs:tm,dio.scs:tm,mos.scs:ws,photo.scs:tm,res.scs:tm,VDD=1.62,temperature=85.0" "runObject" (
+(
+"../../../11/DC/psf/logFile"
+"../../../11/DC/psf/artistLogFile"
+)
+"modelFiles=config.scs:default,param.scs:3s,bip.scs:tm,cap.scs:tm,dio.scs:tm,mos.scs:ws,photo.scs:tm,res.scs:tm,VDD=1.62"
+()
+) PROP(
+"#maeCorner" "C0_9"
+ "#pointID" 11
+"netlistDir" "../../../11/DC/netlist"
+"dataDir" "../../../11/DC"
+ "temperature" 8.500000e+01
+)
+
+"modelFiles=config.scs:default,param.scs:3s,bip.scs:tm,cap.scs:tm,dio.scs:tm,mos.scs:wp,photo.scs:tm,res.scs:tm,VDD=1.62,temperature=85.0" "runObject" (
+(
+"../../../7/DC/psf/logFile"
+"../../../7/DC/psf/artistLogFile"
+)
+"modelFiles=config.scs:default,param.scs:3s,bip.scs:tm,cap.scs:tm,dio.scs:tm,mos.scs:wp,photo.scs:tm,res.scs:tm,VDD=1.62"
+()
+) PROP(
+"#maeCorner" "C0_5"
+ "#pointID" 7
+"netlistDir" "../../../7/DC/netlist"
+"dataDir" "../../../7/DC"
+ "temperature" 8.500000e+01
+)
+
+"modelFiles=config.scs:default,param.scs:3s,bip.scs:tm,cap.scs:tm,dio.scs:tm,mos.scs:wo,photo.scs:tm,res.scs:tm,VDD=1.62,temperature=85.0" "runObject" (
+(
+"../../../3/DC/psf/logFile"
+"../../../3/DC/psf/artistLogFile"
+)
+"modelFiles=config.scs:default,param.scs:3s,bip.scs:tm,cap.scs:tm,dio.scs:tm,mos.scs:wo,photo.scs:tm,res.scs:tm,VDD=1.62"
+()
+) PROP(
+"#maeCorner" "C0_1"
+ "#pointID" 3
+"netlistDir" "../../../3/DC/netlist"
+"dataDir" "../../../3/DC"
+ "temperature" 8.500000e+01
+)
+
+"modelFiles=config.scs:default,param.scs:3s,bip.scs:tm,cap.scs:tm,dio.scs:tm,mos.scs:wz,photo.scs:tm,res.scs:tm,VDD=1.98,temperature=85.0" "runObject" (
+(
+"../../../17/DC/psf/logFile"
+"../../../17/DC/psf/artistLogFile"
+)
+"modelFiles=config.scs:default,param.scs:3s,bip.scs:tm,cap.scs:tm,dio.scs:tm,mos.scs:wz,photo.scs:tm,res.scs:tm,VDD=1.98"
+()
+) PROP(
+"#maeCorner" "C0_15"
+ "#pointID" 17
+"netlistDir" "../../../17/DC/netlist"
+"dataDir" "../../../17/DC"
+ "temperature" 8.500000e+01
+)
+
+"modelFiles=config.scs:default,param.scs:3s,bip.scs:tm,cap.scs:tm,dio.scs:tm,mos.scs:ws,photo.scs:tm,res.scs:tm,VDD=1.98,temperature=85.0" "runObject" (
+(
+"../../../13/DC/psf/logFile"
+"../../../13/DC/psf/artistLogFile"
+)
+"modelFiles=config.scs:default,param.scs:3s,bip.scs:tm,cap.scs:tm,dio.scs:tm,mos.scs:ws,photo.scs:tm,res.scs:tm,VDD=1.98"
+()
+) PROP(
+"#maeCorner" "C0_11"
+ "#pointID" 13
+"netlistDir" "../../../13/DC/netlist"
+"dataDir" "../../../13/DC"
+ "temperature" 8.500000e+01
+)
+
+"modelFiles=config.scs:default,param.scs:3s,bip.scs:tm,cap.scs:tm,dio.scs:tm,mos.scs:wp,photo.scs:tm,res.scs:tm,VDD=1.98,temperature=85.0" "runObject" (
+(
+"../../../9/DC/psf/logFile"
+"../../../9/DC/psf/artistLogFile"
+)
+"modelFiles=config.scs:default,param.scs:3s,bip.scs:tm,cap.scs:tm,dio.scs:tm,mos.scs:wp,photo.scs:tm,res.scs:tm,VDD=1.98"
+()
+) PROP(
+"#maeCorner" "C0_7"
+ "#pointID" 9
+"netlistDir" "../../../9/DC/netlist"
+"dataDir" "../../../9/DC"
+ "temperature" 8.500000e+01
+)
+
+"modelFiles=config.scs:default,param.scs:3s,bip.scs:tm,cap.scs:tm,dio.scs:tm,mos.scs:wo,photo.scs:tm,res.scs:tm,VDD=1.98,temperature=85.0" "runObject" (
+(
+"../../../5/DC/psf/logFile"
+"../../../5/DC/psf/artistLogFile"
+)
+"modelFiles=config.scs:default,param.scs:3s,bip.scs:tm,cap.scs:tm,dio.scs:tm,mos.scs:wo,photo.scs:tm,res.scs:tm,VDD=1.98"
+()
+) PROP(
+"#maeCorner" "C0_3"
+ "#pointID" 5
+"netlistDir" "../../../5/DC/netlist"
+"dataDir" "../../../5/DC"
+ "temperature" 8.500000e+01
+)
+
+END

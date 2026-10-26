@@ -1,0 +1,21 @@
+xmvlog(64): 24.09-s008: (c) Copyright 1995-2025 Cadence Design Systems, Inc.
+TOOL:	xmvlog(64)	24.09-s008: Started on Feb 05, 2026 at 10:11:38 UTC
+xmvlog
+    -use5x
+    -SPECIFICUNIT DAC_clocked_vams
+    -zparse /tmp/vamsZparrf2420
+    -NOWARN DLNOHV
+    -work VERILOG_TUT
+    -view verilogams
+    -nostdout
+    -logfile /home/saul/projects/FIL3601/.cadence/dfII/TextSupport/Logs/Parser/verilogams/VERILOG_TUT/verilogams/compile4.log
+    -messages
+    -ams
+    -cdslib /home/saul/projects/FIL3601/cds.lib
+    /home/saul/projects/FIL3601/VERILOG_TUT/DAC_clocked_vams/verilogams/verilog.vams
+
+file: /home/saul/projects/FIL3601/VERILOG_TUT/DAC_clocked_vams/verilogams/verilog.vams
+	module VERILOG_TUT.DAC_clocked_vams:verilogams
+		errors: 0, warnings: 0
+	 writing out DPL output:
+TOOL:	xmvlog(64)	24.09-s008: Exiting on Feb 05, 2026 at 10:11:38 UTC  (total: 00:00:00)

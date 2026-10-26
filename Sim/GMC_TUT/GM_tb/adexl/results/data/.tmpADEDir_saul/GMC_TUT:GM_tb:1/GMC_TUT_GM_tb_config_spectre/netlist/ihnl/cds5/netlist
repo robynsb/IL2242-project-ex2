@@ -1,0 +1,42 @@
+    R2 (net1 net8) resistor r=200k
+    R1 (net7 net1) resistor r=200k
+    M11 (vdda outn net8 net8) neli w=10u l=1u as=3.12e-12 ad=2.7e-12 \
+        ps=1.2624e-05 pd=1.054e-05 nrs=0.027 nrd=0.027 m=(1)*(10) \
+        par1=(1)*(10)
+    M10 (vdda outp net7 net7) neli w=10u l=1u as=3.12e-12 ad=2.7e-12 \
+        ps=1.2624e-05 pd=1.054e-05 nrs=0.027 nrd=0.027 m=(1)*(10) \
+        par1=(1)*(10)
+    I6 (vdda net9) isource dc=100n type=dc
+    I5 (net8 gnda) isource dc=2u type=dc
+    I4 (net7 gnda) isource dc=2u type=dc
+    M13 (net11 net4 net9 vdda) pel w=10u l=1u as=4.8e-12 ad=4.8e-12 \
+        ps=2.096e-05 pd=2.096e-05 nrs=0.027 nrd=0.027 m=(1)*(1) \
+        par1=(1)*(1)
+    M12 (net10 net1 net9 vdda) pel w=10u l=1u as=4.8e-12 ad=4.8e-12 \
+        ps=2.096e-05 pd=2.096e-05 nrs=0.027 nrd=0.027 m=(1)*(1) \
+        par1=(1)*(1)
+    M19 (outn net2 net13 gnda) nel w=10u l=8u as=3.75e-12 ad=2.7e-12 \
+        ps=1.575e-05 pd=1.054e-05 nrs=0.027 nrd=0.027 m=(1)*(4) \
+        par1=(1)*(4) xf_subext=0
+    M18 (outp net2 net12 gnda) nel w=10u l=8u as=3.75e-12 ad=2.7e-12 \
+        ps=1.575e-05 pd=1.054e-05 nrs=0.027 nrd=0.027 m=(1)*(4) \
+        par1=(1)*(4) xf_subext=0
+    M17 (net13 net11 gnda gnda) nel w=10u l=8u as=4.8e-12 ad=4.8e-12 \
+        ps=2.096e-05 pd=2.096e-05 nrs=0.027 nrd=0.027 m=(4)*(1) \
+        par1=(4)*(1) xf_subext=0
+    M16 (net12 net11 gnda gnda) nel w=10u l=8u as=4.8e-12 ad=4.8e-12 \
+        ps=2.096e-05 pd=2.096e-05 nrs=0.027 nrd=0.027 m=(4)*(1) \
+        par1=(4)*(1) xf_subext=0
+    M15 (net10 net10 gnda gnda) nel w=10u l=8u as=4.8e-12 ad=4.8e-12 \
+        ps=2.096e-05 pd=2.096e-05 nrs=0.027 nrd=0.027 m=(2)*(1) \
+        par1=(2)*(1) xf_subext=0
+    M14 (net11 net11 gnda gnda) nel w=10u l=8u as=4.8e-12 ad=4.8e-12 \
+        ps=2.096e-05 pd=2.096e-05 nrs=0.027 nrd=0.027 m=(2)*(1) \
+        par1=(2)*(1) xf_subext=0
+    V2 (net2 gnda) vsource dc=600m mag=0 type=dc
+    V1 (net5 gnda) vsource dc=800m mag=CMFB_AC type=dc
+    V3 (net4 net5) vsource type=pulse val0=0 val1=PULSE_CMFB period=1 \
+        delay=10u rise=1n fall=1n width=500.0m
+    C0 (net1 gnda) capacitor c=1p
+ends GM_CMFB_1
+// End of subcircuit definition.

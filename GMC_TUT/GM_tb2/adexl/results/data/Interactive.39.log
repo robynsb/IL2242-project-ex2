@@ -1,0 +1,17 @@
+Starting Single Run, Sweeps and Corners...
+
+Current time: Wed Feb  4 13:22:07 2026 
+Best design point: 1
+Design specs: 
+	GMC_TUT:GM_tb2:1	corner	Nominal - 
+Design parameters: 
+	VIN		0
+	PULSE_CMFB		10m
+	CMFB_AC		0
+	VIN_AC		1
+
+Interactive.39
+Number of points completed: 1
+Number of simulation errors: 0
+Interactive.39 completed. 
+Current time: Wed Feb  4 13:22:08 2026 

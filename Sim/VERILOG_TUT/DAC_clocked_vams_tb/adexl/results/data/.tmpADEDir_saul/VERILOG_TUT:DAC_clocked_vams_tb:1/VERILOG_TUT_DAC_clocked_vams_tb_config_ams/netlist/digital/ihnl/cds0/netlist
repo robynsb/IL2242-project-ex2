@@ -1,0 +1,22 @@
+// Library - VERILOG_TUT, Cell - DAC_clocked_vams_tb, View - schematic
+// LAST TIME SAVED: Feb  5 10:19:46 2026
+// NETLIST TIME: Feb  5 10:22:32 2026
+`timescale 1ns / 1ps 
+
+`worklib VERILOG_TUT
+`view schematic
+
+(* cds_ams_schematic *) 
+(* dfII_lib="VERILOG_TUT", dfII_cell="DAC_clocked_vams_tb", dfII_view="schematic", worklib_name="VERILOG_TUT", view_name="schematic", last_save_time="Feb  5 10:19:46 2026" *)
+
+module DAC_clocked_vams_tb ();
+
+// Buses in the design
+
+wire  [7:0]  in;
+
+
+DAC_clocked_vams I2 ( .out_n(out_n), .out_p(out_p), .clock(clk), 
+    .enable(en), .gnda(cds_globals.\gnd! ), .in(in), .vdda(net4));
+
+endmodule

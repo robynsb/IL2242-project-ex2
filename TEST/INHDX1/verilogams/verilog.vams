@@ -1,0 +1,37 @@
+//Verilog-AMS HDL for "D_CELLS_HD", "INHDX1" "verilogams"
+
+`include "constants.vams"
+`include "disciplines.vams"
+
+// Created by ihdl
+`timescale 1ns/10ps
+
+`celldefine
+
+module INHDX1 (A, Q);
+//*****************************************************************
+//   technology       : 180 nm bulk CMOS
+//   module name      : INHDX1
+//   version          : 5.0.0, Fri Jan 20 09:34:14 2023
+//   cell_description : Inverter
+//   last modified by : XLIB_PROC generated
+//****************************************************************************
+input (* integer supplySensitivity="\\vdd! "; integer groundSensitivity="\\gnd! "; *) A;
+output (* integer supplySensitivity="\\vdd! "; integer groundSensitivity="\\gnd! "; *) Q;
+electrical (* integer inh_conn_prop_name="ground_gnd"; integer inh_conn_def_value="cds_globals.\\gnd! "; *) \gnd! ;
+electrical (* integer inh_conn_prop_name="power_vdd"; integer inh_conn_def_value="cds_globals.\\vdd! "; *) \vdd! ;
+
+
+// logic section:
+
+// Function Q: !(A)
+	not	i0 (Q, A);
+
+// timing section:
+   specify
+      (A -=> Q) = (0.02, 0.02);
+   endspecify
+
+endmodule
+
+`endcelldefine

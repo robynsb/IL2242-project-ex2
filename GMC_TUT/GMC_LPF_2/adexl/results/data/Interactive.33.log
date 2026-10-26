@@ -1,0 +1,37 @@
+Starting Single Run, Sweeps and Corners...
+
+Current time: Thu Feb  5 09:41:56 2026 
+Best design point: 1
+Design specs: 
+	GMC_TUT:GMC_LPF_2:1	corner	C0_0 - 
+	GMC_TUT:GMC_LPF_2:1	corner	C0_1 - 
+	GMC_TUT:GMC_LPF_2:1	corner	C0_2 - 
+	GMC_TUT:GMC_LPF_2:1	corner	C0_3 - 
+	GMC_TUT:GMC_LPF_2:1	corner	C0_4 - 
+	GMC_TUT:GMC_LPF_2:1	corner	C0_5 - 
+	GMC_TUT:GMC_LPF_2:1	corner	C0_6 - 
+	GMC_TUT:GMC_LPF_2:1	corner	C0_7 - 
+	GMC_TUT:GMC_LPF_2:1	corner	C0_8 - 
+	GMC_TUT:GMC_LPF_2:1	corner	C0_9 - 
+	GMC_TUT:GMC_LPF_2:1	corner	C0_10 - 
+	GMC_TUT:GMC_LPF_2:1	corner	C0_11 - 
+	GMC_TUT:GMC_LPF_2:1	corner	C0_12 - 
+	GMC_TUT:GMC_LPF_2:1	corner	C0_13 - 
+	GMC_TUT:GMC_LPF_2:1	corner	C0_14 - 
+	GMC_TUT:GMC_LPF_2:1	corner	C0_15 - 
+	GMC_TUT:GMC_LPF_2:1	corner	Nominal - 
+Design parameters: 
+	GM1		500n
+	GM2		500n
+	GM3		500n
+	GM4		500n
+	VIN_AC		1
+	CMFB_AC		0
+	VIN_DC		0
+	VDD		1.8
+
+Interactive.33
+Number of points completed: 1
+Number of simulation errors: 0
+Interactive.33 completed. 
+Current time: Thu Feb  5 09:42:06 2026 

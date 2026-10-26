@@ -1,0 +1,6 @@
+define XMSIMRC	( /opt/tools/cadence/installs/XCELIUM2409/tools/xcelium/files/xmsimrc, ~/.xmsimrc )
+define AMSRC	( /opt/tools/cadence/installs/XCELIUM2409/tools/xcelium/files/amsrc, ~/.amsrc )
+include ./hdlrun.var
+define SNAPSHOT VERILOG_TUT.DAC_clocked_vams:verilogams
+DEFINE RUNMODEDEFAULT 1
+DEFINE LIB_MAP ( + => worklib )

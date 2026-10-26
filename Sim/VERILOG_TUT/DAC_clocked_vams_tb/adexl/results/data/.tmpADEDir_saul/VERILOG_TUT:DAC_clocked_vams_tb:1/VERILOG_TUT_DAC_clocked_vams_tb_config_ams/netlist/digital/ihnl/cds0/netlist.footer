@@ -1,0 +1,5 @@
+
+DAC_clocked_vams I2 ( .out_n(out_n), .out_p(out_p), .clock(clk), 
+    .enable(en), .gnda(cds_globals.\gnd! ), .in(in), .vdda(net4));
+
+endmodule

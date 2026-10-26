@@ -1,0 +1,32 @@
+
+// Library name: GMC_TUT
+// Cell name: GMC_LPF_2
+// View name: schematic
+// Inherited view list: spectre spice pspice verilog verilogams behavioral
+// functional systemVerilog schematic veriloga vhdl vhdlams wreal
+I8 (VOUTP VOUTN net4 net3 VDDA net6 0) GM_schematic2
+I6 (VOUTP VOUTN VOUTN VOUTP VDDA net5 0) GM_schematic2
+I4 (net3 net4 VOUTP VOUTN VDDA net2 0) GM_schematic2
+I0 (VINP VINN net3 net4 VDDA net1 0) GM_schematic2
+I15 (0 net9) isource dc=100.0n type=dc
+I12 (0 net8) isource dc=100.0n type=dc
+I7 (0 net6) isource dc=100.0n type=dc
+I5 (0 net5) isource dc=100.0n type=dc
+I3 (0 net2) isource dc=100.0n type=dc
+I2 (0 net1) isource dc=100.0n type=dc
+V2 (net7 net10) vsource dc=900.0m type=dc
+V0 (VDDA 0) vsource dc=VDD type=dc
+V3 (net7 net12) vsource dc=VIN_DC/2 mag=VIN_AC/2 type=sine
+V1 (net11 net7) vsource dc=VIN_DC/2 mag=VIN_AC/2 type=sine
+C3 (VOUTP 0) capacitor c=10p
+C2 (VOUTN 0) capacitor c=10p
+C1 (net3 0) capacitor c=10p
+C0 (net4 0) capacitor c=10p
+I13 (net9 0 VOUTN VOUTP VDDA) GM_CMFB_schematic2
+I10 (net8 0 net4 net3 VDDA) GM_CMFB_schematic2
+V6 (net12 VINN) vsource type=pulse val0=0 val1=VIN_PULSE/2 period=1 \
+        delay=10u rise=1n fall=1n width=500.0m
+V5 (VINP net11) vsource type=pulse val0=0 val1=VIN_PULSE/2 period=1 \
+        delay=10u rise=1n fall=1n width=500.0m
+V4 (net10 0) vsource type=pulse val0=0 val1=CM_PULSE period=1 delay=10u \
+        rise=1n fall=1n width=500.0m

@@ -1,0 +1,7 @@
+// Generated for: spectre
+// Generated on: Oct 26 07:54:31 2026
+// Design library name: DAY1
+// Design cell name: op_example
+// Design view name: schematic
+simulator lang=spectre
+global 0

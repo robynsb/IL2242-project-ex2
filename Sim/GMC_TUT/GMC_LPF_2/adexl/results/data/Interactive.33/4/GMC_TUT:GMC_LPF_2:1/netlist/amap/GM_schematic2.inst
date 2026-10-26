@@ -1,0 +1,13 @@
+HEADER
+"PSFversion" "1.00"
+"M1n M0n" "PRIMLIB_neli_spectre"
+"R0n" "analogLib_res_spectre"
+"M22n M21n M16n M9n M8n M7n M6n M5n M4n M3n M17n M18n M2n" "PRIMLIB_pel_spectre"
+"M20n M19n M15n M14n M11n M10n M12n M13n" "PRIMLIB_nel_spectre"
+"inpv" ":1v"
+"innv" ":2v"
+"outpv" ":3v"
+"outnv" ":4v"
+"vddav" ":5v"
+"biasv" ":6v"
+"gndav" ":7v"

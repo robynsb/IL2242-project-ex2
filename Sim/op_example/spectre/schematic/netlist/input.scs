@@ -1,0 +1,49 @@
+// Generated for: spectre
+// Generated on: Oct 26 07:54:31 2026
+// Design library name: DAY1
+// Design cell name: op_example
+// Design view name: schematic
+simulator lang=spectre
+global 0
+parameters VIN2=0 VIN=394.2m
+include "/opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/config.scs" section=default
+include "/opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/param.scs" section=3s
+include "/opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/bip.scs" section=tm
+include "/opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/cap.scs" section=tm
+include "/opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/dio.scs" section=tm
+include "/opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/mos.scs" section=tm
+include "/opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/photo.scs" section=tm
+include "/opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/res.scs" section=tm
+
+// Library name: DAY1
+// Cell name: op_example
+// View name: schematic
+M1 (net3 net1 0 0) nel w=8u l=180.0n as=3e-12 ad=2.16e-12 ps=1.275e-05 \
+        pd=8.54e-06 nrs=0.03375 nrd=0.03375 m=(1)*(4) par1=(1)*(4) \
+        xf_subext=0
+M0 (VOUT VIN 0 0) nel w=8u l=180.0n as=3e-12 ad=2.16e-12 ps=1.275e-05 \
+        pd=8.54e-06 nrs=0.03375 nrd=0.03375 m=(1)*(4) par1=(1)*(4) \
+        xf_subext=0
+R1 (VOUT2 0) resistor r=9k
+R0 (net2 VOUT) resistor r=9k
+V4 (VIN2 0) vsource dc=VIN2 type=dc
+V3 (net3 VOUT2) vsource dc=900m type=dc
+V2 (net1 VIN2) vsource dc=394.2m type=dc
+V1 (net2 0) vsource dc=1.8 type=dc
+V0 (VIN 0) vsource dc=VIN2 type=dc
+I1 (0 net3) isource dc=100u type=dc
+simulatorOptions options psfversion="1.4.0" reltol=1e-3 vabstol=1e-6 \
+    iabstol=1e-12 temp=27 tnom=27 scalem=1.0 scale=1.0 gmin=1e-12 rforce=1 \
+    maxnotes=5 maxwarns=5 digits=5 cols=80 pivrel=1e-3 \
+    sensfile="../psf/sens.output" checklimitdest=psf 
+dcOp dc write="spectre.dc" maxiters=150 maxsteps=10000 annotate=status
+dcOpInfo info what=oppoint where=rawfile
+dc dc param=VIN2 start=-0.9 stop=0.9 step=0.005 oppoint=rawfile \
+    maxiters=150 maxsteps=10000 annotate=status
+modelParameter info what=models where=rawfile
+element info what=inst where=rawfile
+outputParameter info what=output where=rawfile
+designParamVals info what=parameters where=rawfile
+primitives info what=primitives where=rawfile
+subckts info what=subckts where=rawfile
+saveOptions options save=allpub

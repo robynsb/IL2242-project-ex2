@@ -1,0 +1,11 @@
+CADENCE IHNL04120
+$model
+VERILOG_TUT/DAC_clocked_vams_tb/schematic VERILOG_TUT/DAC_clocked_vams_tb/schematic/schematic/VERILOG_TUT_DAC_clocked_vams_tb_config/1 DAC_clocked_vams_tb
+$endmodel
+$net
+gnd! 0
+$endnet
+$param
+temperature temperature
+T T
+$endparam

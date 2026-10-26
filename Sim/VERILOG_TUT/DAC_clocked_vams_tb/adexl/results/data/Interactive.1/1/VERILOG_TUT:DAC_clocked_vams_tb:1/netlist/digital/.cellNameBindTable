@@ -1,0 +1,4 @@
+("analogLib" "vpulse" "spectre") "vsource"
+("analogLib" "res" "spectre") "resistor"
+("VERILOG_TUT" "DAC_clocked_vams" "verilogams") "DAC_clocked_vams"
+("analogLib" "vdc" "spectre") "vsource"

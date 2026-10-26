@@ -1,0 +1,90 @@
+\o 
+\o 
+\o 
+\o 
+\o 
+\o *Info*    Run start for Point ID (3 2) on testbench [ DC ].
+\o 
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var CMFB_AC = "0"
+\o Setting var CM_PULSE = "0"
+\o Setting var GM1 = "0.5u"
+\o Setting var GM2 = "500n"
+\o Setting var GM3 = "500n"
+\o Setting var GM4 = "500n"
+\o Setting var PULSE_CMFB = "0"
+\o Setting var VDD = "1.62"
+\o Setting var VIN_AC = "1"
+\o Setting var VIN_DC = "0"
+\o Setting var VIN_PULSE = "0"
+\o Setting var temperature = "-40"
+\o Setting temp(T) = -40
+\o 
+\o *Info*    Netlist Directory =
+\o           /home/saul/projects/FIL3601/Sim/GMC_TUT/GMC_LPF_2/adexl/results/data/Interactive.34/2/DC/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /home/saul/projects/FIL3601/Sim/GMC_TUT/GMC_LPF_2/adexl/results/data/Interactive.34/2/DC
+\o 
+\o 
+\o *Info*    Creating Netlist for Point ID (3 2)
+\o 
+\o generate netlist...
+\o function ansCdlCompPrim redefined
+\o function ansCdlCompPrim redefined
+\o Begin Incremental Netlisting Feb  5 09:46:24 2026
+\o WARNING (OSSHNL-335): Design configuration has changed since last netlisting session in this run
+\o directory. Netlist(s) from last session cannot be reused for incremental
+\o netlisting. Therefore, re-netlisting the design.
+\o 
+\o End netlisting Feb  5 09:46:24 2026
+\o 
+\o Netlisting Statistics:
+\o 	Number of components:   73
+\o 
+\o 	Elapsed time:          0.0s
+\o Errors: 0	Warnings: 0
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o 
+\o *Info*    Running simulation on testbench [ DC ] for Point ID (3 2).
+\o 
+\o Delete psf data in /home/saul/projects/FIL3601/Sim/GMC_TUT/GMC_LPF_2/adexl/results/data/Interactive.34/2/DC/psf.
+\o compose simulator input file...
+\o       ...successful.
+\o start simulator if needed...
+\o       ...successful.
+\o simulate...
+\o To view the simulator output, right-click on the test name, result 
+\o name, or any value in the "Results" tab of the Outputs section and 
+\o choose "Output Log" menu option.
+\o INFO (ADE-3071): Simulation completed successfully.
+\o reading simulation data...
+\o       ...successful.
+\o *Info*    Client has finished evaluating ... 
+\o 
+\o WARNING (OCN-6038): Results ac are not available for /home/saul/projects/FIL3601/Sim/GMC_TUT/GMC_LPF_2/adexl/results/data/Interactive.34/2/DC/psf. Use results() for a list of available results.
+\o WARNING (OCN-6038): Results ac are not available for /home/saul/projects/FIL3601/Sim/GMC_TUT/GMC_LPF_2/adexl/results/data/Interactive.34/2/DC/psf. Use results() for a list of available results.
+\o WARNING (OCN-6038): Results ac are not available for /home/saul/projects/FIL3601/Sim/GMC_TUT/GMC_LPF_2/adexl/results/data/Interactive.34/2/DC/psf. Use results() for a list of available results.
+\o WARNING (OCN-6038): Results ac are not available for /home/saul/projects/FIL3601/Sim/GMC_TUT/GMC_LPF_2/adexl/results/data/Interactive.34/2/DC/psf. Use results() for a list of available results.
+\e *Error* ("difference" 0 t nil ("*Error* difference: can't handle (nil - nil)"))
+\e 
+\e 
+\o ERROR (ADE-2708): Evaluation of output 'Gain' failed for point:'2' test:'DC'
+\o 	Expression:'(VF("/VOUTP") - VF("/VOUTN"))'
+\o 	because of the following error(s)
+\o 	*Error* difference: can't handle (nil - nil).
+\o Ensure that the definition of output is correct.
+\o 
+\o 
+\o *Info*    Run complete for Point ID (3 2) on testbench [ DC ].
+\o 
+\o 
+\o 
+\o 
+\o 

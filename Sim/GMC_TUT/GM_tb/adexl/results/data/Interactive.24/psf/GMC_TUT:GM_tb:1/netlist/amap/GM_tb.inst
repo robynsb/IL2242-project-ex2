@@ -1,0 +1,8 @@
+HEADER
+"PSFversion" "1.00"
+"I0n" "GM_schematic"
+"I4n I2n" "analogLib_idc_spectre"
+"V3n V0n" "analogLib_vdc_spectre"
+"V2n V1n" "analogLib_vsin_spectre"
+"C1n C0n" "analogLib_cap_spectre"
+"I3n" "GM_CMFB_1"

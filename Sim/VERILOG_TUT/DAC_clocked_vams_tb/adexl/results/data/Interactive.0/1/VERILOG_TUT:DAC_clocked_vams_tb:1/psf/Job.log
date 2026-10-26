@@ -1,0 +1,16 @@
+\o ERROR (ADEXL-5011): While simulating run Interactive.0, point 1, test VERILOG_TUT:DAC_clocked_vams_tb:1, received error:
+\o Simulation Error:
+\o  ------------------------------
+\o  Simulator failed to complete the simulation.
+\o  Error found by spectre during circuit read-in.
+\o Error found by spectre during circuit read-in.
+\o ERROR (SFE-23): "input.scs" 46: The instance `I2' is referencing an undefined model or subcircuit, `DAC_clocked_vams'. Either include the file contain
+\o ing the definition of `DAC_clocked_vams', or define `DAC_clocked_vams' before running the simulation.
+\o 
+\o  
+\o  For details open log: /home/saul/projects/FIL3601/Sim/VERILOG_TUT/DAC_clocked_vams_tb/adexl/results/data/Interactive.0/1/VERILOG_TUT:DAC_clocked_vams_tb:1/psf/spectre.out for the point: (0 1)
+\o  ------------------------------
+\o 
+\o For more details, consult the job log file:
+\o /home/saul/projects/FIL3601/logs_saul/logs3/Job1.log
+\o _axlToolDisplayTestPointOutputLog("session0" "VERILOG_TUT:DAC_clocked_vams_tb:1" "/home/saul/projects/FIL3601/Sim/VERILOG_TUT/DAC_clocked_vams_tb/adexl/results/data/Interactive.0/1/VERILOG_TUT:DAC_clocked_vams_tb:1/psf/spectre.out")

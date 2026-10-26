@@ -1,0 +1,15 @@
+CADENCE IHNL11140
+$model
+GMC_TUT/GM_CMFB_1/schematic2 GMC_TUT/GM_CMFB_1/schematic2/spectre_spice_pspice_verilog_verilogams_behavioral_functional_systemVerilog_schematic_veriloga_vhdl_vhdlams_wreal/GMC_TUT_GM_tb2_config/0 GM_CMFB_1
+GMC_TUT/GM_tb2/schematic GMC_TUT/GM_tb2/schematic/spectre_spice_pspice_verilog_verilogams_behavioral_functional_systemVerilog_schematic_veriloga_vhdl_vhdlams_wreal/GMC_TUT_GM_tb2_config/1 GM_tb2
+$endmodel
+$net
+gnd! 0
+$endnet
+$param
+PULSE_CMFB PULSE_CMFB
+CMFB_AC CMFB_AC
+temperature temperature
+VIN_AC VIN_AC
+VIN VIN
+$endparam

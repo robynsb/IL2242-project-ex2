@@ -1,0 +1,11 @@
+CADENCE IHNL11140
+$model
+DAY1/op_example/schematic op_example
+$endmodel
+$net
+gnd! 0
+$endnet
+$param
+VIN2 VIN2
+VIN VIN
+$endparam

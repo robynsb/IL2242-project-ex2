@@ -1,0 +1,19 @@
+// VerilogA for GMC_TUT, GM_CMFB_1, veriloga
+
+`include "constants.vams"
+`include "disciplines.vams"
+
+module GM_CMFB_1(bias, gnda, outn, outp, vdda);
+inout bias;
+electrical bias;
+inout gnda;
+electrical gnda;
+inout outn;
+electrical outn;
+inout outp;
+electrical outp;
+inout vdda;
+electrical vdda;
+
+
+endmodule

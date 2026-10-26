@@ -1,0 +1,71 @@
+    M11 (vdda outn net2 net2) neli w=10u l=1u as=3.12e-12 ad=2.7e-12 \
+        ps=1.2624e-05 pd=1.054e-05 nrs=0.027 nrd=0.027 m=(1)*(10) \
+        par1=(1)*(10)
+    M10 (vdda outp net96 net96) neli w=10u l=1u as=3.12e-12 ad=2.7e-12 \
+        ps=1.2624e-05 pd=1.054e-05 nrs=0.027 nrd=0.027 m=(1)*(10) \
+        par1=(1)*(10)
+    C0 (net3 gnda) capacitor c=1p
+    R2 (net3 net2) resistor r=200k
+    R1 (net96 net3) resistor r=200k
+    M3 (net95 bias net97 gnda) nel w=4u l=8u as=1.92e-12 ad=1.92e-12 \
+        ps=8.96e-06 pd=8.96e-06 nrs=0.0675 nrd=0.0675 m=(1)*(1) \
+        par1=(1)*(1) xf_subext=0
+    M17 (net98 net13 gnda gnda) nel w=10u l=8u as=4.8e-12 ad=4.8e-12 \
+        ps=2.096e-05 pd=2.096e-05 nrs=0.027 nrd=0.027 m=(8)*(1) \
+        par1=(8)*(1) xf_subext=0
+    M16 (net12 net13 gnda gnda) nel w=10u l=8u as=4.8e-12 ad=4.8e-12 \
+        ps=2.096e-05 pd=2.096e-05 nrs=0.027 nrd=0.027 m=(8)*(1) \
+        par1=(8)*(1) xf_subext=0
+    M19 (outn net11 net98 gnda) nel w=10u l=8u as=3.225e-12 ad=2.7e-12 \
+        ps=1.3145e-05 pd=1.054e-05 nrs=0.027 nrd=0.027 m=(1)*(8) \
+        par1=(1)*(8) xf_subext=0
+    M2 (net97 net5 gnda gnda) nel w=4u l=8u as=1.92e-12 ad=1.92e-12 \
+        ps=8.96e-06 pd=8.96e-06 nrs=0.0675 nrd=0.0675 m=(1)*(1) \
+        par1=(1)*(1) xf_subext=0
+    M6 (net96 net5 gnda gnda) nel w=4u l=8u as=1.92e-12 ad=1.92e-12 \
+        ps=8.96e-06 pd=8.96e-06 nrs=0.0675 nrd=0.0675 m=(20)*(1) \
+        par1=(20)*(1) xf_subext=0
+    M7 (net2 net5 gnda gnda) nel w=4u l=8u as=1.92e-12 ad=1.92e-12 \
+        ps=8.96e-06 pd=8.96e-06 nrs=0.0675 nrd=0.0675 m=(20)*(1) \
+        par1=(20)*(1) xf_subext=0
+    M1 (bias bias net5 gnda) nel w=4u l=8u as=1.92e-12 ad=1.92e-12 \
+        ps=8.96e-06 pd=8.96e-06 nrs=0.0675 nrd=0.0675 m=(1)*(1) \
+        par1=(1)*(1) xf_subext=0
+    M0 (net5 net5 gnda gnda) nel w=4u l=8u as=1.92e-12 ad=1.92e-12 \
+        ps=8.96e-06 pd=8.96e-06 nrs=0.0675 nrd=0.0675 m=(1)*(1) \
+        par1=(1)*(1) xf_subext=0
+    M15 (net7 net7 gnda gnda) nel w=10u l=8u as=4.8e-12 ad=4.8e-12 \
+        ps=2.096e-05 pd=2.096e-05 nrs=0.027 nrd=0.027 m=(2)*(1) \
+        par1=(2)*(1) xf_subext=0
+    M14 (net13 net13 gnda gnda) nel w=10u l=8u as=4.8e-12 ad=4.8e-12 \
+        ps=2.096e-05 pd=2.096e-05 nrs=0.027 nrd=0.027 m=(2)*(1) \
+        par1=(2)*(1) xf_subext=0
+    M18 (outp net11 net12 gnda) nel w=10u l=8u as=3.225e-12 ad=2.7e-12 \
+        ps=1.3145e-05 pd=1.054e-05 nrs=0.027 nrd=0.027 m=(1)*(8) \
+        par1=(1)*(8) xf_subext=0
+    M20 (net11 net11 net18 gnda) nel w=10u l=500n as=4.8e-12 ad=4.8e-12 \
+        ps=2.096e-05 pd=2.096e-05 nrs=0.027 nrd=0.027 m=(1)*(1) \
+        par1=(1)*(1) xf_subext=0
+    M9 (net18 net18 gnda gnda) nel w=10u l=500n as=4.8e-12 ad=4.8e-12 \
+        ps=2.096e-05 pd=2.096e-05 nrs=0.027 nrd=0.027 m=(1)*(1) \
+        par1=(1)*(1) xf_subext=0
+    M13 (net13 net10 net4 vdda) pel w=10u l=1u as=4.8e-12 ad=4.8e-12 \
+        ps=2.096e-05 pd=2.096e-05 nrs=0.027 nrd=0.027 m=(1)*(1) \
+        par1=(1)*(1)
+    M12 (net7 net3 net4 vdda) pel w=10u l=1u as=4.8e-12 ad=4.8e-12 \
+        ps=2.096e-05 pd=2.096e-05 nrs=0.027 nrd=0.027 m=(1)*(1) \
+        par1=(1)*(1)
+    M4 (net95 net95 vdda vdda) pel w=4u l=8u as=1.92e-12 ad=1.92e-12 \
+        ps=8.96e-06 pd=8.96e-06 nrs=0.0675 nrd=0.0675 m=(1)*(1) \
+        par1=(1)*(1)
+    M5 (net4 net95 vdda vdda) pel w=4u l=8u as=1.92e-12 ad=1.92e-12 \
+        ps=8.96e-06 pd=8.96e-06 nrs=0.0675 nrd=0.0675 m=(1)*(1) \
+        par1=(1)*(1)
+    M8 (net11 net95 vdda vdda) pel w=4u l=8u as=1.92e-12 ad=1.92e-12 \
+        ps=8.96e-06 pd=8.96e-06 nrs=0.0675 nrd=0.0675 m=(1)*(1) \
+        par1=(1)*(1)
+    V3 (net10 net9) vsource type=pulse val0=0 val1=PULSE_CMFB period=1 \
+        delay=10u rise=1n fall=1n width=500.0m
+    V1 (net9 gnda) vsource dc=800m mag=CMFB_AC type=dc
+ends GM_CMFB_schematic2
+// End of subcircuit definition.

@@ -10,7 +10,7 @@ analysis(dc fields lin) ""
 analysis(dc fields log) ""
 analysis(dc fields mod) ""
 analysis(dc fields modelParam) ""
-analysis(dc fields param) "VIN2"
+analysis(dc fields param) ""
 analysis(dc fields rangeType) "Start-Stop"
 analysis(dc fields saveOppoint) t
 analysis(dc fields span) ""
@@ -19,7 +19,7 @@ analysis(dc fields step) "0.005"
 analysis(dc fields stepTypeLin) "Step Size"
 analysis(dc fields stepTypeLog) "Points Per Decade"
 analysis(dc fields stop) "0.9"
-analysis(dc fields sweep) "Design Variable"
+analysis(dc fields sweep) ""
 analysis(dc fields sweepChange) nil
 analysis(dc fields useDiscrete) nil
 analysis(dc fields useFile) nil

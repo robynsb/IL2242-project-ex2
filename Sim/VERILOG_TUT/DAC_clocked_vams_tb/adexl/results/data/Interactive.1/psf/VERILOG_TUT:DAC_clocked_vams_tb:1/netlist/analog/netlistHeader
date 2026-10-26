@@ -1,0 +1,7 @@
+// Generated for: spectre
+// Design Netlist Generated on: Feb  5 10:21:29 2026
+// Design library name: VERILOG_TUT
+// Design cell name: DAC_clocked_vams_tb
+// Design view name: config
+simulator lang=spectre binding=vlog  
+global 0

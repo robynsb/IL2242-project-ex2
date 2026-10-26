@@ -1,0 +1,184 @@
+*Info*    Exporting services from client ... 
+
+*Info*    Client has finished starting ... 
+
+
+
+*Info*    Configuring the session ...
+
+	Library      = VERILOG_TUT
+	Cell         = DAC_clocked_vams_tb
+	View         = config
+	Simulator    = spectre
+	State Path   = $AXL_SETUPDB_DIR/test_states
+	State Name   = VERILOG_TUT:DAC_clocked_vams_tb:1_none_Interactive.0
+	Results DB   = /home/saul/projects/FIL3601/VERILOG_TUT/DAC_clocked_vams_tb/adexl/results/data/Interactive.0.rdb
+	Results Dir  = /home/saul/projects/FIL3601/Sim/VERILOG_TUT/DAC_clocked_vams_tb/adexl/results/data/Interactive.0/1/VERILOG_TUT:DAC_clocked_vams_tb:1
+	Results Loc  = /home/saul/projects/FIL3601/Sim/VERILOG_TUT/DAC_clocked_vams_tb/adexl/results/data
+	Project Dir  = /home/saul/projects/FIL3601/Sim
+	Setup DB loc = /home/saul/projects/FIL3601/VERILOG_TUT/DAC_clocked_vams_tb/adexl
+	File Encoding = 0
+
+
+WARNING (ADE-7017): The Spectre run mode needs to be 'batch' when EM/IR analysis is enabled. Automatically setting the run mode to 'batch'.
+
+*Info*    The auto suspension is disabled.
+
+Loading monte.cxt 
+
+
+
+
+
+*Info*    Run start for Point ID (0 1) on testbench [
+          VERILOG_TUT:DAC_clocked_vams_tb:1 ].
+
+Resetting statistical vars
+
+*Info*    Setting parameter values ...
+
+Setting var T = "1u"
+Setting var temperature = "27"
+Setting temp(T) = 27
+
+*Info*    Netlist Directory =
+          /home/saul/projects/FIL3601/Sim/VERILOG_TUT/DAC_clocked_vams_tb/adexl/results/data/Interactive.0/1/VERILOG_TUT:DAC_clocked_vams_tb:1/netlist
+
+
+*Info*    Data Directory    =
+          /home/saul/projects/FIL3601/Sim/VERILOG_TUT/DAC_clocked_vams_tb/adexl/results/data/Interactive.0/1/VERILOG_TUT:DAC_clocked_vams_tb:1
+
+
+*Info*    Creating Netlist for Point ID (0 1)
+
+generate netlist...
+Loading hnlInit.cxt 
+Loading seCore.cxt 
+function ansCdlCompPrim redefined
+function ansCdlCompPrim redefined
+Initializing the control file using cp:
+    cp /opt/tools/cadence/installs/IC618/tools.lnx86/dfII/etc/si/control.spectre /home/saul/projects/FIL3601/Sim/VERILOG_TUT/DAC_clocked_vams_tb/adexl/results/data/Interactive.0/1/VERILOG_TUT:DAC_clocked_vams_tb:1/netlist/control
+Copying Spectre source file 'spectre.inp'
+Copying Spectre command file 'spectre.sim'
+Begin Incremental Netlisting Feb  5 10:19:37 2026
+Loading json.cxt 
+End netlisting Feb  5 10:19:37 2026
+
+Netlisting Statistics:
+	Number of components:   14
+
+	Elapsed time:          0.0s
+Errors: 0	Warnings: 0
+      ...successful.
+compose simulator input file...
+      ...successful.
+
+*Info*    Running simulation on testbench [
+          VERILOG_TUT:DAC_clocked_vams_tb:1 ] for Point ID (0 1).
+
+Delete psf data in /home/saul/projects/FIL3601/Sim/VERILOG_TUT/DAC_clocked_vams_tb/adexl/results/data/Interactive.0/1/VERILOG_TUT:DAC_clocked_vams_tb:1/psf.
+compose simulator input file...
+      ...successful.
+start simulator if needed...
+      ...successful.
+simulate...
+To view the simulator output, right-click on the test name, result 
+name, or any value in the "Results" tab of the Outputs section and 
+choose "Output Log" menu option.
+INFO (ADE-3067): Errors encountered during simulation. For more information, right-click
+        on a test name in the 'Results' tab of the Outputs pane and choose 'Output Log'
+        to view the simulation run log.
+
+*Error*   Error ID  = 5011
+*Error*   Error Msg = Simulator failed to complete the simulation.
+
+          Error found by spectre during circuit read-in.
+Error found
+          by spectre during circuit read-in.
+ERROR (SFE-23):
+          "input.scs" 46: The instance `I2' is referencing an
+          undefined model or subcircuit, `DAC_clocked_vams'. Either
+          include the file contain
+ing the definition of
+          `DAC_clocked_vams', or define `DAC_clocked_vams' before
+          running the simulation.
+
+
+
+
+
+
+
+
+
+
+*Info*    Run start for Point ID (0 1) on testbench [
+          VERILOG_TUT:DAC_clocked_vams_tb:1 ].
+
+Resetting statistical vars
+
+*Info*    Setting parameter values ...
+
+Setting var T = "1u"
+Setting var temperature = "27"
+Setting temp(T) = 27
+
+*Info*    Netlist Directory =
+          /home/saul/projects/FIL3601/Sim/VERILOG_TUT/DAC_clocked_vams_tb/adexl/results/data/Interactive.0/1/VERILOG_TUT:DAC_clocked_vams_tb:1/netlist
+
+
+*Info*    Data Directory    =
+          /home/saul/projects/FIL3601/Sim/VERILOG_TUT/DAC_clocked_vams_tb/adexl/results/data/Interactive.0/1/VERILOG_TUT:DAC_clocked_vams_tb:1
+
+
+*Info*    Creating Netlist for Point ID (0 1)
+
+generate netlist...
+function ansCdlCompPrim redefined
+function ansCdlCompPrim redefined
+Begin Incremental Netlisting Feb  5 10:19:38 2026
+End netlisting Feb  5 10:19:38 2026
+
+	The netlist is up to date.
+	Time taken to compare the design with netlist:   0.0s
+      ...successful.
+compose simulator input file...
+      ...successful.
+
+*Info*    Running simulation on testbench [
+          VERILOG_TUT:DAC_clocked_vams_tb:1 ] for Point ID (0 1).
+
+Delete psf data in /home/saul/projects/FIL3601/Sim/VERILOG_TUT/DAC_clocked_vams_tb/adexl/results/data/Interactive.0/1/VERILOG_TUT:DAC_clocked_vams_tb:1/psf.
+compose simulator input file...
+      ...successful.
+start simulator if needed...
+      ...successful.
+simulate...
+To view the simulator output, right-click on the test name, result 
+name, or any value in the "Results" tab of the Outputs section and 
+choose "Output Log" menu option.
+INFO (ADE-3067): Errors encountered during simulation. For more information, right-click
+        on a test name in the 'Results' tab of the Outputs pane and choose 'Output Log'
+        to view the simulation run log.
+
+*Error*   Error ID  = 5011
+*Error*   Error Msg = Simulator failed to complete the simulation.
+
+          Error found by spectre during circuit read-in.
+Error found
+          by spectre during circuit read-in.
+ERROR (SFE-23):
+          "input.scs" 46: The instance `I2' is referencing an
+          undefined model or subcircuit, `DAC_clocked_vams'. Either
+          include the file contain
+ing the definition of
+          `DAC_clocked_vams', or define `DAC_clocked_vams' before
+          running the simulation.
+
+
+
+
+
+Simulation design variables differ from those on the cellView,
+they have been saved in the file "/tmp/saved-design-variables".
+To save future changes, copy variables to cellView before exiting.

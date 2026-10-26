@@ -1,0 +1,27 @@
+
+// Library name: VERILOG_TUT
+// Cell name: DAC_clocked_vams_tb
+// View name: schematic
+// Inherited view list: schematic
+V2 (en 0) vsource dc=1.8 type=dc
+V0 (net4 0) vsource dc=1.8 type=dc
+R1 (out_p 0) resistor r=1K
+R0 (out_n 0) resistor r=1K
+V18 (clk 0) vsource type=pulse val0=0 val1=1.8 period=T delay=T/4 rise=1n \
+        fall=1n width=T/2
+V10 (in_1 0) vsource type=pulse val0=0 val1=1.8 period=2*T delay=0 rise=1n \
+        fall=1n width=T
+V11 (in_2 0) vsource type=pulse val0=0 val1=1.8 period=4*T delay=0 rise=1n \
+        fall=1n width=2*T
+V12 (in_3 0) vsource type=pulse val0=0 val1=1.8 period=8*T delay=0 rise=1n \
+        fall=1n width=4*T
+V13 (in_4 0) vsource type=pulse val0=0 val1=1.8 period=16*T delay=0 \
+        rise=1n fall=1n width=8*T
+V14 (in_5 0) vsource type=pulse val0=0 val1=1.8 period=32*T delay=0 \
+        rise=1n fall=1n width=16*T
+V15 (in_6 0) vsource type=pulse val0=0 val1=1.8 period=64*T delay=0 \
+        rise=1n fall=1n width=32*T
+V16 (in_7 0) vsource type=pulse val0=0 val1=1.8 period=128*T delay=0 \
+        rise=1n fall=1n width=64*T
+V1 (in_0 0) vsource type=pulse val0=0 val1=1.8 period=T delay=0 rise=1n \
+        fall=1n width=T/2

@@ -1,0 +1,1 @@
+{"hierarchy":{"top_level":1,"1":{"insts":{"V2":4,"V1":4,"V3":4,"R1":3,"R0":3,"V0":4,"M1":2,"M0":2,"V4":4,"I1":5}}},"modelMap":{"resistor":[3],"vsource":[4],"isource":[5],"nel":[2]},"cellviews":[["DAY1","op_example","schematic"],["PRIMLIB","nel","spectre"],["analogLib","res","spectre"],["analogLib","vdc","spectre"],["analogLib","idc","spectre"]]}

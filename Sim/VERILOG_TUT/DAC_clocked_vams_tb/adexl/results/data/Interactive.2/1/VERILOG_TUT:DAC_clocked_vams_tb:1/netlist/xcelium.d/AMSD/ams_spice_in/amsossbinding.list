@@ -1,0 +1,4 @@
+designtop="VERILOG_TUT.DAC_clocked_vams_tb:schematic"
+cell="vsource" view="analogtext" 
+cell="resistor" view="analogtext" 
+cell="DAC_clocked_vams" lib="VERILOG_TUT" view="verilogams" 

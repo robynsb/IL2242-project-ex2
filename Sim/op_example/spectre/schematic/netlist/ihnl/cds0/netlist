@@ -1,0 +1,18 @@
+
+// Library name: DAY1
+// Cell name: op_example
+// View name: schematic
+M1 (net3 net1 0 0) nel w=8u l=180.0n as=3e-12 ad=2.16e-12 ps=1.275e-05 \
+        pd=8.54e-06 nrs=0.03375 nrd=0.03375 m=(1)*(4) par1=(1)*(4) \
+        xf_subext=0
+M0 (VOUT VIN 0 0) nel w=8u l=180.0n as=3e-12 ad=2.16e-12 ps=1.275e-05 \
+        pd=8.54e-06 nrs=0.03375 nrd=0.03375 m=(1)*(4) par1=(1)*(4) \
+        xf_subext=0
+R1 (VOUT2 0) resistor r=9k
+R0 (net2 VOUT) resistor r=9k
+V4 (VIN2 0) vsource dc=VIN2 type=dc
+V3 (net3 VOUT2) vsource dc=900m type=dc
+V2 (net1 VIN2) vsource dc=394.2m type=dc
+V1 (net2 0) vsource dc=1.8 type=dc
+V0 (VIN 0) vsource dc=VIN2 type=dc
+I1 (0 net3) isource dc=100u type=dc

@@ -1,0 +1,14 @@
+Starting Single Run, Sweeps and Corners...
+
+Current time: Thu Feb  5 10:21:27 2026 
+Best design point: 1
+Design specs: 
+	VERILOG_TUT:DAC_clocked_vams_tb:1	corner	Nominal - 
+Design parameters: 
+	T		1u
+
+Interactive.1
+Number of points completed: 1
+Number of simulation errors: 0
+Interactive.1 completed. 
+Current time: Thu Feb  5 10:21:51 2026 

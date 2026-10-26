@@ -1,0 +1,10 @@
+HEADER
+"PSFversion" "1.00"
+"design" "(\"VERILOG_TUT\" \"DAC_clocked_vams_tb\" \"config\" \"\")"
+"simulator" "spectre"
+"temperature" "27"
+"host" ""
+"date" "Feb  5 10:19:38 2026"
+"title" ""
+"analysisList" "()"
+END

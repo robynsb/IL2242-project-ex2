@@ -1,0 +1,1 @@
+ spectre  input.scs  +escchars +log ../../../../Interactive.22/psf/GMC_TUT:GM_tb2:1/psf/spectre.out  -format psfxl -raw ../../../../Interactive.22/psf/GMC_TUT:GM_tb2:1/psf   +aps +mt +lqtimeout 900 -maxw 5 -maxn 5 -env ade +adespetkn=adespe   

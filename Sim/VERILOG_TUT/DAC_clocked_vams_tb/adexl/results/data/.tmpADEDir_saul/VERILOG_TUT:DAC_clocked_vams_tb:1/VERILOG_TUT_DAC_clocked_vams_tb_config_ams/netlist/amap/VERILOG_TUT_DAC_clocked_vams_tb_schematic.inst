@@ -1,0 +1,6 @@
+HEADER
+"PSFversion" "1.00"
+"I2n" "VERILOG_TUT_DAC_clocked_vams_verilogams"
+"V1n V10n V11n V12n V13n V14n V15n V16n V18n" "analogLib_vpulse_spectre"
+"V0n V2n" "analogLib_vdc_spectre"
+"R0n R1n" "analogLib_res_spectre"

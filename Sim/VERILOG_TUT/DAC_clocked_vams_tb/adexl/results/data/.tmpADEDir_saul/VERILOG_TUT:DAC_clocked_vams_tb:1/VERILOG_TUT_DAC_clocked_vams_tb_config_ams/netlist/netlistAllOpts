@@ -1,0 +1,41 @@
+(netlisterOpts vlogSupply1Sigs) ""
+configLib "VERILOG_TUT"
+(netlisterOpts netlistBlackboxWithExtHdl) nil
+configCell "DAC_clocked_vams_tb"
+(netlisterOpts upgradeMsgSevError) ""
+configView "config"
+(netlisterOpts termMismatch) "ignore"
+(netlisterOpts splitNetlistFormat) nil
+(netlisterOpts vlogSupply0Sigs) ""
+(netlisterOpts ignorePrintNettype) nil
+(netlisterOpts netlistMaxWarn2331) 3
+(envOpts avbInfos) nil
+(netlisterOpts amsVerilogHonorSmForLeaf) nil
+(envOpts allDspfFiles) nil
+(envOpts dspfFile) nil
+(compilerOpts reUseHdlCompilationSetup) nil
+(netlisterOpts unlPortDrill) ""
+(netlisterOpts termDirectionMismatch) "ignore"
+(netlisterOpts netlistSrcFileAsAnalog) nil
+hnlVerilogTermSyncUp nil
+(netlisterOpts upgradeMsgSevWarn) ""
+(netlisterOpts amsTraverseConfigForTextViews) t
+(netlisterOpts amsPortConnectionByNameOrOrder) "name"
+mtsMode nil
+(envOpts dspfFilesFromModelIncludes) nil
+(envOpts compileVAAsVAMS) (nil)
+(netlisterOpts runNProcForSch) nil
+(netlisterOpts useFileUselib) t
+(netlisterOpts amsExcludeParams) ""
+(envOpts useConfigForDSPFBlackbox) nil
+mtsModeList nil
+(netlisterOpts useSpectreInfo) "spectre veriloga spice"
+(netlisterOpts useUselibForSpice) nil
+(netlisterOpts iprobeGenPlace) "Spectre"
+(envOpts avbEnable) nil
+expandCfgTime "Feb  5 10:18:32 2026"
+(netlisterOpts enablePkgImport) nil
+(netlisterOpts unlAnalogOnly) ""
+(netlisterOpts shortInstanceList) ""
+(netlisterOpts vlogGroundSigs) "gnd!"
+(netlisterOpts createSpectreCktForExtracted) nil

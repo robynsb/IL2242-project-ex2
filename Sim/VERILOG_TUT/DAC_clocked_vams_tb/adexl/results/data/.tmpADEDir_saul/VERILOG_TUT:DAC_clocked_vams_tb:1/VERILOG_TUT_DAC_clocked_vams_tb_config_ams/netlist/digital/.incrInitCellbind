@@ -1,0 +1,4 @@
+("analogLib" "vpulse" "spectre" "spectre") "USED"
+("analogLib" "res" "spectre" "spectre") "USED"
+("VERILOG_TUT" "DAC_clocked_vams" "verilogams" "verilogams") "USED"
+("analogLib" "vdc" "spectre" "spectre") "USED"

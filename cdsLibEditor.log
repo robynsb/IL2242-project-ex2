@@ -1,30 +1,10 @@
 \o Program:		@(#)$CDS: cdsLibEditor version 6.1.8 - CAT37 04/25/2024 14:36 (csvcm36c-7) $
 \o Sub version:		sub-version  s364 
-\o Arguments:		-cdslib /home/saul/projects/FIL3601/cds.lib -mpssession virtuoso4683 -mpshost ees_research_saul -mpsversion 6.18 
-\o Working Directory:	ees_research_saul:/home/saul/projects/FIL3601
+\o Arguments:		-cdslib /home/saul/projects/FIL3601/cds.lib -mpssession virtuoso54023 -mpshost edatools -mpsversion 6.18 
+\o Working Directory:	edatools:/home/saul/projects/FIL3601
 \o 64-bit offsets
 \a nrSetWindowVisibility(cdsLibEditor "show")
 \o Qt version: 		5.9.1
 \a nrSetCurrentWindow(cdsLibEditor)
 \a nrResizeWindow(cdsLibEditor list(1665 842 500 400))
-\a nrSetCurrentWindow(cdsLibEditor)
-\a nrListItemAction(cdsLibEditor->mainTable 0 0)
-\o Active cell: 0 0 "analogLib"
-\a nrResizeWindow(cdsLibEditor list(1665 842 1139 908))
-\a nrListItemAction(cdsLibEditor->mainTable 78 1)
-\o Active cell: 78 1 "/home/saul/projects/FIL3601/LAB4"
-\a nrListItemRename(cdsLibEditor->mainTable, 78 1 "./LAB4")
-\a nrListItemAction(cdsLibEditor->mainTable 79 0)
-\o Active cell: 79 0 "VERILOG_TUT"
-\a nrListItemAction(cdsLibEditor->mainTable 79 1)
-\o Active cell: 79 1 "/home/saul/projects/FIL3601/VERILOG_TUT"
-\a nrListItemRename(cdsLibEditor->mainTable, 79 1 "./VERILOG_TUT")
-\a nrListItemAction(cdsLibEditor->mainTable 80 0)
-\o Active cell: 80 0 "GMC_TUT"
-\a nrListItemAction(cdsLibEditor->mainTable 80 1)
-\o Active cell: 80 1 "/home/saul/projects/FIL3601/GMC_TUT"
-\a nrListItemRename(cdsLibEditor->mainTable, 80 1 "./GMC_TUT")
-\a nrListItemAction(cdsLibEditor->mainTable 81 0)
-\o Active cell: 81 0 ""
-\a cdsLibEditor->fileSaveButton->value = t
 \a exit(0)

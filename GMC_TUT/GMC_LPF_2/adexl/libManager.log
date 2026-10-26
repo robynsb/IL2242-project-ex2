@@ -1,0 +1,21 @@
+\o Program:		@(#)$CDS: libManager version 6.1.8 - CAT37 04/25/2024 14:34 (csvcm36c-7) $
+\o Sub version:		sub-version  s364 
+\o Arguments:		-unmapped -mpssession virtuosoEGV0vceJQzDY1PRoXuxKGL_129371 -mpshost 48477@edatools 
+\o Working Directory:	edatools:/home/saul/projects/FIL3601/GMC_TUT/GMC_LPF_2/adexl
+\o 64-bit offsets
+\o Qt version: 		5.9.1
+\o MPS virtuoso types registered: 65
+\o changeWorkingDir("/home/saul/projects/FIL3601/GMC_TUT/GMC_LPF_2/adexl") unnecessary.
+\o ddSetForcedLib("") unnecessary.
+\o Log file is "/home/saul/projects/FIL3601/GMC_TUT/GMC_LPF_2/adexl/libManager.log".
+\o Opening libManager window.
+\a nrSetWindowVisibility(cdsLibManager "show")
+\o MPS service: map window
+\a nrSetCurrentWindow(cdsLibManager)
+\o Library Manager customization server connected.
+\a nrResizeWindow(cdsLibManager list(134 27 1160 770))
+\a nrSetWindowVisibility(cdsLibManager "hide")
+\a _lmgrCloseIconify("cdsLibManager" 1)
+\o MPS service: shutdown
+\o libManager is exiting.
+\a exit(0)

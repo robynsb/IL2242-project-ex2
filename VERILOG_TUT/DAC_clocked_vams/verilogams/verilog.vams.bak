@@ -1,0 +1,31 @@
+//Verilog-AMS HDL for "VERILOG_TUT", "DAC_clocked_vams" "verilogams"
+
+`include "constants.vams"
+`include "disciplines.vams"
+
+module DAC_clocked_vams(out_p, out_n, in, clock, enable, vdda, gnda);
+output out_p, out_n; electrical out_p, out_n;
+input signed [7:0] in;
+input clock, enable;
+input vdda; electrical vdda;
+input gnda; electrical gnda;
+parameter real tt = 100n from (0:inf);
+real value;
+
+always @(posedge clock) begin
+    if (enable)
+        value = in/256.0;
+    else
+        value = 0;
+end
+
+always @(negedge enable)
+    value = 0;
+
+analog begin
+    // drive the differential output
+    V(out_p) <+ V(vdda)/2 + transition(value, 0, tt);
+    V(out_n) <+ V(vdda)/2 - transition(value, 0, tt);
+end
+
+endmodule

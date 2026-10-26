@@ -1,0 +1,22 @@
+HEADER
+"PSFversion" "1.00"
+"Time Stamp" "Feb  4 14:05:35 2026"
+TYPE
+"variable" STRUCT(
+"value" FLOAT DOUBLE
+) PROP( "key" "element" )
+VALUE
+"GM4" "variable" ( 500e-9 ) PROP( )
+"GM3" "variable" ( 500e-9 ) PROP( )
+"GM2" "variable" ( 500e-9 ) PROP( )
+"GM1" "variable" ( 500e-9 ) PROP( )
+"VIN_AC" "variable" ( 1 ) PROP( )
+"PULSE_CMFB" "variable" ( 0 ) PROP( )
+"CMFB_AC" "variable" ( 0 ) PROP( )
+"CM_PULSE" "variable" ( 0 ) PROP( )
+"VIN_PULSE" "variable" ( 10e-3 ) PROP( )
+"VIN_DC" "variable" ( 0 ) PROP( )
+"VDD" "variable" ( 1.98 ) PROP( )
+"temperature" "variable" ( 27 ) PROP( )
+"temp" "variable" ( 27 ) PROP( )
+END

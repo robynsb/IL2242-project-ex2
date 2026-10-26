@@ -1,0 +1,31 @@
+( ( nil
+  version "2.1"
+  mapType "incremental"
+  blockName "DAC_clocked_vams_tb"
+  repList "spectre spice pspice verilog verilogams behavioral functional systemVerilog schematic veriloga vhdl vhdlams wreal"
+  stopList "spectre"
+  globalList "gnd!"
+  hierDelim "."
+  globalHierPrefix "cds_globals."
+  prefixHierarchyWithCV "YES"
+  netlistDir "/home/saul/projects/FIL3601/Sim/VERILOG_TUT/DAC_clocked_vams_tb/adexl/results/data/Interactive.2/1/VERILOG_TUT:DAC_clocked_vams_tb:1/netlist/digital"
+  busRef   "ORDERED"
+  netType   "BUS"
+  leftStr  "["
+  rangeStr  ":"
+  rightStr  "]"
+  slashCheck   "t"
+ )
+( defbus
+( "in" 7 0  "in" 7 0  )
+ )
+( net
+( "gnd!" "cds_globals.\\gnd! " )
+ )
+( model
+( "VERILOG_TUT/DAC_clocked_vams_tb/schematic" "DAC_clocked_vams_tb" )
+ )
+( "T" "cds_globals.T" )
+( "temperature" "cds_globals.\\temperature " )
+( "DAC_clocked_vams_tb" "ihnl/cds0/map" )
+ )

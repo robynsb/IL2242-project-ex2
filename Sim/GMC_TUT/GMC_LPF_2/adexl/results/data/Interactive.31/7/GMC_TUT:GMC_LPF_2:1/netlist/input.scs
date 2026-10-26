@@ -1,0 +1,71 @@
+// Point Netlist Generated on: Feb  5 08:59:22 2026
+// Generated for: spectre
+// Design Netlist Generated on: Feb  5 08:59:16 2026
+// Design library name: GMC_TUT
+// Design cell name: GMC_LPF_2
+// Design view name: config
+simulator lang=spectre
+global 0
+parameters temperature=27 VDD=1.98 VIN_DC=0 VIN_PULSE=10m CM_PULSE=0 \
+    CMFB_AC=0 PULSE_CMFB=0 VIN_AC=1 GM1=0.5u GM2=500n GM3=500n GM4=500n
+include "/opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/config.scs" section=default
+include "/opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/param.scs" section=3s
+include "/opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/bip.scs" section=tm
+include "/opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/cap.scs" section=tm
+include "/opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/dio.scs" section=tm
+include "/opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/mos.scs" section=ws
+include "/opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/photo.scs" section=tm
+include "/opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/res.scs" section=tm
+
+// Library name: GMC_TUT
+// Cell name: GMC_LPF_2
+// View name: schematic
+// Inherited view list: spectre spice pspice verilog verilogams behavioral
+// functional systemVerilog schematic veriloga vhdl vhdlams wreal
+I8 (VOUTP VOUTN net4 net3 VDDA 0 net6) GM gm=1*GM3 ro=1e9
+I6 (VOUTP VOUTN VOUTN VOUTP VDDA 0 net5) GM gm=GM4 ro=1e9
+I4 (net3 net4 VOUTP VOUTN VDDA 0 net2) GM gm=GM2 ro=1e9
+I0 (VINP VINN net3 net4 VDDA 0 net1) GM gm=GM1 ro=1e9
+I15 (0 net9) isource dc=100.0n type=dc
+I12 (0 net8) isource dc=100.0n type=dc
+I7 (0 net6) isource dc=100.0n type=dc
+I5 (0 net5) isource dc=100.0n type=dc
+I3 (0 net2) isource dc=100.0n type=dc
+I2 (0 net1) isource dc=100.0n type=dc
+V2 (net7 net10) vsource dc=900.0m type=dc
+V0 (VDDA 0) vsource dc=VDD type=dc
+V3 (net7 net12) vsource dc=VIN_DC/2 mag=VIN_AC/2 type=sine
+V1 (net11 net7) vsource dc=VIN_DC/2 mag=VIN_AC/2 type=sine
+C3 (VOUTP 0) capacitor c=10p
+C2 (VOUTN 0) capacitor c=10p
+C1 (net3 0) capacitor c=10p
+C0 (net4 0) capacitor c=10p
+I13 (net9 0 VOUTN VOUTP VDDA) GM_CMFB
+I10 (net8 0 net4 net3 VDDA) GM_CMFB
+V6 (net12 VINN) vsource type=pulse val0=0 val1=VIN_PULSE/2 period=1 \
+        delay=10u rise=1n fall=1n width=500.0m
+V5 (VINP net11) vsource type=pulse val0=0 val1=VIN_PULSE/2 period=1 \
+        delay=10u rise=1n fall=1n width=500.0m
+V4 (net10 0) vsource type=pulse val0=0 val1=CM_PULSE period=1 delay=10u \
+        rise=1n fall=1n width=500.0m
+simulatorOptions options psfversion="1.4.0" reltol=1e-3 vabstol=1e-6 \
+    iabstol=1e-12 temp=27 tnom=27 scalem=1.0 scale=1.0 gmin=1e-12 rforce=1 \
+    maxnotes=5 maxwarns=5 digits=5 cols=80 pivrel=1e-3 \
+    sensfile="../psf/sens.output" checklimitdest=psf 
+ac ac start=0.01 stop=1G dec=30 annotate=status 
+dcOp dc write="spectre.dc" maxiters=150 maxsteps=10000 annotate=status
+dcOpInfo info what=oppoint where=rawfile
+tran tran stop=500u errpreset=conservative write="spectre.ic" \
+    writefinal="spectre.fc" annotate=status maxiters=5 
+finalTimeOP info what=oppoint where=rawfile
+pz ( VOUTP VOUTN ) pz iprobe=V1 freq=1 
+modelParameter info what=models where=rawfile
+element info what=inst where=rawfile
+outputParameter info what=output where=rawfile
+designParamVals info what=parameters where=rawfile
+primitives info what=primitives where=rawfile
+subckts info what=subckts where=rawfile
+save VOUTP VOUTN 
+saveOptions options save=allpub
+ahdl_include "/home/saul/projects/FIL3601/GMC_TUT/GM/veriloga/veriloga.va"
+ahdl_include "/home/saul/projects/FIL3601/GMC_TUT/GM_CMFB/veriloga/veriloga.va"

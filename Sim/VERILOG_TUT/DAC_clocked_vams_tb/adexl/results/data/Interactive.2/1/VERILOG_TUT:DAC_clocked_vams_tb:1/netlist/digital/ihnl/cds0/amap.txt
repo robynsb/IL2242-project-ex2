@@ -1,0 +1,13 @@
+netMap,*DAC_clocked_vams_tb,*in<7>,*in[7]
+netMap,*DAC_clocked_vams_tb,*in<6>,*in[6]
+netMap,*DAC_clocked_vams_tb,*in<5>,*in[5]
+netMap,*DAC_clocked_vams_tb,*in<4>,*in[4]
+netMap,*DAC_clocked_vams_tb,*in<3>,*in[3]
+netMap,*DAC_clocked_vams_tb,*in<2>,*in[2]
+netMap,*DAC_clocked_vams_tb,*in<1>,*in[1]
+netMap,*DAC_clocked_vams_tb,*in<0>,*in[0]
+netMap,*DAC_clocked_vams_tb,*gnd!,*cds_globals.\gnd! 
+instMap,*DAC_clocked_vams_tb,*I2,*I2
+instMaster,*DAC_clocked_vams_tb,*I2,*VERILOG_TUT_DAC_clocked_vams_verilogams
+cellMap,*DAC_clocked_vams_tb,*DAC_clocked_vams_tb,*VERILOG_TUT,*schematic
+topMap,*DAC_clocked_vams_tb
