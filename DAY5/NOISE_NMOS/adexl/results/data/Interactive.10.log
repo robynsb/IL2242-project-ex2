@@ -1,0 +1,19 @@
+Starting Single Run, Sweeps and Corners...
+
+Current time: Wed Nov 11 13:41:18 2026 
+Best design point: 1
+Design specs: 
+	NoiseVoltage	corner	Nominal - 
+	NoiseCurrent	corner	Nominal - 
+Design parameters: 
+	IDS		10u
+	L		1u
+	NF		8
+	VDS		900m
+	WF		10u
+
+Interactive.10
+Number of points completed: 1
+Number of simulation errors: 0
+Interactive.10 completed. 
+Current time: Wed Nov 11 13:41:25 2026 

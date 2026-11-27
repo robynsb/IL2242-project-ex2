@@ -1,0 +1,28 @@
+Starting Single Run, Sweeps and Corners...
+
+Current time: Thu Nov 26 11:43:55 2026 
+Best design point: 1
+Design specs: 
+	rootlocus	corner	Nominal - 
+Design parameters: 
+	cdb1		77.36f
+	cds1		45.47f
+	cgb1		160.8f
+	cgd1		26.4f
+	cgs1		111.7f
+	gm1		226.6u
+	rds1		23.89M
+	IS (local override)		1
+	cdb2		59.54f
+	cds2		0
+	cgb2		25.6f
+	cgd2		36.29f
+	cgs2		28.61f
+	gm2		229.1u
+	rds2		200.8K
+
+Interactive.80
+Number of points completed: 1
+Number of simulation errors: 0
+Interactive.80 completed. 
+Current time: Thu Nov 26 11:43:58 2026 

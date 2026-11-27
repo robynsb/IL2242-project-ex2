@@ -5,21 +5,27 @@ Copyright (C) 1989-2025 Cadence Design Systems, Inc. All rights reserved worldwi
 
 Includes RSA BSAFE(R) Cryptographic or Security Protocol Software from RSA Security, Inc.
 
-User: saul   Host: edatools   HostID: 11AC0200   PID: 67390
-Memory  available: 23.4382 GB  physical: 27.3104 GB
+User: rsb   Host: il2242ht26_rsb   HostID: 11AC2600   PID: 538517
+Memory  available: 368.9553 GB  physical: 540.9165 GB
 Linux   : Rocky Linux release 8.10 (Green Obsidian)
-CPU Type: 11th Gen Intel(R) Core(TM) i7-11700K @ 3.60GHz
-All processors running at 3600.0 MHz
-        Socket: Processors
-        0:       0,  1,  2,  3,  4,  5,  6,  7,  8,  9
-                10, 11, 12, 13, 14, 15
+CPU Type: Intel(R) Xeon(R) CPU E5-2690 v3 @ 2.60GHz
+        Socket: Processors [Frequency] (Hyperthreaded Processor)
+        0:       0 [1261.5] ( 24 ),  1 [3105.2] ( 25 ),  2 [1200.0] ( 26 )
+                 3 [2599.9] ( 27 ),  4 [1200.0] ( 28 ),  5 [2066.7] ( 29 )
+                 6 [2500.0] ( 30 ),  7 [1200.0] ( 31 ),  8 [1200.0] ( 32 )
+                 9 [2300.0] ( 33 ), 10 [3500.0] ( 34 ), 11 [1200.0] ( 35 )
+        1:      12 [3500.0] ( 36 ), 13 [1200.0] ( 37 ), 14 [1200.0] ( 38 )
+                15 [3500.0] ( 39 ), 16 [3500.0] ( 40 ), 17 [1200.0] ( 41 )
+                18 [1200.0] ( 42 ), 19 [3187.7] ( 43 ), 20 [1200.0] ( 44 )
+                21 [1200.0] ( 45 ), 22 [1200.0] ( 46 ), 23 [1200.0] ( 47 )
         
-System load averages (1min, 5min, 15min) : 3.5 %, 6.1 %, 6.2 %
+System load averages (1min, 5min, 15min) : 16.0 %, 14.2 %, 12.7 %
+Hyperthreading is enabled
 HPC is enabled
 
 
-Simulating `input.scs' on edatools at 7:09:25 PM, Thur Nov 13, 2025 (process id: 67390).
-Current working directory: /home/saul/projects/FIL3601/Sim/static/spectre/schematic/netlist
+Simulating `input.scs' on il2242ht26_rsb at 4:53:25 PM, Thur Nov 26, 2026 (process id: 538517).
+Current working directory: /home/rsb/Desktop/FIL3601/Sim/static/spectre/schematic/netlist
 Command line:
     /opt/tools/cadence/installs/SPECTRE241/tools/bin/spectre -64  \
         input.scs +escchars +log ../psf/spectre.out -format psfxl -raw  \
@@ -27,17 +33,17 @@ Command line:
         +adespetkn=adespe
 
 Licensing Information:
-[19:09:25.188881] Configured Lic search path (24.01-s002): 3000@lic08.ug.kth.se
+[16:53:25.188849] Configured Lic search path (24.01-s002): 3000@lic08.ug.kth.se
 
 Licensing Information:
-[19:09:26.086769] Periodic Lic check successful
+[16:53:25.229745] Periodic Lic check successful
 
 Loading /opt/tools/cadence/installs/SPECTRE241/tools.lnx86/cmi/lib/64bit/5.0/libinfineon_sh.so ...
 Loading /opt/tools/cadence/installs/SPECTRE241/tools.lnx86/cmi/lib/64bit/5.0/libphilips_I_sh.so ...
 Loading /opt/tools/cadence/installs/SPECTRE241/tools.lnx86/cmi/lib/64bit/5.0/libphilips_sh.so ...
 Loading /opt/tools/cadence/installs/SPECTRE241/tools.lnx86/cmi/lib/64bit/5.0/libsparam_sh.so ...
 Loading /opt/tools/cadence/installs/SPECTRE241/tools.lnx86/cmi/lib/64bit/5.0/libstmodels_sh.so ...
-Reading file:  /home/saul/projects/FIL3601/Sim/static/spectre/schematic/netlist/input.scs
+Reading file:  /home/rsb/Desktop/FIL3601/Sim/static/spectre/schematic/netlist/input.scs
 Reading file:  /opt/tools/cadence/installs/SPECTRE241/tools.lnx86/spectre/etc/configs/spectre.cfg
 Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/config.scs
 Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/param.scs
@@ -392,22 +398,22 @@ Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/mode
 Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/res/rmtpl.scs
 Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/res/pfuse.scs
 Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/res/s_res.scs
-Time for NDB Parsing: CPU = 172.385 ms, elapsed = 635.161 ms.
-Time accumulated: CPU = 327.546 ms, elapsed = 635.163 ms.
-Peak resident memory used = 203 Mbytes.
+Time for NDB Parsing: CPU = 302.38 ms, elapsed = 553.134 ms.
+Time accumulated: CPU = 433.452 ms, elapsed = 553.137 ms.
+Peak resident memory used = 177 Mbytes.
 
-Time for Elaboration: CPU = 13.267 ms, elapsed = 14.529 ms.
-Time accumulated: CPU = 340.902 ms, elapsed = 649.836 ms.
-Peak resident memory used = 213 Mbytes.
+Time for Elaboration: CPU = 24.197 ms, elapsed = 25.27 ms.
+Time accumulated: CPU = 457.748 ms, elapsed = 578.505 ms.
+Peak resident memory used = 188 Mbytes.
 
 
 Notice from spectre during hierarchy flattening.
     The value 'psf' specified for the 'checklimitdest' option will no longer be supported in future releases. Use 'spectre -h' to see other recommended values for the 'checklimitdest' option.
 
 
-Time for EDB Visiting: CPU = 838 us, elapsed = 1.09696 ms.
-Time accumulated: CPU = 341.829 ms, elapsed = 651.076 ms.
-Peak resident memory used = 215 Mbytes.
+Time for EDB Visiting: CPU = 764 us, elapsed = 763.893 us.
+Time accumulated: CPU = 458.619 ms, elapsed = 579.376 ms.
+Peak resident memory used = 190 Mbytes.
 
 
 Notice from spectre during initial setup.
@@ -461,9 +467,9 @@ Output statements:
 Notice from spectre during initial setup.
     APS enabled.
 
-Time for parsing: CPU = 2.026 ms, elapsed = 7.6201 ms.
-Time accumulated: CPU = 343.924 ms, elapsed = 658.808 ms.
-Peak resident memory used = 218 Mbytes.
+Time for parsing: CPU = 1.747 ms, elapsed = 2.6679 ms.
+Time accumulated: CPU = 460.445 ms, elapsed = 582.123 ms.
+Peak resident memory used = 192 Mbytes.
 
 ~~~~~~~~~~~~~~~~~~~~~~
 Pre-Simulation Summary
@@ -487,13 +493,13 @@ Important parameter values:
     rabsshort = 1 mOhm
 
 Maximum value achieved for any signal of each quantity: 
-V: V(net2) = 500.1 mV
-I: I(V3:p) = 2.64 nA
+V: V(net2) = 999.4 mV
+I: I(V3:p) = 25.79 nA
 Convergence achieved in 9 iterations.
-DC simulation time: CPU = 1.795 ms, elapsed = 6.3951 ms.
-Total time required for dc analysis `dcOp': CPU = 1.906 ms, elapsed = 6.55913 ms, util. = 29.1%.
-Time accumulated: CPU = 353.589 ms, elapsed = 677.411 ms.
-Peak resident memory used = 221 Mbytes.
+DC simulation time: CPU = 1.886 ms, elapsed = 3.42989 ms.
+Total time required for dc analysis `dcOp': CPU = 1.933 ms, elapsed = 3.47209 ms, util. = 55.7%.
+Time accumulated: CPU = 475.845 ms, elapsed = 599.863 ms.
+Peak resident memory used = 196 Mbytes.
 
 dcOpInfo: writing operating point information to rawfile.
 
@@ -514,7 +520,7 @@ Important parameter values:
     gmindc = 1 pS
     rabsshort = 1 mOhm
 Trying `homotopy = gmin'.
-Homotopy: gmin, steps: 20
+Homotopy: gmin, steps: 23
     dc: IS = -950e-09     (2.5 %), step = 10e-09       (500 m%)
     dc: IS = -940e-09       (3 %), step = 10e-09       (500 m%)
     dc: IS = -930e-09     (3.5 %), step = 10e-09       (500 m%)
@@ -528,10 +534,31 @@ Homotopy: gmin, steps: 20
     dc: IS = -850e-09     (7.5 %), step = 10e-09       (500 m%)
     dc: IS = -840e-09       (8 %), step = 10e-09       (500 m%)
     dc: IS = -830e-09     (8.5 %), step = 10e-09       (500 m%)
+
+Notice from spectre at IS = -820e-09 during DC analysis `dc'.
+    Bad pivoting is found during DC analysis. Option dc_pivot_check=yes is recommended for possible improvement of convergence.
+
     dc: IS = -820e-09       (9 %), step = 10e-09       (500 m%)
+
+Notice from spectre at IS = -810e-09 during DC analysis `dc'.
+    Bad pivoting is found during DC analysis. Option dc_pivot_check=yes is recommended for possible improvement of convergence.
+
     dc: IS = -810e-09     (9.5 %), step = 10e-09       (500 m%)
+
+Notice from spectre at IS = -800e-09 during DC analysis `dc'.
+    Bad pivoting is found during DC analysis. Option dc_pivot_check=yes is recommended for possible improvement of convergence.
+
     dc: IS = -800e-09      (10 %), step = 10e-09       (500 m%)
+
+Notice from spectre at IS = -790e-09 during DC analysis `dc'.
+    Bad pivoting is found during DC analysis. Option dc_pivot_check=yes is recommended for possible improvement of convergence.
+
     dc: IS = -790e-09    (10.5 %), step = 10e-09       (500 m%)
+
+Notice from spectre at IS = -780e-09 during DC analysis `dc'.
+    Bad pivoting is found during DC analysis. Option dc_pivot_check=yes is recommended for possible improvement of convergence.
+        Further occurrences of this notice will be suppressed.
+
     dc: IS = -780e-09      (11 %), step = 10e-09       (500 m%)
     dc: IS = -770e-09    (11.5 %), step = 10e-09       (500 m%)
     dc: IS = -760e-09      (12 %), step = 10e-09       (500 m%)
@@ -561,31 +588,10 @@ Homotopy: gmin, steps: 20
     dc: IS = -520e-09      (24 %), step = 10e-09       (500 m%)
     dc: IS = -510e-09    (24.5 %), step = 10e-09       (500 m%)
     dc: IS = -500e-09      (25 %), step = 10e-09       (500 m%)
-
-Notice from spectre at IS = -490e-09 during DC analysis `dc'.
-    Bad pivoting is found during DC analysis. Option dc_pivot_check=yes is recommended for possible improvement of convergence.
-
     dc: IS = -490e-09    (25.5 %), step = 10e-09       (500 m%)
-
-Notice from spectre at IS = -480e-09 during DC analysis `dc'.
-    Bad pivoting is found during DC analysis. Option dc_pivot_check=yes is recommended for possible improvement of convergence.
-
     dc: IS = -480e-09      (26 %), step = 10e-09       (500 m%)
-
-Notice from spectre at IS = -470e-09 during DC analysis `dc'.
-    Bad pivoting is found during DC analysis. Option dc_pivot_check=yes is recommended for possible improvement of convergence.
-
     dc: IS = -470e-09    (26.5 %), step = 10e-09       (500 m%)
-
-Notice from spectre at IS = -460e-09 during DC analysis `dc'.
-    Bad pivoting is found during DC analysis. Option dc_pivot_check=yes is recommended for possible improvement of convergence.
-
     dc: IS = -460e-09      (27 %), step = 10e-09       (500 m%)
-
-Notice from spectre at IS = -450e-09 during DC analysis `dc'.
-    Bad pivoting is found during DC analysis. Option dc_pivot_check=yes is recommended for possible improvement of convergence.
-        Further occurrences of this notice will be suppressed.
-
     dc: IS = -450e-09    (27.5 %), step = 10e-09       (500 m%)
     dc: IS = -440e-09      (28 %), step = 10e-09       (500 m%)
     dc: IS = -430e-09    (28.5 %), step = 10e-09       (500 m%)
@@ -734,20 +740,20 @@ Notice from spectre at IS = -450e-09 during DC analysis `dc'.
     dc: IS = 1e-06        (100 %), step = 10e-09       (500 m%)
 
 Maximum value achieved for any signal of each quantity: 
-V: V(net3) = 500 mV
-I: I(V3:p) = 9.997 uA
-DC simulation time: CPU = 16.806 ms, elapsed = 23.658 ms.
+V: V(net4) = 957.9 mV
+I: I(V3:p) = 45.2 uA
+DC simulation time: CPU = 28.836 ms, elapsed = 29.737 ms.
 
 Notice from spectre at IS = 1e-06 during DC analysis `dc'.
     The value of parameter 'IS' has been reset to the original value 0.
 
-Total time required for dc analysis `dc': CPU = 16.829 ms, elapsed = 23.69 ms, util. = 71%.
-Time accumulated: CPU = 371.971 ms, elapsed = 714.93 ms.
-Peak resident memory used = 222 Mbytes.
+Total time required for dc analysis `dc': CPU = 28.864 ms, elapsed = 29.763 ms, util. = 97%.
+Time accumulated: CPU = 506.814 ms, elapsed = 633.987 ms.
+Peak resident memory used = 197 Mbytes.
 
 
 Notice from spectre.
-    145 notices suppressed.
+    178 notices suppressed.
 
 modelParameter: writing model parameter values to rawfile.
 
@@ -769,14 +775,14 @@ subckts: writing subcircuits to rawfile.
 Opening the PSFASCII file ../psf/subckts.info.subckts ...
 Licensing Information:
 Lic Summary:
-[19:09:26.416928] Cdslmd servers:3000@lic08.ug.kth.se
-[19:09:26.416995] Feature usage summary:
-[19:09:26.416995] Virtuoso_Multi_mode_Simulation
+[16:53:25.181947] Cdslmd servers:3000@lic08.ug.kth.se
+[16:53:25.706259] Feature usage summary:
+[16:53:25.706264] Virtuoso_Multi_mode_Simulation
 
 
-Aggregate audit (7:09:26 PM, Thur Nov 13, 2025):
-Time used: CPU = 385 ms, elapsed = 770 ms, util. = 50%.
-Time spent in licensing: elapsed = 246 ms, percentage of total = 32%.
-Peak memory used = 224 Mbytes.
-Simulation started at: 7:09:25 PM, Thur Nov 13, 2025, ended at: 7:09:26 PM, Thur Nov 13, 2025, with elapsed time (wall clock): 770 ms.
+Aggregate audit (4:53:25 PM, Thur Nov 26, 2026):
+Time used: CPU = 526 ms, elapsed = 660 ms, util. = 79.7%.
+Time spent in licensing: elapsed = 112 ms, percentage of total = 16.9%.
+Peak memory used = 199 Mbytes.
+Simulation started at: 4:53:25 PM, Thur Nov 26, 2026, ended at: 4:53:25 PM, Thur Nov 26, 2026, with elapsed time (wall clock): 660 ms.
 spectre completes with 0 errors, 0 warnings, and 11 notices.

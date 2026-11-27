@@ -1,0 +1,11 @@
+
+// Library name: DAY4
+// Cell name: Series
+// View name: schematic
+R2 (net1 VG) resistor r=1k
+R1 (VOUT 0) resistor r=1M
+R0 (VS 0) resistor r=100k
+V0 (net1 0) vsource mag=VIN type=sine
+I4 (VS VOUT) isource mag=IT type=sine
+I0 (VOUT VG VS) MOS_AC _par0=gm1 rds=rds1 cgb=cgb1 cgs=cgs1 cgd=cgd1 \
+        cdb=cdb1 cds=cds1

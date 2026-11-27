@@ -1,0 +1,24 @@
+Starting Single Run, Sweeps and Corners...
+
+Current time: Thu Nov 12 11:44:19 2026 
+Best design point: 1
+Design specs: 
+	Af	corner	Nominal - 
+	Asymptotic	corner	Nominal - 
+	LoopGain	corner	Nominal - 
+	Zeros		Error	No
+	rootlocus	corner	Nominal - 
+Design parameters: 
+	cdb1		773.6f
+	cds1		454.7f
+	cgb1		160.8f
+	cgd1		0
+	cgs1		111.7f
+	rds1		23.89M
+	gm		227u
+
+Interactive.66
+Number of points completed: 1
+Number of simulation errors: 0
+Interactive.66 completed. 
+Current time: Thu Nov 12 11:44:29 2026 

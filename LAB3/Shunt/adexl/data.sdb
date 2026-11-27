@@ -195,7 +195,7 @@
 		</tests>
 		<vars>
 			<var>cdb1
-				<value>160f</value>
+				<value>77.36f</value>
 				<dependentTests>
 					<dependentTest enabled="1">Af</dependentTest>
 					<dependentTest enabled="1">LoopGain</dependentTest>
@@ -204,7 +204,7 @@
 				</dependentTests>
 			</var>
 			<var>cds1
-				<value>46.01f</value>
+				<value>45.47f</value>
 				<dependentTests>
 					<dependentTest enabled="1">Af</dependentTest>
 					<dependentTest enabled="1">LoopGain</dependentTest>
@@ -213,7 +213,7 @@
 				</dependentTests>
 			</var>
 			<var>cgb1
-				<value>160.37f</value>
+				<value>160.82f</value>
 				<dependentTests>
 					<dependentTest enabled="1">Af</dependentTest>
 					<dependentTest enabled="1">LoopGain</dependentTest>
@@ -222,7 +222,7 @@
 				</dependentTests>
 			</var>
 			<var>cgd1
-				<value>26.40f</value>
+				<value>26.4f</value>
 				<dependentTests>
 					<dependentTest enabled="1">Af</dependentTest>
 					<dependentTest enabled="1">LoopGain</dependentTest>
@@ -231,7 +231,7 @@
 				</dependentTests>
 			</var>
 			<var>cgs1
-				<value>112.78f</value>
+				<value>111.69f</value>
 				<dependentTests>
 					<dependentTest enabled="1">Af</dependentTest>
 					<dependentTest enabled="1">LoopGain</dependentTest>
@@ -240,7 +240,7 @@
 				</dependentTests>
 			</var>
 			<var enabled="1">gm1
-				<value>0.227m</value>
+				<value>0.2266m</value>
 				<dependentTests>
 					<dependentTest enabled="0">Af</dependentTest>
 					<dependentTest enabled="0">LoopGain</dependentTest>
@@ -249,7 +249,7 @@
 				</dependentTests>
 			</var>
 			<var>rds1
-				<value>23893065.17</value>
+				<value>23885929.34</value>
 				<dependentTests>
 					<dependentTest enabled="1">Af</dependentTest>
 					<dependentTest enabled="1">LoopGain</dependentTest>
@@ -267,7 +267,7 @@
 				</dependentTests>
 			</var>
 			<var enabled="0">gm
-				<value>0.227m</value>
+				<value>0.2266m</value>
 				<dependentTests>
 					<dependentTest enabled="1" omitted="0">LoopGain</dependentTest>
 					<dependentTest enabled="1">rootlocus</dependentTest>
@@ -283,7 +283,7 @@
 				</dependentTests>
 			</var>
 			<var>cdb2
-				<value>36.3f</value>
+				<value>59.54f</value>
 				<dependentTests>
 					<dependentTest omitted="0">Af</dependentTest>
 					<dependentTest omitted="0">Asymptotic</dependentTest>
@@ -301,7 +301,7 @@
 				</dependentTests>
 			</var>
 			<var>cgb2
-				<value>36.3f</value>
+				<value>25.6f</value>
 				<dependentTests>
 					<dependentTest omitted="0">Af</dependentTest>
 					<dependentTest omitted="0">Asymptotic</dependentTest>
@@ -310,7 +310,7 @@
 				</dependentTests>
 			</var>
 			<var>cgd2
-				<value>25.6f</value>
+				<value>36.29f</value>
 				<dependentTests>
 					<dependentTest omitted="0">Af</dependentTest>
 					<dependentTest omitted="0">Asymptotic</dependentTest>
@@ -337,7 +337,7 @@
 				</dependentTests>
 			</var>
 			<var>rds2
-				<value>200823</value>
+				<value>200823.86</value>
 				<dependentTests>
 					<dependentTest omitted="0">Af</dependentTest>
 					<dependentTest omitted="0">Asymptotic</dependentTest>
@@ -377,7 +377,7 @@
 		<disabledtests></disabledtests>
 	</active>
 	<history>History
-		<historyentry assemblerOrExplorer="adexl" roOrView="view">Interactive.54
+		<historyentry assemblerOrExplorer="adexl" roOrView="view">Interactive.74
 			<checkpoint>
 				<corners>
 					<corner enabled="1">_default</corner>
@@ -411,7 +411,7 @@
 								<value>$AXL_SETUPDB_DIR/test_states</value>
 							</option>
 							<option>state
-								<value>Af_none_Interactive.54</value>
+								<value>Af_none_Interactive.74</value>
 							</option>
 						</tooloptions>
 						<origoptions>
@@ -445,7 +445,7 @@
 								<value>spectre</value>
 							</option>
 							<option>state
-								<value>Asymptotic_Af:1_state_Interactive.54</value>
+								<value>Asymptotic_Af:1_state_Interactive.74</value>
 							</option>
 							<option>view
 								<value>schematic</value>
@@ -490,7 +490,7 @@
 								<value>spectre</value>
 							</option>
 							<option>state
-								<value>LoopGain_Af:1_state_Interactive.54</value>
+								<value>LoopGain_Af:1_state_Interactive.74</value>
 							</option>
 							<option>view
 								<value>schematic</value>
@@ -542,7 +542,7 @@
 								<value>spectre</value>
 							</option>
 							<option>state
-								<value>rootlocus_Af:1_state_Interactive.54</value>
+								<value>rootlocus_Af:1_state_Interactive.74</value>
 							</option>
 							<option>view
 								<value>schematic</value>
@@ -573,7 +573,7 @@
 				</tests>
 				<vars>
 					<var>cdb1
-						<value>160f</value>
+						<value>77.36f</value>
 						<dependentTests>
 							<dependentTest enabled="1">Af</dependentTest>
 							<dependentTest enabled="1">LoopGain</dependentTest>
@@ -582,7 +582,7 @@
 						</dependentTests>
 					</var>
 					<var>cds1
-						<value>46.01f</value>
+						<value>45.47f</value>
 						<dependentTests>
 							<dependentTest enabled="1">Af</dependentTest>
 							<dependentTest enabled="1">LoopGain</dependentTest>
@@ -591,7 +591,7 @@
 						</dependentTests>
 					</var>
 					<var>cgb1
-						<value>160.37f</value>
+						<value>160.82f</value>
 						<dependentTests>
 							<dependentTest enabled="1">Af</dependentTest>
 							<dependentTest enabled="1">LoopGain</dependentTest>
@@ -600,7 +600,7 @@
 						</dependentTests>
 					</var>
 					<var>cgd1
-						<value>26.40f</value>
+						<value>26.4f</value>
 						<dependentTests>
 							<dependentTest enabled="1">Af</dependentTest>
 							<dependentTest enabled="1">LoopGain</dependentTest>
@@ -609,7 +609,7 @@
 						</dependentTests>
 					</var>
 					<var>cgs1
-						<value>112.78f</value>
+						<value>111.69f</value>
 						<dependentTests>
 							<dependentTest enabled="1">Af</dependentTest>
 							<dependentTest enabled="1">LoopGain</dependentTest>
@@ -618,7 +618,7 @@
 						</dependentTests>
 					</var>
 					<var enabled="1">gm1
-						<value>0.227m</value>
+						<value>0.2266m</value>
 						<dependentTests>
 							<dependentTest enabled="0">Af</dependentTest>
 							<dependentTest enabled="0">LoopGain</dependentTest>
@@ -627,7 +627,7 @@
 						</dependentTests>
 					</var>
 					<var>rds1
-						<value>23893065.17</value>
+						<value>23885929.34</value>
 						<dependentTests>
 							<dependentTest enabled="1">Af</dependentTest>
 							<dependentTest enabled="1">LoopGain</dependentTest>
@@ -645,7 +645,7 @@
 						</dependentTests>
 					</var>
 					<var enabled="0">gm
-						<value>0.227m</value>
+						<value>0.2266m</value>
 						<dependentTests>
 							<dependentTest enabled="1" omitted="0">LoopGain</dependentTest>
 							<dependentTest enabled="1">rootlocus</dependentTest>
@@ -661,7 +661,7 @@
 						</dependentTests>
 					</var>
 					<var>cdb2
-						<value>36.3f</value>
+						<value>59.54f</value>
 						<dependentTests>
 							<dependentTest omitted="0">Af</dependentTest>
 							<dependentTest omitted="0">Asymptotic</dependentTest>
@@ -679,7 +679,7 @@
 						</dependentTests>
 					</var>
 					<var>cgb2
-						<value>36.3f</value>
+						<value>25.6f</value>
 						<dependentTests>
 							<dependentTest omitted="0">Af</dependentTest>
 							<dependentTest omitted="0">Asymptotic</dependentTest>
@@ -688,7 +688,7 @@
 						</dependentTests>
 					</var>
 					<var>cgd2
-						<value>25.6f</value>
+						<value>36.29f</value>
 						<dependentTests>
 							<dependentTest omitted="0">Af</dependentTest>
 							<dependentTest omitted="0">Asymptotic</dependentTest>
@@ -715,7 +715,7 @@
 						</dependentTests>
 					</var>
 					<var>rds2
-						<value>200823</value>
+						<value>200823.86</value>
 						<dependentTests>
 							<dependentTest omitted="0">Af</dependentTest>
 							<dependentTest omitted="0">Asymptotic</dependentTest>
@@ -752,29 +752,32 @@
 					</plottingoption>
 				</plottingoptions>
 				<jobpolicyname>ADE XL Default</jobpolicyname>
-				<disabledtests></disabledtests>
+				<disabledtests>
+					<test>Asymptotic</test>
+					<test>Af</test>
+				</disabledtests>
 				<sortVariableValues>0</sortVariableValues>
 			</checkpoint>
-			<timestamp>Nov 13 09:52:12 2025</timestamp>
-			<uuid>{2c8a3408-1309-4740-8154-794b7a9eb514}</uuid>
-			<resultsname>/home/saul/projects/FIL3601/LAB3/Shunt/adexl/results/data/Interactive.54.rdb</resultsname>
-			<simresults>$AXL_SETUPDB_DIR/results/data/Interactive.54.rdb</simresults>
+			<timestamp>Nov 26 11:25:11 2026</timestamp>
+			<uuid>{cac0f348-2b29-4d76-b667-3a9ef948997b}</uuid>
+			<resultsname>/home/rsb/Desktop/FIL3601/LAB3/Shunt/adexl/results/data/Interactive.74.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/data/Interactive.74.rdb</simresults>
 			<rawdatadelstrategy>SaveAll
 				<simdatasavemode>All</simdatasavemode>
 			</rawdatadelstrategy>
 			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
 			<netlistdelstrategy>SaveAll</netlistdelstrategy>
 			<uselocalpsfdir>false</uselocalpsfdir>
-			<localpsfdir>/tmp/edatools_saul_095212265</localpsfdir>
-			<psfdir>/home/saul/projects/FIL3601/Sim/LAB3/Shunt/adexl/results/data/Interactive.54</psfdir>
-			<simdir>$AXL_PROJECT_DIR/LAB3/Shunt/adexl/results/data/Interactive.54</simdir>
+			<localpsfdir>/tmp/il2242ht26_rsb_rsb_112511339</localpsfdir>
+			<psfdir>/home/rsb/Desktop/FIL3601/Sim/LAB3/Shunt/adexl/results/data/Interactive.74</psfdir>
+			<simdir>$AXL_PROJECT_DIR/LAB3/Shunt/adexl/results/data/Interactive.74</simdir>
 			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
-			<runlog>/home/saul/projects/FIL3601/LAB3/Shunt/adexl/results/data/Interactive.54.log</runlog>
-			<runlogfile>$AXL_SETUPDB_DIR/results/data/Interactive.54.log</runlogfile>
+			<runlog>/home/rsb/Desktop/FIL3601/LAB3/Shunt/adexl/results/data/Interactive.74.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/data/Interactive.74.log</runlogfile>
 			<schematicpoint></schematicpoint>
 			<test>all</test>
 		</historyentry>
-		<historyentry assemblerOrExplorer="adexl" roOrView="view">Interactive.55
+		<historyentry assemblerOrExplorer="adexl" roOrView="view">Interactive.75
 			<checkpoint>
 				<corners>
 					<corner enabled="1">_default</corner>
@@ -808,7 +811,7 @@
 								<value>$AXL_SETUPDB_DIR/test_states</value>
 							</option>
 							<option>state
-								<value>Af_none_Interactive.55</value>
+								<value>Af_none_Interactive.75</value>
 							</option>
 						</tooloptions>
 						<origoptions>
@@ -842,7 +845,7 @@
 								<value>spectre</value>
 							</option>
 							<option>state
-								<value>Asymptotic_Af:1_state_Interactive.55</value>
+								<value>Asymptotic_Af:1_state_Interactive.75</value>
 							</option>
 							<option>view
 								<value>schematic</value>
@@ -887,7 +890,7 @@
 								<value>spectre</value>
 							</option>
 							<option>state
-								<value>LoopGain_Af:1_state_Interactive.55</value>
+								<value>LoopGain_Af:1_state_Interactive.75</value>
 							</option>
 							<option>view
 								<value>schematic</value>
@@ -939,7 +942,7 @@
 								<value>spectre</value>
 							</option>
 							<option>state
-								<value>rootlocus_Af:1_state_Interactive.55</value>
+								<value>rootlocus_Af:1_state_Interactive.75</value>
 							</option>
 							<option>view
 								<value>schematic</value>
@@ -970,7 +973,7 @@
 				</tests>
 				<vars>
 					<var>cdb1
-						<value>160f</value>
+						<value>77.36f</value>
 						<dependentTests>
 							<dependentTest enabled="1">Af</dependentTest>
 							<dependentTest enabled="1">LoopGain</dependentTest>
@@ -979,7 +982,7 @@
 						</dependentTests>
 					</var>
 					<var>cds1
-						<value>46.01f</value>
+						<value>45.47f</value>
 						<dependentTests>
 							<dependentTest enabled="1">Af</dependentTest>
 							<dependentTest enabled="1">LoopGain</dependentTest>
@@ -988,7 +991,7 @@
 						</dependentTests>
 					</var>
 					<var>cgb1
-						<value>160.37f</value>
+						<value>160.82f</value>
 						<dependentTests>
 							<dependentTest enabled="1">Af</dependentTest>
 							<dependentTest enabled="1">LoopGain</dependentTest>
@@ -997,7 +1000,7 @@
 						</dependentTests>
 					</var>
 					<var>cgd1
-						<value>26.40f</value>
+						<value>26.4f</value>
 						<dependentTests>
 							<dependentTest enabled="1">Af</dependentTest>
 							<dependentTest enabled="1">LoopGain</dependentTest>
@@ -1006,7 +1009,7 @@
 						</dependentTests>
 					</var>
 					<var>cgs1
-						<value>112.78f</value>
+						<value>111.69f</value>
 						<dependentTests>
 							<dependentTest enabled="1">Af</dependentTest>
 							<dependentTest enabled="1">LoopGain</dependentTest>
@@ -1015,7 +1018,7 @@
 						</dependentTests>
 					</var>
 					<var enabled="1">gm1
-						<value>0.227m</value>
+						<value>0.2266m</value>
 						<dependentTests>
 							<dependentTest enabled="0">Af</dependentTest>
 							<dependentTest enabled="0">LoopGain</dependentTest>
@@ -1024,7 +1027,7 @@
 						</dependentTests>
 					</var>
 					<var>rds1
-						<value>23893065.17</value>
+						<value>23885929.34</value>
 						<dependentTests>
 							<dependentTest enabled="1">Af</dependentTest>
 							<dependentTest enabled="1">LoopGain</dependentTest>
@@ -1042,7 +1045,7 @@
 						</dependentTests>
 					</var>
 					<var enabled="0">gm
-						<value>0.227m</value>
+						<value>0.2266m</value>
 						<dependentTests>
 							<dependentTest enabled="1" omitted="0">LoopGain</dependentTest>
 							<dependentTest enabled="1">rootlocus</dependentTest>
@@ -1058,7 +1061,7 @@
 						</dependentTests>
 					</var>
 					<var>cdb2
-						<value>36.3f</value>
+						<value>59.54f</value>
 						<dependentTests>
 							<dependentTest omitted="0">Af</dependentTest>
 							<dependentTest omitted="0">Asymptotic</dependentTest>
@@ -1076,7 +1079,7 @@
 						</dependentTests>
 					</var>
 					<var>cgb2
-						<value>36.3f</value>
+						<value>25.6f</value>
 						<dependentTests>
 							<dependentTest omitted="0">Af</dependentTest>
 							<dependentTest omitted="0">Asymptotic</dependentTest>
@@ -1085,7 +1088,7 @@
 						</dependentTests>
 					</var>
 					<var>cgd2
-						<value>25.6f</value>
+						<value>36.29f</value>
 						<dependentTests>
 							<dependentTest omitted="0">Af</dependentTest>
 							<dependentTest omitted="0">Asymptotic</dependentTest>
@@ -1112,7 +1115,7 @@
 						</dependentTests>
 					</var>
 					<var>rds2
-						<value>200823</value>
+						<value>200823.86</value>
 						<dependentTests>
 							<dependentTest omitted="0">Af</dependentTest>
 							<dependentTest omitted="0">Asymptotic</dependentTest>
@@ -1149,29 +1152,33 @@
 					</plottingoption>
 				</plottingoptions>
 				<jobpolicyname>ADE XL Default</jobpolicyname>
-				<disabledtests></disabledtests>
+				<disabledtests>
+					<test>Asymptotic</test>
+					<test>Af</test>
+					<test>LoopGain</test>
+				</disabledtests>
 				<sortVariableValues>0</sortVariableValues>
 			</checkpoint>
-			<timestamp>Nov 13 09:54:44 2025</timestamp>
-			<uuid>{5cc7ed7a-86ab-4163-b25c-5a3ed384b917}</uuid>
-			<resultsname>/home/saul/projects/FIL3601/LAB3/Shunt/adexl/results/data/Interactive.55.rdb</resultsname>
-			<simresults>$AXL_SETUPDB_DIR/results/data/Interactive.55.rdb</simresults>
+			<timestamp>Nov 26 11:26:27 2026</timestamp>
+			<uuid>{cc80bdbd-f774-4ce9-af0e-7d5c62bee485}</uuid>
+			<resultsname>/home/rsb/Desktop/FIL3601/LAB3/Shunt/adexl/results/data/Interactive.75.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/data/Interactive.75.rdb</simresults>
 			<rawdatadelstrategy>SaveAll
 				<simdatasavemode>All</simdatasavemode>
 			</rawdatadelstrategy>
 			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
 			<netlistdelstrategy>SaveAll</netlistdelstrategy>
 			<uselocalpsfdir>false</uselocalpsfdir>
-			<localpsfdir>/tmp/edatools_saul_095444962</localpsfdir>
-			<psfdir>/home/saul/projects/FIL3601/Sim/LAB3/Shunt/adexl/results/data/Interactive.55</psfdir>
-			<simdir>$AXL_PROJECT_DIR/LAB3/Shunt/adexl/results/data/Interactive.55</simdir>
+			<localpsfdir>/tmp/il2242ht26_rsb_rsb_112627251</localpsfdir>
+			<psfdir>/home/rsb/Desktop/FIL3601/Sim/LAB3/Shunt/adexl/results/data/Interactive.75</psfdir>
+			<simdir>$AXL_PROJECT_DIR/LAB3/Shunt/adexl/results/data/Interactive.75</simdir>
 			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
-			<runlog>/home/saul/projects/FIL3601/LAB3/Shunt/adexl/results/data/Interactive.55.log</runlog>
-			<runlogfile>$AXL_SETUPDB_DIR/results/data/Interactive.55.log</runlogfile>
+			<runlog>/home/rsb/Desktop/FIL3601/LAB3/Shunt/adexl/results/data/Interactive.75.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/data/Interactive.75.log</runlogfile>
 			<schematicpoint></schematicpoint>
 			<test>all</test>
 		</historyentry>
-		<historyentry assemblerOrExplorer="adexl" roOrView="view">Interactive.56
+		<historyentry assemblerOrExplorer="adexl" roOrView="view">Interactive.76
 			<checkpoint>
 				<corners>
 					<corner enabled="1">_default</corner>
@@ -1205,7 +1212,7 @@
 								<value>$AXL_SETUPDB_DIR/test_states</value>
 							</option>
 							<option>state
-								<value>Af_none_Interactive.56</value>
+								<value>Af_none_Interactive.76</value>
 							</option>
 						</tooloptions>
 						<origoptions>
@@ -1239,7 +1246,7 @@
 								<value>spectre</value>
 							</option>
 							<option>state
-								<value>Asymptotic_Af:1_state_Interactive.56</value>
+								<value>Asymptotic_Af:1_state_Interactive.76</value>
 							</option>
 							<option>view
 								<value>schematic</value>
@@ -1284,7 +1291,7 @@
 								<value>spectre</value>
 							</option>
 							<option>state
-								<value>LoopGain_Af:1_state_Interactive.56</value>
+								<value>LoopGain_Af:1_state_Interactive.76</value>
 							</option>
 							<option>view
 								<value>schematic</value>
@@ -1336,7 +1343,7 @@
 								<value>spectre</value>
 							</option>
 							<option>state
-								<value>rootlocus_Af:1_state_Interactive.56</value>
+								<value>rootlocus_Af:1_state_Interactive.76</value>
 							</option>
 							<option>view
 								<value>schematic</value>
@@ -1367,7 +1374,7 @@
 				</tests>
 				<vars>
 					<var>cdb1
-						<value>160f</value>
+						<value>77.36f</value>
 						<dependentTests>
 							<dependentTest enabled="1">Af</dependentTest>
 							<dependentTest enabled="1">LoopGain</dependentTest>
@@ -1376,7 +1383,7 @@
 						</dependentTests>
 					</var>
 					<var>cds1
-						<value>46.01f</value>
+						<value>45.47f</value>
 						<dependentTests>
 							<dependentTest enabled="1">Af</dependentTest>
 							<dependentTest enabled="1">LoopGain</dependentTest>
@@ -1385,7 +1392,7 @@
 						</dependentTests>
 					</var>
 					<var>cgb1
-						<value>160.37f</value>
+						<value>160.82f</value>
 						<dependentTests>
 							<dependentTest enabled="1">Af</dependentTest>
 							<dependentTest enabled="1">LoopGain</dependentTest>
@@ -1394,7 +1401,7 @@
 						</dependentTests>
 					</var>
 					<var>cgd1
-						<value>26.40f</value>
+						<value>26.4f</value>
 						<dependentTests>
 							<dependentTest enabled="1">Af</dependentTest>
 							<dependentTest enabled="1">LoopGain</dependentTest>
@@ -1403,7 +1410,7 @@
 						</dependentTests>
 					</var>
 					<var>cgs1
-						<value>112.78f</value>
+						<value>111.69f</value>
 						<dependentTests>
 							<dependentTest enabled="1">Af</dependentTest>
 							<dependentTest enabled="1">LoopGain</dependentTest>
@@ -1412,7 +1419,7 @@
 						</dependentTests>
 					</var>
 					<var enabled="1">gm1
-						<value>0.227m</value>
+						<value>0.2266m</value>
 						<dependentTests>
 							<dependentTest enabled="0">Af</dependentTest>
 							<dependentTest enabled="0">LoopGain</dependentTest>
@@ -1421,7 +1428,7 @@
 						</dependentTests>
 					</var>
 					<var>rds1
-						<value>23893065.17</value>
+						<value>23885929.34</value>
 						<dependentTests>
 							<dependentTest enabled="1">Af</dependentTest>
 							<dependentTest enabled="1">LoopGain</dependentTest>
@@ -1439,7 +1446,7 @@
 						</dependentTests>
 					</var>
 					<var enabled="0">gm
-						<value>0.227m</value>
+						<value>0.2266m</value>
 						<dependentTests>
 							<dependentTest enabled="1" omitted="0">LoopGain</dependentTest>
 							<dependentTest enabled="1">rootlocus</dependentTest>
@@ -1455,7 +1462,7 @@
 						</dependentTests>
 					</var>
 					<var>cdb2
-						<value>36.3f</value>
+						<value>59.54f</value>
 						<dependentTests>
 							<dependentTest omitted="0">Af</dependentTest>
 							<dependentTest omitted="0">Asymptotic</dependentTest>
@@ -1473,7 +1480,7 @@
 						</dependentTests>
 					</var>
 					<var>cgb2
-						<value>36.3f</value>
+						<value>25.6f</value>
 						<dependentTests>
 							<dependentTest omitted="0">Af</dependentTest>
 							<dependentTest omitted="0">Asymptotic</dependentTest>
@@ -1482,7 +1489,7 @@
 						</dependentTests>
 					</var>
 					<var>cgd2
-						<value>25.6f</value>
+						<value>36.29f</value>
 						<dependentTests>
 							<dependentTest omitted="0">Af</dependentTest>
 							<dependentTest omitted="0">Asymptotic</dependentTest>
@@ -1509,7 +1516,7 @@
 						</dependentTests>
 					</var>
 					<var>rds2
-						<value>200823</value>
+						<value>200823.86</value>
 						<dependentTests>
 							<dependentTest omitted="0">Af</dependentTest>
 							<dependentTest omitted="0">Asymptotic</dependentTest>
@@ -1546,29 +1553,33 @@
 					</plottingoption>
 				</plottingoptions>
 				<jobpolicyname>ADE XL Default</jobpolicyname>
-				<disabledtests></disabledtests>
+				<disabledtests>
+					<test>Asymptotic</test>
+					<test>Af</test>
+					<test>LoopGain</test>
+				</disabledtests>
 				<sortVariableValues>0</sortVariableValues>
 			</checkpoint>
-			<timestamp>Nov 13 09:56:27 2025</timestamp>
-			<uuid>{330b1c39-d8f8-46cf-a08a-0e3b9cebf59b}</uuid>
-			<resultsname>/home/saul/projects/FIL3601/LAB3/Shunt/adexl/results/data/Interactive.56.rdb</resultsname>
-			<simresults>$AXL_SETUPDB_DIR/results/data/Interactive.56.rdb</simresults>
+			<timestamp>Nov 26 11:39:35 2026</timestamp>
+			<uuid>{f854f721-7c9d-49ae-9090-fbf9e71efd46}</uuid>
+			<resultsname>/home/rsb/Desktop/FIL3601/LAB3/Shunt/adexl/results/data/Interactive.76.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/data/Interactive.76.rdb</simresults>
 			<rawdatadelstrategy>SaveAll
 				<simdatasavemode>All</simdatasavemode>
 			</rawdatadelstrategy>
 			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
 			<netlistdelstrategy>SaveAll</netlistdelstrategy>
 			<uselocalpsfdir>false</uselocalpsfdir>
-			<localpsfdir>/tmp/edatools_saul_095627216</localpsfdir>
-			<psfdir>/home/saul/projects/FIL3601/Sim/LAB3/Shunt/adexl/results/data/Interactive.56</psfdir>
-			<simdir>$AXL_PROJECT_DIR/LAB3/Shunt/adexl/results/data/Interactive.56</simdir>
+			<localpsfdir>/tmp/il2242ht26_rsb_rsb_113935354</localpsfdir>
+			<psfdir>/home/rsb/Desktop/FIL3601/Sim/LAB3/Shunt/adexl/results/data/Interactive.76</psfdir>
+			<simdir>$AXL_PROJECT_DIR/LAB3/Shunt/adexl/results/data/Interactive.76</simdir>
 			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
-			<runlog>/home/saul/projects/FIL3601/LAB3/Shunt/adexl/results/data/Interactive.56.log</runlog>
-			<runlogfile>$AXL_SETUPDB_DIR/results/data/Interactive.56.log</runlogfile>
+			<runlog>/home/rsb/Desktop/FIL3601/LAB3/Shunt/adexl/results/data/Interactive.76.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/data/Interactive.76.log</runlogfile>
 			<schematicpoint></schematicpoint>
 			<test>all</test>
 		</historyentry>
-		<historyentry assemblerOrExplorer="adexl" roOrView="view">Interactive.57
+		<historyentry assemblerOrExplorer="adexl" roOrView="view">Interactive.77
 			<checkpoint>
 				<corners>
 					<corner enabled="1">_default</corner>
@@ -1602,7 +1613,7 @@
 								<value>$AXL_SETUPDB_DIR/test_states</value>
 							</option>
 							<option>state
-								<value>Af_none_Interactive.57</value>
+								<value>Af_none_Interactive.77</value>
 							</option>
 						</tooloptions>
 						<origoptions>
@@ -1636,7 +1647,7 @@
 								<value>spectre</value>
 							</option>
 							<option>state
-								<value>Asymptotic_Af:1_state_Interactive.57</value>
+								<value>Asymptotic_Af:1_state_Interactive.77</value>
 							</option>
 							<option>view
 								<value>schematic</value>
@@ -1681,7 +1692,7 @@
 								<value>spectre</value>
 							</option>
 							<option>state
-								<value>LoopGain_Af:1_state_Interactive.57</value>
+								<value>LoopGain_Af:1_state_Interactive.77</value>
 							</option>
 							<option>view
 								<value>schematic</value>
@@ -1733,7 +1744,7 @@
 								<value>spectre</value>
 							</option>
 							<option>state
-								<value>rootlocus_Af:1_state_Interactive.57</value>
+								<value>rootlocus_Af:1_state_Interactive.77</value>
 							</option>
 							<option>view
 								<value>schematic</value>
@@ -1764,7 +1775,7 @@
 				</tests>
 				<vars>
 					<var>cdb1
-						<value>160f</value>
+						<value>77.36f</value>
 						<dependentTests>
 							<dependentTest enabled="1">Af</dependentTest>
 							<dependentTest enabled="1">LoopGain</dependentTest>
@@ -1773,7 +1784,7 @@
 						</dependentTests>
 					</var>
 					<var>cds1
-						<value>46.01f</value>
+						<value>45.47f</value>
 						<dependentTests>
 							<dependentTest enabled="1">Af</dependentTest>
 							<dependentTest enabled="1">LoopGain</dependentTest>
@@ -1782,7 +1793,7 @@
 						</dependentTests>
 					</var>
 					<var>cgb1
-						<value>160.37f</value>
+						<value>160.82f</value>
 						<dependentTests>
 							<dependentTest enabled="1">Af</dependentTest>
 							<dependentTest enabled="1">LoopGain</dependentTest>
@@ -1791,7 +1802,7 @@
 						</dependentTests>
 					</var>
 					<var>cgd1
-						<value>26.40f</value>
+						<value>26.4f</value>
 						<dependentTests>
 							<dependentTest enabled="1">Af</dependentTest>
 							<dependentTest enabled="1">LoopGain</dependentTest>
@@ -1800,7 +1811,7 @@
 						</dependentTests>
 					</var>
 					<var>cgs1
-						<value>112.78f</value>
+						<value>111.69f</value>
 						<dependentTests>
 							<dependentTest enabled="1">Af</dependentTest>
 							<dependentTest enabled="1">LoopGain</dependentTest>
@@ -1809,7 +1820,7 @@
 						</dependentTests>
 					</var>
 					<var enabled="1">gm1
-						<value>0.227m</value>
+						<value>0.2266m</value>
 						<dependentTests>
 							<dependentTest enabled="0">Af</dependentTest>
 							<dependentTest enabled="0">LoopGain</dependentTest>
@@ -1818,7 +1829,7 @@
 						</dependentTests>
 					</var>
 					<var>rds1
-						<value>23893065.17</value>
+						<value>23885929.34</value>
 						<dependentTests>
 							<dependentTest enabled="1">Af</dependentTest>
 							<dependentTest enabled="1">LoopGain</dependentTest>
@@ -1836,7 +1847,7 @@
 						</dependentTests>
 					</var>
 					<var enabled="0">gm
-						<value>0.227m</value>
+						<value>0.2266m</value>
 						<dependentTests>
 							<dependentTest enabled="1" omitted="0">LoopGain</dependentTest>
 							<dependentTest enabled="1">rootlocus</dependentTest>
@@ -1852,7 +1863,7 @@
 						</dependentTests>
 					</var>
 					<var>cdb2
-						<value>36.3f</value>
+						<value>59.54f</value>
 						<dependentTests>
 							<dependentTest omitted="0">Af</dependentTest>
 							<dependentTest omitted="0">Asymptotic</dependentTest>
@@ -1870,7 +1881,7 @@
 						</dependentTests>
 					</var>
 					<var>cgb2
-						<value>36.3f</value>
+						<value>25.6f</value>
 						<dependentTests>
 							<dependentTest omitted="0">Af</dependentTest>
 							<dependentTest omitted="0">Asymptotic</dependentTest>
@@ -1879,7 +1890,7 @@
 						</dependentTests>
 					</var>
 					<var>cgd2
-						<value>25.6f</value>
+						<value>36.29f</value>
 						<dependentTests>
 							<dependentTest omitted="0">Af</dependentTest>
 							<dependentTest omitted="0">Asymptotic</dependentTest>
@@ -1906,7 +1917,7 @@
 						</dependentTests>
 					</var>
 					<var>rds2
-						<value>200823</value>
+						<value>200823.86</value>
 						<dependentTests>
 							<dependentTest omitted="0">Af</dependentTest>
 							<dependentTest omitted="0">Asymptotic</dependentTest>
@@ -1943,29 +1954,33 @@
 					</plottingoption>
 				</plottingoptions>
 				<jobpolicyname>ADE XL Default</jobpolicyname>
-				<disabledtests></disabledtests>
+				<disabledtests>
+					<test>Asymptotic</test>
+					<test>Af</test>
+					<test>LoopGain</test>
+				</disabledtests>
 				<sortVariableValues>0</sortVariableValues>
 			</checkpoint>
-			<timestamp>Nov 13 09:57:16 2025</timestamp>
-			<uuid>{99a8bb1c-69bf-494c-b8d8-ec55693311ca}</uuid>
-			<resultsname>/home/saul/projects/FIL3601/LAB3/Shunt/adexl/results/data/Interactive.57.rdb</resultsname>
-			<simresults>$AXL_SETUPDB_DIR/results/data/Interactive.57.rdb</simresults>
+			<timestamp>Nov 26 11:41:48 2026</timestamp>
+			<uuid>{500d9aa5-da59-4a75-a710-680ae7f96583}</uuid>
+			<resultsname>/home/rsb/Desktop/FIL3601/LAB3/Shunt/adexl/results/data/Interactive.77.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/data/Interactive.77.rdb</simresults>
 			<rawdatadelstrategy>SaveAll
 				<simdatasavemode>All</simdatasavemode>
 			</rawdatadelstrategy>
 			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
 			<netlistdelstrategy>SaveAll</netlistdelstrategy>
 			<uselocalpsfdir>false</uselocalpsfdir>
-			<localpsfdir>/tmp/edatools_saul_095716779</localpsfdir>
-			<psfdir>/home/saul/projects/FIL3601/Sim/LAB3/Shunt/adexl/results/data/Interactive.57</psfdir>
-			<simdir>$AXL_PROJECT_DIR/LAB3/Shunt/adexl/results/data/Interactive.57</simdir>
+			<localpsfdir>/tmp/il2242ht26_rsb_rsb_114149042</localpsfdir>
+			<psfdir>/home/rsb/Desktop/FIL3601/Sim/LAB3/Shunt/adexl/results/data/Interactive.77</psfdir>
+			<simdir>$AXL_PROJECT_DIR/LAB3/Shunt/adexl/results/data/Interactive.77</simdir>
 			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
-			<runlog>/home/saul/projects/FIL3601/LAB3/Shunt/adexl/results/data/Interactive.57.log</runlog>
-			<runlogfile>$AXL_SETUPDB_DIR/results/data/Interactive.57.log</runlogfile>
+			<runlog>/home/rsb/Desktop/FIL3601/LAB3/Shunt/adexl/results/data/Interactive.77.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/data/Interactive.77.log</runlogfile>
 			<schematicpoint></schematicpoint>
 			<test>all</test>
 		</historyentry>
-		<historyentry assemblerOrExplorer="adexl" roOrView="view">Interactive.58
+		<historyentry assemblerOrExplorer="adexl" roOrView="view">Interactive.78
 			<checkpoint>
 				<corners>
 					<corner enabled="1">_default</corner>
@@ -1999,7 +2014,7 @@
 								<value>$AXL_SETUPDB_DIR/test_states</value>
 							</option>
 							<option>state
-								<value>Af_none_Interactive.58</value>
+								<value>Af_none_Interactive.78</value>
 							</option>
 						</tooloptions>
 						<origoptions>
@@ -2033,7 +2048,7 @@
 								<value>spectre</value>
 							</option>
 							<option>state
-								<value>Asymptotic_Af:1_state_Interactive.58</value>
+								<value>Asymptotic_Af:1_state_Interactive.78</value>
 							</option>
 							<option>view
 								<value>schematic</value>
@@ -2078,7 +2093,7 @@
 								<value>spectre</value>
 							</option>
 							<option>state
-								<value>LoopGain_Af:1_state_Interactive.58</value>
+								<value>LoopGain_Af:1_state_Interactive.78</value>
 							</option>
 							<option>view
 								<value>schematic</value>
@@ -2130,7 +2145,7 @@
 								<value>spectre</value>
 							</option>
 							<option>state
-								<value>rootlocus_Af:1_state_Interactive.58</value>
+								<value>rootlocus_Af:1_state_Interactive.78</value>
 							</option>
 							<option>view
 								<value>schematic</value>
@@ -2161,7 +2176,7 @@
 				</tests>
 				<vars>
 					<var>cdb1
-						<value>160f</value>
+						<value>77.36f</value>
 						<dependentTests>
 							<dependentTest enabled="1">Af</dependentTest>
 							<dependentTest enabled="1">LoopGain</dependentTest>
@@ -2170,7 +2185,7 @@
 						</dependentTests>
 					</var>
 					<var>cds1
-						<value>46.01f</value>
+						<value>45.47f</value>
 						<dependentTests>
 							<dependentTest enabled="1">Af</dependentTest>
 							<dependentTest enabled="1">LoopGain</dependentTest>
@@ -2179,7 +2194,7 @@
 						</dependentTests>
 					</var>
 					<var>cgb1
-						<value>160.37f</value>
+						<value>160.82f</value>
 						<dependentTests>
 							<dependentTest enabled="1">Af</dependentTest>
 							<dependentTest enabled="1">LoopGain</dependentTest>
@@ -2188,7 +2203,7 @@
 						</dependentTests>
 					</var>
 					<var>cgd1
-						<value>26.40f</value>
+						<value>26.4f</value>
 						<dependentTests>
 							<dependentTest enabled="1">Af</dependentTest>
 							<dependentTest enabled="1">LoopGain</dependentTest>
@@ -2197,7 +2212,7 @@
 						</dependentTests>
 					</var>
 					<var>cgs1
-						<value>112.78f</value>
+						<value>111.69f</value>
 						<dependentTests>
 							<dependentTest enabled="1">Af</dependentTest>
 							<dependentTest enabled="1">LoopGain</dependentTest>
@@ -2206,7 +2221,7 @@
 						</dependentTests>
 					</var>
 					<var enabled="1">gm1
-						<value>0.227m</value>
+						<value>0.2266m</value>
 						<dependentTests>
 							<dependentTest enabled="0">Af</dependentTest>
 							<dependentTest enabled="0">LoopGain</dependentTest>
@@ -2215,7 +2230,7 @@
 						</dependentTests>
 					</var>
 					<var>rds1
-						<value>23893065.17</value>
+						<value>23885929.34</value>
 						<dependentTests>
 							<dependentTest enabled="1">Af</dependentTest>
 							<dependentTest enabled="1">LoopGain</dependentTest>
@@ -2233,7 +2248,7 @@
 						</dependentTests>
 					</var>
 					<var enabled="0">gm
-						<value>0.227m</value>
+						<value>0.2266m</value>
 						<dependentTests>
 							<dependentTest enabled="1" omitted="0">LoopGain</dependentTest>
 							<dependentTest enabled="1">rootlocus</dependentTest>
@@ -2249,7 +2264,7 @@
 						</dependentTests>
 					</var>
 					<var>cdb2
-						<value>36.3f</value>
+						<value>59.54f</value>
 						<dependentTests>
 							<dependentTest omitted="0">Af</dependentTest>
 							<dependentTest omitted="0">Asymptotic</dependentTest>
@@ -2267,7 +2282,7 @@
 						</dependentTests>
 					</var>
 					<var>cgb2
-						<value>36.3f</value>
+						<value>25.6f</value>
 						<dependentTests>
 							<dependentTest omitted="0">Af</dependentTest>
 							<dependentTest omitted="0">Asymptotic</dependentTest>
@@ -2276,7 +2291,7 @@
 						</dependentTests>
 					</var>
 					<var>cgd2
-						<value>25.6f</value>
+						<value>36.29f</value>
 						<dependentTests>
 							<dependentTest omitted="0">Af</dependentTest>
 							<dependentTest omitted="0">Asymptotic</dependentTest>
@@ -2303,7 +2318,7 @@
 						</dependentTests>
 					</var>
 					<var>rds2
-						<value>200823</value>
+						<value>200823.86</value>
 						<dependentTests>
 							<dependentTest omitted="0">Af</dependentTest>
 							<dependentTest omitted="0">Asymptotic</dependentTest>
@@ -2340,29 +2355,33 @@
 					</plottingoption>
 				</plottingoptions>
 				<jobpolicyname>ADE XL Default</jobpolicyname>
-				<disabledtests></disabledtests>
+				<disabledtests>
+					<test>Asymptotic</test>
+					<test>Af</test>
+					<test>LoopGain</test>
+				</disabledtests>
 				<sortVariableValues>0</sortVariableValues>
 			</checkpoint>
-			<timestamp>Nov 13 09:58:03 2025</timestamp>
-			<uuid>{85409563-25cb-49e5-b798-ad35defab875}</uuid>
-			<resultsname>/home/saul/projects/FIL3601/LAB3/Shunt/adexl/results/data/Interactive.58.rdb</resultsname>
-			<simresults>$AXL_SETUPDB_DIR/results/data/Interactive.58.rdb</simresults>
+			<timestamp>Nov 26 11:42:46 2026</timestamp>
+			<uuid>{d3d0da61-4a7b-48fe-a539-b18d4e27d2d4}</uuid>
+			<resultsname>/home/rsb/Desktop/FIL3601/LAB3/Shunt/adexl/results/data/Interactive.78.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/data/Interactive.78.rdb</simresults>
 			<rawdatadelstrategy>SaveAll
 				<simdatasavemode>All</simdatasavemode>
 			</rawdatadelstrategy>
 			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
 			<netlistdelstrategy>SaveAll</netlistdelstrategy>
 			<uselocalpsfdir>false</uselocalpsfdir>
-			<localpsfdir>/tmp/edatools_saul_095803565</localpsfdir>
-			<psfdir>/home/saul/projects/FIL3601/Sim/LAB3/Shunt/adexl/results/data/Interactive.58</psfdir>
-			<simdir>$AXL_PROJECT_DIR/LAB3/Shunt/adexl/results/data/Interactive.58</simdir>
+			<localpsfdir>/tmp/il2242ht26_rsb_rsb_114246332</localpsfdir>
+			<psfdir>/home/rsb/Desktop/FIL3601/Sim/LAB3/Shunt/adexl/results/data/Interactive.78</psfdir>
+			<simdir>$AXL_PROJECT_DIR/LAB3/Shunt/adexl/results/data/Interactive.78</simdir>
 			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
-			<runlog>/home/saul/projects/FIL3601/LAB3/Shunt/adexl/results/data/Interactive.58.log</runlog>
-			<runlogfile>$AXL_SETUPDB_DIR/results/data/Interactive.58.log</runlogfile>
+			<runlog>/home/rsb/Desktop/FIL3601/LAB3/Shunt/adexl/results/data/Interactive.78.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/data/Interactive.78.log</runlogfile>
 			<schematicpoint></schematicpoint>
 			<test>all</test>
 		</historyentry>
-		<historyentry assemblerOrExplorer="adexl" roOrView="view">Interactive.59
+		<historyentry assemblerOrExplorer="adexl" roOrView="view">Interactive.79
 			<checkpoint>
 				<corners>
 					<corner enabled="1">_default</corner>
@@ -2396,7 +2415,7 @@
 								<value>$AXL_SETUPDB_DIR/test_states</value>
 							</option>
 							<option>state
-								<value>Af_none_Interactive.59</value>
+								<value>Af_none_Interactive.79</value>
 							</option>
 						</tooloptions>
 						<origoptions>
@@ -2430,7 +2449,7 @@
 								<value>spectre</value>
 							</option>
 							<option>state
-								<value>Asymptotic_Af:1_state_Interactive.59</value>
+								<value>Asymptotic_Af:1_state_Interactive.79</value>
 							</option>
 							<option>view
 								<value>schematic</value>
@@ -2475,7 +2494,7 @@
 								<value>spectre</value>
 							</option>
 							<option>state
-								<value>LoopGain_Af:1_state_Interactive.59</value>
+								<value>LoopGain_Af:1_state_Interactive.79</value>
 							</option>
 							<option>view
 								<value>schematic</value>
@@ -2527,7 +2546,7 @@
 								<value>spectre</value>
 							</option>
 							<option>state
-								<value>rootlocus_Af:1_state_Interactive.59</value>
+								<value>rootlocus_Af:1_state_Interactive.79</value>
 							</option>
 							<option>view
 								<value>schematic</value>
@@ -2558,7 +2577,7 @@
 				</tests>
 				<vars>
 					<var>cdb1
-						<value>160f</value>
+						<value>77.36f</value>
 						<dependentTests>
 							<dependentTest enabled="1">Af</dependentTest>
 							<dependentTest enabled="1">LoopGain</dependentTest>
@@ -2567,7 +2586,7 @@
 						</dependentTests>
 					</var>
 					<var>cds1
-						<value>46.01f</value>
+						<value>45.47f</value>
 						<dependentTests>
 							<dependentTest enabled="1">Af</dependentTest>
 							<dependentTest enabled="1">LoopGain</dependentTest>
@@ -2576,7 +2595,7 @@
 						</dependentTests>
 					</var>
 					<var>cgb1
-						<value>160.37f</value>
+						<value>160.82f</value>
 						<dependentTests>
 							<dependentTest enabled="1">Af</dependentTest>
 							<dependentTest enabled="1">LoopGain</dependentTest>
@@ -2585,7 +2604,7 @@
 						</dependentTests>
 					</var>
 					<var>cgd1
-						<value>26.40f</value>
+						<value>26.4f</value>
 						<dependentTests>
 							<dependentTest enabled="1">Af</dependentTest>
 							<dependentTest enabled="1">LoopGain</dependentTest>
@@ -2594,7 +2613,7 @@
 						</dependentTests>
 					</var>
 					<var>cgs1
-						<value>112.78f</value>
+						<value>111.69f</value>
 						<dependentTests>
 							<dependentTest enabled="1">Af</dependentTest>
 							<dependentTest enabled="1">LoopGain</dependentTest>
@@ -2603,7 +2622,7 @@
 						</dependentTests>
 					</var>
 					<var enabled="1">gm1
-						<value>0.227m</value>
+						<value>0.2266m</value>
 						<dependentTests>
 							<dependentTest enabled="0">Af</dependentTest>
 							<dependentTest enabled="0">LoopGain</dependentTest>
@@ -2612,7 +2631,7 @@
 						</dependentTests>
 					</var>
 					<var>rds1
-						<value>23893065.17</value>
+						<value>23885929.34</value>
 						<dependentTests>
 							<dependentTest enabled="1">Af</dependentTest>
 							<dependentTest enabled="1">LoopGain</dependentTest>
@@ -2630,7 +2649,7 @@
 						</dependentTests>
 					</var>
 					<var enabled="0">gm
-						<value>0.227m</value>
+						<value>0.2266m</value>
 						<dependentTests>
 							<dependentTest enabled="1" omitted="0">LoopGain</dependentTest>
 							<dependentTest enabled="1">rootlocus</dependentTest>
@@ -2646,7 +2665,7 @@
 						</dependentTests>
 					</var>
 					<var>cdb2
-						<value>36.3f</value>
+						<value>59.54f</value>
 						<dependentTests>
 							<dependentTest omitted="0">Af</dependentTest>
 							<dependentTest omitted="0">Asymptotic</dependentTest>
@@ -2664,7 +2683,7 @@
 						</dependentTests>
 					</var>
 					<var>cgb2
-						<value>36.3f</value>
+						<value>25.6f</value>
 						<dependentTests>
 							<dependentTest omitted="0">Af</dependentTest>
 							<dependentTest omitted="0">Asymptotic</dependentTest>
@@ -2673,7 +2692,7 @@
 						</dependentTests>
 					</var>
 					<var>cgd2
-						<value>25.6f</value>
+						<value>36.29f</value>
 						<dependentTests>
 							<dependentTest omitted="0">Af</dependentTest>
 							<dependentTest omitted="0">Asymptotic</dependentTest>
@@ -2700,7 +2719,7 @@
 						</dependentTests>
 					</var>
 					<var>rds2
-						<value>200823</value>
+						<value>200823.86</value>
 						<dependentTests>
 							<dependentTest omitted="0">Af</dependentTest>
 							<dependentTest omitted="0">Asymptotic</dependentTest>
@@ -2737,29 +2756,33 @@
 					</plottingoption>
 				</plottingoptions>
 				<jobpolicyname>ADE XL Default</jobpolicyname>
-				<disabledtests></disabledtests>
+				<disabledtests>
+					<test>Asymptotic</test>
+					<test>Af</test>
+					<test>LoopGain</test>
+				</disabledtests>
 				<sortVariableValues>0</sortVariableValues>
 			</checkpoint>
-			<timestamp>Nov 21 05:54:20 2025</timestamp>
-			<uuid>{62df8948-0179-49df-ad71-081a82f979ff}</uuid>
-			<resultsname>/home/saul/projects/FIL3601/LAB3/Shunt/adexl/results/data/Interactive.59.rdb</resultsname>
-			<simresults>$AXL_SETUPDB_DIR/results/data/Interactive.59.rdb</simresults>
+			<timestamp>Nov 26 11:43:25 2026</timestamp>
+			<uuid>{1a5df103-73cd-4207-9ce1-eca603b79428}</uuid>
+			<resultsname>/home/rsb/Desktop/FIL3601/LAB3/Shunt/adexl/results/data/Interactive.79.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/data/Interactive.79.rdb</simresults>
 			<rawdatadelstrategy>SaveAll
 				<simdatasavemode>All</simdatasavemode>
 			</rawdatadelstrategy>
 			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
 			<netlistdelstrategy>SaveAll</netlistdelstrategy>
 			<uselocalpsfdir>false</uselocalpsfdir>
-			<localpsfdir>/tmp/edatools_saul_055420401</localpsfdir>
-			<psfdir>/home/saul/projects/FIL3601/Sim/LAB3/Shunt/adexl/results/data/Interactive.59</psfdir>
-			<simdir>$AXL_PROJECT_DIR/LAB3/Shunt/adexl/results/data/Interactive.59</simdir>
+			<localpsfdir>/tmp/il2242ht26_rsb_rsb_114325242</localpsfdir>
+			<psfdir>/home/rsb/Desktop/FIL3601/Sim/LAB3/Shunt/adexl/results/data/Interactive.79</psfdir>
+			<simdir>$AXL_PROJECT_DIR/LAB3/Shunt/adexl/results/data/Interactive.79</simdir>
 			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
-			<runlog>/home/saul/projects/FIL3601/LAB3/Shunt/adexl/results/data/Interactive.59.log</runlog>
-			<runlogfile>$AXL_SETUPDB_DIR/results/data/Interactive.59.log</runlogfile>
+			<runlog>/home/rsb/Desktop/FIL3601/LAB3/Shunt/adexl/results/data/Interactive.79.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/data/Interactive.79.log</runlogfile>
 			<schematicpoint></schematicpoint>
 			<test>all</test>
 		</historyentry>
-		<historyentry assemblerOrExplorer="adexl" roOrView="view">Interactive.60
+		<historyentry assemblerOrExplorer="adexl" roOrView="view">Interactive.80
 			<checkpoint>
 				<corners>
 					<corner enabled="1">_default</corner>
@@ -2793,7 +2816,7 @@
 								<value>$AXL_SETUPDB_DIR/test_states</value>
 							</option>
 							<option>state
-								<value>Af_none_Interactive.60</value>
+								<value>Af_none_Interactive.80</value>
 							</option>
 						</tooloptions>
 						<origoptions>
@@ -2827,7 +2850,7 @@
 								<value>spectre</value>
 							</option>
 							<option>state
-								<value>Asymptotic_Af:1_state_Interactive.60</value>
+								<value>Asymptotic_Af:1_state_Interactive.80</value>
 							</option>
 							<option>view
 								<value>schematic</value>
@@ -2872,7 +2895,7 @@
 								<value>spectre</value>
 							</option>
 							<option>state
-								<value>LoopGain_Af:1_state_Interactive.60</value>
+								<value>LoopGain_Af:1_state_Interactive.80</value>
 							</option>
 							<option>view
 								<value>schematic</value>
@@ -2924,7 +2947,7 @@
 								<value>spectre</value>
 							</option>
 							<option>state
-								<value>rootlocus_Af:1_state_Interactive.60</value>
+								<value>rootlocus_Af:1_state_Interactive.80</value>
 							</option>
 							<option>view
 								<value>schematic</value>
@@ -2955,7 +2978,7 @@
 				</tests>
 				<vars>
 					<var>cdb1
-						<value>160f</value>
+						<value>77.36f</value>
 						<dependentTests>
 							<dependentTest enabled="1">Af</dependentTest>
 							<dependentTest enabled="1">LoopGain</dependentTest>
@@ -2964,7 +2987,7 @@
 						</dependentTests>
 					</var>
 					<var>cds1
-						<value>46.01f</value>
+						<value>45.47f</value>
 						<dependentTests>
 							<dependentTest enabled="1">Af</dependentTest>
 							<dependentTest enabled="1">LoopGain</dependentTest>
@@ -2973,7 +2996,7 @@
 						</dependentTests>
 					</var>
 					<var>cgb1
-						<value>160.37f</value>
+						<value>160.82f</value>
 						<dependentTests>
 							<dependentTest enabled="1">Af</dependentTest>
 							<dependentTest enabled="1">LoopGain</dependentTest>
@@ -2982,7 +3005,7 @@
 						</dependentTests>
 					</var>
 					<var>cgd1
-						<value>26.40f</value>
+						<value>26.4f</value>
 						<dependentTests>
 							<dependentTest enabled="1">Af</dependentTest>
 							<dependentTest enabled="1">LoopGain</dependentTest>
@@ -2991,7 +3014,7 @@
 						</dependentTests>
 					</var>
 					<var>cgs1
-						<value>112.78f</value>
+						<value>111.69f</value>
 						<dependentTests>
 							<dependentTest enabled="1">Af</dependentTest>
 							<dependentTest enabled="1">LoopGain</dependentTest>
@@ -3000,7 +3023,7 @@
 						</dependentTests>
 					</var>
 					<var enabled="1">gm1
-						<value>0.227m</value>
+						<value>0.2266m</value>
 						<dependentTests>
 							<dependentTest enabled="0">Af</dependentTest>
 							<dependentTest enabled="0">LoopGain</dependentTest>
@@ -3009,7 +3032,7 @@
 						</dependentTests>
 					</var>
 					<var>rds1
-						<value>23893065.17</value>
+						<value>23885929.34</value>
 						<dependentTests>
 							<dependentTest enabled="1">Af</dependentTest>
 							<dependentTest enabled="1">LoopGain</dependentTest>
@@ -3027,7 +3050,7 @@
 						</dependentTests>
 					</var>
 					<var enabled="0">gm
-						<value>0.227m</value>
+						<value>0.2266m</value>
 						<dependentTests>
 							<dependentTest enabled="1" omitted="0">LoopGain</dependentTest>
 							<dependentTest enabled="1">rootlocus</dependentTest>
@@ -3043,7 +3066,7 @@
 						</dependentTests>
 					</var>
 					<var>cdb2
-						<value>36.3f</value>
+						<value>59.54f</value>
 						<dependentTests>
 							<dependentTest omitted="0">Af</dependentTest>
 							<dependentTest omitted="0">Asymptotic</dependentTest>
@@ -3061,7 +3084,7 @@
 						</dependentTests>
 					</var>
 					<var>cgb2
-						<value>36.3f</value>
+						<value>25.6f</value>
 						<dependentTests>
 							<dependentTest omitted="0">Af</dependentTest>
 							<dependentTest omitted="0">Asymptotic</dependentTest>
@@ -3070,7 +3093,7 @@
 						</dependentTests>
 					</var>
 					<var>cgd2
-						<value>25.6f</value>
+						<value>36.29f</value>
 						<dependentTests>
 							<dependentTest omitted="0">Af</dependentTest>
 							<dependentTest omitted="0">Asymptotic</dependentTest>
@@ -3097,7 +3120,7 @@
 						</dependentTests>
 					</var>
 					<var>rds2
-						<value>200823</value>
+						<value>200823.86</value>
 						<dependentTests>
 							<dependentTest omitted="0">Af</dependentTest>
 							<dependentTest omitted="0">Asymptotic</dependentTest>
@@ -3134,29 +3157,33 @@
 					</plottingoption>
 				</plottingoptions>
 				<jobpolicyname>ADE XL Default</jobpolicyname>
-				<disabledtests></disabledtests>
+				<disabledtests>
+					<test>Asymptotic</test>
+					<test>Af</test>
+					<test>LoopGain</test>
+				</disabledtests>
 				<sortVariableValues>0</sortVariableValues>
 			</checkpoint>
-			<timestamp>Nov 21 05:56:06 2025</timestamp>
-			<uuid>{e34ba715-e83f-40d1-9177-76544cbc7814}</uuid>
-			<resultsname>/home/saul/projects/FIL3601/LAB3/Shunt/adexl/results/data/Interactive.60.rdb</resultsname>
-			<simresults>$AXL_SETUPDB_DIR/results/data/Interactive.60.rdb</simresults>
+			<timestamp>Nov 26 11:43:54 2026</timestamp>
+			<uuid>{eb7a0638-f391-4ca4-9f86-400f96420e37}</uuid>
+			<resultsname>/home/rsb/Desktop/FIL3601/LAB3/Shunt/adexl/results/data/Interactive.80.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/data/Interactive.80.rdb</simresults>
 			<rawdatadelstrategy>SaveAll
 				<simdatasavemode>All</simdatasavemode>
 			</rawdatadelstrategy>
 			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
 			<netlistdelstrategy>SaveAll</netlistdelstrategy>
 			<uselocalpsfdir>false</uselocalpsfdir>
-			<localpsfdir>/tmp/edatools_saul_055606730</localpsfdir>
-			<psfdir>/home/saul/projects/FIL3601/Sim/LAB3/Shunt/adexl/results/data/Interactive.60</psfdir>
-			<simdir>$AXL_PROJECT_DIR/LAB3/Shunt/adexl/results/data/Interactive.60</simdir>
+			<localpsfdir>/tmp/il2242ht26_rsb_rsb_114354795</localpsfdir>
+			<psfdir>/home/rsb/Desktop/FIL3601/Sim/LAB3/Shunt/adexl/results/data/Interactive.80</psfdir>
+			<simdir>$AXL_PROJECT_DIR/LAB3/Shunt/adexl/results/data/Interactive.80</simdir>
 			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
-			<runlog>/home/saul/projects/FIL3601/LAB3/Shunt/adexl/results/data/Interactive.60.log</runlog>
-			<runlogfile>$AXL_SETUPDB_DIR/results/data/Interactive.60.log</runlogfile>
+			<runlog>/home/rsb/Desktop/FIL3601/LAB3/Shunt/adexl/results/data/Interactive.80.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/data/Interactive.80.log</runlogfile>
 			<schematicpoint></schematicpoint>
 			<test>all</test>
 		</historyentry>
-		<historyentry assemblerOrExplorer="adexl" roOrView="view">Interactive.61
+		<historyentry assemblerOrExplorer="adexl" roOrView="view">Interactive.81
 			<checkpoint>
 				<corners>
 					<corner enabled="1">_default</corner>
@@ -3190,7 +3217,7 @@
 								<value>$AXL_SETUPDB_DIR/test_states</value>
 							</option>
 							<option>state
-								<value>Af_none_Interactive.61</value>
+								<value>Af_none_Interactive.81</value>
 							</option>
 						</tooloptions>
 						<origoptions>
@@ -3224,7 +3251,7 @@
 								<value>spectre</value>
 							</option>
 							<option>state
-								<value>Asymptotic_Af:1_state_Interactive.61</value>
+								<value>Asymptotic_Af:1_state_Interactive.81</value>
 							</option>
 							<option>view
 								<value>schematic</value>
@@ -3269,7 +3296,7 @@
 								<value>spectre</value>
 							</option>
 							<option>state
-								<value>LoopGain_Af:1_state_Interactive.61</value>
+								<value>LoopGain_Af:1_state_Interactive.81</value>
 							</option>
 							<option>view
 								<value>schematic</value>
@@ -3321,7 +3348,7 @@
 								<value>spectre</value>
 							</option>
 							<option>state
-								<value>rootlocus_Af:1_state_Interactive.61</value>
+								<value>rootlocus_Af:1_state_Interactive.81</value>
 							</option>
 							<option>view
 								<value>schematic</value>
@@ -3352,7 +3379,7 @@
 				</tests>
 				<vars>
 					<var>cdb1
-						<value>160f</value>
+						<value>77.36f</value>
 						<dependentTests>
 							<dependentTest enabled="1">Af</dependentTest>
 							<dependentTest enabled="1">LoopGain</dependentTest>
@@ -3361,7 +3388,7 @@
 						</dependentTests>
 					</var>
 					<var>cds1
-						<value>46.01f</value>
+						<value>45.47f</value>
 						<dependentTests>
 							<dependentTest enabled="1">Af</dependentTest>
 							<dependentTest enabled="1">LoopGain</dependentTest>
@@ -3370,7 +3397,7 @@
 						</dependentTests>
 					</var>
 					<var>cgb1
-						<value>160.37f</value>
+						<value>160.82f</value>
 						<dependentTests>
 							<dependentTest enabled="1">Af</dependentTest>
 							<dependentTest enabled="1">LoopGain</dependentTest>
@@ -3379,7 +3406,7 @@
 						</dependentTests>
 					</var>
 					<var>cgd1
-						<value>26.40f</value>
+						<value>26.4f</value>
 						<dependentTests>
 							<dependentTest enabled="1">Af</dependentTest>
 							<dependentTest enabled="1">LoopGain</dependentTest>
@@ -3388,7 +3415,7 @@
 						</dependentTests>
 					</var>
 					<var>cgs1
-						<value>112.78f</value>
+						<value>111.69f</value>
 						<dependentTests>
 							<dependentTest enabled="1">Af</dependentTest>
 							<dependentTest enabled="1">LoopGain</dependentTest>
@@ -3397,7 +3424,7 @@
 						</dependentTests>
 					</var>
 					<var enabled="1">gm1
-						<value>0.227m</value>
+						<value>0.2266m</value>
 						<dependentTests>
 							<dependentTest enabled="0">Af</dependentTest>
 							<dependentTest enabled="0">LoopGain</dependentTest>
@@ -3406,7 +3433,7 @@
 						</dependentTests>
 					</var>
 					<var>rds1
-						<value>23893065.17</value>
+						<value>23885929.34</value>
 						<dependentTests>
 							<dependentTest enabled="1">Af</dependentTest>
 							<dependentTest enabled="1">LoopGain</dependentTest>
@@ -3424,7 +3451,7 @@
 						</dependentTests>
 					</var>
 					<var enabled="0">gm
-						<value>0.227m</value>
+						<value>0.2266m</value>
 						<dependentTests>
 							<dependentTest enabled="1" omitted="0">LoopGain</dependentTest>
 							<dependentTest enabled="1">rootlocus</dependentTest>
@@ -3440,7 +3467,7 @@
 						</dependentTests>
 					</var>
 					<var>cdb2
-						<value>36.3f</value>
+						<value>59.54f</value>
 						<dependentTests>
 							<dependentTest omitted="0">Af</dependentTest>
 							<dependentTest omitted="0">Asymptotic</dependentTest>
@@ -3458,7 +3485,7 @@
 						</dependentTests>
 					</var>
 					<var>cgb2
-						<value>36.3f</value>
+						<value>25.6f</value>
 						<dependentTests>
 							<dependentTest omitted="0">Af</dependentTest>
 							<dependentTest omitted="0">Asymptotic</dependentTest>
@@ -3467,7 +3494,7 @@
 						</dependentTests>
 					</var>
 					<var>cgd2
-						<value>25.6f</value>
+						<value>36.29f</value>
 						<dependentTests>
 							<dependentTest omitted="0">Af</dependentTest>
 							<dependentTest omitted="0">Asymptotic</dependentTest>
@@ -3494,7 +3521,7 @@
 						</dependentTests>
 					</var>
 					<var>rds2
-						<value>200823</value>
+						<value>200823.86</value>
 						<dependentTests>
 							<dependentTest omitted="0">Af</dependentTest>
 							<dependentTest omitted="0">Asymptotic</dependentTest>
@@ -3531,29 +3558,33 @@
 					</plottingoption>
 				</plottingoptions>
 				<jobpolicyname>ADE XL Default</jobpolicyname>
-				<disabledtests></disabledtests>
+				<disabledtests>
+					<test>Asymptotic</test>
+					<test>Af</test>
+					<test>LoopGain</test>
+				</disabledtests>
 				<sortVariableValues>0</sortVariableValues>
 			</checkpoint>
-			<timestamp>Nov 21 05:58:11 2025</timestamp>
-			<uuid>{d84c05d0-766c-4e88-8639-7e36816c4e2d}</uuid>
-			<resultsname>/home/saul/projects/FIL3601/LAB3/Shunt/adexl/results/data/Interactive.61.rdb</resultsname>
-			<simresults>$AXL_SETUPDB_DIR/results/data/Interactive.61.rdb</simresults>
+			<timestamp>Nov 26 11:46:44 2026</timestamp>
+			<uuid>{02baf1bf-2327-4831-b33a-2861ed17ac7e}</uuid>
+			<resultsname>/home/rsb/Desktop/FIL3601/LAB3/Shunt/adexl/results/data/Interactive.81.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/data/Interactive.81.rdb</simresults>
 			<rawdatadelstrategy>SaveAll
 				<simdatasavemode>All</simdatasavemode>
 			</rawdatadelstrategy>
 			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
 			<netlistdelstrategy>SaveAll</netlistdelstrategy>
 			<uselocalpsfdir>false</uselocalpsfdir>
-			<localpsfdir>/tmp/edatools_saul_055811764</localpsfdir>
-			<psfdir>/home/saul/projects/FIL3601/Sim/LAB3/Shunt/adexl/results/data/Interactive.61</psfdir>
-			<simdir>$AXL_PROJECT_DIR/LAB3/Shunt/adexl/results/data/Interactive.61</simdir>
+			<localpsfdir>/tmp/il2242ht26_rsb_rsb_114644531</localpsfdir>
+			<psfdir>/home/rsb/Desktop/FIL3601/Sim/LAB3/Shunt/adexl/results/data/Interactive.81</psfdir>
+			<simdir>$AXL_PROJECT_DIR/LAB3/Shunt/adexl/results/data/Interactive.81</simdir>
 			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
-			<runlog>/home/saul/projects/FIL3601/LAB3/Shunt/adexl/results/data/Interactive.61.log</runlog>
-			<runlogfile>$AXL_SETUPDB_DIR/results/data/Interactive.61.log</runlogfile>
+			<runlog>/home/rsb/Desktop/FIL3601/LAB3/Shunt/adexl/results/data/Interactive.81.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/data/Interactive.81.log</runlogfile>
 			<schematicpoint></schematicpoint>
 			<test>all</test>
 		</historyentry>
-		<historyentry assemblerOrExplorer="adexl" roOrView="view">Interactive.62
+		<historyentry assemblerOrExplorer="adexl" roOrView="view">Interactive.82
 			<checkpoint>
 				<corners>
 					<corner enabled="1">_default</corner>
@@ -3587,7 +3618,7 @@
 								<value>$AXL_SETUPDB_DIR/test_states</value>
 							</option>
 							<option>state
-								<value>Af_none_Interactive.62</value>
+								<value>Af_none_Interactive.82</value>
 							</option>
 						</tooloptions>
 						<origoptions>
@@ -3621,7 +3652,7 @@
 								<value>spectre</value>
 							</option>
 							<option>state
-								<value>Asymptotic_Af:1_state_Interactive.62</value>
+								<value>Asymptotic_Af:1_state_Interactive.82</value>
 							</option>
 							<option>view
 								<value>schematic</value>
@@ -3666,7 +3697,7 @@
 								<value>spectre</value>
 							</option>
 							<option>state
-								<value>LoopGain_Af:1_state_Interactive.62</value>
+								<value>LoopGain_Af:1_state_Interactive.82</value>
 							</option>
 							<option>view
 								<value>schematic</value>
@@ -3718,7 +3749,7 @@
 								<value>spectre</value>
 							</option>
 							<option>state
-								<value>rootlocus_Af:1_state_Interactive.62</value>
+								<value>rootlocus_Af:1_state_Interactive.82</value>
 							</option>
 							<option>view
 								<value>schematic</value>
@@ -3749,7 +3780,7 @@
 				</tests>
 				<vars>
 					<var>cdb1
-						<value>160f</value>
+						<value>77.36f</value>
 						<dependentTests>
 							<dependentTest enabled="1">Af</dependentTest>
 							<dependentTest enabled="1">LoopGain</dependentTest>
@@ -3758,7 +3789,7 @@
 						</dependentTests>
 					</var>
 					<var>cds1
-						<value>46.01f</value>
+						<value>45.47f</value>
 						<dependentTests>
 							<dependentTest enabled="1">Af</dependentTest>
 							<dependentTest enabled="1">LoopGain</dependentTest>
@@ -3767,7 +3798,7 @@
 						</dependentTests>
 					</var>
 					<var>cgb1
-						<value>160.37f</value>
+						<value>160.82f</value>
 						<dependentTests>
 							<dependentTest enabled="1">Af</dependentTest>
 							<dependentTest enabled="1">LoopGain</dependentTest>
@@ -3776,7 +3807,7 @@
 						</dependentTests>
 					</var>
 					<var>cgd1
-						<value>26.40f</value>
+						<value>26.4f</value>
 						<dependentTests>
 							<dependentTest enabled="1">Af</dependentTest>
 							<dependentTest enabled="1">LoopGain</dependentTest>
@@ -3785,7 +3816,7 @@
 						</dependentTests>
 					</var>
 					<var>cgs1
-						<value>112.78f</value>
+						<value>111.69f</value>
 						<dependentTests>
 							<dependentTest enabled="1">Af</dependentTest>
 							<dependentTest enabled="1">LoopGain</dependentTest>
@@ -3794,7 +3825,7 @@
 						</dependentTests>
 					</var>
 					<var enabled="1">gm1
-						<value>0.227m</value>
+						<value>0.2266m</value>
 						<dependentTests>
 							<dependentTest enabled="0">Af</dependentTest>
 							<dependentTest enabled="0">LoopGain</dependentTest>
@@ -3803,7 +3834,7 @@
 						</dependentTests>
 					</var>
 					<var>rds1
-						<value>23893065.17</value>
+						<value>23885929.34</value>
 						<dependentTests>
 							<dependentTest enabled="1">Af</dependentTest>
 							<dependentTest enabled="1">LoopGain</dependentTest>
@@ -3821,7 +3852,7 @@
 						</dependentTests>
 					</var>
 					<var enabled="0">gm
-						<value>0.227m</value>
+						<value>0.2266m</value>
 						<dependentTests>
 							<dependentTest enabled="1" omitted="0">LoopGain</dependentTest>
 							<dependentTest enabled="1">rootlocus</dependentTest>
@@ -3837,7 +3868,7 @@
 						</dependentTests>
 					</var>
 					<var>cdb2
-						<value>36.3f</value>
+						<value>59.54f</value>
 						<dependentTests>
 							<dependentTest omitted="0">Af</dependentTest>
 							<dependentTest omitted="0">Asymptotic</dependentTest>
@@ -3855,7 +3886,7 @@
 						</dependentTests>
 					</var>
 					<var>cgb2
-						<value>36.3f</value>
+						<value>25.6f</value>
 						<dependentTests>
 							<dependentTest omitted="0">Af</dependentTest>
 							<dependentTest omitted="0">Asymptotic</dependentTest>
@@ -3864,7 +3895,7 @@
 						</dependentTests>
 					</var>
 					<var>cgd2
-						<value>25.6f</value>
+						<value>36.29f</value>
 						<dependentTests>
 							<dependentTest omitted="0">Af</dependentTest>
 							<dependentTest omitted="0">Asymptotic</dependentTest>
@@ -3891,7 +3922,7 @@
 						</dependentTests>
 					</var>
 					<var>rds2
-						<value>200823</value>
+						<value>200823.86</value>
 						<dependentTests>
 							<dependentTest omitted="0">Af</dependentTest>
 							<dependentTest omitted="0">Asymptotic</dependentTest>
@@ -3928,29 +3959,33 @@
 					</plottingoption>
 				</plottingoptions>
 				<jobpolicyname>ADE XL Default</jobpolicyname>
-				<disabledtests></disabledtests>
+				<disabledtests>
+					<test>Asymptotic</test>
+					<test>Af</test>
+					<test>LoopGain</test>
+				</disabledtests>
 				<sortVariableValues>0</sortVariableValues>
 			</checkpoint>
-			<timestamp>Nov 21 05:59:25 2025</timestamp>
-			<uuid>{23fef5fc-3bd0-45fb-a6d5-82ff93472253}</uuid>
-			<resultsname>/home/saul/projects/FIL3601/LAB3/Shunt/adexl/results/data/Interactive.62.rdb</resultsname>
-			<simresults>$AXL_SETUPDB_DIR/results/data/Interactive.62.rdb</simresults>
+			<timestamp>Nov 26 11:47:47 2026</timestamp>
+			<uuid>{1542d1f3-e76a-484e-a177-cf0b762c3b72}</uuid>
+			<resultsname>/home/rsb/Desktop/FIL3601/LAB3/Shunt/adexl/results/data/Interactive.82.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/data/Interactive.82.rdb</simresults>
 			<rawdatadelstrategy>SaveAll
 				<simdatasavemode>All</simdatasavemode>
 			</rawdatadelstrategy>
 			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
 			<netlistdelstrategy>SaveAll</netlistdelstrategy>
 			<uselocalpsfdir>false</uselocalpsfdir>
-			<localpsfdir>/tmp/edatools_saul_055925550</localpsfdir>
-			<psfdir>/home/saul/projects/FIL3601/Sim/LAB3/Shunt/adexl/results/data/Interactive.62</psfdir>
-			<simdir>$AXL_PROJECT_DIR/LAB3/Shunt/adexl/results/data/Interactive.62</simdir>
+			<localpsfdir>/tmp/il2242ht26_rsb_rsb_114747985</localpsfdir>
+			<psfdir>/home/rsb/Desktop/FIL3601/Sim/LAB3/Shunt/adexl/results/data/Interactive.82</psfdir>
+			<simdir>$AXL_PROJECT_DIR/LAB3/Shunt/adexl/results/data/Interactive.82</simdir>
 			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
-			<runlog>/home/saul/projects/FIL3601/LAB3/Shunt/adexl/results/data/Interactive.62.log</runlog>
-			<runlogfile>$AXL_SETUPDB_DIR/results/data/Interactive.62.log</runlogfile>
+			<runlog>/home/rsb/Desktop/FIL3601/LAB3/Shunt/adexl/results/data/Interactive.82.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/data/Interactive.82.log</runlogfile>
 			<schematicpoint></schematicpoint>
 			<test>all</test>
 		</historyentry>
-		<historyentry assemblerOrExplorer="adexl" roOrView="view">Interactive.63
+		<historyentry assemblerOrExplorer="adexl" roOrView="view">Interactive.83
 			<checkpoint>
 				<corners>
 					<corner enabled="1">_default</corner>
@@ -3984,7 +4019,7 @@
 								<value>$AXL_SETUPDB_DIR/test_states</value>
 							</option>
 							<option>state
-								<value>Af_none_Interactive.63</value>
+								<value>Af_none_Interactive.83</value>
 							</option>
 						</tooloptions>
 						<origoptions>
@@ -4018,7 +4053,7 @@
 								<value>spectre</value>
 							</option>
 							<option>state
-								<value>Asymptotic_Af:1_state_Interactive.63</value>
+								<value>Asymptotic_Af:1_state_Interactive.83</value>
 							</option>
 							<option>view
 								<value>schematic</value>
@@ -4063,7 +4098,7 @@
 								<value>spectre</value>
 							</option>
 							<option>state
-								<value>LoopGain_Af:1_state_Interactive.63</value>
+								<value>LoopGain_Af:1_state_Interactive.83</value>
 							</option>
 							<option>view
 								<value>schematic</value>
@@ -4115,7 +4150,7 @@
 								<value>spectre</value>
 							</option>
 							<option>state
-								<value>rootlocus_Af:1_state_Interactive.63</value>
+								<value>rootlocus_Af:1_state_Interactive.83</value>
 							</option>
 							<option>view
 								<value>schematic</value>
@@ -4146,7 +4181,7 @@
 				</tests>
 				<vars>
 					<var>cdb1
-						<value>160f</value>
+						<value>77.36f</value>
 						<dependentTests>
 							<dependentTest enabled="1">Af</dependentTest>
 							<dependentTest enabled="1">LoopGain</dependentTest>
@@ -4155,7 +4190,7 @@
 						</dependentTests>
 					</var>
 					<var>cds1
-						<value>46.01f</value>
+						<value>45.47f</value>
 						<dependentTests>
 							<dependentTest enabled="1">Af</dependentTest>
 							<dependentTest enabled="1">LoopGain</dependentTest>
@@ -4164,7 +4199,7 @@
 						</dependentTests>
 					</var>
 					<var>cgb1
-						<value>160.37f</value>
+						<value>160.82f</value>
 						<dependentTests>
 							<dependentTest enabled="1">Af</dependentTest>
 							<dependentTest enabled="1">LoopGain</dependentTest>
@@ -4173,7 +4208,7 @@
 						</dependentTests>
 					</var>
 					<var>cgd1
-						<value>26.40f</value>
+						<value>26.4f</value>
 						<dependentTests>
 							<dependentTest enabled="1">Af</dependentTest>
 							<dependentTest enabled="1">LoopGain</dependentTest>
@@ -4182,7 +4217,7 @@
 						</dependentTests>
 					</var>
 					<var>cgs1
-						<value>112.78f</value>
+						<value>111.69f</value>
 						<dependentTests>
 							<dependentTest enabled="1">Af</dependentTest>
 							<dependentTest enabled="1">LoopGain</dependentTest>
@@ -4191,7 +4226,7 @@
 						</dependentTests>
 					</var>
 					<var enabled="1">gm1
-						<value>0.227m</value>
+						<value>0.2266m</value>
 						<dependentTests>
 							<dependentTest enabled="0">Af</dependentTest>
 							<dependentTest enabled="0">LoopGain</dependentTest>
@@ -4200,7 +4235,7 @@
 						</dependentTests>
 					</var>
 					<var>rds1
-						<value>23893065.17</value>
+						<value>23885929.34</value>
 						<dependentTests>
 							<dependentTest enabled="1">Af</dependentTest>
 							<dependentTest enabled="1">LoopGain</dependentTest>
@@ -4218,7 +4253,7 @@
 						</dependentTests>
 					</var>
 					<var enabled="0">gm
-						<value>0.227m</value>
+						<value>0.2266m</value>
 						<dependentTests>
 							<dependentTest enabled="1" omitted="0">LoopGain</dependentTest>
 							<dependentTest enabled="1">rootlocus</dependentTest>
@@ -4234,7 +4269,7 @@
 						</dependentTests>
 					</var>
 					<var>cdb2
-						<value>36.3f</value>
+						<value>59.54f</value>
 						<dependentTests>
 							<dependentTest omitted="0">Af</dependentTest>
 							<dependentTest omitted="0">Asymptotic</dependentTest>
@@ -4252,7 +4287,7 @@
 						</dependentTests>
 					</var>
 					<var>cgb2
-						<value>36.3f</value>
+						<value>25.6f</value>
 						<dependentTests>
 							<dependentTest omitted="0">Af</dependentTest>
 							<dependentTest omitted="0">Asymptotic</dependentTest>
@@ -4261,7 +4296,7 @@
 						</dependentTests>
 					</var>
 					<var>cgd2
-						<value>25.6f</value>
+						<value>36.29f</value>
 						<dependentTests>
 							<dependentTest omitted="0">Af</dependentTest>
 							<dependentTest omitted="0">Asymptotic</dependentTest>
@@ -4288,7 +4323,7 @@
 						</dependentTests>
 					</var>
 					<var>rds2
-						<value>200823</value>
+						<value>200823.86</value>
 						<dependentTests>
 							<dependentTest omitted="0">Af</dependentTest>
 							<dependentTest omitted="0">Asymptotic</dependentTest>
@@ -4328,22 +4363,22 @@
 				<disabledtests></disabledtests>
 				<sortVariableValues>0</sortVariableValues>
 			</checkpoint>
-			<timestamp>Nov 22 17:49:54 2025</timestamp>
-			<uuid>{1c2df55c-4029-4c32-adf7-a54cfeb96062}</uuid>
-			<resultsname>/home/saul/projects/FIL3601/LAB3/Shunt/adexl/results/data/Interactive.63.rdb</resultsname>
-			<simresults>$AXL_SETUPDB_DIR/results/data/Interactive.63.rdb</simresults>
+			<timestamp>Nov 26 11:51:10 2026</timestamp>
+			<uuid>{ea9cdede-f206-4da4-9411-86aedc2ab63c}</uuid>
+			<resultsname>/home/rsb/Desktop/FIL3601/LAB3/Shunt/adexl/results/data/Interactive.83.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/data/Interactive.83.rdb</simresults>
 			<rawdatadelstrategy>SaveAll
 				<simdatasavemode>All</simdatasavemode>
 			</rawdatadelstrategy>
 			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
 			<netlistdelstrategy>SaveAll</netlistdelstrategy>
 			<uselocalpsfdir>false</uselocalpsfdir>
-			<localpsfdir>/tmp/edatools_saul_174954230</localpsfdir>
-			<psfdir>/home/saul/projects/FIL3601/Sim/LAB3/Shunt/adexl/results/data/Interactive.63</psfdir>
-			<simdir>$AXL_PROJECT_DIR/LAB3/Shunt/adexl/results/data/Interactive.63</simdir>
+			<localpsfdir>/tmp/il2242ht26_rsb_rsb_115110904</localpsfdir>
+			<psfdir>/home/rsb/Desktop/FIL3601/Sim/LAB3/Shunt/adexl/results/data/Interactive.83</psfdir>
+			<simdir>$AXL_PROJECT_DIR/LAB3/Shunt/adexl/results/data/Interactive.83</simdir>
 			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
-			<runlog>/home/saul/projects/FIL3601/LAB3/Shunt/adexl/results/data/Interactive.63.log</runlog>
-			<runlogfile>$AXL_SETUPDB_DIR/results/data/Interactive.63.log</runlogfile>
+			<runlog>/home/rsb/Desktop/FIL3601/LAB3/Shunt/adexl/results/data/Interactive.83.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/data/Interactive.83.log</runlogfile>
 			<schematicpoint></schematicpoint>
 			<test>all</test>
 		</historyentry>

@@ -1,6 +1,0 @@
-
-// Library name: DAY2
-// Cell name: MOS_AC
-// View name: schematic
-subckt MOS_AC D G S
-parameters _par0 rds cgb cgs cgd cdb cds

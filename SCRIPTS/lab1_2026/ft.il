@@ -13,8 +13,8 @@ ocnxlBeginTest("DAY2:FT:1")
 simulator( 'spectre )
 design( "LAB1" "FT" "schematic")
 
-load("SCRIPTS/day2/models.il")
-load("SCRIPTS/day2/global.il")
+load("SCRIPTS/lab1_2026/models.il")
+load("SCRIPTS/lab1_2026/global.il")
 
 analysis('ac ?start "0.01"  ?stop "100G"  )
 desVar(	  "IDS" IDS1	)
@@ -36,6 +36,7 @@ ocnxlSweepVar("NF" "NF1")
 ocnxlSweepVar("VDS" "VDS1")
 ocnxlSweepVar("WF" "WF1")
 ocnxlSweepVar("IDS" "{From/To}Decade:100n:10:10m{From/To}")
+
 
 ;====================== Model Group setup ==========================================
 

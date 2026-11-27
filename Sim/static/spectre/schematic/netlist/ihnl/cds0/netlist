@@ -15,8 +15,8 @@ M1 (net2 net1 0 0) nel w=8u l=1u as=2.496e-12 ad=2.16e-12 ps=1.0224e-05 \
         xf_subext=0
 V3 (net3 0) vsource dc=VDS type=dc
 V2 (net6 net4) vsource dc=VGS type=dc
-V0 (net2 net4) vsource dc=500m type=dc
-V1 (net1 net7) vsource dc=371.79m type=dc
+V0 (net2 net4) vsource dc=1 type=dc
+V1 (net1 net7) vsource dc=371.7m type=dc
 R2 (0 OUT) resistor r=20k
 R0 (net7 0) resistor r=100k
 R1 (net7 OUT) resistor r=1M

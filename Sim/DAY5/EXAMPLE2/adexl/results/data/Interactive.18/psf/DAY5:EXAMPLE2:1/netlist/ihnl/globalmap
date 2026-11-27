@@ -1,0 +1,19 @@
+CADENCE IHNL11140
+$model
+DAY5/EXAMPLE2/schematic EXAMPLE2
+$endmodel
+$net
+gnd! 0
+$endnet
+$param
+L L
+VGS VGS
+RS RS
+WF WF
+temperature temperature
+NF NF
+R2 R2
+IDS IDS
+R1 R1
+VDS VDS
+$endparam

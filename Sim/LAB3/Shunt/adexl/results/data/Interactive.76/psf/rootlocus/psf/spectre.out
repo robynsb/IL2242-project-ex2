@@ -1,0 +1,1766 @@
+
+Spectre (R) Circuit Simulator
+Version 24.1.0.288.isr5 64bit -- 3 Apr 2025
+Copyright (C) 1989-2025 Cadence Design Systems, Inc. All rights reserved worldwide. Cadence and Spectre are registered trademarks of Cadence Design Systems, Inc. All others are the property of their respective holders.
+
+Includes RSA BSAFE(R) Cryptographic or Security Protocol Software from RSA Security, Inc.
+
+User: rsb   Host: il2242ht26_rsb   HostID: 11AC2600   PID: 520989
+Memory  available: 371.8569 GB  physical: 540.9165 GB
+Linux   : Rocky Linux release 8.10 (Green Obsidian)
+CPU Type: Intel(R) Xeon(R) CPU E5-2690 v3 @ 2.60GHz
+        Socket: Processors [Frequency] (Hyperthreaded Processor)
+        0:       0 [2600.0] ( 24 ),  1 [1200.0] ( 25 ),  2 [1200.0] ( 26 )
+                 3 [1200.0] ( 27 ),  4 [1200.0] ( 28 ),  5 [1200.0] ( 29 )
+                 6 [3156.7] ( 30 ),  7 [1200.0] ( 31 ),  8 [1200.0] ( 32 )
+                 9 [1600.0] ( 33 ), 10 [1200.0] ( 34 ), 11 [1200.0] ( 35 )
+        1:      12 [1200.0] ( 36 ), 13 [1200.0] ( 37 ), 14 [1200.0] ( 38 )
+                15 [1200.0] ( 39 ), 16 [1200.0] ( 40 ), 17 [1200.0] ( 41 )
+                18 [3500.0] ( 42 ), 19 [1200.0] ( 43 ), 20 [1200.0] ( 44 )
+                21 [1200.0] ( 45 ), 22 [1200.0] ( 46 ), 23 [1200.0] ( 47 )
+        
+System load averages (1min, 5min, 15min) : 18.1 %, 17.8 %, 17.3 %
+Hyperthreading is enabled
+HPC is enabled
+
+
+Simulating `input.scs' on il2242ht26_rsb at 11:39:46 AM, Thur Nov 26, 2026 (process id: 520989).
+Current working directory: /home/rsb/Desktop/FIL3601/Sim/LAB3/Shunt/adexl/results/data/Interactive.76/1/rootlocus/netlist
+Command line:
+    /opt/tools/cadence/installs/SPECTRE241/tools/bin/spectre -64  \
+        input.scs +escchars +log ../psf/spectre.out -format psfxl -raw  \
+        ../psf +aps +mt +lqtimeout 900 -maxw 5 -maxn 5 -env ade  \
+        -ahdllibdir  \
+        /home/rsb/Desktop/FIL3601/Sim/LAB3/Shunt/adexl/results/data/Interactive.76/sharedData/Job9/ahdl/input.ahdlSimDB  \
+        +logstatus  \
+        +adespetkn=0001089D13A302B663E41FB550AF0DF415A679A322D5069144BF588C12F604E07EF416DC01A319B562BB63D345CE038745A339A631C71B9A40DD78FA67E84F925BDD79D15D9175FF34981BD16A8B74D334987FD119E01CA700AA1C9213FF4DE20EA979D12BF874D3349879D118F874D3349812D902786E535F900000366A
+
+Simulation Id: wTFv42tEoIDQnnoE
+Licensing Information:
+[11:39:46.188865] Configured Lic search path (24.01-s002): 3000@lic08.ug.kth.se
+
+Licensing Information:
+[11:39:46.259035] Periodic Lic check successful
+
+Loading /opt/tools/cadence/installs/SPECTRE241/tools.lnx86/cmi/lib/64bit/5.0/libinfineon_sh.so ...
+Loading /opt/tools/cadence/installs/SPECTRE241/tools.lnx86/cmi/lib/64bit/5.0/libphilips_I_sh.so ...
+Loading /opt/tools/cadence/installs/SPECTRE241/tools.lnx86/cmi/lib/64bit/5.0/libphilips_sh.so ...
+Loading /opt/tools/cadence/installs/SPECTRE241/tools.lnx86/cmi/lib/64bit/5.0/libsparam_sh.so ...
+Loading /opt/tools/cadence/installs/SPECTRE241/tools.lnx86/cmi/lib/64bit/5.0/libstmodels_sh.so ...
+Reading file:  /home/rsb/Desktop/FIL3601/Sim/LAB3/Shunt/adexl/results/data/Interactive.76/1/rootlocus/netlist/input.scs
+Reading file:  /opt/tools/cadence/installs/SPECTRE241/tools.lnx86/spectre/etc/configs/spectre.cfg
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/config.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/param.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/bip.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/bip/tm_bip.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/bip/qpva.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/bip/qpvb.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/bip/qpvc.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/bip/qpva3.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/bip/qpvb3.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/bip/qpvc3.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/bip/qnva.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/bip/qnvb.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/bip/qnvba.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/bip/qnvbb.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/bip/qnvc.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/bip/qnvca.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/bip/qnvcb.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/bip/qpvhscr.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/bip/qpvascr.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/bip/qpvhbscr.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/bip/qpv_pa.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/bip/qpv_pb.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/bip/qpv_pc.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/bip/qpv_pd.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/bip/qpv_pe.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/bip/qpv_pf.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/bip/qpl_pa.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/bip/qpl_pb.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/bip/qpl_pc.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/bip/qpl_pd.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/bip/qpl_pe.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/bip/qpl_pf.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/bip/qnl_pa.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/bip/qnl_pb.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/bip/qnl_pc.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/bip/qnl_pd.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/bip/qnl_pe.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/bip/qnl_pf.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/cap.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/cap/tm_cap.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/cap/csandwt3.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/cap/csandwt4.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/cap/csandwt5.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/cap/csf2p.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/cap/csf3p.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/cap/csf3.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/cap/csf4.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/cap/csf5.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/cap/csft4.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/cap/csft5.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/cap/csft6.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/cap/csf3a.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/cap/csf4a.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/cap/csf5a.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/cap/csft4a.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/cap/csft5a.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/cap/csft6a.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/cap/cif3a.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/cap/cif4a.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/cap/cif5a.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/cap/cift4a.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/cap/cift5a.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/cap/cift6a.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/cap/cmm3.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/cap/cmm4t.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/cap/cmm4.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/cap/cmm5t.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/cap/cmm6t.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/cap/cdmm4.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/cap/cdmm4t.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/cap/ctmm5.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/cap/ctmm5t.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/cap/cmmh3.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/cap/cmmh4t.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/cap/cmmh4.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/cap/cmmh5t.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/cap/cmmh6t.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/cap/cdmmh4.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/cap/cdmmh4t.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/cap/ctmmh5.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/cap/ctmmh5t.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/cap/mosvc.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/cap/mosvc_pmos.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/cap/mosvci.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/cap/mosvci_nmos.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/cap/mosvci_m.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/cap/mosvc3.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/cap/mosvc3_pmos.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/cap/mosvc3i.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/cap/mosvc3i_nmos.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/cap/mosvc3i_m.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/cap/cpod.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/cap/cpod_i.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/cap/cpodhv.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/cap/cpodhv_i.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/cap/cp1sub.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/cap/cp1suba.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/cap/cp1subp.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/cap/tag_25v.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/cap/tag_60v.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/dio.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/dio/tm_dio.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/dio/dn.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/dio/dp.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/dio/dnw.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/dio/dn3.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/dio/dnn3.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/dio/dp3.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/dio/dnw3.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/dio/ddnwmv.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/dio/dpdnwmv.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/dio/dipdnwmv.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/dio/ddnw.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/dio/ddnwa.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/dio/dpdnw.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/dio/dipdnw.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/dio/dnhpw.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/dio/dnhpwa.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/dio/dphnw.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/dio/dphnwa.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/dio/dhpw.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/dio/dhnw.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/dio/dndf.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/dio/dpdwhn.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/dio/dwhn.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/dio/dpwhn.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/dio/dpndf.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/dio/dpdddnw.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/dio/ddpldnw.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/dio/dn3dpl.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/dio/dbn.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/dio/dpol.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/dio/dnpdd_scr.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/dio/dpdd_scr.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/dio/dsb.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/dio/dsba.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/dio/dsba_qp1.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/dio/dnp20.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/dio/dpp20.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/dio/dn3sci.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/dio/dscidnwmv.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/mos.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/mos/tm_mos.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/mos/ne.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/mos/nei.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/mos/nei_6.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/mos/nei_m_6.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/mos/nei_a_6.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/mos/pe.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/mos/pe_5.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/mos/pei.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/mos/pei_5.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/mos/pei_m_5.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/mos/pei_a_5.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/mos/nel.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/mos/neli.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/mos/neli_6.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/mos/neli_m_6.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/mos/pel.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/mos/pel_5.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/mos/peli.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/mos/peli_5.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/mos/peli_m_5.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/mos/nn3.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/mos/ne3.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/mos/ne3i.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/mos/ne3i_6.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/mos/ne3i_m_6.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/mos/ne3i_a_6.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/mos/pe3.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/mos/pe3_5.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/mos/pe3i.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/mos/pe3i_5.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/mos/pe3i_m_5.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/mos/pe3i_a_5.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/mos/pe3ln.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/mos/pe3ln_5.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/mos/pe3lni.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/mos/pe3lni_5.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/mos/pe3lni_m_5.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/mos/nd3.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/mos/nd3_mos1.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/mos/nd3_mos2.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/mos/nd3i.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/mos/nd3i_mos1.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/mos/nd3i_mos2.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/mos/nd3i_6.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/mos/nd3i_m_6.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/mos/nelna.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/mos/nelnai.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/mos/nelnai_6.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/mos/nelnai_m_6.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/mos/ne3lna.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/mos/ne3lnai.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/mos/ne3lnai_6.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/mos/ne3lnai_m_6.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/mos/pe3lna.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/mos/pe3lna_5.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/mos/pe3lnai.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/mos/pe3lnai_5.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/mos/pe3lnai_m_5.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/mos/nmma.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/mos/jf_nmma.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/mos/nmma_bjt.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/mos/pmma.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/mos/jf_pmma.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/mos/pmma_bjt.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/mos/nedi.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/mos/nedi_bjt.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/mos/nedia.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/mos/nedia_bjt.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/mos/ped2.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/mos/ped2_bjt.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/mos/ped.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/mos/ped_bjt.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/mos/nhv.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/mos/nhv_mos2.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/mos/nhv_bjt.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/mos/nhhv.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/mos/nhhv_mos2.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/mos/nhhv_bjt.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/mos/nmmc.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/mos/nmmc_mos2.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/mos/nmmc_bjt.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/mos/nmmd.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/mos/nmmd_mos2.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/mos/nmmd_bjt.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/mos/nmc.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/mos/nmc_mos2.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/mos/nmc_bjt.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/mos/nma.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/mos/nma_bjt.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/mos/phv.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/mos/phv_mos2.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/mos/phv_bjt.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/mos/phhv.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/mos/phhv_mos2.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/mos/phhv_bjt.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/mos/pmc.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/mos/pmc_mos2.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/mos/pmc_bjt.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/mos/pmmc.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/mos/pmmc_mos2.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/mos/pmmc_bjt.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/mos/pma.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/mos/pma_bjt.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/mos/pmb.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/mos/nesvt.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/mos/nesvti.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/mos/nesvti_6.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/mos/nesvti_m_6.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/mos/pesvt.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/mos/pesvt_5.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/mos/pesvti.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/mos/pesvti_5.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/mos/pesvti_m_5.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/mos/nhvd.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/mos/nhvd_bjt.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/mos/nhhvd.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/mos/nhhvd_bjt.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/photo.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/photo/tm_pho.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/photo/dphoa.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/photo/dpho.va
+Reading link:  /opt/tools/cadence/installs/SPECTRE241/tools.lnx86/spectre/etc/ahdl/constants.h
+Reading file:  /opt/tools/cadence/installs/SPECTRE241/tools.lnx86/spectre/etc/ahdl/constants.vams
+Reading link:  /opt/tools/cadence/installs/SPECTRE241/tools.lnx86/spectre/etc/ahdl/discipline.h
+Reading file:  /opt/tools/cadence/installs/SPECTRE241/tools.lnx86/spectre/etc/ahdl/disciplines.vams
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/photo/dphob.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/photo/dphoc.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/photo/iphoto_uv.va
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/photo/dphoc_cat.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/photo/dphoc0.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/photo/dphoc0_cat.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/photo/dphocfp.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/photo/dphocfp_cat.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/photo/dphod.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/photo/dphod_an1.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/photo/dphod_an2.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/photo/dphod0.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/photo/dphod0_an1.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/photo/dphod0_an2.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/photo/dphodfp.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/photo/dphodfp_an1.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/photo/dphodfp_an2.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/photo/dspada0.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/photo/ispad.va
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/photo/dapb.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/photo/iphoto_apd_trig.va
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/photo/dapb_jun.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/photo/dapb_trig.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/photo/dapb0.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/photo/dapb0_jun.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/photo/dspb.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/photo/ispad_trig.va
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/photo/dspb_jun.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/photo/dspb_trig.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/photo/dspb0.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/photo/dspb0_jun.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/photo/dspbfep.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/photo/dapda.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/photo/iphoto_apd.va
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/photo/dapda_cat.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/photo/dapda0.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/photo/dspada.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/photo/dspada_cat.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/res.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/res/tm_res.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/res/rdn.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/res/rdn_esd.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/res/rdp.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/res/rdp_io.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/res/rdp_esd.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/res/rnw.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/res/rnw_scr.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/res/rdn3.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/res/rdp3.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/res/rnw3.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/res/rnw3_scr.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/res/rdnwmv.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/res/rnp1.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/res/rnp1_3.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/res/rpp1.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/res/rpp1_3.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/res/rpp1s.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/res/rpp1s_3.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/res/rnp1h.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/res/rnp1h_3.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/res/rpp1k1.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/res/rpp1k1_3.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/res/rctdn.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/res/rctdp.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/res/rctp1.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/res/rsildn.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/res/rsildp.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/res/rsilnp1.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/res/rsilpp1.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/res/rsbdn.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/res/rsbdp.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/res/rsbdn3.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/res/rsbdp3.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/res/rsbnp1.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/res/rsbpp1.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/res/rsbpp1k1.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/res/rm1.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/res/rm2.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/res/rm3.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/res/rm4.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/res/rm5.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/res/rmtp.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/res/rmtpl.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/res/pfuse.scs
+Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/res/s_res.scs
+Time for NDB Parsing: CPU = 391.619 ms, elapsed = 592.451 ms.
+Time accumulated: CPU = 541.82 ms, elapsed = 592.454 ms.
+Peak resident memory used = 178 Mbytes.
+
+Time for Elaboration: CPU = 24.758 ms, elapsed = 25.5852 ms.
+Time accumulated: CPU = 566.686 ms, elapsed = 618.147 ms.
+Peak resident memory used = 188 Mbytes.
+
+
+Notice from spectre during hierarchy flattening.
+    The value 'psf' specified for the 'checklimitdest' option will no longer be supported in future releases. Use 'spectre -h' to see other recommended values for the 'checklimitdest' option.
+
+
+Time for EDB Visiting: CPU = 702 us, elapsed = 703.096 us.
+Time accumulated: CPU = 567.521 ms, elapsed = 618.981 ms.
+Peak resident memory used = 188 Mbytes.
+
+
+Notice from spectre during initial setup.
+    Multithreading is disabled due to the size of the design being too small.
+
+
+Netlist title:
+        // Point Netlist Generated on: Nov 26 11:39:45 2026
+
+
+Global user options:
+         psfversion = 1.4.0
+            vabstol = 1e-06
+            iabstol = 1e-12
+               temp = 27
+               gmin = 1e-12
+             rforce = 1
+           maxnotes = 5
+           maxwarns = 5
+             digits = 5
+               cols = 80
+             pivrel = 0.001
+           sensfile = ../psf/sens.output
+     checklimitdest = psf
+               save = allpub
+             reltol = 0.001
+               tnom = 27
+             scalem = 1
+              scale = 1
+
+Scoped user options:
+
+Circuit inventory:
+              nodes 4
+          capacitor 18    
+            isource 2     
+           resistor 5     
+               vccs 3     
+
+Analysis and control statement inventory:
+               info 6     
+                 pz 1     
+
+Output statements:
+             .probe 0     
+           .measure 0     
+               save 0     
+
+
+Notice from spectre during initial setup.
+    APS enabled.
+
+Time for parsing: CPU = 1.987 ms, elapsed = 3.22604 ms.
+Time accumulated: CPU = 569.601 ms, elapsed = 622.299 ms.
+Peak resident memory used = 193 Mbytes.
+
+~~~~~~~~~~~~~~~~~~~~~~
+Pre-Simulation Summary
+~~~~~~~~~~~~~~~~~~~~~~
+   -   (APS) Multi-threading. The recommended number of threads is 1, consider adding +mt=1 on command line.
+~~~~~~~~~~~~~~~~~~~~~~
+
+**************************************
+PZ Analysis `pz': gm1 = (0 -> 227e-06)
+**************************************
+Convergence achieved in 2 iterations.
+DC simulation time: CPU = 254 us, elapsed = 255.108 us.
+
+Opening the PSF file ../psf/pz.pz ...
+
+0              0.00% 
+Convergence achieved in 2 iterations.
+DC simulation time: CPU = 99 us, elapsed = 97.99 us.
+                      Poles (Hz)
+
+           Real                       Imaginary                 Qfactor
+
+   1   -1.48000e+03                  0.00000e+00              5.00000e-01 
+   2   -2.13293e+04                  0.00000e+00              5.00000e-01 
+   3   -8.56594e+05                  0.00000e+00              5.00000e-01 
+   4   -3.48444e+07                  0.00000e+00              5.00000e-01 
+
+                      Zeros (Hz)
+                      at V(VOUT,0)/I5
+
+           Real                       Imaginary                 Qfactor
+
+   1    1.08293e+02                  0.00000e+00              -5.00000e-01
+   2   -5.47052e+04                  0.00000e+00              5.00000e-01 
+   3    3.80607e+08                  0.00000e+00              -5.00000e-01
+
+Constant factor =  4.05337e+10
+
+DC gain =  1.54382e+04
+
+
+4.54e-06       2.00% 
+Convergence achieved in 2 iterations.
+DC simulation time: CPU = 96 us, elapsed = 94.8906 us.
+                      Poles (Hz)
+
+           Real                       Imaginary                 Qfactor
+
+   1   -3.99623e+05              +/- 6.77103e+05              9.83722e-01 
+   2   -1.86070e+06                  0.00000e+00              5.00000e-01 
+   3   -3.44745e+07                  0.00000e+00              5.00000e-01 
+
+                      Zeros (Hz)
+                      at V(VOUT,0)/I5
+
+           Real                       Imaginary                 Qfactor
+
+   1   -2.63479e+06                  0.00000e+00              5.00000e-01 
+   2   -6.04321e+06                  0.00000e+00              5.00000e-01 
+   3    3.85018e+08                  0.00000e+00              -5.00000e-01
+
+Constant factor =  4.05337e+10
+
+DC gain =  9.97359e+05
+
+.
+9.08e-06       4.00% 
+Convergence achieved in 2 iterations.
+DC simulation time: CPU = 71 us, elapsed = 71.0487 us.
+                      Poles (Hz)
+
+           Real                       Imaginary                 Qfactor
+
+   1   -4.20048e+05              +/- 1.04654e+06              1.34233e+00 
+   2   -3.63998e+06                  0.00000e+00              5.00000e-01 
+   3   -3.40651e+07                  0.00000e+00              5.00000e-01 
+
+                      Zeros (Hz)
+                      at V(VOUT,0)/I5
+
+           Real                       Imaginary                 Qfactor
+
+   1   -5.27643e+06                  0.00000e+00              5.00000e-01 
+   2   -1.18840e+07                  0.00000e+00              5.00000e-01 
+   3    3.89288e+08                  0.00000e+00              -5.00000e-01
+
+Constant factor =  4.05337e+10
+
+DC gain =  9.98678e+05
+
+...
+13.62e-06      6.00% 
+Convergence achieved in 2 iterations.
+DC simulation time: CPU = 70 us, elapsed = 68.903 us.
+                      Poles (Hz)
+
+           Real                       Imaginary                 Qfactor
+
+   1   -4.36454e+05              +/- 1.31663e+06              1.58905e+00 
+   2   -5.47618e+06                  0.00000e+00              5.00000e-01 
+   3   -3.36068e+07                  0.00000e+00              5.00000e-01 
+
+                      Zeros (Hz)
+                      at V(VOUT,0)/I5
+
+           Real                       Imaginary                 Qfactor
+
+   1   -7.92585e+06                  0.00000e+00              5.00000e-01 
+   2   -1.75867e+07                  0.00000e+00              5.00000e-01 
+   3    3.93428e+08                  0.00000e+00              -5.00000e-01
+
+Constant factor =  4.05337e+10
+
+DC gain =  9.99118e+05
+
+....
+18.16e-06      8.00% 
+Convergence achieved in 2 iterations.
+DC simulation time: CPU = 70 us, elapsed = 69.1414 us.
+                      Poles (Hz)
+
+           Real                       Imaginary                 Qfactor
+
+   1   -4.52051e+05              +/- 1.54030e+06              1.77554e+00 
+   2   -7.37597e+06                  0.00000e+00              5.00000e-01 
+   3   -3.30866e+07                  0.00000e+00              5.00000e-01 
+
+                      Zeros (Hz)
+                      at V(VOUT,0)/I5
+
+           Real                       Imaginary                 Qfactor
+
+   1   -1.05832e+07                  0.00000e+00              5.00000e-01 
+   2   -2.31604e+07                  0.00000e+00              5.00000e-01 
+   3    3.97446e+08                  0.00000e+00              -5.00000e-01
+
+Constant factor =  4.05337e+10
+
+DC gain =  9.99339e+05
+
+......
+22.7e-06      10.00% 
+Convergence achieved in 2 iterations.
+DC simulation time: CPU = 69 us, elapsed = 68.903 us.
+                      Poles (Hz)
+
+           Real                       Imaginary                 Qfactor
+
+   1   -4.67357e+05              +/- 1.73555e+06              1.92291e+00 
+   2   -9.35775e+06                  0.00000e+00              5.00000e-01 
+   3   -3.24849e+07                  0.00000e+00              5.00000e-01 
+
+                      Zeros (Hz)
+                      at V(VOUT,0)/I5
+
+           Real                       Imaginary                 Qfactor
+
+   1   -1.32485e+07                  0.00000e+00              5.00000e-01 
+   2   -2.86134e+07                  0.00000e+00              5.00000e-01 
+   3    4.01352e+08                  0.00000e+00              -5.00000e-01
+
+Constant factor =  4.05337e+10
+
+DC gain =  9.99471e+05
+
+......9
+27.24e-06     12.00% 
+Convergence achieved in 2 iterations.
+DC simulation time: CPU = 69 us, elapsed = 70.0951 us.
+                      Poles (Hz)
+
+           Real                       Imaginary                 Qfactor
+
+   1   -4.82528e+05              +/- 1.91109e+06              2.04244e+00 
+   2   -1.14522e+07                  0.00000e+00              5.00000e-01 
+   3   -3.17708e+07                  0.00000e+00              5.00000e-01 
+
+                      Zeros (Hz)
+                      at V(VOUT,0)/I5
+
+           Real                       Imaginary                 Qfactor
+
+   1   -1.59220e+07                  0.00000e+00              5.00000e-01 
+   2   -3.39528e+07                  0.00000e+00              5.00000e-01 
+   3    4.05153e+08                  0.00000e+00              -5.00000e-01
+
+Constant factor =  4.05337e+10
+
+DC gain =  9.99559e+05
+
+......9.
+31.78e-06     14.00% 
+Convergence achieved in 2 iterations.
+DC simulation time: CPU = 70 us, elapsed = 69.1414 us.
+                      Poles (Hz)
+
+           Real                       Imaginary                 Qfactor
+
+   1   -4.97629e+05              +/- 2.07195e+06              2.14102e+00 
+   2   -1.37142e+07                  0.00000e+00              5.00000e-01 
+   3   -3.08893e+07                  0.00000e+00              5.00000e-01 
+
+                      Zeros (Hz)
+                      at V(VOUT,0)/I5
+
+           Real                       Imaginary                 Qfactor
+
+   1   -1.86038e+07                  0.00000e+00              5.00000e-01 
+   2   -3.91851e+07                  0.00000e+00              5.00000e-01 
+   3    4.08854e+08                  0.00000e+00              -5.00000e-01
+
+Constant factor =  4.05337e+10
+
+DC gain =  9.99622e+05
+
+......9...
+36.32e-06     16.00% 
+Convergence achieved in 2 iterations.
+DC simulation time: CPU = 69 us, elapsed = 69.1414 us.
+                      Poles (Hz)
+
+           Real                       Imaginary                 Qfactor
+
+   1   -5.12692e+05              +/- 2.22130e+06              2.22327e+00 
+   2   -1.62599e+07                  0.00000e+00              5.00000e-01 
+   3   -2.97242e+07                  0.00000e+00              5.00000e-01 
+
+                      Zeros (Hz)
+                      at V(VOUT,0)/I5
+
+           Real                       Imaginary                 Qfactor
+
+   1   -2.12940e+07                  0.00000e+00              5.00000e-01 
+   2   -4.43161e+07                  0.00000e+00              5.00000e-01 
+   3    4.12463e+08                  0.00000e+00              -5.00000e-01
+
+Constant factor =  4.05337e+10
+
+DC gain =  9.99669e+05
+
+......9....
+40.86e-06     18.00% 
+Convergence achieved in 2 iterations.
+DC simulation time: CPU = 69 us, elapsed = 68.903 us.
+                      Poles (Hz)
+
+           Real                       Imaginary                 Qfactor
+
+   1   -5.27733e+05              +/- 2.36134e+06              2.29244e+00 
+   2   -1.94469e+07                  0.00000e+00              5.00000e-01 
+   3   -2.79178e+07                  0.00000e+00              5.00000e-01 
+
+                      Zeros (Hz)
+                      at V(VOUT,0)/I5
+
+           Real                       Imaginary                 Qfactor
+
+   1   -2.39927e+07                  0.00000e+00              5.00000e-01 
+   2   -4.93512e+07                  0.00000e+00              5.00000e-01 
+   3    4.15984e+08                  0.00000e+00              -5.00000e-01
+
+Constant factor =  4.05337e+10
+
+DC gain =  9.99706e+05
+
+......9......
+45.4e-06      20.00% 
+Convergence achieved in 2 iterations.
+DC simulation time: CPU = 70 us, elapsed = 68.903 us.
+                      Poles (Hz)
+
+           Real                       Imaginary                 Qfactor
+
+   1   -5.42762e+05              +/- 2.49364e+06              2.35096e+00 
+   2   -2.43727e+07              +/- 2.89856e+06              5.03523e-01 
+
+                      Zeros (Hz)
+                      at V(VOUT,0)/I5
+
+           Real                       Imaginary                 Qfactor
+
+   1   -2.67001e+07                  0.00000e+00              5.00000e-01 
+   2   -5.42949e+07                  0.00000e+00              5.00000e-01 
+   3    4.19423e+08                  0.00000e+00              -5.00000e-01
+
+Constant factor =  4.05337e+10
+
+DC gain =  9.99735e+05
+
+......9......8
+49.94e-06     22.00% 
+Convergence achieved in 2 iterations.
+DC simulation time: CPU = 69 us, elapsed = 69.8566 us.
+                      Poles (Hz)
+
+           Real                       Imaginary                 Qfactor
+
+   1   -5.57787e+05              +/- 2.61936e+06              2.40064e+00 
+   2   -2.50630e+07              +/- 5.80518e+06              5.13237e-01 
+
+                      Zeros (Hz)
+                      at V(VOUT,0)/I5
+
+           Real                       Imaginary                 Qfactor
+
+   1   -2.94163e+07                  0.00000e+00              5.00000e-01 
+   2   -5.91517e+07                  0.00000e+00              5.00000e-01 
+   3    4.22783e+08                  0.00000e+00              -5.00000e-01
+
+Constant factor =  4.05337e+10
+
+DC gain =  9.99759e+05
+
+......9......8.
+54.48e-06     24.00% 
+Convergence achieved in 2 iterations.
+DC simulation time: CPU = 69 us, elapsed = 68.903 us.
+                      Poles (Hz)
+
+           Real                       Imaginary                 Qfactor
+
+   1   -5.72810e+05              +/- 2.73942e+06              2.44293e+00 
+   2   -2.57534e+07              +/- 7.61289e+06              5.21389e-01 
+
+                      Zeros (Hz)
+                      at V(VOUT,0)/I5
+
+           Real                       Imaginary                 Qfactor
+
+   1   -3.21416e+07                  0.00000e+00              5.00000e-01 
+   2   -6.39253e+07                  0.00000e+00              5.00000e-01 
+   3    4.26070e+08                  0.00000e+00              -5.00000e-01
+
+Constant factor =  4.05337e+10
+
+DC gain =  9.99779e+05
+
+......9......8...
+59.02e-06     26.00% 
+Convergence achieved in 2 iterations.
+DC simulation time: CPU = 69 us, elapsed = 68.903 us.
+                      Poles (Hz)
+
+           Real                       Imaginary                 Qfactor
+
+   1   -5.87835e+05              +/- 2.85452e+06              2.47895e+00 
+   2   -2.64437e+07              +/- 9.00942e+06              5.28223e-01 
+
+                      Zeros (Hz)
+                      at V(VOUT,0)/I5
+
+           Real                       Imaginary                 Qfactor
+
+   1   -3.48759e+07                  0.00000e+00              5.00000e-01 
+   2   -6.86194e+07                  0.00000e+00              5.00000e-01 
+   3    4.29286e+08                  0.00000e+00              -5.00000e-01
+
+Constant factor =  4.05337e+10
+
+DC gain =  9.99796e+05
+
+......9......8....
+63.56e-06     28.00% 
+Convergence achieved in 2 iterations.
+DC simulation time: CPU = 70 us, elapsed = 69.1414 us.
+                      Poles (Hz)
+
+           Real                       Imaginary                 Qfactor
+
+   1   -6.02864e+05              +/- 2.96526e+06              2.50962e+00 
+   2   -2.71340e+07              +/- 1.01656e+07              5.33938e-01 
+
+                      Zeros (Hz)
+                      at V(VOUT,0)/I5
+
+           Real                       Imaginary                 Qfactor
+
+   1   -3.76196e+07                  0.00000e+00              5.00000e-01 
+   2   -7.32373e+07                  0.00000e+00              5.00000e-01 
+   3    4.32435e+08                  0.00000e+00              -5.00000e-01
+
+Constant factor =  4.05337e+10
+
+DC gain =  9.99811e+05
+
+......9......8......
+68.1e-06      30.00% 
+Convergence achieved in 2 iterations.
+DC simulation time: CPU = 69 us, elapsed = 69.1414 us.
+                      Poles (Hz)
+
+           Real                       Imaginary                 Qfactor
+
+   1   -6.17898e+05              +/- 3.07209e+06              2.53570e+00 
+   2   -2.78243e+07              +/- 1.11565e+07              5.38696e-01 
+
+                      Zeros (Hz)
+                      at V(VOUT,0)/I5
+
+           Real                       Imaginary                 Qfactor
+
+   1   -4.03727e+07                  0.00000e+00              5.00000e-01 
+   2   -7.77818e+07                  0.00000e+00              5.00000e-01 
+   3    4.35520e+08                  0.00000e+00              -5.00000e-01
+
+Constant factor =  4.05337e+10
+
+DC gain =  9.99824e+05
+
+......9......8......7
+72.64e-06     32.00% 
+Convergence achieved in 2 iterations.
+DC simulation time: CPU = 70 us, elapsed = 70.0951 us.
+                      Poles (Hz)
+
+           Real                       Imaginary                 Qfactor
+
+   1   -6.32939e+05              +/- 3.17541e+06              2.55781e+00 
+   2   -2.85147e+07              +/- 1.20230e+07              5.42629e-01 
+
+                      Zeros (Hz)
+                      at V(VOUT,0)/I5
+
+           Real                       Imaginary                 Qfactor
+
+   1   -4.31355e+07                  0.00000e+00              5.00000e-01 
+   2   -8.22558e+07                  0.00000e+00              5.00000e-01 
+   3    4.38544e+08                  0.00000e+00              -5.00000e-01
+
+Constant factor =  4.05337e+10
+
+DC gain =  9.99835e+05
+
+......9......8......7.
+77.18e-06     34.00% 
+Convergence achieved in 2 iterations.
+DC simulation time: CPU = 69 us, elapsed = 69.1414 us.
+                      Poles (Hz)
+
+           Real                       Imaginary                 Qfactor
+
+   1   -6.47987e+05              +/- 3.27556e+06              2.57647e+00 
+   2   -2.92050e+07              +/- 1.27905e+07              5.45849e-01 
+
+                      Zeros (Hz)
+                      at V(VOUT,0)/I5
+
+           Real                       Imaginary                 Qfactor
+
+   1   -4.59081e+07                  0.00000e+00              5.00000e-01 
+   2   -8.66618e+07                  0.00000e+00              5.00000e-01 
+   3    4.41510e+08                  0.00000e+00              -5.00000e-01
+
+Constant factor =  4.05337e+10
+
+DC gain =  9.99844e+05
+
+......9......8......7...
+81.72e-06     36.00% 
+Convergence achieved in 2 iterations.
+DC simulation time: CPU = 69 us, elapsed = 69.1414 us.
+                      Poles (Hz)
+
+           Real                       Imaginary                 Qfactor
+
+   1   -6.63043e+05              +/- 3.37282e+06              2.59212e+00 
+   2   -2.98953e+07              +/- 1.34757e+07              5.48450e-01 
+
+                      Zeros (Hz)
+                      at V(VOUT,0)/I5
+
+           Real                       Imaginary                 Qfactor
+
+   1   -4.86908e+07                  0.00000e+00              5.00000e-01 
+   2   -9.10020e+07                  0.00000e+00              5.00000e-01 
+   3    4.44421e+08                  0.00000e+00              -5.00000e-01
+
+Constant factor =  4.05337e+10
+
+DC gain =  9.99853e+05
+
+......9......8......7....
+86.26e-06     38.00% 
+Convergence achieved in 2 iterations.
+DC simulation time: CPU = 70 us, elapsed = 68.903 us.
+                      Poles (Hz)
+
+           Real                       Imaginary                 Qfactor
+
+   1   -6.78107e+05              +/- 3.46743e+06              2.60513e+00 
+   2   -3.05856e+07              +/- 1.40908e+07              5.50510e-01 
+
+                      Zeros (Hz)
+                      at V(VOUT,0)/I5
+
+           Real                       Imaginary                 Qfactor
+
+   1   -5.14837e+07                  0.00000e+00              5.00000e-01 
+   2   -9.52787e+07                  0.00000e+00              5.00000e-01 
+   3    4.47278e+08                  0.00000e+00              -5.00000e-01
+
+Constant factor =  4.05337e+10
+
+DC gain =  9.99861e+05
+
+......9......8......7......
+90.8e-06      40.00% 
+Convergence achieved in 2 iterations.
+DC simulation time: CPU = 70 us, elapsed = 68.903 us.
+                      Poles (Hz)
+
+           Real                       Imaginary                 Qfactor
+
+   1   -6.93180e+05              +/- 3.55961e+06              2.61582e+00 
+   2   -3.12759e+07              +/- 1.46446e+07              5.52098e-01 
+
+                      Zeros (Hz)
+                      at V(VOUT,0)/I5
+
+           Real                       Imaginary                 Qfactor
+
+   1   -5.42870e+07                  0.00000e+00              5.00000e-01 
+   2   -9.94937e+07                  0.00000e+00              5.00000e-01 
+   3    4.50084e+08                  0.00000e+00              -5.00000e-01
+
+Constant factor =  4.05337e+10
+
+DC gain =  9.99868e+05
+
+......9......8......7......6
+95.34e-06     42.00% 
+Convergence achieved in 2 iterations.
+DC simulation time: CPU = 70 us, elapsed = 68.903 us.
+                      Poles (Hz)
+
+           Real                       Imaginary                 Qfactor
+
+   1   -7.08263e+05              +/- 3.64953e+06              2.62446e+00 
+   2   -3.19661e+07              +/- 1.51438e+07              5.53271e-01 
+
+                      Zeros (Hz)
+                      at V(VOUT,0)/I5
+
+           Real                       Imaginary                 Qfactor
+
+   1   -5.71010e+07                  0.00000e+00              5.00000e-01 
+   2   -1.03649e+08                  0.00000e+00              5.00000e-01 
+   3    4.52840e+08                  0.00000e+00              -5.00000e-01
+
+Constant factor =  4.05337e+10
+
+DC gain =  9.99874e+05
+
+......9......8......7......6.
+99.88e-06     44.00% 
+Convergence achieved in 2 iterations.
+DC simulation time: CPU = 70 us, elapsed = 68.903 us.
+                      Poles (Hz)
+
+           Real                       Imaginary                 Qfactor
+
+   1   -7.23355e+05              +/- 3.73736e+06              2.63130e+00 
+   2   -3.26564e+07              +/- 1.55936e+07              5.54078e-01 
+
+                      Zeros (Hz)
+                      at V(VOUT,0)/I5
+
+           Real                       Imaginary                 Qfactor
+
+   1   -5.99260e+07                  0.00000e+00              5.00000e-01 
+   2   -1.07746e+08                  0.00000e+00              5.00000e-01 
+   3    4.55550e+08                  0.00000e+00              -5.00000e-01
+
+Constant factor =  4.05337e+10
+
+DC gain =  9.99880e+05
+
+......9......8......7......6...
+104.42e-06    46.00% 
+Convergence achieved in 2 iterations.
+DC simulation time: CPU = 71 us, elapsed = 70.0951 us.
+                      Poles (Hz)
+
+           Real                       Imaginary                 Qfactor
+
+   1   -7.38457e+05              +/- 3.82325e+06              2.63652e+00 
+   2   -3.33466e+07              +/- 1.59982e+07              5.54564e-01 
+
+                      Zeros (Hz)
+                      at V(VOUT,0)/I5
+
+           Real                       Imaginary                 Qfactor
+
+   1   -6.27620e+07                  0.00000e+00              5.00000e-01 
+   2   -1.11787e+08                  0.00000e+00              5.00000e-01 
+   3    4.58214e+08                  0.00000e+00              -5.00000e-01
+
+Constant factor =  4.05337e+10
+
+DC gain =  9.99885e+05
+
+......9......8......7......6....
+108.96e-06    48.00% 
+Convergence achieved in 2 iterations.
+DC simulation time: CPU = 69 us, elapsed = 68.903 us.
+                      Poles (Hz)
+
+           Real                       Imaginary                 Qfactor
+
+   1   -7.53568e+05              +/- 3.90733e+06              2.64033e+00 
+   2   -3.40369e+07              +/- 1.63610e+07              5.54765e-01 
+
+                      Zeros (Hz)
+                      at V(VOUT,0)/I5
+
+           Real                       Imaginary                 Qfactor
+
+   1   -6.56094e+07                  0.00000e+00              5.00000e-01 
+   2   -1.15772e+08                  0.00000e+00              5.00000e-01 
+   3    4.60834e+08                  0.00000e+00              -5.00000e-01
+
+Constant factor =  4.05337e+10
+
+DC gain =  9.99890e+05
+
+......9......8......7......6......
+113.5e-06     50.00% 
+Convergence achieved in 2 iterations.
+DC simulation time: CPU = 70 us, elapsed = 68.903 us.
+                      Poles (Hz)
+
+           Real                       Imaginary                 Qfactor
+
+   1   -7.68690e+05              +/- 3.98970e+06              2.64286e+00 
+   2   -3.47271e+07              +/- 1.66847e+07              5.54715e-01 
+
+                      Zeros (Hz)
+                      at V(VOUT,0)/I5
+
+           Real                       Imaginary                 Qfactor
+
+   1   -6.84685e+07                  0.00000e+00              5.00000e-01 
+   2   -1.19703e+08                  0.00000e+00              5.00000e-01 
+   3    4.63412e+08                  0.00000e+00              -5.00000e-01
+
+Constant factor =  4.05337e+10
+
+DC gain =  9.99894e+05
+
+......9......8......7......6......5
+118.04e-06    52.00% 
+Convergence achieved in 2 iterations.
+DC simulation time: CPU = 70 us, elapsed = 69.1414 us.
+                      Poles (Hz)
+
+           Real                       Imaginary                 Qfactor
+
+   1   -7.83822e+05              +/- 4.07048e+06              2.64426e+00 
+   2   -3.54174e+07              +/- 1.69715e+07              5.54441e-01 
+
+                      Zeros (Hz)
+                      at V(VOUT,0)/I5
+
+           Real                       Imaginary                 Qfactor
+
+   1   -7.13396e+07                  0.00000e+00              5.00000e-01 
+   2   -1.23582e+08                  0.00000e+00              5.00000e-01 
+   3    4.65950e+08                  0.00000e+00              -5.00000e-01
+
+Constant factor =  4.05337e+10
+
+DC gain =  9.99898e+05
+
+......9......8......7......6......5.
+122.58e-06    54.00% 
+Convergence achieved in 2 iterations.
+DC simulation time: CPU = 70 us, elapsed = 68.903 us.
+                      Poles (Hz)
+
+           Real                       Imaginary                 Qfactor
+
+   1   -7.98964e+05              +/- 4.14975e+06              2.64465e+00 
+   2   -3.61076e+07              +/- 1.72233e+07              5.53969e-01 
+
+                      Zeros (Hz)
+                      at V(VOUT,0)/I5
+
+           Real                       Imaginary                 Qfactor
+
+   1   -7.42229e+07                  0.00000e+00              5.00000e-01 
+   2   -1.27410e+08                  0.00000e+00              5.00000e-01 
+   3    4.68448e+08                  0.00000e+00              -5.00000e-01
+
+Constant factor =  4.05337e+10
+
+DC gain =  9.99902e+05
+
+......9......8......7......6......5...
+127.12e-06    56.00% 
+Convergence achieved in 2 iterations.
+DC simulation time: CPU = 71 us, elapsed = 71.0487 us.
+                      Poles (Hz)
+
+           Real                       Imaginary                 Qfactor
+
+   1   -8.14117e+05              +/- 4.22760e+06              2.64414e+00 
+   2   -3.67978e+07              +/- 1.74416e+07              5.53322e-01 
+
+                      Zeros (Hz)
+                      at V(VOUT,0)/I5
+
+           Real                       Imaginary                 Qfactor
+
+   1   -7.71187e+07                  0.00000e+00              5.00000e-01 
+   2   -1.31186e+08                  0.00000e+00              5.00000e-01 
+   3    4.70908e+08                  0.00000e+00              -5.00000e-01
+
+Constant factor =  4.05337e+10
+
+DC gain =  9.99905e+05
+
+......9......8......7......6......5....
+131.66e-06    58.00% 
+Convergence achieved in 2 iterations.
+DC simulation time: CPU = 70 us, elapsed = 70.0951 us.
+                      Poles (Hz)
+
+           Real                       Imaginary                 Qfactor
+
+   1   -8.29280e+05              +/- 4.30412e+06              2.64282e+00 
+   2   -3.74880e+07              +/- 1.76275e+07              5.52518e-01 
+
+                      Zeros (Hz)
+                      at V(VOUT,0)/I5
+
+           Real                       Imaginary                 Qfactor
+
+   1   -8.00274e+07                  0.00000e+00              5.00000e-01 
+   2   -1.34913e+08                  0.00000e+00              5.00000e-01 
+   3    4.73331e+08                  0.00000e+00              -5.00000e-01
+
+Constant factor =  4.05337e+10
+
+DC gain =  9.99909e+05
+
+......9......8......7......6......5......
+136.2e-06     60.00% 
+Convergence achieved in 2 iterations.
+DC simulation time: CPU = 71 us, elapsed = 69.1414 us.
+                      Poles (Hz)
+
+           Real                       Imaginary                 Qfactor
+
+   1   -8.44454e+05              +/- 4.37936e+06              2.64078e+00 
+   2   -3.81781e+07              +/- 1.77823e+07              5.51576e-01 
+
+                      Zeros (Hz)
+                      at V(VOUT,0)/I5
+
+           Real                       Imaginary                 Qfactor
+
+   1   -8.29493e+07                  0.00000e+00              5.00000e-01 
+   2   -1.38592e+08                  0.00000e+00              5.00000e-01 
+   3    4.75719e+08                  0.00000e+00              -5.00000e-01
+
+Constant factor =  4.05337e+10
+
+DC gain =  9.99912e+05
+
+......9......8......7......6......5......4
+140.74e-06    62.00% 
+Convergence achieved in 2 iterations.
+DC simulation time: CPU = 69 us, elapsed = 68.903 us.
+                      Poles (Hz)
+
+           Real                       Imaginary                 Qfactor
+
+   1   -8.59639e+05              +/- 4.45339e+06              2.63809e+00 
+   2   -3.88683e+07              +/- 1.79065e+07              5.50509e-01 
+
+                      Zeros (Hz)
+                      at V(VOUT,0)/I5
+
+           Real                       Imaginary                 Qfactor
+
+   1   -8.58848e+07                  0.00000e+00              5.00000e-01 
+   2   -1.42222e+08                  0.00000e+00              5.00000e-01 
+   3    4.78073e+08                  0.00000e+00              -5.00000e-01
+
+Constant factor =  4.05337e+10
+
+DC gain =  9.99915e+05
+
+......9......8......7......6......5......4.
+145.28e-06    64.00% 
+Convergence achieved in 2 iterations.
+DC simulation time: CPU = 69 us, elapsed = 68.903 us.
+                      Poles (Hz)
+
+           Real                       Imaginary                 Qfactor
+
+   1   -8.74834e+05              +/- 4.52628e+06              2.63482e+00 
+   2   -3.95585e+07              +/- 1.80010e+07              5.49333e-01 
+
+                      Zeros (Hz)
+                      at V(VOUT,0)/I5
+
+           Real                       Imaginary                 Qfactor
+
+   1   -8.88342e+07                  0.00000e+00              5.00000e-01 
+   2   -1.45805e+08                  0.00000e+00              5.00000e-01 
+   3    4.80393e+08                  0.00000e+00              -5.00000e-01
+
+Constant factor =  4.05337e+10
+
+DC gain =  9.99917e+05
+
+......9......8......7......6......5......4...
+149.82e-06    66.00% 
+Convergence achieved in 2 iterations.
+DC simulation time: CPU = 70 us, elapsed = 69.1414 us.
+                      Poles (Hz)
+
+           Real                       Imaginary                 Qfactor
+
+   1   -8.90040e+05              +/- 4.59808e+06              2.63102e+00 
+   2   -4.02486e+07              +/- 1.80660e+07              5.48059e-01 
+
+                      Zeros (Hz)
+                      at V(VOUT,0)/I5
+
+           Real                       Imaginary                 Qfactor
+
+   1   -9.17980e+07                  0.00000e+00              5.00000e-01 
+   2   -1.49342e+08                  0.00000e+00              5.00000e-01 
+   3    4.82680e+08                  0.00000e+00              -5.00000e-01
+
+Constant factor =  4.05337e+10
+
+DC gain =  9.99920e+05
+
+......9......8......7......6......5......4....
+154.36e-06    68.00% 
+Convergence achieved in 2 iterations.
+DC simulation time: CPU = 69 us, elapsed = 69.1414 us.
+                      Poles (Hz)
+
+           Real                       Imaginary                 Qfactor
+
+   1   -9.05257e+05              +/- 4.66884e+06              2.62676e+00 
+   2   -4.09388e+07              +/- 1.81021e+07              5.46699e-01 
+
+                      Zeros (Hz)
+                      at V(VOUT,0)/I5
+
+           Real                       Imaginary                 Qfactor
+
+   1   -9.47766e+07                  0.00000e+00              5.00000e-01 
+   2   -1.52832e+08                  0.00000e+00              5.00000e-01 
+   3    4.84937e+08                  0.00000e+00              -5.00000e-01
+
+Constant factor =  4.05337e+10
+
+DC gain =  9.99922e+05
+
+......9......8......7......6......5......4......
+158.9e-06     70.00% 
+Convergence achieved in 2 iterations.
+DC simulation time: CPU = 70 us, elapsed = 68.903 us.
+                      Poles (Hz)
+
+           Real                       Imaginary                 Qfactor
+
+   1   -9.20485e+05              +/- 4.73860e+06              2.62208e+00 
+   2   -4.16289e+07              +/- 1.81092e+07              5.45261e-01 
+
+                      Zeros (Hz)
+                      at V(VOUT,0)/I5
+
+           Real                       Imaginary                 Qfactor
+
+   1   -9.77705e+07                  0.00000e+00              5.00000e-01 
+   2   -1.56277e+08                  0.00000e+00              5.00000e-01 
+   3    4.87163e+08                  0.00000e+00              -5.00000e-01
+
+Constant factor =  4.05337e+10
+
+DC gain =  9.99924e+05
+
+......9......8......7......6......5......4......3
+163.44e-06    72.00% 
+Convergence achieved in 2 iterations.
+DC simulation time: CPU = 70 us, elapsed = 68.903 us.
+                      Poles (Hz)
+
+           Real                       Imaginary                 Qfactor
+
+   1   -9.35724e+05              +/- 4.80741e+06              2.61703e+00 
+   2   -4.23190e+07              +/- 1.80876e+07              5.43755e-01 
+
+                      Zeros (Hz)
+                      at V(VOUT,0)/I5
+
+           Real                       Imaginary                 Qfactor
+
+   1   -1.00780e+08                  0.00000e+00              5.00000e-01 
+   2   -1.59676e+08                  0.00000e+00              5.00000e-01 
+   3    4.89359e+08                  0.00000e+00              -5.00000e-01
+
+Constant factor =  4.05337e+10
+
+DC gain =  9.99926e+05
+
+......9......8......7......6......5......4......3.
+167.98e-06    74.00% 
+Convergence achieved in 2 iterations.
+DC simulation time: CPU = 70 us, elapsed = 70.0951 us.
+                      Poles (Hz)
+
+           Real                       Imaginary                 Qfactor
+
+   1   -9.50974e+05              +/- 4.87531e+06              2.61163e+00 
+   2   -4.30091e+07              +/- 1.80369e+07              5.42189e-01 
+
+                      Zeros (Hz)
+                      at V(VOUT,0)/I5
+
+           Real                       Imaginary                 Qfactor
+
+   1   -1.03806e+08                  0.00000e+00              5.00000e-01 
+   2   -1.63030e+08                  0.00000e+00              5.00000e-01 
+   3    4.91527e+08                  0.00000e+00              -5.00000e-01
+
+Constant factor =  4.05337e+10
+
+DC gain =  9.99928e+05
+
+......9......8......7......6......5......4......3...
+172.52e-06    76.00% 
+Convergence achieved in 2 iterations.
+DC simulation time: CPU = 69 us, elapsed = 67.9493 us.
+                      Poles (Hz)
+
+           Real                       Imaginary                 Qfactor
+
+   1   -9.66234e+05              +/- 4.94234e+06              2.60594e+00 
+   2   -4.36992e+07              +/- 1.79571e+07              5.40569e-01 
+
+                      Zeros (Hz)
+                      at V(VOUT,0)/I5
+
+           Real                       Imaginary                 Qfactor
+
+   1   -1.06849e+08                  0.00000e+00              5.00000e-01 
+   2   -1.66339e+08                  0.00000e+00              5.00000e-01 
+   3    4.93666e+08                  0.00000e+00              -5.00000e-01
+
+Constant factor =  4.05337e+10
+
+DC gain =  9.99930e+05
+
+......9......8......7......6......5......4......3....
+177.06e-06    78.00% 
+Convergence achieved in 2 iterations.
+DC simulation time: CPU = 70 us, elapsed = 68.903 us.
+                      Poles (Hz)
+
+           Real                       Imaginary                 Qfactor
+
+   1   -9.81506e+05              +/- 5.00853e+06              2.59998e+00 
+   2   -4.43893e+07              +/- 1.78477e+07              5.38902e-01 
+
+                      Zeros (Hz)
+                      at V(VOUT,0)/I5
+
+           Real                       Imaginary                 Qfactor
+
+   1   -1.09909e+08                  0.00000e+00              5.00000e-01 
+   2   -1.69604e+08                  0.00000e+00              5.00000e-01 
+   3    4.95779e+08                  0.00000e+00              -5.00000e-01
+
+Constant factor =  4.05337e+10
+
+DC gain =  9.99932e+05
+
+......9......8......7......6......5......4......3......
+181.6e-06     80.00% 
+Convergence achieved in 2 iterations.
+DC simulation time: CPU = 69 us, elapsed = 68.903 us.
+                      Poles (Hz)
+
+           Real                       Imaginary                 Qfactor
+
+   1   -9.96789e+05              +/- 5.07391e+06              2.59378e+00 
+   2   -4.50794e+07              +/- 1.77082e+07              5.37194e-01 
+
+                      Zeros (Hz)
+                      at V(VOUT,0)/I5
+
+           Real                       Imaginary                 Qfactor
+
+   1   -1.12988e+08                  0.00000e+00              5.00000e-01 
+   2   -1.72824e+08                  0.00000e+00              5.00000e-01 
+   3    4.97865e+08                  0.00000e+00              -5.00000e-01
+
+Constant factor =  4.05337e+10
+
+DC gain =  9.99934e+05
+
+......9......8......7......6......5......4......3......2
+186.14e-06    82.00% 
+Convergence achieved in 2 iterations.
+DC simulation time: CPU = 69 us, elapsed = 69.1414 us.
+                      Poles (Hz)
+
+           Real                       Imaginary                 Qfactor
+
+   1   -1.01208e+06              +/- 5.13853e+06              2.58736e+00 
+   2   -4.57695e+07              +/- 1.75378e+07              5.35450e-01 
+
+                      Zeros (Hz)
+                      at V(VOUT,0)/I5
+
+           Real                       Imaginary                 Qfactor
+
+   1   -1.16085e+08                  0.00000e+00              5.00000e-01 
+   2   -1.75999e+08                  0.00000e+00              5.00000e-01 
+   3    4.99925e+08                  0.00000e+00              -5.00000e-01
+
+Constant factor =  4.05337e+10
+
+DC gain =  9.99935e+05
+
+......9......8......7......6......5......4......3......2.
+190.68e-06    84.00% 
+Convergence achieved in 2 iterations.
+DC simulation time: CPU = 69 us, elapsed = 67.9493 us.
+                      Poles (Hz)
+
+           Real                       Imaginary                 Qfactor
+
+   1   -1.02739e+06              +/- 5.20240e+06              2.58075e+00 
+   2   -4.64595e+07              +/- 1.73357e+07              5.33674e-01 
+
+                      Zeros (Hz)
+                      at V(VOUT,0)/I5
+
+           Real                       Imaginary                 Qfactor
+
+   1   -1.19201e+08                  0.00000e+00              5.00000e-01 
+   2   -1.79130e+08                  0.00000e+00              5.00000e-01 
+   3    5.01960e+08                  0.00000e+00              -5.00000e-01
+
+Constant factor =  4.05337e+10
+
+DC gain =  9.99937e+05
+
+......9......8......7......6......5......4......3......2...
+195.22e-06    86.00% 
+Convergence achieved in 2 iterations.
+DC simulation time: CPU = 70 us, elapsed = 69.1414 us.
+                      Poles (Hz)
+
+           Real                       Imaginary                 Qfactor
+
+   1   -1.04270e+06              +/- 5.26555e+06              2.57398e+00 
+   2   -4.71495e+07              +/- 1.71006e+07              5.31870e-01 
+
+                      Zeros (Hz)
+                      at V(VOUT,0)/I5
+
+           Real                       Imaginary                 Qfactor
+
+   1   -1.22338e+08                  0.00000e+00              5.00000e-01 
+   2   -1.82216e+08                  0.00000e+00              5.00000e-01 
+   3    5.03970e+08                  0.00000e+00              -5.00000e-01
+
+Constant factor =  4.05337e+10
+
+DC gain =  9.99938e+05
+
+......9......8......7......6......5......4......3......2....
+199.76e-06    88.00% 
+Convergence achieved in 2 iterations.
+DC simulation time: CPU = 69 us, elapsed = 68.903 us.
+                      Poles (Hz)
+
+           Real                       Imaginary                 Qfactor
+
+   1   -1.05803e+06              +/- 5.32801e+06              2.56705e+00 
+   2   -4.78396e+07              +/- 1.68313e+07              5.30043e-01 
+
+                      Zeros (Hz)
+                      at V(VOUT,0)/I5
+
+           Real                       Imaginary                 Qfactor
+
+   1   -1.25497e+08                  0.00000e+00              5.00000e-01 
+   2   -1.85257e+08                  0.00000e+00              5.00000e-01 
+   3    5.05957e+08                  0.00000e+00              -5.00000e-01
+
+Constant factor =  4.05337e+10
+
+DC gain =  9.99940e+05
+
+......9......8......7......6......5......4......3......2......
+204.3e-06     90.00% 
+Convergence achieved in 2 iterations.
+DC simulation time: CPU = 71 us, elapsed = 69.8566 us.
+                      Poles (Hz)
+
+           Real                       Imaginary                 Qfactor
+
+   1   -1.07337e+06              +/- 5.38981e+06              2.55999e+00 
+   2   -4.85296e+07              +/- 1.65261e+07              5.28196e-01 
+
+                      Zeros (Hz)
+                      at V(VOUT,0)/I5
+
+           Real                       Imaginary                 Qfactor
+
+   1   -1.28677e+08                  0.00000e+00              5.00000e-01 
+   2   -1.88253e+08                  0.00000e+00              5.00000e-01 
+   3    5.07921e+08                  0.00000e+00              -5.00000e-01
+
+Constant factor =  4.05337e+10
+
+DC gain =  9.99941e+05
+
+......9......8......7......6......5......4......3......2......1
+208.84e-06    92.00% 
+Convergence achieved in 2 iterations.
+DC simulation time: CPU = 69 us, elapsed = 68.903 us.
+                      Poles (Hz)
+
+           Real                       Imaginary                 Qfactor
+
+   1   -1.08872e+06              +/- 5.45096e+06              2.55282e+00 
+   2   -4.92196e+07              +/- 1.61828e+07              5.26332e-01 
+
+                      Zeros (Hz)
+                      at V(VOUT,0)/I5
+
+           Real                       Imaginary                 Qfactor
+
+   1   -1.31881e+08                  0.00000e+00              5.00000e-01 
+   2   -1.91202e+08                  0.00000e+00              5.00000e-01 
+   3    5.09862e+08                  0.00000e+00              -5.00000e-01
+
+Constant factor =  4.05337e+10
+
+DC gain =  9.99942e+05
+
+......9......8......7......6......5......4......3......2......1.
+213.38e-06    94.00% 
+Convergence achieved in 2 iterations.
+DC simulation time: CPU = 69 us, elapsed = 69.1414 us.
+                      Poles (Hz)
+
+           Real                       Imaginary                 Qfactor
+
+   1   -1.10408e+06              +/- 5.51148e+06              2.54555e+00 
+   2   -4.99096e+07              +/- 1.57991e+07              5.24454e-01 
+
+                      Zeros (Hz)
+                      at V(VOUT,0)/I5
+
+           Real                       Imaginary                 Qfactor
+
+   1   -1.35109e+08                  0.00000e+00              5.00000e-01 
+   2   -1.94105e+08                  0.00000e+00              5.00000e-01 
+   3    5.11780e+08                  0.00000e+00              -5.00000e-01
+
+Constant factor =  4.05337e+10
+
+DC gain =  9.99944e+05
+
+......9......8......7......6......5......4......3......2......1...
+217.92e-06    96.00% 
+Convergence achieved in 2 iterations.
+DC simulation time: CPU = 70 us, elapsed = 68.903 us.
+                      Poles (Hz)
+
+           Real                       Imaginary                 Qfactor
+
+   1   -1.11945e+06              +/- 5.57141e+06              2.53819e+00 
+   2   -5.05996e+07              +/- 1.53719e+07              5.22564e-01 
+
+                      Zeros (Hz)
+                      at V(VOUT,0)/I5
+
+           Real                       Imaginary                 Qfactor
+
+   1   -1.38363e+08                  0.00000e+00              5.00000e-01 
+   2   -1.96961e+08                  0.00000e+00              5.00000e-01 
+   3    5.13677e+08                  0.00000e+00              -5.00000e-01
+
+Constant factor =  4.05337e+10
+
+DC gain =  9.99945e+05
+
+......9......8......7......6......5......4......3......2......1....
+222.46e-06    98.00% 
+Convergence achieved in 2 iterations.
+DC simulation time: CPU = 69 us, elapsed = 68.1877 us.
+                      Poles (Hz)
+
+           Real                       Imaginary                 Qfactor
+
+   1   -1.13484e+06              +/- 5.63076e+06              2.53075e+00 
+   2   -5.12896e+07              +/- 1.48975e+07              5.20664e-01 
+
+                      Zeros (Hz)
+                      at V(VOUT,0)/I5
+
+           Real                       Imaginary                 Qfactor
+
+   1   -1.41644e+08                  0.00000e+00              5.00000e-01 
+   2   -1.99768e+08                  0.00000e+00              5.00000e-01 
+   3    5.15553e+08                  0.00000e+00              -5.00000e-01
+
+Constant factor =  4.05337e+10
+
+DC gain =  9.99946e+05
+
+......9......8......7......6......5......4......3......2......1......
+227e-06      100.00% 
+Convergence achieved in 2 iterations.
+DC simulation time: CPU = 70 us, elapsed = 70.0951 us.
+                      Poles (Hz)
+
+           Real                       Imaginary                 Qfactor
+
+   1   -1.15023e+06              +/- 5.68954e+06              2.52325e+00 
+   2   -5.19795e+07              +/- 1.43711e+07              5.18758e-01 
+
+                      Zeros (Hz)
+                      at V(VOUT,0)/I5
+
+           Real                       Imaginary                 Qfactor
+
+   1   -1.44954e+08                  0.00000e+00              5.00000e-01 
+   2   -2.02526e+08                  0.00000e+00              5.00000e-01 
+   3    5.17409e+08                  0.00000e+00              -5.00000e-01
+
+Constant factor =  4.05337e+10
+
+DC gain =  9.99947e+05
+
+......9......8......7......6......5......4......3......2......1......0
+Accumulated DC solution time =            5.16629 ms.
+Intrinsic pz analysis time =              48.8558 ms.
+Total time required for pz analysis `pz': CPU = 52.036 ms, elapsed = 54.069 ms, util. = 96.2%.
+Time accumulated: CPU = 635.735 ms, elapsed = 690.932 ms.
+Peak resident memory used = 200 Mbytes.
+
+modelParameter: writing model parameter values to rawfile.
+
+Opening the PSF file ../psf/modelParameter.info ...
+element: writing instance parameter values to rawfile.
+
+Opening the PSF file ../psf/element.info ...
+outputParameter: writing output parameter values to rawfile.
+
+Opening the PSF file ../psf/outputParameter.info ...
+designParamVals: writing netlist parameters to rawfile.
+
+Opening the PSFASCII file ../psf/designParamVals.info ...
+primitives: writing primitives to rawfile.
+
+Opening the PSFASCII file ../psf/primitives.info.primitives ...
+subckts: writing subcircuits to rawfile.
+
+Opening the PSFASCII file ../psf/subckts.info.subckts ...
+Licensing Information:
+Lic Summary:
+[11:39:46.225875] Cdslmd servers:3000@lic08.ug.kth.se
+[11:39:46.750194] Feature usage summary:
+[11:39:46.750195] Virtuoso_Multi_mode_Simulation
+
+
+Aggregate audit (11:39:46 AM, Thur Nov 26, 2026):
+Time used: CPU = 651 ms, elapsed = 713 ms, util. = 91.3%.
+Time spent in licensing: elapsed = 145 ms, percentage of total = 20.4%.
+Peak memory used = 201 Mbytes.
+Simulation started at: 11:39:46 AM, Thur Nov 26, 2026, ended at: 11:39:46 AM, Thur Nov 26, 2026, with elapsed time (wall clock): 713 ms.
+spectre completes with 0 errors, 0 warnings, and 4 notices.
+
+
+********* LOG ENDS **************
+**                             **

@@ -135,7 +135,7 @@
 		</extensions>
 	</active>
 	<history>History
-		<historyentry assemblerOrExplorer="adexl" roOrView="view">Ocean.46
+		<historyentry assemblerOrExplorer="adexl" roOrView="view">Ocean.55
 			<checkpoint>
 				<tests>
 					<test>DAY2:GM_ID:1
@@ -154,7 +154,7 @@
 								<value>spectre</value>
 							</option>
 							<option>state
-								<value>DAY2:GM_ID:1_DAY2:GM_ID:1_Nov_12_11_05_45_2025_Ocean.46</value>
+								<value>DAY2:GM_ID:1_DAY2:GM_ID:1_Nov_11_13_57_11_2026_Ocean.55</value>
 							</option>
 							<option>view
 								<value>schematic</value>
@@ -174,7 +174,7 @@
 								<value>spectre</value>
 							</option>
 							<option>state
-								<value>DAY2:GM_ID:1_Nov_12_11_05_45_2025</value>
+								<value>DAY2:GM_ID:1_Nov_11_13_57_11_2026</value>
 							</option>
 							<option>view
 								<value>schematic</value>
@@ -184,19 +184,19 @@
 				</tests>
 				<vars>
 					<var>NF
-						<value>10</value>
+						<value>NF1</value>
 						<dependentTests>
 							<dependentTest omitted="0">DAY2:GM_ID:1</dependentTest>
 						</dependentTests>
 					</var>
 					<var>L
-						<value>1u</value>
+						<value>L1</value>
 						<dependentTests>
 							<dependentTest omitted="0">DAY2:GM_ID:1</dependentTest>
 						</dependentTests>
 					</var>
 					<var>WF
-						<value>8u</value>
+						<value>WF1</value>
 						<dependentTests>
 							<dependentTest omitted="0">DAY2:GM_ID:1</dependentTest>
 						</dependentTests>
@@ -208,7 +208,7 @@
 						</dependentTests>
 					</var>
 					<var>VDS
-						<value>0.9</value>
+						<value>VDS1</value>
 						<dependentTests>
 							<dependentTest omitted="0">DAY2:GM_ID:1</dependentTest>
 						</dependentTests>
@@ -223,7 +223,7 @@
 				<allsweepsenabled>1</allsweepsenabled>
 				<currentmode>Single Run, Sweeps and Corners</currentmode>
 				<overwritehistory>0</overwritehistory>
-				<overwritehistoryname>Ocean.46</overwritehistoryname>
+				<overwritehistoryname>Ocean.55</overwritehistoryname>
 				<plottingoptions>
 					<plottingoption>plottingmode
 						<value>Replace</value>
@@ -252,22 +252,1016 @@
 				</plottingoptions>
 				<sortVariableValues>0</sortVariableValues>
 			</checkpoint>
-			<timestamp>Nov 12 11:05:50 2025</timestamp>
-			<uuid>{7b446324-7b73-41b2-9b8d-53fc843107fe}</uuid>
-			<resultsname>/home/saul/projects/FIL3601/LAB1/GM_ID/adexl/results/data/Ocean.46.rdb</resultsname>
-			<simresults>$AXL_SETUPDB_DIR/results/data/Ocean.46.rdb</simresults>
+			<timestamp>Nov 11 13:57:14 2026</timestamp>
+			<uuid>{3176786e-374a-4bbd-960c-da6b14c285d6}</uuid>
+			<resultsname>/home/saul/projects/FIL3601/LAB1/GM_ID/adexl/results/data/Ocean.55.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/data/Ocean.55.rdb</simresults>
 			<rawdatadelstrategy>SaveAll
 				<simdatasavemode>All</simdatasavemode>
 			</rawdatadelstrategy>
 			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
 			<netlistdelstrategy>SaveAll</netlistdelstrategy>
 			<uselocalpsfdir>false</uselocalpsfdir>
-			<localpsfdir>/tmp/edatools_saul_110550050</localpsfdir>
-			<psfdir>/home/saul/projects/FIL3601/Sim/LAB1/GM_ID/adexl/results/data/Ocean.46</psfdir>
-			<simdir>$AXL_PROJECT_DIR/LAB1/GM_ID/adexl/results/data/Ocean.46</simdir>
+			<localpsfdir>/tmp/ees_research_saul_saul_135714437</localpsfdir>
+			<psfdir>/home/saul/projects/FIL3601/Sim/LAB1/GM_ID/adexl/results/data/Ocean.55</psfdir>
+			<simdir>$AXL_PROJECT_DIR/LAB1/GM_ID/adexl/results/data/Ocean.55</simdir>
 			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
-			<runlog>/home/saul/projects/FIL3601/LAB1/GM_ID/adexl/results/data/Ocean.46.log</runlog>
-			<runlogfile>$AXL_SETUPDB_DIR/results/data/Ocean.46.log</runlogfile>
+			<runlog>/home/saul/projects/FIL3601/LAB1/GM_ID/adexl/results/data/Ocean.55.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/data/Ocean.55.log</runlogfile>
+			<schematicpoint>
+				<vars>
+					<var>IDS
+						<value>2e-05</value>
+					</var>
+				</vars>
+			</schematicpoint>
+			<test>all</test>
+		</historyentry>
+		<historyentry assemblerOrExplorer="adexl" roOrView="view">Ocean.56
+			<checkpoint>
+				<tests>
+					<test>DAY2:GM_ID:1
+						<tool>OCEAN</tool>
+						<tooloptions>
+							<option>cell
+								<value>GM_ID</value>
+							</option>
+							<option>lib
+								<value>LAB1</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>DAY2:GM_ID:1_DAY2:GM_ID:1_Nov_12_05_45_07_2026_Ocean.56</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</tooloptions>
+						<origoptions>
+							<option>cell
+								<value>GM_ID</value>
+							</option>
+							<option>lib
+								<value>LAB1</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>DAY2:GM_ID:1_Nov_12_05_45_07_2026</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+					</test>
+				</tests>
+				<vars>
+					<var>NF
+						<value>NF1</value>
+						<dependentTests>
+							<dependentTest omitted="0">DAY2:GM_ID:1</dependentTest>
+						</dependentTests>
+					</var>
+					<var>L
+						<value>L1</value>
+						<dependentTests>
+							<dependentTest omitted="0">DAY2:GM_ID:1</dependentTest>
+						</dependentTests>
+					</var>
+					<var>WF
+						<value>WF1</value>
+						<dependentTests>
+							<dependentTest omitted="0">DAY2:GM_ID:1</dependentTest>
+						</dependentTests>
+					</var>
+					<var>IDS
+						<value>{From/To}Decade:1n:10:500u{From/To}</value>
+						<dependentTests>
+							<dependentTest omitted="0">DAY2:GM_ID:1</dependentTest>
+						</dependentTests>
+					</var>
+					<var>VDS
+						<value>VDS1</value>
+						<dependentTests>
+							<dependentTest omitted="0">DAY2:GM_ID:1</dependentTest>
+						</dependentTests>
+					</var>
+				</vars>
+				<checksasserts netlist="0"></checksasserts>
+				<jobpolicyname></jobpolicyname>
+				<corners>
+					<corner enabled="1">_default</corner>
+				</corners>
+				<allcornersenabled>1</allcornersenabled>
+				<allsweepsenabled>1</allsweepsenabled>
+				<currentmode>Single Run, Sweeps and Corners</currentmode>
+				<overwritehistory>0</overwritehistory>
+				<overwritehistoryname>Ocean.56</overwritehistoryname>
+				<plottingoptions>
+					<plottingoption>plottingmode
+						<value>Replace</value>
+					</plottingoption>
+					<plottingoption>plottype
+						<value>None</value>
+					</plottingoption>
+					<plottingoption>usewaveformtemplate
+						<value>no</value>
+					</plottingoption>
+					<plottingoption>useMaestroPlottingTemplate
+						<value>yes</value>
+					</plottingoption>
+					<plottingoption>waveformtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>allplottingtemplates
+						<value></value>
+					</plottingoption>
+					<plottingoption>defaultplottingtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>distributedplot_enabled
+						<value>no</value>
+					</plottingoption>
+				</plottingoptions>
+				<sortVariableValues>0</sortVariableValues>
+			</checkpoint>
+			<timestamp>Nov 12 05:45:13 2026</timestamp>
+			<uuid>{c892cd11-3ddc-4ef4-8aec-48a21c9f58e7}</uuid>
+			<resultsname>/home/saul/projects/FIL3601/LAB1/GM_ID/adexl/results/data/Ocean.56.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/data/Ocean.56.rdb</simresults>
+			<rawdatadelstrategy>SaveAll
+				<simdatasavemode>All</simdatasavemode>
+			</rawdatadelstrategy>
+			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
+			<netlistdelstrategy>SaveAll</netlistdelstrategy>
+			<uselocalpsfdir>false</uselocalpsfdir>
+			<localpsfdir>/tmp/ees_research_saul_saul_054513501</localpsfdir>
+			<psfdir>/home/saul/projects/FIL3601/Sim/LAB1/GM_ID/adexl/results/data/Ocean.56</psfdir>
+			<simdir>$AXL_PROJECT_DIR/LAB1/GM_ID/adexl/results/data/Ocean.56</simdir>
+			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
+			<runlog>/home/saul/projects/FIL3601/LAB1/GM_ID/adexl/results/data/Ocean.56.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/data/Ocean.56.log</runlogfile>
+			<schematicpoint>
+				<vars>
+					<var>IDS
+						<value>0.0004</value>
+					</var>
+				</vars>
+			</schematicpoint>
+			<test>all</test>
+		</historyentry>
+		<historyentry assemblerOrExplorer="adexl" roOrView="view">Ocean.57
+			<checkpoint>
+				<tests>
+					<test>DAY2:GM_ID:1
+						<tool>OCEAN</tool>
+						<tooloptions>
+							<option>cell
+								<value>GM_ID</value>
+							</option>
+							<option>lib
+								<value>LAB1</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>DAY2:GM_ID:1_DAY2:GM_ID:1_Nov_12_05_51_50_2026_Ocean.57</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</tooloptions>
+						<origoptions>
+							<option>cell
+								<value>GM_ID</value>
+							</option>
+							<option>lib
+								<value>LAB1</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>DAY2:GM_ID:1_Nov_12_05_51_50_2026</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+					</test>
+				</tests>
+				<vars>
+					<var>NF
+						<value>NF1</value>
+						<dependentTests>
+							<dependentTest omitted="0">DAY2:GM_ID:1</dependentTest>
+						</dependentTests>
+					</var>
+					<var>L
+						<value>L1</value>
+						<dependentTests>
+							<dependentTest omitted="0">DAY2:GM_ID:1</dependentTest>
+						</dependentTests>
+					</var>
+					<var>WF
+						<value>WF1</value>
+						<dependentTests>
+							<dependentTest omitted="0">DAY2:GM_ID:1</dependentTest>
+						</dependentTests>
+					</var>
+					<var>IDS
+						<value>{From/To}Decade:1n:10:500u{From/To}</value>
+						<dependentTests>
+							<dependentTest omitted="0">DAY2:GM_ID:1</dependentTest>
+						</dependentTests>
+					</var>
+					<var>VDS
+						<value>VDS1</value>
+						<dependentTests>
+							<dependentTest omitted="0">DAY2:GM_ID:1</dependentTest>
+						</dependentTests>
+					</var>
+				</vars>
+				<checksasserts netlist="0"></checksasserts>
+				<jobpolicyname></jobpolicyname>
+				<corners>
+					<corner enabled="1">_default</corner>
+				</corners>
+				<allcornersenabled>1</allcornersenabled>
+				<allsweepsenabled>1</allsweepsenabled>
+				<currentmode>Single Run, Sweeps and Corners</currentmode>
+				<overwritehistory>0</overwritehistory>
+				<overwritehistoryname>Ocean.57</overwritehistoryname>
+				<plottingoptions>
+					<plottingoption>plottingmode
+						<value>Replace</value>
+					</plottingoption>
+					<plottingoption>plottype
+						<value>None</value>
+					</plottingoption>
+					<plottingoption>usewaveformtemplate
+						<value>no</value>
+					</plottingoption>
+					<plottingoption>useMaestroPlottingTemplate
+						<value>yes</value>
+					</plottingoption>
+					<plottingoption>waveformtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>allplottingtemplates
+						<value></value>
+					</plottingoption>
+					<plottingoption>defaultplottingtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>distributedplot_enabled
+						<value>no</value>
+					</plottingoption>
+				</plottingoptions>
+				<sortVariableValues>0</sortVariableValues>
+			</checkpoint>
+			<timestamp>Nov 12 05:51:53 2026</timestamp>
+			<uuid>{c2e2739d-b10d-46ce-8d61-87e004513feb}</uuid>
+			<resultsname>/home/saul/projects/FIL3601/LAB1/GM_ID/adexl/results/data/Ocean.57.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/data/Ocean.57.rdb</simresults>
+			<rawdatadelstrategy>SaveAll
+				<simdatasavemode>All</simdatasavemode>
+			</rawdatadelstrategy>
+			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
+			<netlistdelstrategy>SaveAll</netlistdelstrategy>
+			<uselocalpsfdir>false</uselocalpsfdir>
+			<localpsfdir>/tmp/ees_research_saul_saul_055153380</localpsfdir>
+			<psfdir>/home/saul/projects/FIL3601/Sim/LAB1/GM_ID/adexl/results/data/Ocean.57</psfdir>
+			<simdir>$AXL_PROJECT_DIR/LAB1/GM_ID/adexl/results/data/Ocean.57</simdir>
+			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
+			<runlog>/home/saul/projects/FIL3601/LAB1/GM_ID/adexl/results/data/Ocean.57.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/data/Ocean.57.log</runlogfile>
+			<schematicpoint>
+				<vars>
+					<var>IDS
+						<value>0.0004</value>
+					</var>
+				</vars>
+			</schematicpoint>
+			<test>all</test>
+		</historyentry>
+		<historyentry assemblerOrExplorer="adexl" roOrView="view">Ocean.58
+			<checkpoint>
+				<tests>
+					<test>DAY2:GM_ID:1
+						<tool>OCEAN</tool>
+						<tooloptions>
+							<option>cell
+								<value>GM_ID</value>
+							</option>
+							<option>lib
+								<value>LAB1</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>DAY2:GM_ID:1_DAY2:GM_ID:1_Nov_12_06_05_19_2026_Ocean.58</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</tooloptions>
+						<origoptions>
+							<option>cell
+								<value>GM_ID</value>
+							</option>
+							<option>lib
+								<value>LAB1</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>DAY2:GM_ID:1_Nov_12_06_05_19_2026</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+					</test>
+				</tests>
+				<vars>
+					<var>NF
+						<value>NF1</value>
+						<dependentTests>
+							<dependentTest omitted="0">DAY2:GM_ID:1</dependentTest>
+						</dependentTests>
+					</var>
+					<var>L
+						<value>L1</value>
+						<dependentTests>
+							<dependentTest omitted="0">DAY2:GM_ID:1</dependentTest>
+						</dependentTests>
+					</var>
+					<var>WF
+						<value>WF1</value>
+						<dependentTests>
+							<dependentTest omitted="0">DAY2:GM_ID:1</dependentTest>
+						</dependentTests>
+					</var>
+					<var>IDS
+						<value>{From/To}Decade:1n:10:500u{From/To}</value>
+						<dependentTests>
+							<dependentTest omitted="0">DAY2:GM_ID:1</dependentTest>
+						</dependentTests>
+					</var>
+					<var>VDS
+						<value>VDS1</value>
+						<dependentTests>
+							<dependentTest omitted="0">DAY2:GM_ID:1</dependentTest>
+						</dependentTests>
+					</var>
+				</vars>
+				<checksasserts netlist="0"></checksasserts>
+				<jobpolicyname></jobpolicyname>
+				<corners>
+					<corner enabled="1">_default</corner>
+				</corners>
+				<allcornersenabled>1</allcornersenabled>
+				<allsweepsenabled>1</allsweepsenabled>
+				<currentmode>Single Run, Sweeps and Corners</currentmode>
+				<overwritehistory>0</overwritehistory>
+				<overwritehistoryname>Ocean.58</overwritehistoryname>
+				<plottingoptions>
+					<plottingoption>plottingmode
+						<value>Replace</value>
+					</plottingoption>
+					<plottingoption>plottype
+						<value>None</value>
+					</plottingoption>
+					<plottingoption>usewaveformtemplate
+						<value>no</value>
+					</plottingoption>
+					<plottingoption>useMaestroPlottingTemplate
+						<value>yes</value>
+					</plottingoption>
+					<plottingoption>waveformtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>allplottingtemplates
+						<value></value>
+					</plottingoption>
+					<plottingoption>defaultplottingtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>distributedplot_enabled
+						<value>no</value>
+					</plottingoption>
+				</plottingoptions>
+				<sortVariableValues>0</sortVariableValues>
+			</checkpoint>
+			<timestamp>Nov 12 06:05:24 2026</timestamp>
+			<uuid>{1553d80e-8939-44bb-87a6-8cd93e4c8513}</uuid>
+			<resultsname>/home/saul/projects/FIL3601/LAB1/GM_ID/adexl/results/data/Ocean.58.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/data/Ocean.58.rdb</simresults>
+			<rawdatadelstrategy>SaveAll
+				<simdatasavemode>All</simdatasavemode>
+			</rawdatadelstrategy>
+			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
+			<netlistdelstrategy>SaveAll</netlistdelstrategy>
+			<uselocalpsfdir>false</uselocalpsfdir>
+			<localpsfdir>/tmp/ees_research_saul_saul_060524778</localpsfdir>
+			<psfdir>/home/saul/projects/FIL3601/Sim/LAB1/GM_ID/adexl/results/data/Ocean.58</psfdir>
+			<simdir>$AXL_PROJECT_DIR/LAB1/GM_ID/adexl/results/data/Ocean.58</simdir>
+			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
+			<runlog>/home/saul/projects/FIL3601/LAB1/GM_ID/adexl/results/data/Ocean.58.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/data/Ocean.58.log</runlogfile>
+			<schematicpoint>
+				<vars>
+					<var>IDS
+						<value>0.0004</value>
+					</var>
+				</vars>
+			</schematicpoint>
+			<test>all</test>
+		</historyentry>
+		<historyentry assemblerOrExplorer="adexl" roOrView="view">Ocean.59
+			<checkpoint>
+				<tests>
+					<test>DAY2:GM_ID:1
+						<tool>OCEAN</tool>
+						<tooloptions>
+							<option>cell
+								<value>GM_ID</value>
+							</option>
+							<option>lib
+								<value>LAB1</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>DAY2:GM_ID:1_DAY2:GM_ID:1_Nov_12_06_20_20_2026_Ocean.59</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</tooloptions>
+						<origoptions>
+							<option>cell
+								<value>GM_ID</value>
+							</option>
+							<option>lib
+								<value>LAB1</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>DAY2:GM_ID:1_Nov_12_06_20_20_2026</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+					</test>
+				</tests>
+				<vars>
+					<var>NF
+						<value>NF1</value>
+						<dependentTests>
+							<dependentTest omitted="0">DAY2:GM_ID:1</dependentTest>
+						</dependentTests>
+					</var>
+					<var>L
+						<value>L1</value>
+						<dependentTests>
+							<dependentTest omitted="0">DAY2:GM_ID:1</dependentTest>
+						</dependentTests>
+					</var>
+					<var>WF
+						<value>WF1</value>
+						<dependentTests>
+							<dependentTest omitted="0">DAY2:GM_ID:1</dependentTest>
+						</dependentTests>
+					</var>
+					<var>IDS
+						<value>{From/To}Decade:1n:10:500u{From/To}</value>
+						<dependentTests>
+							<dependentTest omitted="0">DAY2:GM_ID:1</dependentTest>
+						</dependentTests>
+					</var>
+					<var>VDS
+						<value>VDS1</value>
+						<dependentTests>
+							<dependentTest omitted="0">DAY2:GM_ID:1</dependentTest>
+						</dependentTests>
+					</var>
+				</vars>
+				<checksasserts netlist="0"></checksasserts>
+				<jobpolicyname></jobpolicyname>
+				<corners>
+					<corner enabled="1">_default</corner>
+				</corners>
+				<allcornersenabled>1</allcornersenabled>
+				<allsweepsenabled>1</allsweepsenabled>
+				<currentmode>Single Run, Sweeps and Corners</currentmode>
+				<overwritehistory>0</overwritehistory>
+				<overwritehistoryname>Ocean.59</overwritehistoryname>
+				<plottingoptions>
+					<plottingoption>plottingmode
+						<value>Replace</value>
+					</plottingoption>
+					<plottingoption>plottype
+						<value>None</value>
+					</plottingoption>
+					<plottingoption>usewaveformtemplate
+						<value>no</value>
+					</plottingoption>
+					<plottingoption>useMaestroPlottingTemplate
+						<value>yes</value>
+					</plottingoption>
+					<plottingoption>waveformtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>allplottingtemplates
+						<value></value>
+					</plottingoption>
+					<plottingoption>defaultplottingtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>distributedplot_enabled
+						<value>no</value>
+					</plottingoption>
+				</plottingoptions>
+				<sortVariableValues>0</sortVariableValues>
+			</checkpoint>
+			<timestamp>Nov 12 06:20:25 2026</timestamp>
+			<uuid>{61dba868-7509-4795-ad62-0e6ab7234fa5}</uuid>
+			<resultsname>/home/saul/projects/FIL3601/LAB1/GM_ID/adexl/results/data/Ocean.59.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/data/Ocean.59.rdb</simresults>
+			<rawdatadelstrategy>SaveAll
+				<simdatasavemode>All</simdatasavemode>
+			</rawdatadelstrategy>
+			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
+			<netlistdelstrategy>SaveAll</netlistdelstrategy>
+			<uselocalpsfdir>false</uselocalpsfdir>
+			<localpsfdir>/tmp/ees_research_saul_saul_062025908</localpsfdir>
+			<psfdir>/home/saul/projects/FIL3601/Sim/LAB1/GM_ID/adexl/results/data/Ocean.59</psfdir>
+			<simdir>$AXL_PROJECT_DIR/LAB1/GM_ID/adexl/results/data/Ocean.59</simdir>
+			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
+			<runlog>/home/saul/projects/FIL3601/LAB1/GM_ID/adexl/results/data/Ocean.59.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/data/Ocean.59.log</runlogfile>
+			<schematicpoint>
+				<vars>
+					<var>IDS
+						<value>1e-06</value>
+					</var>
+				</vars>
+			</schematicpoint>
+			<test>all</test>
+		</historyentry>
+		<historyentry assemblerOrExplorer="adexl" roOrView="view">Ocean.60
+			<checkpoint>
+				<tests>
+					<test>DAY2:GM_ID:1
+						<tool>OCEAN</tool>
+						<tooloptions>
+							<option>cell
+								<value>GM_ID</value>
+							</option>
+							<option>lib
+								<value>LAB1</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>DAY2:GM_ID:1_DAY2:GM_ID:1_Nov_12_06_41_11_2026_Ocean.60</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</tooloptions>
+						<origoptions>
+							<option>cell
+								<value>GM_ID</value>
+							</option>
+							<option>lib
+								<value>LAB1</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>DAY2:GM_ID:1_Nov_12_06_41_11_2026</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+					</test>
+				</tests>
+				<vars>
+					<var>NF
+						<value>NF1</value>
+						<dependentTests>
+							<dependentTest omitted="0">DAY2:GM_ID:1</dependentTest>
+						</dependentTests>
+					</var>
+					<var>L
+						<value>L1</value>
+						<dependentTests>
+							<dependentTest omitted="0">DAY2:GM_ID:1</dependentTest>
+						</dependentTests>
+					</var>
+					<var>WF
+						<value>WF1</value>
+						<dependentTests>
+							<dependentTest omitted="0">DAY2:GM_ID:1</dependentTest>
+						</dependentTests>
+					</var>
+					<var>IDS
+						<value>{From/To}Decade:1n:10:500u{From/To}</value>
+						<dependentTests>
+							<dependentTest omitted="0">DAY2:GM_ID:1</dependentTest>
+						</dependentTests>
+					</var>
+					<var>VDS
+						<value>VDS1</value>
+						<dependentTests>
+							<dependentTest omitted="0">DAY2:GM_ID:1</dependentTest>
+						</dependentTests>
+					</var>
+				</vars>
+				<checksasserts netlist="0"></checksasserts>
+				<jobpolicyname></jobpolicyname>
+				<corners>
+					<corner enabled="1">_default</corner>
+				</corners>
+				<allcornersenabled>1</allcornersenabled>
+				<allsweepsenabled>1</allsweepsenabled>
+				<currentmode>Single Run, Sweeps and Corners</currentmode>
+				<overwritehistory>0</overwritehistory>
+				<overwritehistoryname>Ocean.60</overwritehistoryname>
+				<plottingoptions>
+					<plottingoption>plottingmode
+						<value>Replace</value>
+					</plottingoption>
+					<plottingoption>plottype
+						<value>None</value>
+					</plottingoption>
+					<plottingoption>usewaveformtemplate
+						<value>no</value>
+					</plottingoption>
+					<plottingoption>useMaestroPlottingTemplate
+						<value>yes</value>
+					</plottingoption>
+					<plottingoption>waveformtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>allplottingtemplates
+						<value></value>
+					</plottingoption>
+					<plottingoption>defaultplottingtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>distributedplot_enabled
+						<value>no</value>
+					</plottingoption>
+				</plottingoptions>
+				<sortVariableValues>0</sortVariableValues>
+			</checkpoint>
+			<timestamp>Nov 12 06:41:16 2026</timestamp>
+			<uuid>{24c40047-bc3c-4503-a236-1a58ed91b641}</uuid>
+			<resultsname>/home/saul/projects/FIL3601/LAB1/GM_ID/adexl/results/data/Ocean.60.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/data/Ocean.60.rdb</simresults>
+			<rawdatadelstrategy>SaveAll
+				<simdatasavemode>All</simdatasavemode>
+			</rawdatadelstrategy>
+			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
+			<netlistdelstrategy>SaveAll</netlistdelstrategy>
+			<uselocalpsfdir>false</uselocalpsfdir>
+			<localpsfdir>/tmp/ees_research_saul_saul_064116527</localpsfdir>
+			<psfdir>/home/saul/projects/FIL3601/Sim/LAB1/GM_ID/adexl/results/data/Ocean.60</psfdir>
+			<simdir>$AXL_PROJECT_DIR/LAB1/GM_ID/adexl/results/data/Ocean.60</simdir>
+			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
+			<runlog>/home/saul/projects/FIL3601/LAB1/GM_ID/adexl/results/data/Ocean.60.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/data/Ocean.60.log</runlogfile>
+			<schematicpoint>
+				<vars>
+					<var>IDS
+						<value>3e-06</value>
+					</var>
+				</vars>
+			</schematicpoint>
+			<test>all</test>
+		</historyentry>
+		<historyentry assemblerOrExplorer="adexl" roOrView="view">Ocean.61
+			<checkpoint>
+				<tests>
+					<test>DAY2:GM_ID:1
+						<tool>OCEAN</tool>
+						<tooloptions>
+							<option>cell
+								<value>GM_ID</value>
+							</option>
+							<option>lib
+								<value>LAB1</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>DAY2:GM_ID:1_DAY2:GM_ID:1_Nov_12_06_52_14_2026_Ocean.61</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</tooloptions>
+						<origoptions>
+							<option>cell
+								<value>GM_ID</value>
+							</option>
+							<option>lib
+								<value>LAB1</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>DAY2:GM_ID:1_Nov_12_06_52_14_2026</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+					</test>
+				</tests>
+				<vars>
+					<var>NF
+						<value>NF1</value>
+						<dependentTests>
+							<dependentTest omitted="0">DAY2:GM_ID:1</dependentTest>
+						</dependentTests>
+					</var>
+					<var>L
+						<value>L1</value>
+						<dependentTests>
+							<dependentTest omitted="0">DAY2:GM_ID:1</dependentTest>
+						</dependentTests>
+					</var>
+					<var>WF
+						<value>WF1</value>
+						<dependentTests>
+							<dependentTest omitted="0">DAY2:GM_ID:1</dependentTest>
+						</dependentTests>
+					</var>
+					<var>IDS
+						<value>{From/To}Decade:1n:10:500u{From/To}</value>
+						<dependentTests>
+							<dependentTest omitted="0">DAY2:GM_ID:1</dependentTest>
+						</dependentTests>
+					</var>
+					<var>VDS
+						<value>VDS1</value>
+						<dependentTests>
+							<dependentTest omitted="0">DAY2:GM_ID:1</dependentTest>
+						</dependentTests>
+					</var>
+				</vars>
+				<checksasserts netlist="0"></checksasserts>
+				<jobpolicyname></jobpolicyname>
+				<corners>
+					<corner enabled="1">_default</corner>
+				</corners>
+				<allcornersenabled>1</allcornersenabled>
+				<allsweepsenabled>1</allsweepsenabled>
+				<currentmode>Single Run, Sweeps and Corners</currentmode>
+				<overwritehistory>0</overwritehistory>
+				<overwritehistoryname>Ocean.61</overwritehistoryname>
+				<plottingoptions>
+					<plottingoption>plottingmode
+						<value>Replace</value>
+					</plottingoption>
+					<plottingoption>plottype
+						<value>None</value>
+					</plottingoption>
+					<plottingoption>usewaveformtemplate
+						<value>no</value>
+					</plottingoption>
+					<plottingoption>useMaestroPlottingTemplate
+						<value>yes</value>
+					</plottingoption>
+					<plottingoption>waveformtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>allplottingtemplates
+						<value></value>
+					</plottingoption>
+					<plottingoption>defaultplottingtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>distributedplot_enabled
+						<value>no</value>
+					</plottingoption>
+				</plottingoptions>
+				<sortVariableValues>0</sortVariableValues>
+			</checkpoint>
+			<timestamp>Nov 12 06:52:20 2026</timestamp>
+			<uuid>{77241fb0-68c7-45c5-a1ae-40c998759088}</uuid>
+			<resultsname>/home/saul/projects/FIL3601/LAB1/GM_ID/adexl/results/data/Ocean.61.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/data/Ocean.61.rdb</simresults>
+			<rawdatadelstrategy>SaveAll
+				<simdatasavemode>All</simdatasavemode>
+			</rawdatadelstrategy>
+			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
+			<netlistdelstrategy>SaveAll</netlistdelstrategy>
+			<uselocalpsfdir>false</uselocalpsfdir>
+			<localpsfdir>/tmp/ees_research_saul_saul_065220098</localpsfdir>
+			<psfdir>/home/saul/projects/FIL3601/Sim/LAB1/GM_ID/adexl/results/data/Ocean.61</psfdir>
+			<simdir>$AXL_PROJECT_DIR/LAB1/GM_ID/adexl/results/data/Ocean.61</simdir>
+			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
+			<runlog>/home/saul/projects/FIL3601/LAB1/GM_ID/adexl/results/data/Ocean.61.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/data/Ocean.61.log</runlogfile>
+			<schematicpoint>
+				<vars>
+					<var>IDS
+						<value>1e-05</value>
+					</var>
+				</vars>
+			</schematicpoint>
+			<test>all</test>
+		</historyentry>
+		<historyentry assemblerOrExplorer="adexl" roOrView="view">Ocean.62
+			<checkpoint>
+				<tests>
+					<test>DAY2:GM_ID:1
+						<tool>OCEAN</tool>
+						<tooloptions>
+							<option>cell
+								<value>GM_ID</value>
+							</option>
+							<option>lib
+								<value>LAB1</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>DAY2:GM_ID:1_DAY2:GM_ID:1_Nov_12_07_11_21_2026_Ocean.62</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</tooloptions>
+						<origoptions>
+							<option>cell
+								<value>GM_ID</value>
+							</option>
+							<option>lib
+								<value>LAB1</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>DAY2:GM_ID:1_Nov_12_07_11_21_2026</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+					</test>
+				</tests>
+				<vars>
+					<var>NF
+						<value>NF1</value>
+						<dependentTests>
+							<dependentTest omitted="0">DAY2:GM_ID:1</dependentTest>
+						</dependentTests>
+					</var>
+					<var>L
+						<value>L1</value>
+						<dependentTests>
+							<dependentTest omitted="0">DAY2:GM_ID:1</dependentTest>
+						</dependentTests>
+					</var>
+					<var>WF
+						<value>WF1</value>
+						<dependentTests>
+							<dependentTest omitted="0">DAY2:GM_ID:1</dependentTest>
+						</dependentTests>
+					</var>
+					<var>IDS
+						<value>{From/To}Decade:1n:10:500u{From/To}</value>
+						<dependentTests>
+							<dependentTest omitted="0">DAY2:GM_ID:1</dependentTest>
+						</dependentTests>
+					</var>
+					<var>VDS
+						<value>VDS1</value>
+						<dependentTests>
+							<dependentTest omitted="0">DAY2:GM_ID:1</dependentTest>
+						</dependentTests>
+					</var>
+				</vars>
+				<checksasserts netlist="0"></checksasserts>
+				<jobpolicyname></jobpolicyname>
+				<corners>
+					<corner enabled="1">_default</corner>
+				</corners>
+				<allcornersenabled>1</allcornersenabled>
+				<allsweepsenabled>1</allsweepsenabled>
+				<currentmode>Single Run, Sweeps and Corners</currentmode>
+				<overwritehistory>0</overwritehistory>
+				<overwritehistoryname>Ocean.62</overwritehistoryname>
+				<plottingoptions>
+					<plottingoption>plottingmode
+						<value>Replace</value>
+					</plottingoption>
+					<plottingoption>plottype
+						<value>None</value>
+					</plottingoption>
+					<plottingoption>usewaveformtemplate
+						<value>no</value>
+					</plottingoption>
+					<plottingoption>useMaestroPlottingTemplate
+						<value>yes</value>
+					</plottingoption>
+					<plottingoption>waveformtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>allplottingtemplates
+						<value></value>
+					</plottingoption>
+					<plottingoption>defaultplottingtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>distributedplot_enabled
+						<value>no</value>
+					</plottingoption>
+				</plottingoptions>
+				<sortVariableValues>0</sortVariableValues>
+			</checkpoint>
+			<timestamp>Nov 12 07:11:27 2026</timestamp>
+			<uuid>{aa08d3b3-b59d-4900-b080-525f9a40a1b0}</uuid>
+			<resultsname>/home/saul/projects/FIL3601/LAB1/GM_ID/adexl/results/data/Ocean.62.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/data/Ocean.62.rdb</simresults>
+			<rawdatadelstrategy>SaveAll
+				<simdatasavemode>All</simdatasavemode>
+			</rawdatadelstrategy>
+			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
+			<netlistdelstrategy>SaveAll</netlistdelstrategy>
+			<uselocalpsfdir>false</uselocalpsfdir>
+			<localpsfdir>/tmp/ees_research_saul_saul_071127111</localpsfdir>
+			<psfdir>/home/saul/projects/FIL3601/Sim/LAB1/GM_ID/adexl/results/data/Ocean.62</psfdir>
+			<simdir>$AXL_PROJECT_DIR/LAB1/GM_ID/adexl/results/data/Ocean.62</simdir>
+			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
+			<runlog>/home/saul/projects/FIL3601/LAB1/GM_ID/adexl/results/data/Ocean.62.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/data/Ocean.62.log</runlogfile>
 			<schematicpoint>
 				<vars>
 					<var>IDS
@@ -277,7 +1271,7 @@
 			</schematicpoint>
 			<test>all</test>
 		</historyentry>
-		<historyentry assemblerOrExplorer="adexl" roOrView="view">Ocean.47
+		<historyentry assemblerOrExplorer="adexl" roOrView="view">Ocean.63
 			<checkpoint>
 				<tests>
 					<test>DAY2:GM_ID:1
@@ -296,7 +1290,7 @@
 								<value>spectre</value>
 							</option>
 							<option>state
-								<value>DAY2:GM_ID:1_DAY2:GM_ID:1_Nov_12_11_09_45_2025_Ocean.47</value>
+								<value>DAY2:GM_ID:1_DAY2:GM_ID:1_Nov_12_07_29_07_2026_Ocean.63</value>
 							</option>
 							<option>view
 								<value>schematic</value>
@@ -316,7 +1310,7 @@
 								<value>spectre</value>
 							</option>
 							<option>state
-								<value>DAY2:GM_ID:1_Nov_12_11_09_45_2025</value>
+								<value>DAY2:GM_ID:1_Nov_12_07_29_07_2026</value>
 							</option>
 							<option>view
 								<value>schematic</value>
@@ -365,7 +1359,7 @@
 				<allsweepsenabled>1</allsweepsenabled>
 				<currentmode>Single Run, Sweeps and Corners</currentmode>
 				<overwritehistory>0</overwritehistory>
-				<overwritehistoryname>Ocean.47</overwritehistoryname>
+				<overwritehistoryname>Ocean.63</overwritehistoryname>
 				<plottingoptions>
 					<plottingoption>plottingmode
 						<value>Replace</value>
@@ -394,32 +1388,32 @@
 				</plottingoptions>
 				<sortVariableValues>0</sortVariableValues>
 			</checkpoint>
-			<timestamp>Nov 12 11:09:49 2025</timestamp>
-			<uuid>{9038ed31-978a-4c08-95fc-4b4ab2a08570}</uuid>
-			<resultsname>/home/saul/projects/FIL3601/LAB1/GM_ID/adexl/results/data/Ocean.47.rdb</resultsname>
-			<simresults>$AXL_SETUPDB_DIR/results/data/Ocean.47.rdb</simresults>
+			<timestamp>Nov 12 07:29:12 2026</timestamp>
+			<uuid>{e4d936c8-bb56-4979-9faf-b9e9e9e53e95}</uuid>
+			<resultsname>/home/saul/projects/FIL3601/LAB1/GM_ID/adexl/results/data/Ocean.63.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/data/Ocean.63.rdb</simresults>
 			<rawdatadelstrategy>SaveAll
 				<simdatasavemode>All</simdatasavemode>
 			</rawdatadelstrategy>
 			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
 			<netlistdelstrategy>SaveAll</netlistdelstrategy>
 			<uselocalpsfdir>false</uselocalpsfdir>
-			<localpsfdir>/tmp/edatools_saul_110949433</localpsfdir>
-			<psfdir>/home/saul/projects/FIL3601/Sim/LAB1/GM_ID/adexl/results/data/Ocean.47</psfdir>
-			<simdir>$AXL_PROJECT_DIR/LAB1/GM_ID/adexl/results/data/Ocean.47</simdir>
+			<localpsfdir>/tmp/ees_research_saul_saul_072912481</localpsfdir>
+			<psfdir>/home/saul/projects/FIL3601/Sim/LAB1/GM_ID/adexl/results/data/Ocean.63</psfdir>
+			<simdir>$AXL_PROJECT_DIR/LAB1/GM_ID/adexl/results/data/Ocean.63</simdir>
 			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
-			<runlog>/home/saul/projects/FIL3601/LAB1/GM_ID/adexl/results/data/Ocean.47.log</runlog>
-			<runlogfile>$AXL_SETUPDB_DIR/results/data/Ocean.47.log</runlogfile>
+			<runlog>/home/saul/projects/FIL3601/LAB1/GM_ID/adexl/results/data/Ocean.63.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/data/Ocean.63.log</runlogfile>
 			<schematicpoint>
 				<vars>
 					<var>IDS
-						<value>0.000165</value>
+						<value>0.0002</value>
 					</var>
 				</vars>
 			</schematicpoint>
 			<test>all</test>
 		</historyentry>
-		<historyentry assemblerOrExplorer="adexl" roOrView="view">Ocean.48
+		<historyentry assemblerOrExplorer="adexl" roOrView="view">Ocean.64
 			<checkpoint>
 				<tests>
 					<test>DAY2:GM_ID:1
@@ -438,7 +1432,7 @@
 								<value>spectre</value>
 							</option>
 							<option>state
-								<value>DAY2:GM_ID:1_DAY2:GM_ID:1_Nov_12_11_14_01_2025_Ocean.48</value>
+								<value>DAY2:GM_ID:1_DAY2:GM_ID:1_Nov_12_12_16_20_2026_Ocean.64</value>
 							</option>
 							<option>view
 								<value>schematic</value>
@@ -458,7 +1452,7 @@
 								<value>spectre</value>
 							</option>
 							<option>state
-								<value>DAY2:GM_ID:1_Nov_12_11_14_01_2025</value>
+								<value>DAY2:GM_ID:1_Nov_12_12_16_20_2026</value>
 							</option>
 							<option>view
 								<value>schematic</value>
@@ -507,7 +1501,7 @@
 				<allsweepsenabled>1</allsweepsenabled>
 				<currentmode>Single Run, Sweeps and Corners</currentmode>
 				<overwritehistory>0</overwritehistory>
-				<overwritehistoryname>Ocean.48</overwritehistoryname>
+				<overwritehistoryname>Ocean.64</overwritehistoryname>
 				<plottingoptions>
 					<plottingoption>plottingmode
 						<value>Replace</value>
@@ -536,1054 +1530,22 @@
 				</plottingoptions>
 				<sortVariableValues>0</sortVariableValues>
 			</checkpoint>
-			<timestamp>Nov 12 11:14:06 2025</timestamp>
-			<uuid>{64cd50c2-8959-4bed-8717-4bb2b82f6112}</uuid>
-			<resultsname>/home/saul/projects/FIL3601/LAB1/GM_ID/adexl/results/data/Ocean.48.rdb</resultsname>
-			<simresults>$AXL_SETUPDB_DIR/results/data/Ocean.48.rdb</simresults>
+			<timestamp>Nov 12 12:16:23 2026</timestamp>
+			<uuid>{4d06c388-c49c-4361-a097-c9397f5a384c}</uuid>
+			<resultsname>/home/saul/projects/FIL3601/LAB1/GM_ID/adexl/results/data/Ocean.64.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/data/Ocean.64.rdb</simresults>
 			<rawdatadelstrategy>SaveAll
 				<simdatasavemode>All</simdatasavemode>
 			</rawdatadelstrategy>
 			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
 			<netlistdelstrategy>SaveAll</netlistdelstrategy>
 			<uselocalpsfdir>false</uselocalpsfdir>
-			<localpsfdir>/tmp/edatools_saul_111406188</localpsfdir>
-			<psfdir>/home/saul/projects/FIL3601/Sim/LAB1/GM_ID/adexl/results/data/Ocean.48</psfdir>
-			<simdir>$AXL_PROJECT_DIR/LAB1/GM_ID/adexl/results/data/Ocean.48</simdir>
+			<localpsfdir>/tmp/ees_research_saul_saul_121623744</localpsfdir>
+			<psfdir>/home/saul/projects/FIL3601/Sim/LAB1/GM_ID/adexl/results/data/Ocean.64</psfdir>
+			<simdir>$AXL_PROJECT_DIR/LAB1/GM_ID/adexl/results/data/Ocean.64</simdir>
 			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
-			<runlog>/home/saul/projects/FIL3601/LAB1/GM_ID/adexl/results/data/Ocean.48.log</runlog>
-			<runlogfile>$AXL_SETUPDB_DIR/results/data/Ocean.48.log</runlogfile>
-			<schematicpoint>
-				<vars>
-					<var>IDS
-						<value>0.000165</value>
-					</var>
-				</vars>
-			</schematicpoint>
-			<test>all</test>
-		</historyentry>
-		<historyentry assemblerOrExplorer="adexl" roOrView="view">Ocean.49
-			<checkpoint>
-				<tests>
-					<test>DAY2:GM_ID:1
-						<tool>OCEAN</tool>
-						<tooloptions>
-							<option>cell
-								<value>GM_ID</value>
-							</option>
-							<option>lib
-								<value>LAB1</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>state
-								<value>DAY2:GM_ID:1_DAY2:GM_ID:1_Nov_12_13_23_36_2025_Ocean.49</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-						</tooloptions>
-						<origoptions>
-							<option>cell
-								<value>GM_ID</value>
-							</option>
-							<option>lib
-								<value>LAB1</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>state
-								<value>DAY2:GM_ID:1_Nov_12_13_23_36_2025</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-						</origoptions>
-					</test>
-				</tests>
-				<vars>
-					<var>NF
-						<value>NF1</value>
-						<dependentTests>
-							<dependentTest omitted="0">DAY2:GM_ID:1</dependentTest>
-						</dependentTests>
-					</var>
-					<var>L
-						<value>L1</value>
-						<dependentTests>
-							<dependentTest omitted="0">DAY2:GM_ID:1</dependentTest>
-						</dependentTests>
-					</var>
-					<var>WF
-						<value>WF1</value>
-						<dependentTests>
-							<dependentTest omitted="0">DAY2:GM_ID:1</dependentTest>
-						</dependentTests>
-					</var>
-					<var>IDS
-						<value>{From/To}Decade:1n:10:500u{From/To}</value>
-						<dependentTests>
-							<dependentTest omitted="0">DAY2:GM_ID:1</dependentTest>
-						</dependentTests>
-					</var>
-					<var>VDS
-						<value>VDS1</value>
-						<dependentTests>
-							<dependentTest omitted="0">DAY2:GM_ID:1</dependentTest>
-						</dependentTests>
-					</var>
-				</vars>
-				<checksasserts netlist="0"></checksasserts>
-				<jobpolicyname></jobpolicyname>
-				<corners>
-					<corner enabled="1">_default</corner>
-				</corners>
-				<allcornersenabled>1</allcornersenabled>
-				<allsweepsenabled>1</allsweepsenabled>
-				<currentmode>Single Run, Sweeps and Corners</currentmode>
-				<overwritehistory>0</overwritehistory>
-				<overwritehistoryname>Ocean.49</overwritehistoryname>
-				<plottingoptions>
-					<plottingoption>plottingmode
-						<value>Replace</value>
-					</plottingoption>
-					<plottingoption>plottype
-						<value>None</value>
-					</plottingoption>
-					<plottingoption>usewaveformtemplate
-						<value>no</value>
-					</plottingoption>
-					<plottingoption>useMaestroPlottingTemplate
-						<value>yes</value>
-					</plottingoption>
-					<plottingoption>waveformtemplate
-						<value></value>
-					</plottingoption>
-					<plottingoption>allplottingtemplates
-						<value></value>
-					</plottingoption>
-					<plottingoption>defaultplottingtemplate
-						<value></value>
-					</plottingoption>
-					<plottingoption>distributedplot_enabled
-						<value>no</value>
-					</plottingoption>
-				</plottingoptions>
-				<sortVariableValues>0</sortVariableValues>
-			</checkpoint>
-			<timestamp>Nov 12 13:23:39 2025</timestamp>
-			<uuid>{cf06e8a7-22d1-4296-b29c-75ca7807149b}</uuid>
-			<resultsname>/home/saul/projects/FIL3601/LAB1/GM_ID/adexl/results/data/Ocean.49.rdb</resultsname>
-			<simresults>$AXL_SETUPDB_DIR/results/data/Ocean.49.rdb</simresults>
-			<rawdatadelstrategy>SaveAll
-				<simdatasavemode>All</simdatasavemode>
-			</rawdatadelstrategy>
-			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
-			<netlistdelstrategy>SaveAll</netlistdelstrategy>
-			<uselocalpsfdir>false</uselocalpsfdir>
-			<localpsfdir>/tmp/edatools_saul_132339320</localpsfdir>
-			<psfdir>/home/saul/projects/FIL3601/Sim/LAB1/GM_ID/adexl/results/data/Ocean.49</psfdir>
-			<simdir>$AXL_PROJECT_DIR/LAB1/GM_ID/adexl/results/data/Ocean.49</simdir>
-			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
-			<runlog>/home/saul/projects/FIL3601/LAB1/GM_ID/adexl/results/data/Ocean.49.log</runlog>
-			<runlogfile>$AXL_SETUPDB_DIR/results/data/Ocean.49.log</runlogfile>
-			<schematicpoint>
-				<vars>
-					<var>IDS
-						<value>0.0001</value>
-					</var>
-				</vars>
-			</schematicpoint>
-			<test>all</test>
-		</historyentry>
-		<historyentry assemblerOrExplorer="adexl" roOrView="view">Ocean.50
-			<checkpoint>
-				<tests>
-					<test>DAY2:GM_ID:1
-						<tool>OCEAN</tool>
-						<tooloptions>
-							<option>cell
-								<value>GM_ID</value>
-							</option>
-							<option>lib
-								<value>LAB1</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>state
-								<value>DAY2:GM_ID:1_DAY2:GM_ID:1_Nov_12_13_30_51_2025_Ocean.50</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-						</tooloptions>
-						<origoptions>
-							<option>cell
-								<value>GM_ID</value>
-							</option>
-							<option>lib
-								<value>LAB1</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>state
-								<value>DAY2:GM_ID:1_Nov_12_13_30_51_2025</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-						</origoptions>
-					</test>
-				</tests>
-				<vars>
-					<var>NF
-						<value>NF1</value>
-						<dependentTests>
-							<dependentTest omitted="0">DAY2:GM_ID:1</dependentTest>
-						</dependentTests>
-					</var>
-					<var>L
-						<value>L1</value>
-						<dependentTests>
-							<dependentTest omitted="0">DAY2:GM_ID:1</dependentTest>
-						</dependentTests>
-					</var>
-					<var>WF
-						<value>WF1</value>
-						<dependentTests>
-							<dependentTest omitted="0">DAY2:GM_ID:1</dependentTest>
-						</dependentTests>
-					</var>
-					<var>IDS
-						<value>{From/To}Decade:1n:10:500u{From/To}</value>
-						<dependentTests>
-							<dependentTest omitted="0">DAY2:GM_ID:1</dependentTest>
-						</dependentTests>
-					</var>
-					<var>VDS
-						<value>VDS1</value>
-						<dependentTests>
-							<dependentTest omitted="0">DAY2:GM_ID:1</dependentTest>
-						</dependentTests>
-					</var>
-				</vars>
-				<checksasserts netlist="0"></checksasserts>
-				<jobpolicyname></jobpolicyname>
-				<corners>
-					<corner enabled="1">_default</corner>
-				</corners>
-				<allcornersenabled>1</allcornersenabled>
-				<allsweepsenabled>1</allsweepsenabled>
-				<currentmode>Single Run, Sweeps and Corners</currentmode>
-				<overwritehistory>0</overwritehistory>
-				<overwritehistoryname>Ocean.50</overwritehistoryname>
-				<plottingoptions>
-					<plottingoption>plottingmode
-						<value>Replace</value>
-					</plottingoption>
-					<plottingoption>plottype
-						<value>None</value>
-					</plottingoption>
-					<plottingoption>usewaveformtemplate
-						<value>no</value>
-					</plottingoption>
-					<plottingoption>useMaestroPlottingTemplate
-						<value>yes</value>
-					</plottingoption>
-					<plottingoption>waveformtemplate
-						<value></value>
-					</plottingoption>
-					<plottingoption>allplottingtemplates
-						<value></value>
-					</plottingoption>
-					<plottingoption>defaultplottingtemplate
-						<value></value>
-					</plottingoption>
-					<plottingoption>distributedplot_enabled
-						<value>no</value>
-					</plottingoption>
-				</plottingoptions>
-				<sortVariableValues>0</sortVariableValues>
-			</checkpoint>
-			<timestamp>Nov 12 13:30:54 2025</timestamp>
-			<uuid>{36714225-0dc0-4f8a-801d-ecf374b3cc0b}</uuid>
-			<resultsname>/home/saul/projects/FIL3601/LAB1/GM_ID/adexl/results/data/Ocean.50.rdb</resultsname>
-			<simresults>$AXL_SETUPDB_DIR/results/data/Ocean.50.rdb</simresults>
-			<rawdatadelstrategy>SaveAll
-				<simdatasavemode>All</simdatasavemode>
-			</rawdatadelstrategy>
-			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
-			<netlistdelstrategy>SaveAll</netlistdelstrategy>
-			<uselocalpsfdir>false</uselocalpsfdir>
-			<localpsfdir>/tmp/edatools_saul_133054499</localpsfdir>
-			<psfdir>/home/saul/projects/FIL3601/Sim/LAB1/GM_ID/adexl/results/data/Ocean.50</psfdir>
-			<simdir>$AXL_PROJECT_DIR/LAB1/GM_ID/adexl/results/data/Ocean.50</simdir>
-			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
-			<runlog>/home/saul/projects/FIL3601/LAB1/GM_ID/adexl/results/data/Ocean.50.log</runlog>
-			<runlogfile>$AXL_SETUPDB_DIR/results/data/Ocean.50.log</runlogfile>
-			<schematicpoint>
-				<vars>
-					<var>IDS
-						<value>0.0001</value>
-					</var>
-				</vars>
-			</schematicpoint>
-			<test>all</test>
-		</historyentry>
-		<historyentry assemblerOrExplorer="adexl" roOrView="view">Ocean.51
-			<checkpoint>
-				<tests>
-					<test>DAY2:GM_ID:1
-						<tool>OCEAN</tool>
-						<tooloptions>
-							<option>cell
-								<value>GM_ID</value>
-							</option>
-							<option>lib
-								<value>LAB1</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>state
-								<value>DAY2:GM_ID:1_DAY2:GM_ID:1_Nov_12_13_39_46_2025_Ocean.51</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-						</tooloptions>
-						<origoptions>
-							<option>cell
-								<value>GM_ID</value>
-							</option>
-							<option>lib
-								<value>LAB1</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>state
-								<value>DAY2:GM_ID:1_Nov_12_13_39_46_2025</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-						</origoptions>
-					</test>
-				</tests>
-				<vars>
-					<var>NF
-						<value>NF1</value>
-						<dependentTests>
-							<dependentTest omitted="0">DAY2:GM_ID:1</dependentTest>
-						</dependentTests>
-					</var>
-					<var>L
-						<value>L1</value>
-						<dependentTests>
-							<dependentTest omitted="0">DAY2:GM_ID:1</dependentTest>
-						</dependentTests>
-					</var>
-					<var>WF
-						<value>WF1</value>
-						<dependentTests>
-							<dependentTest omitted="0">DAY2:GM_ID:1</dependentTest>
-						</dependentTests>
-					</var>
-					<var>IDS
-						<value>{From/To}Decade:1n:10:500u{From/To}</value>
-						<dependentTests>
-							<dependentTest omitted="0">DAY2:GM_ID:1</dependentTest>
-						</dependentTests>
-					</var>
-					<var>VDS
-						<value>VDS1</value>
-						<dependentTests>
-							<dependentTest omitted="0">DAY2:GM_ID:1</dependentTest>
-						</dependentTests>
-					</var>
-				</vars>
-				<checksasserts netlist="0"></checksasserts>
-				<jobpolicyname></jobpolicyname>
-				<corners>
-					<corner enabled="1">_default</corner>
-				</corners>
-				<allcornersenabled>1</allcornersenabled>
-				<allsweepsenabled>1</allsweepsenabled>
-				<currentmode>Single Run, Sweeps and Corners</currentmode>
-				<overwritehistory>0</overwritehistory>
-				<overwritehistoryname>Ocean.51</overwritehistoryname>
-				<plottingoptions>
-					<plottingoption>plottingmode
-						<value>Replace</value>
-					</plottingoption>
-					<plottingoption>plottype
-						<value>None</value>
-					</plottingoption>
-					<plottingoption>usewaveformtemplate
-						<value>no</value>
-					</plottingoption>
-					<plottingoption>useMaestroPlottingTemplate
-						<value>yes</value>
-					</plottingoption>
-					<plottingoption>waveformtemplate
-						<value></value>
-					</plottingoption>
-					<plottingoption>allplottingtemplates
-						<value></value>
-					</plottingoption>
-					<plottingoption>defaultplottingtemplate
-						<value></value>
-					</plottingoption>
-					<plottingoption>distributedplot_enabled
-						<value>no</value>
-					</plottingoption>
-				</plottingoptions>
-				<sortVariableValues>0</sortVariableValues>
-			</checkpoint>
-			<timestamp>Nov 12 13:39:49 2025</timestamp>
-			<uuid>{873eb0c8-5736-4905-9c03-7e0ba4a94a8c}</uuid>
-			<resultsname>/home/saul/projects/FIL3601/LAB1/GM_ID/adexl/results/data/Ocean.51.rdb</resultsname>
-			<simresults>$AXL_SETUPDB_DIR/results/data/Ocean.51.rdb</simresults>
-			<rawdatadelstrategy>SaveAll
-				<simdatasavemode>All</simdatasavemode>
-			</rawdatadelstrategy>
-			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
-			<netlistdelstrategy>SaveAll</netlistdelstrategy>
-			<uselocalpsfdir>false</uselocalpsfdir>
-			<localpsfdir>/tmp/edatools_saul_133949735</localpsfdir>
-			<psfdir>/home/saul/projects/FIL3601/Sim/LAB1/GM_ID/adexl/results/data/Ocean.51</psfdir>
-			<simdir>$AXL_PROJECT_DIR/LAB1/GM_ID/adexl/results/data/Ocean.51</simdir>
-			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
-			<runlog>/home/saul/projects/FIL3601/LAB1/GM_ID/adexl/results/data/Ocean.51.log</runlog>
-			<runlogfile>$AXL_SETUPDB_DIR/results/data/Ocean.51.log</runlogfile>
-			<schematicpoint>
-				<vars>
-					<var>IDS
-						<value>0.0001</value>
-					</var>
-				</vars>
-			</schematicpoint>
-			<test>all</test>
-		</historyentry>
-		<historyentry assemblerOrExplorer="adexl" roOrView="view">Ocean.52
-			<checkpoint>
-				<tests>
-					<test>DAY2:GM_ID:1
-						<tool>OCEAN</tool>
-						<tooloptions>
-							<option>cell
-								<value>GM_ID</value>
-							</option>
-							<option>lib
-								<value>LAB1</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>state
-								<value>DAY2:GM_ID:1_DAY2:GM_ID:1_Nov_12_13_43_42_2025_Ocean.52</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-						</tooloptions>
-						<origoptions>
-							<option>cell
-								<value>GM_ID</value>
-							</option>
-							<option>lib
-								<value>LAB1</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>state
-								<value>DAY2:GM_ID:1_Nov_12_13_43_42_2025</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-						</origoptions>
-					</test>
-				</tests>
-				<vars>
-					<var>NF
-						<value>NF1</value>
-						<dependentTests>
-							<dependentTest omitted="0">DAY2:GM_ID:1</dependentTest>
-						</dependentTests>
-					</var>
-					<var>L
-						<value>L1</value>
-						<dependentTests>
-							<dependentTest omitted="0">DAY2:GM_ID:1</dependentTest>
-						</dependentTests>
-					</var>
-					<var>WF
-						<value>WF1</value>
-						<dependentTests>
-							<dependentTest omitted="0">DAY2:GM_ID:1</dependentTest>
-						</dependentTests>
-					</var>
-					<var>IDS
-						<value>{From/To}Decade:1n:10:500u{From/To}</value>
-						<dependentTests>
-							<dependentTest omitted="0">DAY2:GM_ID:1</dependentTest>
-						</dependentTests>
-					</var>
-					<var>VDS
-						<value>VDS1</value>
-						<dependentTests>
-							<dependentTest omitted="0">DAY2:GM_ID:1</dependentTest>
-						</dependentTests>
-					</var>
-				</vars>
-				<checksasserts netlist="0"></checksasserts>
-				<jobpolicyname></jobpolicyname>
-				<corners>
-					<corner enabled="1">_default</corner>
-				</corners>
-				<allcornersenabled>1</allcornersenabled>
-				<allsweepsenabled>1</allsweepsenabled>
-				<currentmode>Single Run, Sweeps and Corners</currentmode>
-				<overwritehistory>0</overwritehistory>
-				<overwritehistoryname>Ocean.52</overwritehistoryname>
-				<plottingoptions>
-					<plottingoption>plottingmode
-						<value>Replace</value>
-					</plottingoption>
-					<plottingoption>plottype
-						<value>None</value>
-					</plottingoption>
-					<plottingoption>usewaveformtemplate
-						<value>no</value>
-					</plottingoption>
-					<plottingoption>useMaestroPlottingTemplate
-						<value>yes</value>
-					</plottingoption>
-					<plottingoption>waveformtemplate
-						<value></value>
-					</plottingoption>
-					<plottingoption>allplottingtemplates
-						<value></value>
-					</plottingoption>
-					<plottingoption>defaultplottingtemplate
-						<value></value>
-					</plottingoption>
-					<plottingoption>distributedplot_enabled
-						<value>no</value>
-					</plottingoption>
-				</plottingoptions>
-				<sortVariableValues>0</sortVariableValues>
-			</checkpoint>
-			<timestamp>Nov 12 13:43:45 2025</timestamp>
-			<uuid>{0c734b7d-713d-41da-9038-e35f6ff06f13}</uuid>
-			<resultsname>/home/saul/projects/FIL3601/LAB1/GM_ID/adexl/results/data/Ocean.52.rdb</resultsname>
-			<simresults>$AXL_SETUPDB_DIR/results/data/Ocean.52.rdb</simresults>
-			<rawdatadelstrategy>SaveAll
-				<simdatasavemode>All</simdatasavemode>
-			</rawdatadelstrategy>
-			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
-			<netlistdelstrategy>SaveAll</netlistdelstrategy>
-			<uselocalpsfdir>false</uselocalpsfdir>
-			<localpsfdir>/tmp/edatools_saul_134345163</localpsfdir>
-			<psfdir>/home/saul/projects/FIL3601/Sim/LAB1/GM_ID/adexl/results/data/Ocean.52</psfdir>
-			<simdir>$AXL_PROJECT_DIR/LAB1/GM_ID/adexl/results/data/Ocean.52</simdir>
-			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
-			<runlog>/home/saul/projects/FIL3601/LAB1/GM_ID/adexl/results/data/Ocean.52.log</runlog>
-			<runlogfile>$AXL_SETUPDB_DIR/results/data/Ocean.52.log</runlogfile>
-			<schematicpoint>
-				<vars>
-					<var>IDS
-						<value>0.0001</value>
-					</var>
-				</vars>
-			</schematicpoint>
-			<test>all</test>
-		</historyentry>
-		<historyentry assemblerOrExplorer="adexl" roOrView="view">Interactive.2
-			<checkpoint>
-				<tests>
-					<test>DAY2:GM_ID:1
-						<tool>ADE</tool>
-						<tooloptions>
-							<option>cell
-								<value>GM_ID</value>
-							</option>
-							<option>lib
-								<value>LAB1</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>state
-								<value>DAY2:GM_ID:1_none_Interactive.2</value>
-							</option>
-						</tooloptions>
-						<origoptions>
-							<option>cell
-								<value>GM_ID</value>
-							</option>
-							<option>lib
-								<value>DAY2</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-						</origoptions>
-						<outputs>
-							<output>ids
-								<evalType>point</evalType>
-							</output>
-							<output>gm
-								<evalType>point</evalType>
-							</output>
-							<output>ft
-								<evalType>point</evalType>
-							</output>
-							<output>gm_id
-								<evalType>point</evalType>
-							</output>
-							<output>av
-								<evalType>point</evalType>
-							</output>
-							<output>id
-								<evalType>point</evalType>
-							</output>
-						</outputs>
-					</test>
-				</tests>
-				<vars>
-					<var>IDS
-						<value>{From/To}Decade:1n:10:150u{From/To}</value>
-						<dependentTests>
-							<dependentTest enabled="1" omitted="0">DAY2:GM_ID:1</dependentTest>
-						</dependentTests>
-					</var>
-					<var>L
-						<value>1u</value>
-						<dependentTests>
-							<dependentTest enabled="1" omitted="0">DAY2:GM_ID:1</dependentTest>
-						</dependentTests>
-					</var>
-					<var>NF
-						<value>10</value>
-						<dependentTests>
-							<dependentTest enabled="1" omitted="0">DAY2:GM_ID:1</dependentTest>
-						</dependentTests>
-					</var>
-					<var>VDS
-						<value>0.9</value>
-						<dependentTests>
-							<dependentTest enabled="1" omitted="0">DAY2:GM_ID:1</dependentTest>
-						</dependentTests>
-					</var>
-					<var>WF
-						<value>8u</value>
-						<dependentTests>
-							<dependentTest enabled="1" omitted="0">DAY2:GM_ID:1</dependentTest>
-						</dependentTests>
-					</var>
-				</vars>
-				<jobpolicyname>ADE XL Default</jobpolicyname>
-				<corners>
-					<corner enabled="1">_default</corner>
-				</corners>
-				<currentmode>Single Run, Sweeps and Corners</currentmode>
-				<overwritehistory>0</overwritehistory>
-				<overwritehistoryname>Interactive.0</overwritehistoryname>
-				<plottingoptions>
-					<plottingoption>plottingmode
-						<value>Replace</value>
-					</plottingoption>
-					<plottingoption>plottype
-						<value>None</value>
-					</plottingoption>
-					<plottingoption>usewaveformtemplate
-						<value>no</value>
-					</plottingoption>
-					<plottingoption>useMaestroPlottingTemplate
-						<value>yes</value>
-					</plottingoption>
-					<plottingoption>waveformtemplate
-						<value></value>
-					</plottingoption>
-					<plottingoption>allplottingtemplates
-						<value></value>
-					</plottingoption>
-					<plottingoption>defaultplottingtemplate
-						<value></value>
-					</plottingoption>
-					<plottingoption>distributedplot_enabled
-						<value>no</value>
-					</plottingoption>
-				</plottingoptions>
-				<distributeoptions></distributeoptions>
-				<extensions>
-					<extension>Parasitics
-						<callback>_parSetupDBExtensionCB</callback>
-						<iconvalue></iconvalue>
-						<icontype></icontype>
-					</extension>
-				</extensions>
-				<sortVariableValues>0</sortVariableValues>
-			</checkpoint>
-			<timestamp>Oct 21 06:00:49 2026</timestamp>
-			<uuid>{5e5e2342-9b13-4ef4-aaf6-80f9b7167bfa}</uuid>
-			<resultsname>/home/saul/projects/FIL3601/LAB1/GM_ID/adexl/results/data/Interactive.2.rdb</resultsname>
-			<simresults>$AXL_SETUPDB_DIR/results/data/Interactive.2.rdb</simresults>
-			<rawdatadelstrategy>SaveAll
-				<simdatasavemode>All</simdatasavemode>
-			</rawdatadelstrategy>
-			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
-			<netlistdelstrategy>SaveAll</netlistdelstrategy>
-			<uselocalpsfdir>false</uselocalpsfdir>
-			<localpsfdir>/tmp/ees_research_saul_saul_060049570</localpsfdir>
-			<psfdir>/home/saul/projects/FIL3601/Sim/LAB1/GM_ID/adexl/results/data/Interactive.2</psfdir>
-			<simdir>$AXL_PROJECT_DIR/LAB1/GM_ID/adexl/results/data/Interactive.2</simdir>
-			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
-			<runlog>/home/saul/projects/FIL3601/LAB1/GM_ID/adexl/results/data/Interactive.2.log</runlog>
-			<runlogfile>$AXL_SETUPDB_DIR/results/data/Interactive.2.log</runlogfile>
-			<schematicpoint>
-				<vars>
-					<var>IDS
-						<value>1u</value>
-					</var>
-				</vars>
-			</schematicpoint>
-			<test>all</test>
-		</historyentry>
-		<historyentry assemblerOrExplorer="adexl" roOrView="view">Interactive.3
-			<checkpoint>
-				<tests>
-					<test>DAY2:GM_ID:1
-						<tool>ADE</tool>
-						<tooloptions>
-							<option>cell
-								<value>GM_ID</value>
-							</option>
-							<option>lib
-								<value>LAB1</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>state
-								<value>DAY2:GM_ID:1_none_Interactive.3</value>
-							</option>
-						</tooloptions>
-						<origoptions>
-							<option>cell
-								<value>GM_ID</value>
-							</option>
-							<option>lib
-								<value>DAY2</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-						</origoptions>
-						<outputs>
-							<output>ids
-								<evalType>point</evalType>
-							</output>
-							<output>gm
-								<evalType>point</evalType>
-							</output>
-							<output>ft
-								<evalType>point</evalType>
-							</output>
-							<output>gm_id
-								<evalType>point</evalType>
-							</output>
-							<output>av
-								<evalType>point</evalType>
-							</output>
-							<output>id
-								<evalType>point</evalType>
-							</output>
-						</outputs>
-					</test>
-				</tests>
-				<vars>
-					<var>IDS
-						<value>{From/To}Decade:1n:10:150u{From/To}</value>
-						<dependentTests>
-							<dependentTest enabled="1" omitted="0">DAY2:GM_ID:1</dependentTest>
-						</dependentTests>
-					</var>
-					<var>L
-						<value>1u</value>
-						<dependentTests>
-							<dependentTest enabled="1" omitted="0">DAY2:GM_ID:1</dependentTest>
-						</dependentTests>
-					</var>
-					<var>NF
-						<value>10</value>
-						<dependentTests>
-							<dependentTest enabled="1" omitted="0">DAY2:GM_ID:1</dependentTest>
-						</dependentTests>
-					</var>
-					<var>VDS
-						<value>0.9</value>
-						<dependentTests>
-							<dependentTest enabled="1" omitted="0">DAY2:GM_ID:1</dependentTest>
-						</dependentTests>
-					</var>
-					<var>WF
-						<value>8u</value>
-						<dependentTests>
-							<dependentTest enabled="1" omitted="0">DAY2:GM_ID:1</dependentTest>
-						</dependentTests>
-					</var>
-				</vars>
-				<jobpolicyname>ADE XL Default</jobpolicyname>
-				<corners>
-					<corner enabled="1">_default</corner>
-				</corners>
-				<currentmode>Single Run, Sweeps and Corners</currentmode>
-				<overwritehistory>0</overwritehistory>
-				<overwritehistoryname>Interactive.0</overwritehistoryname>
-				<plottingoptions>
-					<plottingoption>plottingmode
-						<value>Replace</value>
-					</plottingoption>
-					<plottingoption>plottype
-						<value>None</value>
-					</plottingoption>
-					<plottingoption>usewaveformtemplate
-						<value>no</value>
-					</plottingoption>
-					<plottingoption>useMaestroPlottingTemplate
-						<value>yes</value>
-					</plottingoption>
-					<plottingoption>waveformtemplate
-						<value></value>
-					</plottingoption>
-					<plottingoption>allplottingtemplates
-						<value></value>
-					</plottingoption>
-					<plottingoption>defaultplottingtemplate
-						<value></value>
-					</plottingoption>
-					<plottingoption>distributedplot_enabled
-						<value>no</value>
-					</plottingoption>
-				</plottingoptions>
-				<distributeoptions></distributeoptions>
-				<extensions>
-					<extension>Parasitics
-						<callback>_parSetupDBExtensionCB</callback>
-						<iconvalue></iconvalue>
-						<icontype></icontype>
-					</extension>
-				</extensions>
-				<sortVariableValues>0</sortVariableValues>
-			</checkpoint>
-			<timestamp>Oct 21 06:02:43 2026</timestamp>
-			<uuid>{90137f58-87f4-45f0-94b3-4f8418505a17}</uuid>
-			<resultsname>/home/saul/projects/FIL3601/LAB1/GM_ID/adexl/results/data/Interactive.3.rdb</resultsname>
-			<simresults>$AXL_SETUPDB_DIR/results/data/Interactive.3.rdb</simresults>
-			<rawdatadelstrategy>SaveAll
-				<simdatasavemode>All</simdatasavemode>
-			</rawdatadelstrategy>
-			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
-			<netlistdelstrategy>SaveAll</netlistdelstrategy>
-			<uselocalpsfdir>false</uselocalpsfdir>
-			<localpsfdir>/tmp/ees_research_saul_saul_060243877</localpsfdir>
-			<psfdir>/home/saul/projects/FIL3601/Sim/LAB1/GM_ID/adexl/results/data/Interactive.3</psfdir>
-			<simdir>$AXL_PROJECT_DIR/LAB1/GM_ID/adexl/results/data/Interactive.3</simdir>
-			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
-			<runlog>/home/saul/projects/FIL3601/LAB1/GM_ID/adexl/results/data/Interactive.3.log</runlog>
-			<runlogfile>$AXL_SETUPDB_DIR/results/data/Interactive.3.log</runlogfile>
-			<schematicpoint>
-				<vars>
-					<var>IDS
-						<value>1u</value>
-					</var>
-				</vars>
-			</schematicpoint>
-			<test>all</test>
-		</historyentry>
-		<historyentry assemblerOrExplorer="adexl" roOrView="view">Ocean.53
-			<checkpoint>
-				<tests>
-					<test>DAY2:GM_ID:1
-						<tool>OCEAN</tool>
-						<tooloptions>
-							<option>cell
-								<value>GM_ID</value>
-							</option>
-							<option>lib
-								<value>LAB1</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>state
-								<value>DAY2:GM_ID:1_DAY2:GM_ID:1_Oct_21_06_05_00_2026_Ocean.53</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-						</tooloptions>
-						<origoptions>
-							<option>cell
-								<value>GM_ID</value>
-							</option>
-							<option>lib
-								<value>LAB1</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>state
-								<value>DAY2:GM_ID:1_Oct_21_06_05_00_2026</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-						</origoptions>
-					</test>
-				</tests>
-				<vars>
-					<var>NF
-						<value>NF1</value>
-						<dependentTests>
-							<dependentTest omitted="0">DAY2:GM_ID:1</dependentTest>
-						</dependentTests>
-					</var>
-					<var>L
-						<value>L1</value>
-						<dependentTests>
-							<dependentTest omitted="0">DAY2:GM_ID:1</dependentTest>
-						</dependentTests>
-					</var>
-					<var>WF
-						<value>WF1</value>
-						<dependentTests>
-							<dependentTest omitted="0">DAY2:GM_ID:1</dependentTest>
-						</dependentTests>
-					</var>
-					<var>IDS
-						<value>{From/To}Decade:1n:10:500u{From/To}</value>
-						<dependentTests>
-							<dependentTest omitted="0">DAY2:GM_ID:1</dependentTest>
-						</dependentTests>
-					</var>
-					<var>VDS
-						<value>VDS1</value>
-						<dependentTests>
-							<dependentTest omitted="0">DAY2:GM_ID:1</dependentTest>
-						</dependentTests>
-					</var>
-				</vars>
-				<checksasserts netlist="0"></checksasserts>
-				<jobpolicyname></jobpolicyname>
-				<corners>
-					<corner enabled="1">_default</corner>
-				</corners>
-				<allcornersenabled>1</allcornersenabled>
-				<allsweepsenabled>1</allsweepsenabled>
-				<currentmode>Single Run, Sweeps and Corners</currentmode>
-				<overwritehistory>0</overwritehistory>
-				<overwritehistoryname>Ocean.53</overwritehistoryname>
-				<plottingoptions>
-					<plottingoption>plottingmode
-						<value>Replace</value>
-					</plottingoption>
-					<plottingoption>plottype
-						<value>None</value>
-					</plottingoption>
-					<plottingoption>usewaveformtemplate
-						<value>no</value>
-					</plottingoption>
-					<plottingoption>useMaestroPlottingTemplate
-						<value>yes</value>
-					</plottingoption>
-					<plottingoption>waveformtemplate
-						<value></value>
-					</plottingoption>
-					<plottingoption>allplottingtemplates
-						<value></value>
-					</plottingoption>
-					<plottingoption>defaultplottingtemplate
-						<value></value>
-					</plottingoption>
-					<plottingoption>distributedplot_enabled
-						<value>no</value>
-					</plottingoption>
-				</plottingoptions>
-				<sortVariableValues>0</sortVariableValues>
-			</checkpoint>
-			<timestamp>Oct 21 06:05:06 2026</timestamp>
-			<uuid>{95684e7f-7989-4308-a74a-f783e94d9b58}</uuid>
-			<resultsname>/home/saul/projects/FIL3601/LAB1/GM_ID/adexl/results/data/Ocean.53.rdb</resultsname>
-			<simresults>$AXL_SETUPDB_DIR/results/data/Ocean.53.rdb</simresults>
-			<rawdatadelstrategy>SaveAll
-				<simdatasavemode>All</simdatasavemode>
-			</rawdatadelstrategy>
-			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
-			<netlistdelstrategy>SaveAll</netlistdelstrategy>
-			<uselocalpsfdir>false</uselocalpsfdir>
-			<localpsfdir>/tmp/ees_research_saul_saul_060506317</localpsfdir>
-			<psfdir>/home/saul/projects/FIL3601/Sim/LAB1/GM_ID/adexl/results/data/Ocean.53</psfdir>
-			<simdir>$AXL_PROJECT_DIR/LAB1/GM_ID/adexl/results/data/Ocean.53</simdir>
-			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
-			<runlog>/home/saul/projects/FIL3601/LAB1/GM_ID/adexl/results/data/Ocean.53.log</runlog>
-			<runlogfile>$AXL_SETUPDB_DIR/results/data/Ocean.53.log</runlogfile>
+			<runlog>/home/saul/projects/FIL3601/LAB1/GM_ID/adexl/results/data/Ocean.64.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/data/Ocean.64.log</runlogfile>
 			<schematicpoint>
 				<vars>
 					<var>IDS

@@ -163,139 +163,6 @@
 		<disabledtests></disabledtests>
 	</active>
 	<history>History
-		<historyentry assemblerOrExplorer="adexl" roOrView="view">Interactive.0
-			<checkpoint>
-				<corners>
-					<corner enabled="1">_default</corner>
-				</corners>
-				<extensions>
-					<extension>Parasitics
-						<callback>_parSetupDBExtensionCB</callback>
-						<iconvalue></iconvalue>
-						<icontype></icontype>
-					</extension>
-				</extensions>
-				<currentmode>Single Run, Sweeps and Corners</currentmode>
-				<overwritehistory>0</overwritehistory>
-				<tests>
-					<test>Noise_Voltage
-						<tool>ADE</tool>
-						<tooloptions>
-							<option>cell
-								<value>NOISE_NMOS</value>
-							</option>
-							<option>lib
-								<value>DAY5</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>state
-								<value>Noise_Voltage_none_Interactive.0</value>
-							</option>
-						</tooloptions>
-						<origoptions>
-							<option>cell
-								<value>NOISE_NMOS</value>
-							</option>
-							<option>lib
-								<value>DAY5</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-						</origoptions>
-					</test>
-				</tests>
-				<vars>
-					<var>IDS
-						<value>10u</value>
-						<dependentTests>
-							<dependentTest enabled="1">Noise_Voltage</dependentTest>
-						</dependentTests>
-					</var>
-					<var>L
-						<value>1u</value>
-						<dependentTests>
-							<dependentTest enabled="1">Noise_Voltage</dependentTest>
-						</dependentTests>
-					</var>
-					<var>NF
-						<value>8</value>
-						<dependentTests>
-							<dependentTest enabled="1">Noise_Voltage</dependentTest>
-						</dependentTests>
-					</var>
-					<var>VDS
-						<value>0.9</value>
-						<dependentTests>
-							<dependentTest enabled="1">Noise_Voltage</dependentTest>
-						</dependentTests>
-					</var>
-					<var>WF
-						<value>10u</value>
-						<dependentTests>
-							<dependentTest enabled="1">Noise_Voltage</dependentTest>
-						</dependentTests>
-					</var>
-				</vars>
-				<overwritehistoryname>Interactive.0</overwritehistoryname>
-				<plottingoptions>
-					<plottingoption>plottingmode
-						<value>Replace</value>
-					</plottingoption>
-					<plottingoption>plottype
-						<value>None</value>
-					</plottingoption>
-					<plottingoption>usewaveformtemplate
-						<value>no</value>
-					</plottingoption>
-					<plottingoption>useMaestroPlottingTemplate
-						<value>yes</value>
-					</plottingoption>
-					<plottingoption>waveformtemplate
-						<value></value>
-					</plottingoption>
-					<plottingoption>allplottingtemplates
-						<value></value>
-					</plottingoption>
-					<plottingoption>defaultplottingtemplate
-						<value></value>
-					</plottingoption>
-					<plottingoption>distributedplot_enabled
-						<value>no</value>
-					</plottingoption>
-				</plottingoptions>
-				<sortVariableValues>0</sortVariableValues>
-			</checkpoint>
-			<timestamp>Feb 25 17:48:29 2025</timestamp>
-			<uuid>{323ee713-878f-44a1-9600-c74e8c0845ba}</uuid>
-			<resultsname>/home/saul/projects/FIL3601/DAY5/NOISE_NMOS/adexl/results/data/Interactive.0.rdb</resultsname>
-			<simresults>$AXL_SETUPDB_DIR/results/data/Interactive.0.rdb</simresults>
-			<rawdatadelstrategy>SaveAll
-				<simdatasavemode>All</simdatasavemode>
-			</rawdatadelstrategy>
-			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
-			<netlistdelstrategy>SaveAll</netlistdelstrategy>
-			<uselocalpsfdir>false</uselocalpsfdir>
-			<localpsfdir>/tmp/s2424_saul_174829843</localpsfdir>
-			<psfdir>/home/saul/projects/FIL3601/Sim/DAY5/NOISE_NMOS/adexl/results/data/Interactive.0</psfdir>
-			<simdir>$AXL_PROJECT_DIR/DAY5/NOISE_NMOS/adexl/results/data/Interactive.0</simdir>
-			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
-			<runlog>/home/saul/projects/FIL3601/DAY5/NOISE_NMOS/adexl/results/data/Interactive.0.log</runlog>
-			<runlogfile>$AXL_SETUPDB_DIR/results/data/Interactive.0.log</runlogfile>
-			<schematicpoint></schematicpoint>
-			<test>all</test>
-		</historyentry>
 		<historyentry assemblerOrExplorer="adexl" roOrView="view">Interactive.1
 			<checkpoint>
 				<corners>
@@ -1889,6 +1756,189 @@
 			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
 			<runlog>/home/saul/projects/FIL3601/DAY5/NOISE_NMOS/adexl/results/data/Interactive.9.log</runlog>
 			<runlogfile>$AXL_SETUPDB_DIR/results/data/Interactive.9.log</runlogfile>
+			<schematicpoint></schematicpoint>
+			<test>all</test>
+		</historyentry>
+		<historyentry assemblerOrExplorer="adexl" roOrView="view">Interactive.10
+			<checkpoint>
+				<corners>
+					<corner enabled="1">_default</corner>
+				</corners>
+				<extensions>
+					<extension>Parasitics
+						<callback>_parSetupDBExtensionCB</callback>
+						<iconvalue></iconvalue>
+						<icontype></icontype>
+					</extension>
+				</extensions>
+				<currentmode>Single Run, Sweeps and Corners</currentmode>
+				<overwritehistory>0</overwritehistory>
+				<tests>
+					<test>NoiseVoltage
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>NOISE_NMOS</value>
+							</option>
+							<option>lib
+								<value>DAY5</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>state
+								<value>NoiseVoltage_none_Interactive.10</value>
+							</option>
+						</tooloptions>
+						<origoptions>
+							<option>cell
+								<value>NOISE_NMOS</value>
+							</option>
+							<option>lib
+								<value>DAY5</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+					</test>
+					<test enabled="1">NoiseCurrent
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>NOISE_NMOS</value>
+							</option>
+							<option>lib
+								<value>DAY5</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>NoiseCurrent_Noise_Voltage:1_state_Interactive.10</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</tooloptions>
+						<prerunscript>0</prerunscript>
+						<origoptions>
+							<option>cell
+								<value>NOISE_NMOS</value>
+							</option>
+							<option>lib
+								<value>DAY5</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>Noise_Voltage:1_state</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+					</test>
+				</tests>
+				<vars>
+					<var>IDS
+						<value>10u</value>
+						<dependentTests>
+							<dependentTest enabled="1">NoiseCurrent</dependentTest>
+							<dependentTest enabled="1">NoiseVoltage</dependentTest>
+						</dependentTests>
+					</var>
+					<var>L
+						<value>1u</value>
+						<dependentTests>
+							<dependentTest enabled="1">NoiseCurrent</dependentTest>
+							<dependentTest enabled="1">NoiseVoltage</dependentTest>
+						</dependentTests>
+					</var>
+					<var>NF
+						<value>8</value>
+						<dependentTests>
+							<dependentTest enabled="1">NoiseCurrent</dependentTest>
+							<dependentTest enabled="1">NoiseVoltage</dependentTest>
+						</dependentTests>
+					</var>
+					<var>VDS
+						<value>0.9</value>
+						<dependentTests>
+							<dependentTest enabled="1">NoiseCurrent</dependentTest>
+							<dependentTest enabled="1">NoiseVoltage</dependentTest>
+						</dependentTests>
+					</var>
+					<var>WF
+						<value>10u</value>
+						<dependentTests>
+							<dependentTest enabled="1">NoiseCurrent</dependentTest>
+							<dependentTest enabled="1">NoiseVoltage</dependentTest>
+						</dependentTests>
+					</var>
+				</vars>
+				<overwritehistoryname>Interactive.0</overwritehistoryname>
+				<plottingoptions>
+					<plottingoption>plottingmode
+						<value>Replace</value>
+					</plottingoption>
+					<plottingoption>plottype
+						<value>None</value>
+					</plottingoption>
+					<plottingoption>usewaveformtemplate
+						<value>no</value>
+					</plottingoption>
+					<plottingoption>useMaestroPlottingTemplate
+						<value>yes</value>
+					</plottingoption>
+					<plottingoption>waveformtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>allplottingtemplates
+						<value></value>
+					</plottingoption>
+					<plottingoption>defaultplottingtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>distributedplot_enabled
+						<value>no</value>
+					</plottingoption>
+				</plottingoptions>
+				<disabledtests></disabledtests>
+				<sortVariableValues>0</sortVariableValues>
+			</checkpoint>
+			<timestamp>Nov 11 13:41:16 2026</timestamp>
+			<uuid>{c84daca1-08f8-44f8-a340-d4f9b95843ef}</uuid>
+			<resultsname>/home/saul/projects/FIL3601/DAY5/NOISE_NMOS/adexl/results/data/Interactive.10.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/data/Interactive.10.rdb</simresults>
+			<rawdatadelstrategy>SaveAll
+				<simdatasavemode>All</simdatasavemode>
+			</rawdatadelstrategy>
+			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
+			<netlistdelstrategy>SaveAll</netlistdelstrategy>
+			<uselocalpsfdir>false</uselocalpsfdir>
+			<localpsfdir>/tmp/ees_research_saul_saul_134116680</localpsfdir>
+			<psfdir>/home/saul/projects/FIL3601/Sim/DAY5/NOISE_NMOS/adexl/results/data/Interactive.10</psfdir>
+			<simdir>$AXL_PROJECT_DIR/DAY5/NOISE_NMOS/adexl/results/data/Interactive.10</simdir>
+			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
+			<runlog>/home/saul/projects/FIL3601/DAY5/NOISE_NMOS/adexl/results/data/Interactive.10.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/data/Interactive.10.log</runlogfile>
 			<schematicpoint></schematicpoint>
 			<test>all</test>
 		</historyentry>

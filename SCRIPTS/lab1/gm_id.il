@@ -14,8 +14,8 @@ simulator( 'spectre )
 design( "LAB1" "GM_ID" "schematic")
 createNetlist
 
-load("SCRIPTS/lab1/models.il")
-load("SCRIPTS/lab1/global.il")
+load("SCRIPTS/lab1_2026/models.il")
+load("SCRIPTS/lab1_2026/global.il")
 
 
 analysis('dc ?saveOppoint t  )

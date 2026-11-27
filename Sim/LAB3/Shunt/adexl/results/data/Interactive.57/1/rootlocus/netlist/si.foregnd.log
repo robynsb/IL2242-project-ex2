@@ -1,7 +1,0 @@
-Begin Incremental Netlisting Nov 13 09:57:21 2025
-WARNING (OSSHNL-941): Failed to open the sameCellNamesInMultipleLibs file
-'/home/saul/projects/FIL3601/Sim/LAB3/Shunt/adexl/results/data/Interactive.47/1/rootlocus/netlist/ihnl/sameCellNamesInMultipleLibs', in the append mode.
-Ensure
-that you have the write permission for the mentioned file.
-
-End netlisting Nov 13 09:57:21 2025

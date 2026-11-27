@@ -7,7 +7,7 @@ hostMode( 'distributed )
 design("DAY6" "ex2" "schematic")
 createNetlist
 
-resultsDir( "/home/saul/projects/FIL3601/Sim/ex2/spectre/schematic" )
+resultsDir( "/home/rsb/Desktop/FIL3601/Sim/ex2/spectre/schematic" )
 
 /*
 modelFile( 
@@ -33,16 +33,16 @@ envOption(
 	'analysisOrder  list("dc" "tran") 
 )
 temp( 27 ) 
-;run()
+run()
 
 /*ADDED ONLY FOR DOCKER STARTS HERE*/
-jobList = nil
+/*jobList = nil
 
 ; starting first job
 jobList = append1( jobList run( ?host "edatools" ) )
 
 ; wait for all the jobs to complete
-wait((append1 last(jobList) nil))
+wait((append1 last(jobList) nil))*/
 
 /*ADDED ONLY FOR DOCKER ENDS HERE*/
 

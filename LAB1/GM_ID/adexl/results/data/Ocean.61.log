@@ -1,0 +1,19 @@
+Starting Single Run, Sweeps and Corners...
+
+Current time: Thu Nov 12 06:52:20 2026 
+Best design point: 1
+Design specs: 
+	DAY2:GM_ID:1	corner	Nominal - 
+	gm		32.03n
+Design parameters: 
+	NF		20
+	L		500n
+	WF		10u
+	IDS		1n
+	VDS		500m
+
+Ocean.61
+Number of points completed: 57
+Number of simulation errors: 0
+Ocean.61 completed. 
+Current time: Thu Nov 12 06:52:59 2026 

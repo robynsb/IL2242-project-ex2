@@ -109,3 +109,4 @@ plot( ft ?expr '( "ft" ) )
 plot( gm ?expr '( "gm" ) )
 plot( av ?expr '( "av" ) )
 
+printf(";NMOS1 parameters:\n L1 = %4.2fu\n W1 = %4.2fu\n NF1 = %d\n IDS1 = %6.5fm\n VDS1 = %4.2f\n \n" 1e6*L1 1e6*WF1 NF1 1e3*IDS1 VDS1)

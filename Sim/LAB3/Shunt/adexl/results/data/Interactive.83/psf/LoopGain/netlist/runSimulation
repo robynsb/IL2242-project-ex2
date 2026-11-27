@@ -1,0 +1,1 @@
+ spectre  input.scs  +escchars +log ../../../../Interactive.68/psf/LoopGain/psf/spectre.out  -format psfxl -raw ../../../../Interactive.68/psf/LoopGain/psf   +aps +mt +lqtimeout 900 -maxw 5 -maxn 5 -env ade +adespetkn=adespe   

@@ -54,13 +54,13 @@
 		</tests>
 		<vars>
 			<var>IDS
-				<value>400u</value>
+				<value>500u</value>
 				<dependentTests>
 					<dependentTest enabled="1">DAY5:EXAMPLE2:1</dependentTest>
 				</dependentTests>
 			</var>
 			<var>L
-				<value>0.5u</value>
+				<value>0.4u</value>
 				<dependentTests>
 					<dependentTest enabled="1">DAY5:EXAMPLE2:1</dependentTest>
 				</dependentTests>
@@ -72,13 +72,13 @@
 				</dependentTests>
 			</var>
 			<var>VDS
-				<value>0.9</value>
+				<value>0.5</value>
 				<dependentTests>
 					<dependentTest enabled="1">DAY5:EXAMPLE2:1</dependentTest>
 				</dependentTests>
 			</var>
 			<var>VGS
-				<value>0.4386</value>
+				<value>0.4400</value>
 				<dependentTests>
 					<dependentTest enabled="1">DAY5:EXAMPLE2:1</dependentTest>
 				</dependentTests>
@@ -137,459 +137,6 @@
 		</plottingoptions>
 	</active>
 	<history>History
-		<historyentry assemblerOrExplorer="adexl" roOrView="view">Interactive.7
-			<checkpoint>
-				<corners>
-					<corner enabled="1">_default</corner>
-				</corners>
-				<extensions>
-					<extension>Parasitics
-						<callback>_parSetupDBExtensionCB</callback>
-						<iconvalue></iconvalue>
-						<icontype></icontype>
-					</extension>
-				</extensions>
-				<currentmode>Single Run, Sweeps and Corners</currentmode>
-				<overwritehistory>0</overwritehistory>
-				<tests>
-					<test>DAY5:EXAMPLE2:1
-						<tool>ADE</tool>
-						<tooloptions>
-							<option>cell
-								<value>EXAMPLE2</value>
-							</option>
-							<option>lib
-								<value>DAY5</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>state
-								<value>DAY5:EXAMPLE2:1_none_Interactive.7</value>
-							</option>
-						</tooloptions>
-						<origoptions>
-							<option>cell
-								<value>EXAMPLE2</value>
-							</option>
-							<option>lib
-								<value>DAY5</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-						</origoptions>
-					</test>
-				</tests>
-				<vars>
-					<var>IDS
-						<value>10u</value>
-						<dependentTests>
-							<dependentTest enabled="1">DAY5:EXAMPLE2:1</dependentTest>
-						</dependentTests>
-					</var>
-					<var>L
-						<value>1u</value>
-						<dependentTests>
-							<dependentTest enabled="1">DAY5:EXAMPLE2:1</dependentTest>
-						</dependentTests>
-					</var>
-					<var>NF
-						<value>8</value>
-						<dependentTests>
-							<dependentTest enabled="1">DAY5:EXAMPLE2:1</dependentTest>
-						</dependentTests>
-					</var>
-					<var>VDS
-						<value>0.9</value>
-						<dependentTests>
-							<dependentTest enabled="1">DAY5:EXAMPLE2:1</dependentTest>
-						</dependentTests>
-					</var>
-					<var>VGS
-						<value>0.3723</value>
-						<dependentTests>
-							<dependentTest enabled="1">DAY5:EXAMPLE2:1</dependentTest>
-						</dependentTests>
-					</var>
-					<var>WF
-						<value>10u</value>
-						<dependentTests>
-							<dependentTest enabled="1">DAY5:EXAMPLE2:1</dependentTest>
-						</dependentTests>
-					</var>
-				</vars>
-				<overwritehistoryname>Interactive.0</overwritehistoryname>
-				<plottingoptions>
-					<plottingoption>plottingmode
-						<value>Replace</value>
-					</plottingoption>
-					<plottingoption>plottype
-						<value>None</value>
-					</plottingoption>
-					<plottingoption>usewaveformtemplate
-						<value>no</value>
-					</plottingoption>
-					<plottingoption>useMaestroPlottingTemplate
-						<value>yes</value>
-					</plottingoption>
-					<plottingoption>waveformtemplate
-						<value></value>
-					</plottingoption>
-					<plottingoption>allplottingtemplates
-						<value></value>
-					</plottingoption>
-					<plottingoption>defaultplottingtemplate
-						<value></value>
-					</plottingoption>
-					<plottingoption>distributedplot_enabled
-						<value>no</value>
-					</plottingoption>
-				</plottingoptions>
-				<sortVariableValues>0</sortVariableValues>
-			</checkpoint>
-			<timestamp>Feb 27 15:27:45 2025</timestamp>
-			<uuid>{dd2bb116-fa9e-43ce-8bf7-86cb522d6df9}</uuid>
-			<resultsname>/home/saul/projects/FIL3601/DAY5/EXAMPLE2/adexl/results/data/Interactive.7.rdb</resultsname>
-			<simresults>$AXL_SETUPDB_DIR/results/data/Interactive.7.rdb</simresults>
-			<rawdatadelstrategy>SaveAll
-				<simdatasavemode>All</simdatasavemode>
-			</rawdatadelstrategy>
-			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
-			<netlistdelstrategy>SaveAll</netlistdelstrategy>
-			<uselocalpsfdir>false</uselocalpsfdir>
-			<localpsfdir>/tmp/s2424_saul_152745047</localpsfdir>
-			<psfdir>/home/saul/projects/FIL3601/Sim/DAY5/EXAMPLE2/adexl/results/data/Interactive.7</psfdir>
-			<simdir>$AXL_PROJECT_DIR/DAY5/EXAMPLE2/adexl/results/data/Interactive.7</simdir>
-			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
-			<runlog>/home/saul/projects/FIL3601/DAY5/EXAMPLE2/adexl/results/data/Interactive.7.log</runlog>
-			<runlogfile>$AXL_SETUPDB_DIR/results/data/Interactive.7.log</runlogfile>
-			<schematicpoint></schematicpoint>
-			<test>all</test>
-		</historyentry>
-		<historyentry assemblerOrExplorer="adexl" roOrView="view">Interactive.8
-			<checkpoint>
-				<corners>
-					<corner enabled="1">_default</corner>
-				</corners>
-				<extensions>
-					<extension>Parasitics
-						<callback>_parSetupDBExtensionCB</callback>
-						<iconvalue></iconvalue>
-						<icontype></icontype>
-					</extension>
-				</extensions>
-				<currentmode>Single Run, Sweeps and Corners</currentmode>
-				<overwritehistory>0</overwritehistory>
-				<tests>
-					<test>DAY5:EXAMPLE2:1
-						<tool>ADE</tool>
-						<tooloptions>
-							<option>cell
-								<value>EXAMPLE2</value>
-							</option>
-							<option>lib
-								<value>DAY5</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>state
-								<value>DAY5:EXAMPLE2:1_none_Interactive.8</value>
-							</option>
-						</tooloptions>
-						<origoptions>
-							<option>cell
-								<value>EXAMPLE2</value>
-							</option>
-							<option>lib
-								<value>DAY5</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-						</origoptions>
-					</test>
-				</tests>
-				<vars>
-					<var>IDS
-						<value>10u</value>
-						<dependentTests>
-							<dependentTest enabled="1">DAY5:EXAMPLE2:1</dependentTest>
-						</dependentTests>
-					</var>
-					<var>L
-						<value>1u</value>
-						<dependentTests>
-							<dependentTest enabled="1">DAY5:EXAMPLE2:1</dependentTest>
-						</dependentTests>
-					</var>
-					<var>NF
-						<value>8</value>
-						<dependentTests>
-							<dependentTest enabled="1">DAY5:EXAMPLE2:1</dependentTest>
-						</dependentTests>
-					</var>
-					<var>VDS
-						<value>0.9</value>
-						<dependentTests>
-							<dependentTest enabled="1">DAY5:EXAMPLE2:1</dependentTest>
-						</dependentTests>
-					</var>
-					<var>VGS
-						<value>0.3723</value>
-						<dependentTests>
-							<dependentTest enabled="1">DAY5:EXAMPLE2:1</dependentTest>
-						</dependentTests>
-					</var>
-					<var>WF
-						<value>10u</value>
-						<dependentTests>
-							<dependentTest enabled="1">DAY5:EXAMPLE2:1</dependentTest>
-						</dependentTests>
-					</var>
-					<var>R1
-						<value>300</value>
-						<dependentTests>
-							<dependentTest omitted="0">DAY5:EXAMPLE2:1</dependentTest>
-						</dependentTests>
-					</var>
-					<var>R2
-						<value>2700</value>
-						<dependentTests>
-							<dependentTest omitted="0">DAY5:EXAMPLE2:1</dependentTest>
-						</dependentTests>
-					</var>
-					<var>RS
-						<value>500</value>
-						<dependentTests>
-							<dependentTest omitted="0">DAY5:EXAMPLE2:1</dependentTest>
-						</dependentTests>
-					</var>
-				</vars>
-				<overwritehistoryname>Interactive.0</overwritehistoryname>
-				<plottingoptions>
-					<plottingoption>plottingmode
-						<value>Replace</value>
-					</plottingoption>
-					<plottingoption>plottype
-						<value>None</value>
-					</plottingoption>
-					<plottingoption>usewaveformtemplate
-						<value>no</value>
-					</plottingoption>
-					<plottingoption>useMaestroPlottingTemplate
-						<value>yes</value>
-					</plottingoption>
-					<plottingoption>waveformtemplate
-						<value></value>
-					</plottingoption>
-					<plottingoption>allplottingtemplates
-						<value></value>
-					</plottingoption>
-					<plottingoption>defaultplottingtemplate
-						<value></value>
-					</plottingoption>
-					<plottingoption>distributedplot_enabled
-						<value>no</value>
-					</plottingoption>
-				</plottingoptions>
-				<sortVariableValues>0</sortVariableValues>
-			</checkpoint>
-			<timestamp>Mar 3 08:13:22 2025</timestamp>
-			<uuid>{f72b4d6a-746a-4fcd-bcb1-e410f56268f5}</uuid>
-			<resultsname>/home/saul/projects/FIL3601/DAY5/EXAMPLE2/adexl/results/data/Interactive.8.rdb</resultsname>
-			<simresults>$AXL_SETUPDB_DIR/results/data/Interactive.8.rdb</simresults>
-			<rawdatadelstrategy>SaveAll
-				<simdatasavemode>All</simdatasavemode>
-			</rawdatadelstrategy>
-			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
-			<netlistdelstrategy>SaveAll</netlistdelstrategy>
-			<uselocalpsfdir>false</uselocalpsfdir>
-			<localpsfdir>/tmp/s2424_saul_081322706</localpsfdir>
-			<psfdir>/home/saul/projects/FIL3601/Sim/DAY5/EXAMPLE2/adexl/results/data/Interactive.8</psfdir>
-			<simdir>$AXL_PROJECT_DIR/DAY5/EXAMPLE2/adexl/results/data/Interactive.8</simdir>
-			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
-			<runlog>/home/saul/projects/FIL3601/DAY5/EXAMPLE2/adexl/results/data/Interactive.8.log</runlog>
-			<runlogfile>$AXL_SETUPDB_DIR/results/data/Interactive.8.log</runlogfile>
-			<schematicpoint></schematicpoint>
-			<test>all</test>
-		</historyentry>
-		<historyentry assemblerOrExplorer="adexl" roOrView="view">Interactive.9
-			<checkpoint>
-				<corners>
-					<corner enabled="1">_default</corner>
-				</corners>
-				<extensions>
-					<extension>Parasitics
-						<callback>_parSetupDBExtensionCB</callback>
-						<iconvalue></iconvalue>
-						<icontype></icontype>
-					</extension>
-				</extensions>
-				<currentmode>Single Run, Sweeps and Corners</currentmode>
-				<overwritehistory>0</overwritehistory>
-				<tests>
-					<test>DAY5:EXAMPLE2:1
-						<tool>ADE</tool>
-						<tooloptions>
-							<option>cell
-								<value>EXAMPLE2</value>
-							</option>
-							<option>lib
-								<value>DAY5</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>state
-								<value>DAY5:EXAMPLE2:1_none_Interactive.9</value>
-							</option>
-						</tooloptions>
-						<origoptions>
-							<option>cell
-								<value>EXAMPLE2</value>
-							</option>
-							<option>lib
-								<value>DAY5</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-						</origoptions>
-					</test>
-				</tests>
-				<vars>
-					<var>IDS
-						<value>330u</value>
-						<dependentTests>
-							<dependentTest enabled="1">DAY5:EXAMPLE2:1</dependentTest>
-						</dependentTests>
-					</var>
-					<var>L
-						<value>0.18u</value>
-						<dependentTests>
-							<dependentTest enabled="1">DAY5:EXAMPLE2:1</dependentTest>
-						</dependentTests>
-					</var>
-					<var>NF
-						<value>30</value>
-						<dependentTests>
-							<dependentTest enabled="1">DAY5:EXAMPLE2:1</dependentTest>
-						</dependentTests>
-					</var>
-					<var>VDS
-						<value>0.9</value>
-						<dependentTests>
-							<dependentTest enabled="1">DAY5:EXAMPLE2:1</dependentTest>
-						</dependentTests>
-					</var>
-					<var>VGS
-						<value>0.34190</value>
-						<dependentTests>
-							<dependentTest enabled="1">DAY5:EXAMPLE2:1</dependentTest>
-						</dependentTests>
-					</var>
-					<var>WF
-						<value>10u</value>
-						<dependentTests>
-							<dependentTest enabled="1">DAY5:EXAMPLE2:1</dependentTest>
-						</dependentTests>
-					</var>
-					<var>R1
-						<value>300</value>
-						<dependentTests>
-							<dependentTest omitted="0">DAY5:EXAMPLE2:1</dependentTest>
-						</dependentTests>
-					</var>
-					<var>R2
-						<value>2700</value>
-						<dependentTests>
-							<dependentTest omitted="0">DAY5:EXAMPLE2:1</dependentTest>
-						</dependentTests>
-					</var>
-					<var>RS
-						<value>1000</value>
-						<dependentTests>
-							<dependentTest omitted="0">DAY5:EXAMPLE2:1</dependentTest>
-						</dependentTests>
-					</var>
-				</vars>
-				<overwritehistoryname>Interactive.0</overwritehistoryname>
-				<plottingoptions>
-					<plottingoption>plottingmode
-						<value>Replace</value>
-					</plottingoption>
-					<plottingoption>plottype
-						<value>None</value>
-					</plottingoption>
-					<plottingoption>usewaveformtemplate
-						<value>no</value>
-					</plottingoption>
-					<plottingoption>useMaestroPlottingTemplate
-						<value>yes</value>
-					</plottingoption>
-					<plottingoption>waveformtemplate
-						<value></value>
-					</plottingoption>
-					<plottingoption>allplottingtemplates
-						<value></value>
-					</plottingoption>
-					<plottingoption>defaultplottingtemplate
-						<value></value>
-					</plottingoption>
-					<plottingoption>distributedplot_enabled
-						<value>no</value>
-					</plottingoption>
-				</plottingoptions>
-				<sortVariableValues>0</sortVariableValues>
-			</checkpoint>
-			<timestamp>Mar 3 10:43:45 2025</timestamp>
-			<uuid>{695b7be1-7458-4170-9e54-ecf69e08ad5a}</uuid>
-			<resultsname>/home/saul/projects/FIL3601/DAY5/EXAMPLE2/adexl/results/data/Interactive.9.rdb</resultsname>
-			<simresults>$AXL_SETUPDB_DIR/results/data/Interactive.9.rdb</simresults>
-			<rawdatadelstrategy>SaveAll
-				<simdatasavemode>All</simdatasavemode>
-			</rawdatadelstrategy>
-			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
-			<netlistdelstrategy>SaveAll</netlistdelstrategy>
-			<uselocalpsfdir>false</uselocalpsfdir>
-			<localpsfdir>/tmp/s2424_saul_104345206</localpsfdir>
-			<psfdir>/home/saul/projects/FIL3601/Sim/DAY5/EXAMPLE2/adexl/results/data/Interactive.9</psfdir>
-			<simdir>$AXL_PROJECT_DIR/DAY5/EXAMPLE2/adexl/results/data/Interactive.9</simdir>
-			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
-			<runlog>/home/saul/projects/FIL3601/DAY5/EXAMPLE2/adexl/results/data/Interactive.9.log</runlog>
-			<runlogfile>$AXL_SETUPDB_DIR/results/data/Interactive.9.log</runlogfile>
-			<schematicpoint></schematicpoint>
-			<test>all</test>
-		</historyentry>
 		<historyentry assemblerOrExplorer="adexl" roOrView="view">Interactive.10
 			<checkpoint>
 				<corners>
@@ -1686,6 +1233,477 @@
 			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
 			<runlog>/home/saul/projects/FIL3601/DAY5/EXAMPLE2/adexl/results/data/Interactive.16.log</runlog>
 			<runlogfile>$AXL_SETUPDB_DIR/results/data/Interactive.16.log</runlogfile>
+			<schematicpoint></schematicpoint>
+			<test>all</test>
+		</historyentry>
+		<historyentry assemblerOrExplorer="adexl" roOrView="view">Interactive.17
+			<checkpoint>
+				<corners>
+					<corner enabled="1">_default</corner>
+				</corners>
+				<extensions>
+					<extension>Parasitics
+						<callback>_parSetupDBExtensionCB</callback>
+						<iconvalue></iconvalue>
+						<icontype></icontype>
+					</extension>
+				</extensions>
+				<currentmode>Single Run, Sweeps and Corners</currentmode>
+				<overwritehistory>0</overwritehistory>
+				<tests>
+					<test>DAY5:EXAMPLE2:1
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>EXAMPLE2</value>
+							</option>
+							<option>lib
+								<value>DAY5</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>state
+								<value>DAY5:EXAMPLE2:1_none_Interactive.17</value>
+							</option>
+						</tooloptions>
+						<origoptions>
+							<option>cell
+								<value>EXAMPLE2</value>
+							</option>
+							<option>lib
+								<value>DAY5</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+					</test>
+				</tests>
+				<vars>
+					<var>IDS
+						<value>500u</value>
+						<dependentTests>
+							<dependentTest enabled="1">DAY5:EXAMPLE2:1</dependentTest>
+						</dependentTests>
+					</var>
+					<var>L
+						<value>0.4u</value>
+						<dependentTests>
+							<dependentTest enabled="1">DAY5:EXAMPLE2:1</dependentTest>
+						</dependentTests>
+					</var>
+					<var>NF
+						<value>50</value>
+						<dependentTests>
+							<dependentTest enabled="1">DAY5:EXAMPLE2:1</dependentTest>
+						</dependentTests>
+					</var>
+					<var>VDS
+						<value>0.5</value>
+						<dependentTests>
+							<dependentTest enabled="1">DAY5:EXAMPLE2:1</dependentTest>
+						</dependentTests>
+					</var>
+					<var>VGS
+						<value>0.4400</value>
+						<dependentTests>
+							<dependentTest enabled="1">DAY5:EXAMPLE2:1</dependentTest>
+						</dependentTests>
+					</var>
+					<var>WF
+						<value>10u</value>
+						<dependentTests>
+							<dependentTest enabled="1">DAY5:EXAMPLE2:1</dependentTest>
+						</dependentTests>
+					</var>
+					<var>R1
+						<value>300</value>
+						<dependentTests>
+							<dependentTest omitted="0">DAY5:EXAMPLE2:1</dependentTest>
+						</dependentTests>
+					</var>
+					<var>R2
+						<value>2700</value>
+						<dependentTests>
+							<dependentTest omitted="0">DAY5:EXAMPLE2:1</dependentTest>
+						</dependentTests>
+					</var>
+					<var>RS
+						<value>1000</value>
+						<dependentTests>
+							<dependentTest omitted="0">DAY5:EXAMPLE2:1</dependentTest>
+						</dependentTests>
+					</var>
+				</vars>
+				<overwritehistoryname>Interactive.0</overwritehistoryname>
+				<plottingoptions>
+					<plottingoption>plottingmode
+						<value>New Win</value>
+					</plottingoption>
+					<plottingoption>plottype
+						<value>None</value>
+					</plottingoption>
+					<plottingoption>usewaveformtemplate
+						<value>no</value>
+					</plottingoption>
+					<plottingoption>useMaestroPlottingTemplate
+						<value>yes</value>
+					</plottingoption>
+					<plottingoption>waveformtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>allplottingtemplates
+						<value></value>
+					</plottingoption>
+					<plottingoption>defaultplottingtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>distributedplot_enabled
+						<value>no</value>
+					</plottingoption>
+				</plottingoptions>
+				<sortVariableValues>0</sortVariableValues>
+			</checkpoint>
+			<timestamp>Nov 12 08:15:11 2026</timestamp>
+			<uuid>{35e37907-4e79-4cbf-b938-14a0ca4edd92}</uuid>
+			<resultsname>/home/saul/projects/FIL3601/DAY5/EXAMPLE2/adexl/results/data/Interactive.17.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/data/Interactive.17.rdb</simresults>
+			<rawdatadelstrategy>SaveAll
+				<simdatasavemode>All</simdatasavemode>
+			</rawdatadelstrategy>
+			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
+			<netlistdelstrategy>SaveAll</netlistdelstrategy>
+			<uselocalpsfdir>false</uselocalpsfdir>
+			<localpsfdir>/tmp/ees_research_saul_saul_081511308</localpsfdir>
+			<psfdir>/home/saul/projects/FIL3601/Sim/DAY5/EXAMPLE2/adexl/results/data/Interactive.17</psfdir>
+			<simdir>$AXL_PROJECT_DIR/DAY5/EXAMPLE2/adexl/results/data/Interactive.17</simdir>
+			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
+			<runlog>/home/saul/projects/FIL3601/DAY5/EXAMPLE2/adexl/results/data/Interactive.17.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/data/Interactive.17.log</runlogfile>
+			<schematicpoint></schematicpoint>
+			<test>all</test>
+		</historyentry>
+		<historyentry assemblerOrExplorer="adexl" roOrView="view">Interactive.18
+			<checkpoint>
+				<corners>
+					<corner enabled="1">_default</corner>
+				</corners>
+				<extensions>
+					<extension>Parasitics
+						<callback>_parSetupDBExtensionCB</callback>
+						<iconvalue></iconvalue>
+						<icontype></icontype>
+					</extension>
+				</extensions>
+				<currentmode>Single Run, Sweeps and Corners</currentmode>
+				<overwritehistory>0</overwritehistory>
+				<tests>
+					<test>DAY5:EXAMPLE2:1
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>EXAMPLE2</value>
+							</option>
+							<option>lib
+								<value>DAY5</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>state
+								<value>DAY5:EXAMPLE2:1_none_Interactive.18</value>
+							</option>
+						</tooloptions>
+						<origoptions>
+							<option>cell
+								<value>EXAMPLE2</value>
+							</option>
+							<option>lib
+								<value>DAY5</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+					</test>
+				</tests>
+				<vars>
+					<var>IDS
+						<value>500u</value>
+						<dependentTests>
+							<dependentTest enabled="1">DAY5:EXAMPLE2:1</dependentTest>
+						</dependentTests>
+					</var>
+					<var>L
+						<value>0.4u</value>
+						<dependentTests>
+							<dependentTest enabled="1">DAY5:EXAMPLE2:1</dependentTest>
+						</dependentTests>
+					</var>
+					<var>NF
+						<value>50</value>
+						<dependentTests>
+							<dependentTest enabled="1">DAY5:EXAMPLE2:1</dependentTest>
+						</dependentTests>
+					</var>
+					<var>VDS
+						<value>0.5</value>
+						<dependentTests>
+							<dependentTest enabled="1">DAY5:EXAMPLE2:1</dependentTest>
+						</dependentTests>
+					</var>
+					<var>VGS
+						<value>0.4400</value>
+						<dependentTests>
+							<dependentTest enabled="1">DAY5:EXAMPLE2:1</dependentTest>
+						</dependentTests>
+					</var>
+					<var>WF
+						<value>10u</value>
+						<dependentTests>
+							<dependentTest enabled="1">DAY5:EXAMPLE2:1</dependentTest>
+						</dependentTests>
+					</var>
+					<var>R1
+						<value>300</value>
+						<dependentTests>
+							<dependentTest omitted="0">DAY5:EXAMPLE2:1</dependentTest>
+						</dependentTests>
+					</var>
+					<var>R2
+						<value>2700</value>
+						<dependentTests>
+							<dependentTest omitted="0">DAY5:EXAMPLE2:1</dependentTest>
+						</dependentTests>
+					</var>
+					<var>RS
+						<value>1000</value>
+						<dependentTests>
+							<dependentTest omitted="0">DAY5:EXAMPLE2:1</dependentTest>
+						</dependentTests>
+					</var>
+				</vars>
+				<overwritehistoryname>Interactive.0</overwritehistoryname>
+				<plottingoptions>
+					<plottingoption>plottingmode
+						<value>New Win</value>
+					</plottingoption>
+					<plottingoption>plottype
+						<value>None</value>
+					</plottingoption>
+					<plottingoption>usewaveformtemplate
+						<value>no</value>
+					</plottingoption>
+					<plottingoption>useMaestroPlottingTemplate
+						<value>yes</value>
+					</plottingoption>
+					<plottingoption>waveformtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>allplottingtemplates
+						<value></value>
+					</plottingoption>
+					<plottingoption>defaultplottingtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>distributedplot_enabled
+						<value>no</value>
+					</plottingoption>
+				</plottingoptions>
+				<sortVariableValues>0</sortVariableValues>
+			</checkpoint>
+			<timestamp>Nov 12 08:16:14 2026</timestamp>
+			<uuid>{a94d88a0-980c-4a75-aad0-a09082bff4b0}</uuid>
+			<resultsname>/home/saul/projects/FIL3601/DAY5/EXAMPLE2/adexl/results/data/Interactive.18.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/data/Interactive.18.rdb</simresults>
+			<rawdatadelstrategy>SaveAll
+				<simdatasavemode>All</simdatasavemode>
+			</rawdatadelstrategy>
+			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
+			<netlistdelstrategy>SaveAll</netlistdelstrategy>
+			<uselocalpsfdir>false</uselocalpsfdir>
+			<localpsfdir>/tmp/ees_research_saul_saul_081614658</localpsfdir>
+			<psfdir>/home/saul/projects/FIL3601/Sim/DAY5/EXAMPLE2/adexl/results/data/Interactive.18</psfdir>
+			<simdir>$AXL_PROJECT_DIR/DAY5/EXAMPLE2/adexl/results/data/Interactive.18</simdir>
+			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
+			<runlog>/home/saul/projects/FIL3601/DAY5/EXAMPLE2/adexl/results/data/Interactive.18.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/data/Interactive.18.log</runlogfile>
+			<schematicpoint></schematicpoint>
+			<test>all</test>
+		</historyentry>
+		<historyentry assemblerOrExplorer="adexl" roOrView="view">Interactive.19
+			<checkpoint>
+				<corners>
+					<corner enabled="1">_default</corner>
+				</corners>
+				<extensions>
+					<extension>Parasitics
+						<callback>_parSetupDBExtensionCB</callback>
+						<iconvalue></iconvalue>
+						<icontype></icontype>
+					</extension>
+				</extensions>
+				<currentmode>Single Run, Sweeps and Corners</currentmode>
+				<overwritehistory>0</overwritehistory>
+				<tests>
+					<test>DAY5:EXAMPLE2:1
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>EXAMPLE2</value>
+							</option>
+							<option>lib
+								<value>DAY5</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>state
+								<value>DAY5:EXAMPLE2:1_none_Interactive.19</value>
+							</option>
+						</tooloptions>
+						<origoptions>
+							<option>cell
+								<value>EXAMPLE2</value>
+							</option>
+							<option>lib
+								<value>DAY5</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+					</test>
+				</tests>
+				<vars>
+					<var>IDS
+						<value>500u</value>
+						<dependentTests>
+							<dependentTest enabled="1">DAY5:EXAMPLE2:1</dependentTest>
+						</dependentTests>
+					</var>
+					<var>L
+						<value>0.4u</value>
+						<dependentTests>
+							<dependentTest enabled="1">DAY5:EXAMPLE2:1</dependentTest>
+						</dependentTests>
+					</var>
+					<var>NF
+						<value>50</value>
+						<dependentTests>
+							<dependentTest enabled="1">DAY5:EXAMPLE2:1</dependentTest>
+						</dependentTests>
+					</var>
+					<var>VDS
+						<value>0.5</value>
+						<dependentTests>
+							<dependentTest enabled="1">DAY5:EXAMPLE2:1</dependentTest>
+						</dependentTests>
+					</var>
+					<var>VGS
+						<value>0.4400</value>
+						<dependentTests>
+							<dependentTest enabled="1">DAY5:EXAMPLE2:1</dependentTest>
+						</dependentTests>
+					</var>
+					<var>WF
+						<value>10u</value>
+						<dependentTests>
+							<dependentTest enabled="1">DAY5:EXAMPLE2:1</dependentTest>
+						</dependentTests>
+					</var>
+					<var>R1
+						<value>300</value>
+						<dependentTests>
+							<dependentTest omitted="0">DAY5:EXAMPLE2:1</dependentTest>
+						</dependentTests>
+					</var>
+					<var>R2
+						<value>2700</value>
+						<dependentTests>
+							<dependentTest omitted="0">DAY5:EXAMPLE2:1</dependentTest>
+						</dependentTests>
+					</var>
+					<var>RS
+						<value>1000</value>
+						<dependentTests>
+							<dependentTest omitted="0">DAY5:EXAMPLE2:1</dependentTest>
+						</dependentTests>
+					</var>
+				</vars>
+				<overwritehistoryname>Interactive.0</overwritehistoryname>
+				<plottingoptions>
+					<plottingoption>plottingmode
+						<value>New Win</value>
+					</plottingoption>
+					<plottingoption>plottype
+						<value>None</value>
+					</plottingoption>
+					<plottingoption>usewaveformtemplate
+						<value>no</value>
+					</plottingoption>
+					<plottingoption>useMaestroPlottingTemplate
+						<value>yes</value>
+					</plottingoption>
+					<plottingoption>waveformtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>allplottingtemplates
+						<value></value>
+					</plottingoption>
+					<plottingoption>defaultplottingtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>distributedplot_enabled
+						<value>no</value>
+					</plottingoption>
+				</plottingoptions>
+				<sortVariableValues>0</sortVariableValues>
+			</checkpoint>
+			<timestamp>Nov 12 12:30:12 2026</timestamp>
+			<uuid>{b2446e87-5454-4204-a4b7-0fadf59017ad}</uuid>
+			<resultsname>/home/saul/projects/FIL3601/DAY5/EXAMPLE2/adexl/results/data/Interactive.19.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/data/Interactive.19.rdb</simresults>
+			<rawdatadelstrategy>SaveAll
+				<simdatasavemode>All</simdatasavemode>
+			</rawdatadelstrategy>
+			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
+			<netlistdelstrategy>SaveAll</netlistdelstrategy>
+			<uselocalpsfdir>false</uselocalpsfdir>
+			<localpsfdir>/tmp/ees_research_saul_saul_123012782</localpsfdir>
+			<psfdir>/home/saul/projects/FIL3601/Sim/DAY5/EXAMPLE2/adexl/results/data/Interactive.19</psfdir>
+			<simdir>$AXL_PROJECT_DIR/DAY5/EXAMPLE2/adexl/results/data/Interactive.19</simdir>
+			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
+			<runlog>/home/saul/projects/FIL3601/DAY5/EXAMPLE2/adexl/results/data/Interactive.19.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/data/Interactive.19.log</runlogfile>
 			<schematicpoint></schematicpoint>
 			<test>all</test>
 		</historyentry>

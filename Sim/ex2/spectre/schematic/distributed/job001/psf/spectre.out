@@ -5,21 +5,27 @@ Copyright (C) 1989-2025 Cadence Design Systems, Inc. All rights reserved worldwi
 
 Includes RSA BSAFE(R) Cryptographic or Security Protocol Software from RSA Security, Inc.
 
-User: saul   Host: edatools   HostID: 11AC0200   PID: 1692
-Memory  available: 25.3141 GB  physical: 27.3104 GB
+User: rsb   Host: il2242ht26_rsb   HostID: 11AC2600   PID: 538900
+Memory  available: 368.9308 GB  physical: 540.9165 GB
 Linux   : Rocky Linux release 8.10 (Green Obsidian)
-CPU Type: 11th Gen Intel(R) Core(TM) i7-11700K @ 3.60GHz
-All processors running at 3600.0 MHz
-        Socket: Processors
-        0:       0,  1,  2,  3,  4,  5,  6,  7,  8,  9
-                10, 11, 12, 13, 14, 15
+CPU Type: Intel(R) Xeon(R) CPU E5-2690 v3 @ 2.60GHz
+        Socket: Processors [Frequency] (Hyperthreaded Processor)
+        0:       0 [2531.4] ( 24 ),  1 [3060.2] ( 25 ),  2 [2386.0] ( 26 )
+                 3 [1200.0] ( 27 ),  4 [1200.0] ( 28 ),  5 [1200.0] ( 29 )
+                 6 [1200.0] ( 30 ),  7 [1200.0] ( 31 ),  8 [1199.9] ( 32 )
+                 9 [1200.0] ( 33 ), 10 [1200.0] ( 34 ), 11 [1200.0] ( 35 )
+        1:      12 [1200.0] ( 36 ), 13 [1200.0] ( 37 ), 14 [1200.0] ( 38 )
+                15 [2500.0] ( 39 ), 16 [1200.0] ( 40 ), 17 [1200.0] ( 41 )
+                18 [1200.0] ( 42 ), 19 [1200.0] ( 43 ), 20 [3112.0] ( 44 )
+                21 [3112.0] ( 45 ), 22 [1200.0] ( 46 ), 23 [1200.0] ( 47 )
         
-System load averages (1min, 5min, 15min) : 8.2 %, 5.7 %, 4.3 %
+System load averages (1min, 5min, 15min) : 19.5 %, 17.4 %, 14.9 %
+Hyperthreading is enabled
 HPC is enabled
 
 
-Simulating `input.scs' on edatools at 11:12:45 AM, Mon Nov 17, 2025 (process id: 1692).
-Current working directory: /home/saul/projects/FIL3601/Sim/ex2/spectre/schematic/distributed/job001/netlist
+Simulating `input.scs' on il2242ht26_rsb at 5:02:10 PM, Thur Nov 26, 2026 (process id: 538900).
+Current working directory: /home/rsb/Desktop/FIL3601/Sim/ex2/spectre/schematic/distributed/job001/netlist
 Command line:
     /opt/tools/cadence/installs/SPECTRE241/tools/bin/spectre -64  \
         input.scs +escchars +log ../psf/spectre.out -format psfxl -raw  \
@@ -27,17 +33,17 @@ Command line:
         +adespetkn=adespe
 
 Licensing Information:
-[11:12:45.188785] Configured Lic search path (24.01-s002): 3000@lic08.ug.kth.se
+[17:02:10.188761] Configured Lic search path (24.01-s002): 3000@lic08.ug.kth.se
 
 Licensing Information:
-[11:12:45.155784] Periodic Lic check successful
+[17:02:10.434385] Periodic Lic check successful
 
 Loading /opt/tools/cadence/installs/SPECTRE241/tools.lnx86/cmi/lib/64bit/5.0/libinfineon_sh.so ...
 Loading /opt/tools/cadence/installs/SPECTRE241/tools.lnx86/cmi/lib/64bit/5.0/libphilips_I_sh.so ...
 Loading /opt/tools/cadence/installs/SPECTRE241/tools.lnx86/cmi/lib/64bit/5.0/libphilips_sh.so ...
 Loading /opt/tools/cadence/installs/SPECTRE241/tools.lnx86/cmi/lib/64bit/5.0/libsparam_sh.so ...
 Loading /opt/tools/cadence/installs/SPECTRE241/tools.lnx86/cmi/lib/64bit/5.0/libstmodels_sh.so ...
-Reading file:  /home/saul/projects/FIL3601/Sim/ex2/spectre/schematic/distributed/job001/netlist/input.scs
+Reading file:  /home/rsb/Desktop/FIL3601/Sim/ex2/spectre/schematic/distributed/job001/netlist/input.scs
 Reading file:  /opt/tools/cadence/installs/SPECTRE241/tools.lnx86/spectre/etc/configs/spectre.cfg
 Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/config.scs
 Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/param.scs
@@ -303,10 +309,10 @@ Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/phot
 Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/photo/tm_pho.scs
 Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/photo/dphoa.scs
 Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/photo/dpho.va
-Reading link:  /opt/tools/cadence/installs/SPECTRE241/tools.lnx86/spectre/etc/ahdl/discipline.h
-Reading file:  /opt/tools/cadence/installs/SPECTRE241/tools.lnx86/spectre/etc/ahdl/disciplines.vams
 Reading link:  /opt/tools/cadence/installs/SPECTRE241/tools.lnx86/spectre/etc/ahdl/constants.h
 Reading file:  /opt/tools/cadence/installs/SPECTRE241/tools.lnx86/spectre/etc/ahdl/constants.vams
+Reading link:  /opt/tools/cadence/installs/SPECTRE241/tools.lnx86/spectre/etc/ahdl/discipline.h
+Reading file:  /opt/tools/cadence/installs/SPECTRE241/tools.lnx86/spectre/etc/ahdl/disciplines.vams
 Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/photo/dphob.scs
 Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/photo/dphoc.scs
 Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/photo/iphoto_uv.va
@@ -392,22 +398,22 @@ Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/mode
 Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/res/rmtpl.scs
 Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/res/pfuse.scs
 Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/res/s_res.scs
-Time for NDB Parsing: CPU = 261.651 ms, elapsed = 820.012 ms.
-Time accumulated: CPU = 408.338 ms, elapsed = 820.013 ms.
-Peak resident memory used = 202 Mbytes.
+Time for NDB Parsing: CPU = 412.726 ms, elapsed = 661.109 ms.
+Time accumulated: CPU = 543.916 ms, elapsed = 661.112 ms.
+Peak resident memory used = 177 Mbytes.
 
-Time for Elaboration: CPU = 12.713 ms, elapsed = 14.04 ms.
-Time accumulated: CPU = 421.138 ms, elapsed = 834.205 ms.
-Peak resident memory used = 212 Mbytes.
+Time for Elaboration: CPU = 25.647 ms, elapsed = 26.5591 ms.
+Time accumulated: CPU = 569.709 ms, elapsed = 687.817 ms.
+Peak resident memory used = 188 Mbytes.
 
 
 Notice from spectre during hierarchy flattening.
     The value 'psf' specified for the 'checklimitdest' option will no longer be supported in future releases. Use 'spectre -h' to see other recommended values for the 'checklimitdest' option.
 
 
-Time for EDB Visiting: CPU = 711 us, elapsed = 956.059 us.
-Time accumulated: CPU = 421.936 ms, elapsed = 835.297 ms.
-Peak resident memory used = 214 Mbytes.
+Time for EDB Visiting: CPU = 882 us, elapsed = 882.149 us.
+Time accumulated: CPU = 570.729 ms, elapsed = 688.836 ms.
+Peak resident memory used = 190 Mbytes.
 
 
 Notice from spectre during initial setup.
@@ -462,9 +468,9 @@ Output statements:
 Notice from spectre during initial setup.
     APS enabled.
 
-Time for parsing: CPU = 1.79 ms, elapsed = 7.54499 ms.
-Time accumulated: CPU = 423.787 ms, elapsed = 842.942 ms.
-Peak resident memory used = 217 Mbytes.
+Time for parsing: CPU = 2.012 ms, elapsed = 2.84505 ms.
+Time accumulated: CPU = 572.827 ms, elapsed = 691.767 ms.
+Peak resident memory used = 192 Mbytes.
 
 ~~~~~~~~~~~~~~~~~~~~~~
 Pre-Simulation Summary
@@ -491,10 +497,10 @@ Maximum value achieved for any signal of each quantity:
 V: V(net3) = 1.8 V
 I: I(V1:p) = 172.6 uA
 Convergence achieved in 6 iterations.
-DC simulation time: CPU = 1.697 ms, elapsed = 6.57606 ms.
-Total time required for dc analysis `dcOp': CPU = 1.779 ms, elapsed = 6.70505 ms, util. = 26.5%.
-Time accumulated: CPU = 432.055 ms, elapsed = 860.608 ms.
-Peak resident memory used = 220 Mbytes.
+DC simulation time: CPU = 2.1 ms, elapsed = 3.45707 ms.
+Total time required for dc analysis `dcOp': CPU = 2.16 ms, elapsed = 3.51214 ms, util. = 61.5%.
+Time accumulated: CPU = 589.585 ms, elapsed = 711.049 ms.
+Peak resident memory used = 196 Mbytes.
 
 dcOpInfo: writing operating point information to rawfile.
 
@@ -2274,21 +2280,21 @@ Important parameter values:
 Maximum value achieved for any signal of each quantity: 
 V: V(net3) = 1.8 V
 I: I(V1:p) = 172.5 uA
-DC simulation time: CPU = 128.844 ms, elapsed = 152.874 ms.
+DC simulation time: CPU = 255.6 ms, elapsed = 256.429 ms.
 
 Notice from spectre at VIN2 = 900e-03 during DC analysis `dc'.
     The value of parameter 'VIN2' has been reset to the original value 0.
 
-Total time required for dc analysis `dc': CPU = 128.874 ms, elapsed = 152.912 ms, util. = 84.3%.
-Time accumulated: CPU = 562.488 ms, elapsed = 1.03321 s.
-Peak resident memory used = 221 Mbytes.
+Total time required for dc analysis `dc': CPU = 255.629 ms, elapsed = 256.459 ms, util. = 99.7%.
+Time accumulated: CPU = 847.734 ms, elapsed = 973.294 ms.
+Peak resident memory used = 197 Mbytes.
 
 
 ***********************************************
 Transient Analysis `tran': time = (0 s -> 6 ms)
 ***********************************************
 Convergence achieved in 6 iterations.
-DC simulation time: CPU = 116 us, elapsed = 125.885 us.
+DC simulation time: CPU = 193 us, elapsed = 193.119 us.
 
 Opening the PSFXL file ../psf/tran.tran.tran ...
 Important parameter values:
@@ -2360,14 +2366,22 @@ Post-Transient Simulation Summary
 
 
 During simulation, the CPU load for active processors is :
-         1 (3.2 %)       5 (1.1 %)       7 (1.1 %)      13 (42.9 %)
-        14 (7.8 %)      
-        Total: 55.9%
-Initial condition solution time: CPU = 133 us, elapsed = 153.065 us.
-Intrinsic tran analysis time:    CPU = 6.236 ms, elapsed = 12.861 ms.
-Total time required for tran analysis `tran': CPU = 7.439 ms, elapsed = 14.6818 ms, util. = 50.7%.
-Time accumulated: CPU = 570.892 ms, elapsed = 1.05193 s.
-Peak resident memory used = 223 Mbytes.
+         0 (14.0 %)      1 (100.0 %)     2 (36.2 %)      3 (2.1 %)
+         4 (11.1 %)      5 (1.1 %)       6 (1.1 %)       7 (2.1 %)
+         8 (22.3 %)      9 (4.3 %)      10 (4.2 %)      11 (3.1 %)
+        12 (1.1 %)      13 (1.1 %)      14 (2.1 %)      15 (3.2 %)
+        18 (5.3 %)      20 (100.0 %)    21 (100.0 %)    24 (5.4 %)
+        26 (34.0 %)     27 (3.2 %)      28 (33.0 %)     29 (3.2 %)
+        30 (22.3 %)     31 (3.2 %)      32 (10.5 %)     33 (1.1 %)
+        34 (5.4 %)      35 (100.0 %)    36 (2.1 %)      37 (2.2 %)
+        39 (1.1 %)      40 (1.1 %)      41 (2.1 %)      42 (4.2 %)
+        43 (100.0 %)    44 (1.1 %)      46 (100.0 %)    47 (5.4 %)
+        Total: 854.9%
+Initial condition solution time: CPU = 217 us, elapsed = 219.107 us.
+Intrinsic tran analysis time:    CPU = 14.934 ms, elapsed = 17.8781 ms.
+Total time required for tran analysis `tran': CPU = 16.463 ms, elapsed = 19.882 ms, util. = 82.8%.
+Time accumulated: CPU = 865.603 ms, elapsed = 997.414 ms.
+Peak resident memory used = 201 Mbytes.
 
 finalTimeOP: writing operating point information to rawfile.
 
@@ -2392,14 +2406,14 @@ subckts: writing subcircuits to rawfile.
 Opening the PSFASCII file ../psf/subckts.info.subckts ...
 Licensing Information:
 Lic Summary:
-[11:12:46.365529] Cdslmd servers:3000@lic08.ug.kth.se
-[11:12:46.365577] Feature usage summary:
-[11:12:46.365577] Virtuoso_Multi_mode_Simulation
+[17:02:11.284784] Cdslmd servers:3000@lic08.ug.kth.se
+[17:02:11.284816] Feature usage summary:
+[17:02:11.284816] Virtuoso_Multi_mode_Simulation
 
 
-Aggregate audit (11:12:46 AM, Mon Nov 17, 2025):
-Time used: CPU = 584 ms, elapsed = 1.12 s, util. = 52%.
-Time spent in licensing: elapsed = 262 ms, percentage of total = 23.3%.
-Peak memory used = 225 Mbytes.
-Simulation started at: 11:12:45 AM, Mon Nov 17, 2025, ended at: 11:12:46 AM, Mon Nov 17, 2025, with elapsed time (wall clock): 1.12 s.
+Aggregate audit (5:02:11 PM, Thur Nov 26, 2026):
+Time used: CPU = 888 ms, elapsed = 1.03 s, util. = 86.3%.
+Time spent in licensing: elapsed = 64.3 ms, percentage of total = 6.25%.
+Peak memory used = 201 Mbytes.
+Simulation started at: 5:02:10 PM, Thur Nov 26, 2026, ended at: 5:02:11 PM, Thur Nov 26, 2026, with elapsed time (wall clock): 1.03 s.
 spectre completes with 0 errors, 0 warnings, and 6 notices.

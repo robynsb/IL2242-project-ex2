@@ -1,0 +1,16 @@
+#
+# Edit Lock-Stake file. CAUTION: Please do not change.
+#
+# Information about current Edit Lock Owner.
+#
+LockStakeVersion               1.1
+LoginName                      rsb
+HostName                       il2242ht26_rsb
+ProcessIdentifier              520699
+ProcessCreationTime_UTC        1795693178
+ProcessCreationTime_Readable   Thu Nov 26 11:39:38 2026 UTC
+AppIdentifier                  /opt/tools/cadence/installs/IC618/tools.lnx86/dfII/bin/64bit/virtuoso
+OSType                         lnx86
+ReasonForPlacingEditLock       Set lock by hiiLockFile
+FilePathUsedToEditLock         /home/rsb/Desktop/FIL3601/logs_rsb/logs0/Job9.log
+TimeEditLocked                 Thu Nov 26 11:39:38 2026 UTC

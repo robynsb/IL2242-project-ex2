@@ -1,0 +1,2 @@
+parameters temperature=27 R1=300 R2=2700 RS=1000 IDS=500u L=0.4u NF=50 \
+    VDS=0.5 VGS=0.44 WF=10u

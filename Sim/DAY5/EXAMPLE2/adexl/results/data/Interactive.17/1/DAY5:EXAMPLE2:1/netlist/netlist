@@ -1,0 +1,18 @@
+
+// Library name: DAY5
+// Cell name: EXAMPLE2
+// View name: schematic
+M1 (net2 net4 net1 net1) nel w=WF l=L as=(int(((NF)-1)/2.0 )*5.4e-07+((int((NF)/2.0)-(NF)/2.0<-0.1)?1:2)*4.8e-07)*(WF)/(NF) \
+         ad=(int((NF)/2.0 )*5.4e-07+(((int((NF)/2.0)-(NF)/2.0<-0.1)?1:0)*4.8e-07))*(WF)/(NF) \
+         ps=(int(((NF)-1)/2.0 )*2*(5.4e-07+(WF))+((int((NF)/2)-(NF)/2.0<-0.1)?1:2)*2*(4.8e-07+(WF)))/(NF) \
+         pd=(int((NF)/2.0 )*2*(5.4e-07+(WF))+((int((NF)/2.0)-(NF)/2.0<-0.1)?1:0)*2*(4.8e-07+(WF)))/(NF) \
+         nrs=2.7e-07/(WF) nrd=2.7e-07/(WF) m=(1)*(NF) par1=(1)*(NF) \
+        xf_subext=0
+I5 (net1 net2) isource dc=IDS type=dc
+V1 (net4 net5) vsource dc=VGS type=dc
+V0 (net2 net3) vsource dc=VDS type=dc
+R2 (net1 VOUT) resistor r=R2
+R0 (net7 net5) resistor r=RS
+R1 (0 net1) resistor r=R1
+V2 (net7 0) vsource mag=1 type=sine
+E0 (0 VOUT net3 net1) vcvs gain=1000

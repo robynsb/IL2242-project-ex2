@@ -1,7 +1,4 @@
 simulator( 'spectre )
-/*ADDED ONLY FOR DOCKER STARTS HERE*/
-hostMode( 'distributed )
-/*ADDED ONLY FOR DOCKER ENDS HERE*/
 
 ;design(	 "/home/saul/projects/FIL3601/Sim/NOISE_NMOS/spectre/schematic/netlist/netlist")
 
@@ -11,8 +8,8 @@ createNetlist
 resultsDir( "/home/saul/projects/FIL3601/Sim/NOISE_NMOS/spectre/schematic" )
 
 
-load("SCRIPTS/day2/models.il")
-load("SCRIPTS/day2/global.il")
+load("SCRIPTS/lab1_2026/models.il")
+load("SCRIPTS/lab1_2026/global.il")
 
 analysis('noise ?start "0.01"  ?stop "100G"  ?dec "20"  
 		?oprobe "/IPRB1"  ?iprobe "/V2"  )
@@ -27,17 +24,8 @@ envOption(
 )
 temp( 27 ) 
 
-/*ADDED ONLY FOR DOCKER STARTS HERE*/
-;run()
-jobList = nil
+run()
 
-; starting first job
-jobList = append1( jobList run( ?host "950e82c38b16" ) )
-
-; wait for all the jobs to complete
-wait((append1 last(jobList) nil))
-
-/*ADDED ONLY FOR DOCKER ENDS HERE*/
 
 input_noise = getData("in" ?result "noise")
 plot( input_noise ?expr '( "input noise; V / sqrt(Hz)" ) )

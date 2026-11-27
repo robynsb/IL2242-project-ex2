@@ -2,10 +2,10 @@
 
 ; ** NMOS1 **
 VDS1 = 0.5
-IDS1 = 10u
-L1 = 1.0u
-WF1 = 8u
-NF1 = 10
+IDS1 = 1u
+L1 = 0.18u
+WF1 = 1u
+NF1 = 1
 
 ; ** PMOS1 **
 VDS4 = 0.9

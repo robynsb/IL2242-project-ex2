@@ -1,0 +1,2 @@
+parameters temperature=27 gm=0.227m IT=0 cdb1=160f cds1=46.01f \
+    cgb1=160.37f cgd1=26.40f cgs1=112.78f gm1=0.227m rds1=23893065.17 VIN=1

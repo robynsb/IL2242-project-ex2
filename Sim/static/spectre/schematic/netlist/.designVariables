@@ -1,1 +1,1 @@
-parameters IS=0 IDS=10u L=1u NF=10 VDS=500m VGS=0.37179 WF=8u
+parameters IS=0 IDS=60u L=1u NF=10 VDS=900m VGS=461m WF=8u

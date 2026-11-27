@@ -1,0 +1,78 @@
+\o 
+\o 
+\o 
+\o 
+\o 
+\o *Info*    Run start for Point ID (0 41) on testbench [ DAY2:FT:1 ].
+\o 
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var IDS = "1m"
+\o 
+\o *Info*    Netlist Directory =
+\o           /home/saul/projects/FIL3601/Sim/LAB1/FT/adexl/results/data/Ocean.9/41/DAY2:FT:1/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /home/saul/projects/FIL3601/Sim/LAB1/FT/adexl/results/data/Ocean.9/41/DAY2:FT:1
+\o 
+\o 
+\o *Info*    Creating Netlist for Point ID (0 41)
+\o 
+\o generate netlist...
+\o function ansCdlCompPrim redefined
+\o function ansCdlCompPrim redefined
+\o Begin Incremental Netlisting Nov 12 05:48:43 2026
+\o End netlisting Nov 12 05:48:43 2026
+\o 
+\o 	The netlist is up to date.
+\o 	Time taken to compare the design with netlist:   0.0s
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o 
+\o *Info*    Running simulation on testbench [ DAY2:FT:1 ] for Point ID
+\o           (0 41).
+\o 
+\o Delete psf data in /home/saul/projects/FIL3601/Sim/LAB1/FT/adexl/results/data/Ocean.9/41/DAY2:FT:1/psf.
+\o simulate...
+\o reading simulation data...
+\o       ...successful.
+\o 
+\o *Error*   Error ID  = 5011
+\o *Error*   Error Msg = Simulator failed to complete the simulation.
+\o 
+\o           Error found by spectre during DC analysis, during AC
+\o           analysis `ac'.
+\o Error found by spectre during DC analysis,
+\o           during AC analysis `ac'.
+\o ERROR (SPECTRE-16385): There were
+\o           13 attempts to find the DC solution. In some of those
+\o           attempts, a signal exceeded the blowup limit of its
+\o           quantity. 
+\o The last signal that failed is V(net4) = -2.4008
+\o           GV, for which the quantity is `V' and the blowup limit is
+\o           (1 GV). It is possible that the circuit has
+\o  no DC
+\o           solution. If you really want signals this large, set the
+\o           `blowup' parameter of this quantity to a larger
+\o           value.
+\o ERROR (SPECTRE-16080): Cannot print DC solution
+\o           because DC did not converge. Resolve the convergence issue
+\o           and rerun the simulation.
+\o 
+\o 
+\o 
+\o 
+\o 
+\o *Info*    Client has finished evaluating ... 
+\o 
+\o 
+\o *Info*    Run complete for Point ID (0 41) on testbench [ DAY2:FT:1 ].
+\o 
+\o 
+\o 
+\o 
+\o 

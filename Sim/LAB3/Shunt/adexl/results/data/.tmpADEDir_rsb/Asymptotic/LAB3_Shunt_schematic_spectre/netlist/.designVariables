@@ -1,0 +1,4 @@
+parameters temperature=27 cdb2=59.54f cds2=0 cgb2=25.6f cgd2=36.29f \
+    cgs2=28.61f gm2=0.2291m rds2=200823.86 IS=1 IT=0 cdb1=77.36f \
+    cds1=45.47f cgb1=160.82f cgd1=26.4f cgs1=111.69f gm1=1000 \
+    rds1=23885929.34

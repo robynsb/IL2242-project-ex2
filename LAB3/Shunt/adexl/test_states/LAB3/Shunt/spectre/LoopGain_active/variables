@@ -7,7 +7,7 @@ tmp1 = make_sevVariableStruct()
 tmp1 = (ncons nil)
 )
 tmp1->name = "cdb2"
-tmp1->expression = ""
+tmp1->expression = "59.54f"
 tmp1->index = 1
 (unless tmp2
 tmp2 = make_sevVariableStruct()
@@ -16,7 +16,7 @@ tmp2 = make_sevVariableStruct()
 tmp2 = (ncons nil)
 )
 tmp2->name = "cds2"
-tmp2->expression = ""
+tmp2->expression = "0"
 tmp2->index = 2
 (unless tmp3
 tmp3 = make_sevVariableStruct()
@@ -25,7 +25,7 @@ tmp3 = make_sevVariableStruct()
 tmp3 = (ncons nil)
 )
 tmp3->name = "cgb2"
-tmp3->expression = ""
+tmp3->expression = "25.6f"
 tmp3->index = 3
 (unless tmp4
 tmp4 = make_sevVariableStruct()
@@ -34,7 +34,7 @@ tmp4 = make_sevVariableStruct()
 tmp4 = (ncons nil)
 )
 tmp4->name = "cgd2"
-tmp4->expression = ""
+tmp4->expression = "25.6f"
 tmp4->index = 4
 (unless tmp5
 tmp5 = make_sevVariableStruct()
@@ -43,7 +43,7 @@ tmp5 = make_sevVariableStruct()
 tmp5 = (ncons nil)
 )
 tmp5->name = "cgs2"
-tmp5->expression = ""
+tmp5->expression = "28.61f"
 tmp5->index = 5
 (unless tmp6
 tmp6 = make_sevVariableStruct()
@@ -52,7 +52,7 @@ tmp6 = make_sevVariableStruct()
 tmp6 = (ncons nil)
 )
 tmp6->name = "gm2"
-tmp6->expression = ""
+tmp6->expression = "0.2291m"
 tmp6->index = 6
 (unless tmp7
 tmp7 = make_sevVariableStruct()
@@ -61,7 +61,7 @@ tmp7 = make_sevVariableStruct()
 tmp7 = (ncons nil)
 )
 tmp7->name = "rds2"
-tmp7->expression = ""
+tmp7->expression = "200823.86"
 tmp7->index = 7
 (unless tmp8
 tmp8 = make_sevVariableStruct()
@@ -88,7 +88,7 @@ tmp10 = make_sevVariableStruct()
 tmp10 = (ncons nil)
 )
 tmp10->name = "cdb1"
-tmp10->expression = "77.61f"
+tmp10->expression = "77.36f"
 tmp10->index = 10
 (unless tmp11
 tmp11 = make_sevVariableStruct()
@@ -97,7 +97,7 @@ tmp11 = make_sevVariableStruct()
 tmp11 = (ncons nil)
 )
 tmp11->name = "cds1"
-tmp11->expression = "46.01f"
+tmp11->expression = "45.47f"
 tmp11->index = 11
 (unless tmp12
 tmp12 = make_sevVariableStruct()
@@ -106,7 +106,7 @@ tmp12 = make_sevVariableStruct()
 tmp12 = (ncons nil)
 )
 tmp12->name = "cgb1"
-tmp12->expression = "160.37f"
+tmp12->expression = "160.82f"
 tmp12->index = 12
 (unless tmp13
 tmp13 = make_sevVariableStruct()
@@ -124,7 +124,7 @@ tmp14 = make_sevVariableStruct()
 tmp14 = (ncons nil)
 )
 tmp14->name = "cgs1"
-tmp14->expression = "112.78f"
+tmp14->expression = "111.69ff"
 tmp14->index = 14
 (unless tmp15
 tmp15 = make_sevVariableStruct()

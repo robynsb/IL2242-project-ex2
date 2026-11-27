@@ -1,7 +1,4 @@
 simulator( 'spectre )
-/*ADDED ONLY FOR DOCKER STARTS HERE*/
-hostMode( 'distributed )
-/*ADDED ONLY FOR DOCKER ENDS HERE*/
 
 ;design(	 "/home/saul/projects/FIL3601/Sim/NOISE_NMOS/spectre/schematic/netlist/netlist")
 design("LAB2" "NOISE_NMOS" "schematic")
@@ -22,8 +19,8 @@ modelFile(
 analysis('noise ?start "0.01"  ?stop "100G"  ?dec "20"  
 		?oprobe "/IPRB1"  ?iprobe "/V2"  )
 
-load("SCRIPTS/lab1/models.il")
-load("SCRIPTS/lab1/global.il")
+load("SCRIPTS/lab1_2026/models.il")
+load("SCRIPTS/lab1_2026/global.il")
 
 
 desVar(	  "IDS" IDS1	)
@@ -37,19 +34,9 @@ envOption(
 )
 temp( 27 ) 
 
-/*ADDED ONLY FOR DOCKER STARTS HERE*/
-;run()
-jobList = nil
-
-; starting first job
-jobList = append1( jobList run( ?host "edatools" ) )
-
-; wait for all the jobs to complete
-wait((append1 last(jobList) nil))
-
-/*ADDED ONLY FOR DOCKER ENDS HERE*/
-
-
+run()
 
 input\ noise\;\ A\ \/\ sqrt\(Hz\) = getData("in" ?result "noise")
 plot( input\ noise\;\ A\ \/\ sqrt\(Hz\) ?expr '( "input noise; A / sqrt(Hz)" ) )
+
+printf(";NMOS1 parameters:\n L1 = %4.2fu\n W1 = %4.2fu\n NF1 = %d\n IDS1 = %6.5fm\n VDS1 = %4.2f\n \n" 1e6*L1 1e6*WF1 NF1 1e3*IDS1 VDS1)

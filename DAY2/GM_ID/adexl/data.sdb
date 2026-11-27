@@ -21,7 +21,7 @@
 						<value>$AXL_SETUPDB_DIR/test_states</value>
 					</option>
 					<option>state
-						<value>DAY2:GM_ID:1_import</value>
+						<value>DAY2:GM_ID:1_active</value>
 					</option>
 				</tooloptions>
 				<origoptions>
@@ -131,163 +131,6 @@
 		</extensions>
 	</active>
 	<history>History
-		<historyentry assemblerOrExplorer="adexl" roOrView="view">Interactive.8
-			<checkpoint>
-				<tests>
-					<test>DAY2:GM_ID:1
-						<tool>ADE</tool>
-						<tooloptions>
-							<option>cell
-								<value>GM_ID</value>
-							</option>
-							<option>lib
-								<value>DAY2</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>state
-								<value>DAY2:GM_ID:1_none_Interactive.8</value>
-							</option>
-						</tooloptions>
-						<origoptions>
-							<option>cell
-								<value>GM_ID</value>
-							</option>
-							<option>lib
-								<value>DAY2</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-						</origoptions>
-						<outputs>
-							<output>ids
-								<evalType>point</evalType>
-							</output>
-							<output>gm
-								<evalType>point</evalType>
-							</output>
-							<output>ft
-								<evalType>point</evalType>
-							</output>
-							<output>gm_id
-								<evalType>point</evalType>
-							</output>
-							<output>av
-								<evalType>point</evalType>
-							</output>
-						</outputs>
-					</test>
-				</tests>
-				<vars>
-					<var>IDS
-						<value>{From/To}Decade:1n:10:100u{From/To}</value>
-						<dependentTests>
-							<dependentTest omitted="0">DAY2:GM_ID:1</dependentTest>
-						</dependentTests>
-					</var>
-					<var>L
-						<value>500n</value>
-						<dependentTests>
-							<dependentTest omitted="0">DAY2:GM_ID:1</dependentTest>
-						</dependentTests>
-					</var>
-					<var>NF
-						<value>1</value>
-						<dependentTests>
-							<dependentTest omitted="0">DAY2:GM_ID:1</dependentTest>
-						</dependentTests>
-					</var>
-					<var>VDS
-						<value>0.9</value>
-						<dependentTests>
-							<dependentTest omitted="0">DAY2:GM_ID:1</dependentTest>
-						</dependentTests>
-					</var>
-					<var>WF
-						<value>8u</value>
-						<dependentTests>
-							<dependentTest omitted="0">DAY2:GM_ID:1</dependentTest>
-						</dependentTests>
-					</var>
-				</vars>
-				<jobpolicyname>ADE XL Default</jobpolicyname>
-				<corners>
-					<corner enabled="1">_default</corner>
-				</corners>
-				<currentmode>Single Run, Sweeps and Corners</currentmode>
-				<overwritehistory>0</overwritehistory>
-				<overwritehistoryname>Interactive.0</overwritehistoryname>
-				<plottingoptions>
-					<plottingoption>plottingmode
-						<value>Replace</value>
-					</plottingoption>
-					<plottingoption>plottype
-						<value>None</value>
-					</plottingoption>
-					<plottingoption>usewaveformtemplate
-						<value>no</value>
-					</plottingoption>
-					<plottingoption>useMaestroPlottingTemplate
-						<value>yes</value>
-					</plottingoption>
-					<plottingoption>waveformtemplate
-						<value></value>
-					</plottingoption>
-					<plottingoption>allplottingtemplates
-						<value></value>
-					</plottingoption>
-					<plottingoption>defaultplottingtemplate
-						<value></value>
-					</plottingoption>
-					<plottingoption>distributedplot_enabled
-						<value>no</value>
-					</plottingoption>
-				</plottingoptions>
-				<extensions>
-					<extension>Parasitics
-						<callback>_parSetupDBExtensionCB</callback>
-						<iconvalue></iconvalue>
-						<icontype></icontype>
-					</extension>
-				</extensions>
-				<sortVariableValues>0</sortVariableValues>
-			</checkpoint>
-			<timestamp>Jun 2 22:18:43 2025</timestamp>
-			<uuid>{b95729af-44cd-48ff-8f17-848fdc579e2f}</uuid>
-			<resultsname>/home/saul/projects/FIL3601/DAY2/GM_ID/adexl/results/data/Interactive.8.rdb</resultsname>
-			<simresults>$AXL_SETUPDB_DIR/results/data/Interactive.8.rdb</simresults>
-			<rawdatadelstrategy>SaveAll
-				<simdatasavemode>All</simdatasavemode>
-			</rawdatadelstrategy>
-			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
-			<netlistdelstrategy>SaveAll</netlistdelstrategy>
-			<uselocalpsfdir>false</uselocalpsfdir>
-			<localpsfdir>/tmp/202aba7cff99_saul_221843378</localpsfdir>
-			<psfdir>/home/saul/projects/FIL3601/Sim/DAY2/GM_ID/adexl/results/data/Interactive.8</psfdir>
-			<simdir>$AXL_PROJECT_DIR/DAY2/GM_ID/adexl/results/data/Interactive.8</simdir>
-			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
-			<runlog>/home/saul/projects/FIL3601/DAY2/GM_ID/adexl/results/data/Interactive.8.log</runlog>
-			<runlogfile>$AXL_SETUPDB_DIR/results/data/Interactive.8.log</runlogfile>
-			<schematicpoint>
-				<vars>
-					<var>IDS
-						<value>10u</value>
-					</var>
-				</vars>
-			</schematicpoint>
-			<test>all</test>
-		</historyentry>
 		<historyentry assemblerOrExplorer="adexl" roOrView="view">Ocean.29
 			<checkpoint>
 				<tests>
@@ -1576,6 +1419,163 @@
 				<vars>
 					<var>IDS
 						<value>1e-05</value>
+					</var>
+				</vars>
+			</schematicpoint>
+			<test>all</test>
+		</historyentry>
+		<historyentry assemblerOrExplorer="adexl" roOrView="view">Interactive.10
+			<checkpoint>
+				<tests>
+					<test>DAY2:GM_ID:1
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>GM_ID</value>
+							</option>
+							<option>lib
+								<value>DAY2</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>state
+								<value>DAY2:GM_ID:1_none_Interactive.10</value>
+							</option>
+						</tooloptions>
+						<origoptions>
+							<option>cell
+								<value>GM_ID</value>
+							</option>
+							<option>lib
+								<value>DAY2</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+						<outputs>
+							<output>ids
+								<evalType>point</evalType>
+							</output>
+							<output>gm
+								<evalType>point</evalType>
+							</output>
+							<output>ft
+								<evalType>point</evalType>
+							</output>
+							<output>gm_id
+								<evalType>point</evalType>
+							</output>
+							<output>av
+								<evalType>point</evalType>
+							</output>
+						</outputs>
+					</test>
+				</tests>
+				<vars>
+					<var>IDS
+						<value>{From/To}Decade:1n:10:100u{From/To}</value>
+						<dependentTests>
+							<dependentTest omitted="0">DAY2:GM_ID:1</dependentTest>
+						</dependentTests>
+					</var>
+					<var>L
+						<value>500n</value>
+						<dependentTests>
+							<dependentTest omitted="0">DAY2:GM_ID:1</dependentTest>
+						</dependentTests>
+					</var>
+					<var>NF
+						<value>1</value>
+						<dependentTests>
+							<dependentTest omitted="0">DAY2:GM_ID:1</dependentTest>
+						</dependentTests>
+					</var>
+					<var>VDS
+						<value>0.9</value>
+						<dependentTests>
+							<dependentTest omitted="0">DAY2:GM_ID:1</dependentTest>
+						</dependentTests>
+					</var>
+					<var>WF
+						<value>8u</value>
+						<dependentTests>
+							<dependentTest omitted="0">DAY2:GM_ID:1</dependentTest>
+						</dependentTests>
+					</var>
+				</vars>
+				<jobpolicyname>ADE XL Default</jobpolicyname>
+				<corners>
+					<corner enabled="1">_default</corner>
+				</corners>
+				<currentmode>Single Run, Sweeps and Corners</currentmode>
+				<overwritehistory>0</overwritehistory>
+				<overwritehistoryname>Interactive.0</overwritehistoryname>
+				<plottingoptions>
+					<plottingoption>plottingmode
+						<value>Replace</value>
+					</plottingoption>
+					<plottingoption>plottype
+						<value>None</value>
+					</plottingoption>
+					<plottingoption>usewaveformtemplate
+						<value>no</value>
+					</plottingoption>
+					<plottingoption>useMaestroPlottingTemplate
+						<value>yes</value>
+					</plottingoption>
+					<plottingoption>waveformtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>allplottingtemplates
+						<value></value>
+					</plottingoption>
+					<plottingoption>defaultplottingtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>distributedplot_enabled
+						<value>no</value>
+					</plottingoption>
+				</plottingoptions>
+				<extensions>
+					<extension>Parasitics
+						<callback>_parSetupDBExtensionCB</callback>
+						<iconvalue></iconvalue>
+						<icontype></icontype>
+					</extension>
+				</extensions>
+				<sortVariableValues>0</sortVariableValues>
+			</checkpoint>
+			<timestamp>Nov 11 13:55:10 2026</timestamp>
+			<uuid>{82356d85-1fb1-4a38-8f03-b4b6f0a00d57}</uuid>
+			<resultsname>/home/saul/projects/FIL3601/DAY2/GM_ID/adexl/results/data/Interactive.10.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/data/Interactive.10.rdb</simresults>
+			<rawdatadelstrategy>SaveAll
+				<simdatasavemode>All</simdatasavemode>
+			</rawdatadelstrategy>
+			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
+			<netlistdelstrategy>SaveAll</netlistdelstrategy>
+			<uselocalpsfdir>false</uselocalpsfdir>
+			<localpsfdir>/tmp/ees_research_saul_saul_135510414</localpsfdir>
+			<psfdir>/home/saul/projects/FIL3601/Sim/DAY2/GM_ID/adexl/results/data/Interactive.10</psfdir>
+			<simdir>$AXL_PROJECT_DIR/DAY2/GM_ID/adexl/results/data/Interactive.10</simdir>
+			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
+			<runlog>/home/saul/projects/FIL3601/DAY2/GM_ID/adexl/results/data/Interactive.10.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/data/Interactive.10.log</runlogfile>
+			<schematicpoint>
+				<vars>
+					<var>IDS
+						<value></value>
 					</var>
 				</vars>
 			</schematicpoint>

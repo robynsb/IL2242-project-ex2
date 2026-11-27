@@ -1,1 +1,1 @@
-parameters temperature=27 VDS=0.5 IDS=1n WF=8e-6 L=1e-6 NF=10
+parameters temperature=27 VDS=0.5 IDS=1n WF=1e-6 L=180e-9 NF=1

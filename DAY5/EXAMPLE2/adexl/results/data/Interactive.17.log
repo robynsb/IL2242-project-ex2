@@ -1,0 +1,23 @@
+Starting Single Run, Sweeps and Corners...
+
+Current time: Thu Nov 12 08:15:12 2026 
+Best design point: 1
+Design specs: 
+	DAY5:EXAMPLE2:1	corner	Nominal - 
+	input noise; V / sqrt(Hz)		Error	No
+Design parameters: 
+	IDS		500u
+	L		400n
+	NF		50
+	VDS		500m
+	VGS		440m
+	WF		10u
+	R1		300
+	R2		2.7K
+	RS		1K
+
+Interactive.17
+Number of points completed: 1
+Number of simulation errors: 0
+Interactive.17 completed. 
+Current time: Thu Nov 12 08:15:15 2026 

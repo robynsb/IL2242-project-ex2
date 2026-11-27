@@ -1,0 +1,7 @@
+// Generated for: spectre
+// Design Netlist Generated on: Nov 11 13:55:15 2026
+// Design library name: DAY2
+// Design cell name: GM_ID
+// Design view name: schematic
+simulator lang=spectre
+global 0

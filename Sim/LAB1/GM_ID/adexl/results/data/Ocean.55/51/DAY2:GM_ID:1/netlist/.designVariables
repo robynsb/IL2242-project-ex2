@@ -1,0 +1,1 @@
+parameters temperature=27 VDS=0.5 IDS=100u WF=10e-6 L=180e-9 NF=50

@@ -1,0 +1,20 @@
+HEADER
+"PSFversion" "1.00"
+"Time Stamp" "Nov 12 12:30:15 2026"
+TYPE
+"variable" STRUCT(
+"value" FLOAT DOUBLE
+) PROP( "key" "element" )
+VALUE
+"WF" "variable" ( 10e-6 ) PROP( )
+"VGS" "variable" ( 440e-3 ) PROP( )
+"VDS" "variable" ( 500e-3 ) PROP( )
+"NF" "variable" ( 50 ) PROP( )
+"L" "variable" ( 400e-9 ) PROP( )
+"IDS" "variable" ( 500e-6 ) PROP( )
+"RS" "variable" ( 1000 ) PROP( )
+"R2" "variable" ( 2700 ) PROP( )
+"R1" "variable" ( 300 ) PROP( )
+"temperature" "variable" ( 27 ) PROP( )
+"temp" "variable" ( 27 ) PROP( )
+END

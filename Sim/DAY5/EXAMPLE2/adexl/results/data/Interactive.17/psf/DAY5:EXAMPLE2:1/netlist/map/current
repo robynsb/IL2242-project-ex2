@@ -1,0 +1,18 @@
+( ( nil
+  version "2.1"
+  mapType "incremental"
+  blockName "EXAMPLE2"
+  repList "spectre cmos_sch cmos.sch schematic veriloga"
+  stopList "spectre"
+  globalList "gnd!"
+  hierDelim "."
+  netlistDir "/home/saul/projects/FIL3601/Sim/DAY5/EXAMPLE2/adexl/results/data/Interactive.17/1/DAY5:EXAMPLE2:1/netlist"
+ )
+( net
+( "gnd!" "0" )
+ )
+( model
+( "DAY5/EXAMPLE2/schematic" "EXAMPLE2" )
+ )
+( "EXAMPLE2" "ihnl/cds0/map" )
+ )
