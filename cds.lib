@@ -43,3 +43,4 @@ DEFINE LAB3 ./LAB3
 DEFINE LAB4 ./LAB4
 DEFINE VERILOG_TUT ./VERILOG_TUT
 DEFINE GMC_TUT ./GMC_TUT
+DEFINE Voltage_Amplifier /home/bmorth/Desktop/IL2242-project-ex2/Voltage_Amplifier
