@@ -1,0 +1,3 @@
+projectDir = '"./Sim"
+designInfo = '("Voltage_Amplifier" "amp_nullor" "schematic" "spectre")
+descriptionText = "None"
