@@ -12,6 +12,23 @@ set(groot,'defaultAxesFontSize',16);
 get(0,'Factory');
 set(0,'defaultfigurecolor',[1 1 1]);
 
+
+
+%% Transistor
+% example fill in with our real values:
+%NMOS1:W1_tot = 80.00um L1 = 1.00um IDS1 = 0.01mA VDS1 = 0.90V
+%gm1 = 2.0e-3;
+%rds1 = 23885929.34;
+%cgs1 = 111.69e-15;
+%cgb1 = 160.82e-15;
+%cgd1 = 26.40e-15;
+%%cds1 = 45.47f
+%cdb1 = 77.36f
+%vgs1 = 0.37
+%Gain1 = 5413.14
+%gm_id1 = 22.66
+%Ft1 = 120.67 MHz
+
 %% Values
 
 % Source
@@ -33,6 +50,15 @@ q = 1.6e-19;
 Av = 1 + R2/R1;
 
 %% Noise calculation
+
+
+Vn_rs = 4*k*T*Rs;
+Vn_r1r2 = 4*k*T*Rf;
+%strong = ((4*k*T*lambda)/gm);
+
+Vn_rs_amp = sqrt(Vn_rs);
+Vn_r1r2_amp = sqrt(Vn_r1r2);
+
 
 %Bandwidth of interest
 Fmin = 100;
@@ -62,7 +88,7 @@ S_Rf_O = zeros(N,1);
 
 for i=1:N,
     % Total Spectral noise power density (V^2/Hz)
-    S(i) = 4*k*T*Rs + 4*k*T*Rf; %+ 2*k*T/(ks*gm)*(1+Fc/f(i))*((1/Rs + 1/Rf)^2 + W(i)^2*(Cs + C)^2 );
+    %S(i) = Vn_rs + vn_r1r2 + strong * (1+Fc/f(i)) * (1+W(i)^2*C^2 * (R_s + R_1*R_2)^2);
     S_I(i) = sqrt(S(i));
     S_O(i) = S(i)*(Av)^2;
 
@@ -96,6 +122,10 @@ Integrated_noise_Rf_voltage = (Integrated_noise_Rf_2);
 Integrated_noise_Rf_average = sqrt((Integrated_noise_Rf_2)/(Fmax-Fmin));
 Integrated_noise_input_rms = trapz(f, S);
 
+
+fprintf('*******************************************************\n')
+fprintf('Vn_rs = %4.2e V^2/Hz | sqrt(Vn_rs) = %4.2e V/sqrt(Hz) \n', Vn_rs, Vn_rs_amp);
+fprintf('Vn_r1r2 = %4.2e V^2/Hz | sqrt(Vn_r1r2) = %4.2e V/sqrt(Hz) \n', Vn_r1r2, Vn_r1r2_amp);
 fprintf('*******************************************************\n')
 fprintf('Output Noise summary over bandwidth: %4.2e to %4.2e\n', Fmin, Fmax)
 fprintf('Total output noise square = %4.2e V^2 \n', Integrated_noise)
