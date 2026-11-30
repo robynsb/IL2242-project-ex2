@@ -1,0 +1,16 @@
+#
+# Edit Lock-Stake file. CAUTION: Please do not change.
+#
+# Information about current Edit Lock Owner.
+#
+LockStakeVersion               1.1
+LoginName                      bmorth
+HostName                       il2242ht26_bmorth
+ProcessIdentifier              333469
+ProcessCreationTime_UTC        1795874237
+ProcessCreationTime_Readable   Sat Nov 28 13:57:17 2026 UTC
+AppIdentifier                  /opt/tools/cadence/installs/IC618/tools/dfII/bin/64bit/virtuoso
+OSType                         lnx86
+ReasonForPlacingEditLock       
+FilePathUsedToEditLock         /home/bmorth/Desktop/IL2242-project-ex2/Voltage_Amplifier/amp_input_stage/adexl/data.sdb
+TimeEditLocked                 Mon Nov 30 08:38:13 2026 UTC

@@ -1,0 +1,19 @@
+Starting Single Run, Sweeps and Corners...
+
+Current time: Sat Nov 28 16:39:05 2026 
+Best design point: 1
+Design specs: 
+	Voltage_Amplifier:amp_input_stage:1	corner	Nominal - 
+Design parameters: 
+	IDS		1m
+	LF		540n
+	NF		5
+	VDS		900m
+	VGS		400m
+	WF		8u
+
+Interactive.3
+Number of points completed: 1
+Number of simulation errors: 0
+Interactive.3 completed. 
+Current time: Sat Nov 28 16:39:09 2026 

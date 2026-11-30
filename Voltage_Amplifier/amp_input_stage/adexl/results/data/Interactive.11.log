@@ -1,0 +1,14 @@
+Starting Single Run, Sweeps and Corners...
+
+Current time: Mon Nov 30 08:46:17 2026 
+Best design point: 1
+Design specs: 
+	Voltage_Amplifier:amp_input_stage:1	corner	Nominal - 
+	input noise; V / sqrt(Hz)		Error	No
+Design parameters: 
+
+Interactive.11
+Number of points completed: 1
+Number of simulation errors: 0
+Interactive.11 completed. 
+Current time: Mon Nov 30 08:46:21 2026 
