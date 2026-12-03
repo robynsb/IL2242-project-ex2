@@ -8,64 +8,10 @@ tmp1 = make_sevOutputStruct()
 (unless tmp1
 tmp1 = (ncons nil)
 )
-tmp1->name = "input noise; V / sqrt(Hz)"
-tmp1->expression = (let
-(tmp1 tmp2 tmp3 tmp4)
-tmp1 = 'getData
-tmp2 = "in"
-tmp3 = '?result
-tmp4 = "noise"
-list(tmp1 tmp2 tmp3 tmp4)
-)
-tmp1->signal = nil
-tmp1->scriptFile = nil
-tmp1->type2 = nil
-tmp1->evalType = nil
-tmp1->displayIt = nil
-tmp1->internalName = nil
-tmp1->masterName = nil
-tmp1->masterScriptFile = nil
-tmp1->saveScriptFile = nil
-tmp1->updatedScriptFile = nil
-tmp1->saveMasterScriptFile = nil
-tmp1->isReferenced = nil
-tmp1->lastEvalTime = nil
-tmp1->origin = nil
-tmp1->sweepSet = nil
-tmp1->depList = nil
-tmp1->type = nil
-tmp1->areaTable = nil
-tmp1->selectionDetail = nil
-tmp1->value = nil
-tmp1->plot = 't
-tmp1->save = nil
-tmp1->march = nil
-tmp1->implicit = nil
-tmp1->index = 1
-tmp1->timeStamp = nil
-tmp1->graphType = nil
-tmp1->yaxisLabel = "V / sqrt(Hz)"
-tmp1->label = nil
-tmp1->yaxisUnit = "V / sqrt(Hz)"
-tmp1->waveSpec = nil
-tmp1->uniqueName = "input noise; V / sqrt(Hz)"
-tmp1->inValidObject = nil
-list(tmp1)
-)
-_outputList = nconc( _outputList savedComponent) 
-savedComponent = nil 
-savedComponent = (let
-(tmp1)
-(unless tmp1
-tmp1 = make_sevOutputStruct()
-)
-(unless tmp1
-tmp1 = (ncons nil)
-)
 tmp1->inLastSet = nil
 tmp1->name = nil
 tmp1->expression = nil
-tmp1->signal = "/net7"
+tmp1->signal = "/VOUT"
 tmp1->scriptFile = nil
 tmp1->type2 = nil
 tmp1->evalType = nil
@@ -103,14 +49,68 @@ tmp1->plot = 't
 tmp1->save = nil
 tmp1->march = nil
 tmp1->implicit = nil
-tmp1->index = 2
+tmp1->index = 1
 tmp1->timeStamp = nil
 tmp1->graphType = nil
 tmp1->yaxisLabel = nil
 tmp1->label = nil
 tmp1->yaxisUnit = nil
 tmp1->waveSpec = nil
-tmp1->uniqueName = "/net7"
+tmp1->uniqueName = "/VOUT"
+tmp1->inValidObject = nil
+list(tmp1)
+)
+_outputList = nconc( _outputList savedComponent) 
+savedComponent = nil 
+savedComponent = (let
+(tmp1)
+(unless tmp1
+tmp1 = make_sevOutputStruct()
+)
+(unless tmp1
+tmp1 = (ncons nil)
+)
+tmp1->name = "input noise; V / sqrt(Hz)"
+tmp1->expression = (let
+(tmp1 tmp2 tmp3 tmp4)
+tmp1 = 'getData
+tmp2 = "in"
+tmp3 = '?result
+tmp4 = "noise"
+list(tmp1 tmp2 tmp3 tmp4)
+)
+tmp1->signal = nil
+tmp1->scriptFile = nil
+tmp1->type2 = nil
+tmp1->evalType = nil
+tmp1->displayIt = nil
+tmp1->internalName = nil
+tmp1->masterName = nil
+tmp1->masterScriptFile = nil
+tmp1->saveScriptFile = nil
+tmp1->updatedScriptFile = nil
+tmp1->saveMasterScriptFile = nil
+tmp1->isReferenced = nil
+tmp1->lastEvalTime = nil
+tmp1->origin = nil
+tmp1->sweepSet = nil
+tmp1->depList = nil
+tmp1->type = nil
+tmp1->areaTable = nil
+tmp1->selectionDetail = nil
+tmp1->value = nil
+tmp1->plot = 't
+tmp1->save = nil
+tmp1->march = nil
+tmp1->implicit = nil
+tmp1->index = 2
+tmp1->timeStamp = nil
+tmp1->graphType = nil
+tmp1->yaxisLabel = "V / sqrt(Hz)"
+tmp1->label = nil
+tmp1->yaxisUnit = "V / sqrt(Hz)"
+tmp1->waveSpec = nil
+tmp1->uniqueName = "input noise; V / sqrt(Hz)"
 tmp1->inValidObject = nil
 list(tmp1)
 )

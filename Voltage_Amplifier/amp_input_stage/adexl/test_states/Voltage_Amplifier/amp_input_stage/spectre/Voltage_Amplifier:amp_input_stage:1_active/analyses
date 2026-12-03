@@ -4,7 +4,7 @@ analysis(ac fields dec) ""
 analysis(ac fields designVar) ""
 analysis(ac fields dev) ""
 analysis(ac fields deviceParam) ""
-analysis(ac fields enable) (nil)
+analysis(ac fields enable) (t)
 analysis(ac fields fim_out) ""
 analysis(ac fields flin_out) ""
 analysis(ac fields freq) ""
@@ -62,7 +62,7 @@ analysis(dc fields dec) ""
 analysis(dc fields designVar) "VGS"
 analysis(dc fields dev) ""
 analysis(dc fields deviceParam) ""
-analysis(dc fields enable) (nil)
+analysis(dc fields enable) (t)
 analysis(dc fields hysteresis) nil
 analysis(dc fields incrType) "Automatic"
 analysis(dc fields lin) ""
@@ -129,7 +129,7 @@ analysis(noise fields modelParam) ""
 analysis(noise fields n) "/gnd!"
 analysis(noise fields oprobe) ""
 analysis(noise fields outType) "voltage"
-analysis(noise fields p) "/net7"
+analysis(noise fields p) "/VOUT"
 analysis(noise fields param) ""
 analysis(noise fields rangeType) "Start-Stop"
 analysis(noise fields separatenoise) ""
