@@ -54,7 +54,7 @@ Av = 1 + R2/R1;
 
 Vn_rs = 4*k*T*Rs;
 Vn_r1r2 = 4*k*T*Rf;
-%strong = ((4*k*T*lambda)/gm);
+%strong = ((8*k*T*lambda)/gm);
 
 Vn_rs_amp = sqrt(Vn_rs);
 Vn_r1r2_amp = sqrt(Vn_r1r2);
@@ -93,7 +93,7 @@ for i=1:N,
     S_O(i) = S(i)*(Av)^2;
 
     % Spectral noise power density input MOS (A^2/Hz)
-    % S_MOS(i) = 2*k*T/(ks*gm)*(1+Fc/f(i))*((1/Rs + 1/Rf)^2 + W(i)^2*(Cs + C)^2 );
+    % S_MOS(i) = 8*k*T*lambda/(gm)*(1+Fc/f(i))*((1/Rs + 1/Rf)^2 + W(i)^2*(Cs + C)^2 );
     % S_MOS_I(i)=sqrt(S_MOS(i));
     % S_MOS_O(i)=S_MOS(i)*(Av)^2;
 
