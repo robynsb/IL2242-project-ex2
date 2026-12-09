@@ -1,0 +1,27 @@
+Starting Single Run, Sweeps and Corners...
+
+Current time: Wed Dec  9 13:43:01 2026 
+Best design point: 1
+Design specs: 
+	Af	corner	Nominal - 
+Design parameters: 
+	cdb1		313f
+	cdb2		148.9f
+	cds1		405.4f
+	cds2		460a
+	cgb1		127.9f
+	cgb2		63.76f
+	cgd1		82.67f
+	cgd2		64.09f
+	cgs1		894.5f
+	cgs2		573.8f
+	gm1		21.94m
+	gm2		7.195m
+	rds1		25.35K
+	rds2		10.6K
+
+Interactive.29
+Number of points completed: 1
+Number of simulation errors: 0
+Interactive.29 completed. 
+Current time: Wed Dec  9 13:43:06 2026 

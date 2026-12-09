@@ -212,7 +212,7 @@
 		</tests>
 		<vars>
 			<var>cdb1
-				<value>210.65f</value>
+				<value>313.02f</value>
 				<dependentTests>
 					<dependentTest enabled="1">Af</dependentTest>
 					<dependentTest enabled="1">AsymptoticGain</dependentTest>
@@ -221,7 +221,7 @@
 				</dependentTests>
 			</var>
 			<var>cdb2
-				<value>321.14f</value>
+				<value>148.86f</value>
 				<dependentTests>
 					<dependentTest enabled="1">Af</dependentTest>
 					<dependentTest enabled="1">AsymptoticGain</dependentTest>
@@ -230,7 +230,7 @@
 				</dependentTests>
 			</var>
 			<var>cds1
-				<value>14.95f</value>
+				<value>405.43f</value>
 				<dependentTests>
 					<dependentTest enabled="1">Af</dependentTest>
 					<dependentTest enabled="1">AsymptoticGain</dependentTest>
@@ -239,7 +239,7 @@
 				</dependentTests>
 			</var>
 			<var>cds2
-				<value>0.67f</value>
+				<value>0.46f</value>
 				<dependentTests>
 					<dependentTest enabled="1">Af</dependentTest>
 					<dependentTest enabled="1">AsymptoticGain</dependentTest>
@@ -248,7 +248,7 @@
 				</dependentTests>
 			</var>
 			<var>cgb1
-				<value>156.76f</value>
+				<value>127.86f</value>
 				<dependentTests>
 					<dependentTest enabled="1">Af</dependentTest>
 					<dependentTest enabled="1">AsymptoticGain</dependentTest>
@@ -257,7 +257,7 @@
 				</dependentTests>
 			</var>
 			<var>cgb2
-				<value>100.04f</value>
+				<value>63.76f</value>
 				<dependentTests>
 					<dependentTest enabled="1">Af</dependentTest>
 					<dependentTest enabled="1">AsymptoticGain</dependentTest>
@@ -266,7 +266,7 @@
 				</dependentTests>
 			</var>
 			<var>cgd1
-				<value>82.50f</value>
+				<value>82.67f</value>
 				<dependentTests>
 					<dependentTest enabled="1">Af</dependentTest>
 					<dependentTest enabled="1">AsymptoticGain</dependentTest>
@@ -275,7 +275,7 @@
 				</dependentTests>
 			</var>
 			<var>cgd2
-				<value>128.05f</value>
+				<value>64.09f</value>
 				<dependentTests>
 					<dependentTest enabled="1">Af</dependentTest>
 					<dependentTest enabled="1">AsymptoticGain</dependentTest>
@@ -284,7 +284,7 @@
 				</dependentTests>
 			</var>
 			<var>cgs1
-				<value>108.33f</value>
+				<value>894.53f</value>
 				<dependentTests>
 					<dependentTest enabled="1">Af</dependentTest>
 					<dependentTest enabled="1">AsymptoticGain</dependentTest>
@@ -293,7 +293,7 @@
 				</dependentTests>
 			</var>
 			<var>cgs2
-				<value>520.7f</value>
+				<value>573.80f</value>
 				<dependentTests>
 					<dependentTest enabled="1">Af</dependentTest>
 					<dependentTest enabled="1">AsymptoticGain</dependentTest>
@@ -301,8 +301,8 @@
 					<dependentTest enabled="1">LoopGain</dependentTest>
 				</dependentTests>
 			</var>
-			<var enabled="0">gm1
-				<value>4.1646</value>
+			<var enabled="1">gm1
+				<value>21.9438m</value>
 				<dependentTests>
 					<dependentTest enabled="1">Af</dependentTest>
 					<dependentTest enabled="1">AsymptoticGain</dependentTest>
@@ -311,7 +311,7 @@
 				</dependentTests>
 			</var>
 			<var>gm2
-				<value>13.4775m</value>
+				<value>7.1947m</value>
 				<dependentTests>
 					<dependentTest enabled="1">Af</dependentTest>
 					<dependentTest enabled="1">AsymptoticGain</dependentTest>
@@ -319,7 +319,7 @@
 					<dependentTest enabled="1">LoopGain</dependentTest>
 				</dependentTests>
 			</var>
-			<var>IT
+			<var enabled="0">IT
 				<value>1</value>
 				<dependentTests>
 					<dependentTest enabled="1">Af</dependentTest>
@@ -329,24 +329,24 @@
 				</dependentTests>
 			</var>
 			<var>rds1
-				<value>15750.09</value>
+				<value>25345.28</value>
 				<dependentTests>
-					<dependentTest enabled="0">Af</dependentTest>
+					<dependentTest enabled="1">Af</dependentTest>
 					<dependentTest enabled="0">AsymptoticGain</dependentTest>
 					<dependentTest enabled="0">RootLocus</dependentTest>
 					<dependentTest enabled="1">LoopGain</dependentTest>
 				</dependentTests>
 			</var>
-			<var>rds2
-				<value>2474.31</value>
+			<var enabled="1">rds2
+				<value>10600.63</value>
 				<dependentTests>
-					<dependentTest enabled="0">Af</dependentTest>
+					<dependentTest enabled="1">Af</dependentTest>
 					<dependentTest enabled="0">AsymptoticGain</dependentTest>
 					<dependentTest enabled="0">RootLocus</dependentTest>
 					<dependentTest enabled="1">LoopGain</dependentTest>
 				</dependentTests>
 			</var>
-			<var>VS
+			<var enabled="0">VS
 				<value>0</value>
 				<dependentTests>
 					<dependentTest enabled="0">Af</dependentTest>
@@ -355,7 +355,7 @@
 					<dependentTest enabled="1">LoopGain</dependentTest>
 				</dependentTests>
 			</var>
-			<var>gmn
+			<var enabled="0">gmn
 				<value>4.165m</value>
 				<dependentTests>
 					<dependentTest enabled="1">Af</dependentTest>
@@ -364,7 +364,7 @@
 					<dependentTest enabled="1">LoopGain</dependentTest>
 				</dependentTests>
 			</var>
-			<var>gmp
+			<var enabled="0">gmp
 				<value>13.48m</value>
 				<dependentTests>
 					<dependentTest enabled="1">Af</dependentTest>
@@ -401,1496 +401,15 @@
 				<value>no</value>
 			</plottingoption>
 		</plottingoptions>
-		<allvarsdisabled>1</allvarsdisabled>
+		<allvarsdisabled>0</allvarsdisabled>
 		<disabledtests>
 			<test>loopgain</test>
-			<test>AsymptoticGain</test>
 			<test>RootLocus</test>
-			<test>Af</test>
+			<test>AsymptoticGain</test>
+			<test>LoopGain</test>
 		</disabledtests>
 	</active>
 	<history>History
-		<historyentry assemblerOrExplorer="adexl" roOrView="view">Interactive.16
-			<checkpoint>
-				<corners>
-					<corner enabled="1">_default</corner>
-				</corners>
-				<extensions>
-					<extension>Parasitics
-						<callback>_parSetupDBExtensionCB</callback>
-						<iconvalue></iconvalue>
-						<icontype></icontype>
-					</extension>
-				</extensions>
-				<currentmode>Single Run, Sweeps and Corners</currentmode>
-				<overwritehistory>0</overwritehistory>
-				<tests>
-					<test enabled="1">Af
-						<tool>ADE</tool>
-						<outputs></outputs>
-						<tooloptions>
-							<option>cell
-								<value>amp_input_stage_models</value>
-							</option>
-							<option>lib
-								<value>Voltage_Amplifier</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>state
-								<value>Af_loopgain:1_state_Interactive.16</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-						</tooloptions>
-						<prerunscript>0</prerunscript>
-						<origoptions>
-							<option>cell
-								<value>amp_input_stage_models</value>
-							</option>
-							<option>lib
-								<value>Voltage_Amplifier</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>state
-								<value>loopgain:1_state</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-						</origoptions>
-					</test>
-					<test enabled="1">loopgain
-						<tool>ADE</tool>
-						<tooloptions>
-							<option>cell
-								<value>amp_input_stage_models</value>
-							</option>
-							<option>lib
-								<value>Voltage_Amplifier</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>state
-								<value>loopgain_none_Interactive.16</value>
-							</option>
-						</tooloptions>
-						<origoptions>
-							<option>cell
-								<value>amp_input_stage_models</value>
-							</option>
-							<option>lib
-								<value>Voltage_Amplifier</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-						</origoptions>
-						<outputs>
-							<output>((VF("/VG-") - VF("/VG+")) * 0.004165)
-								<evalType>point</evalType>
-							</output>
-							<output>(((VF("/VG-") - VF("/VG+")) / 2) * 0.004165)
-								<evalType>point</evalType>
-							</output>
-							<output>(((VF("/VG-") - VF("/VG+")) / 2) * 0.0033588)
-								<evalType>point</evalType>
-							</output>
-							<output>(((VF("/VG-") - VF("/VG+")) / 2) * 0.0025612)
-								<evalType>point</evalType>
-							</output>
-						</outputs>
-					</test>
-				</tests>
-				<vars>
-					<var>cdb1
-						<value>210.65f</value>
-						<dependentTests>
-							<dependentTest enabled="1">loopgain</dependentTest>
-							<dependentTest enabled="1">Af</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cdb2
-						<value>321.14f</value>
-						<dependentTests>
-							<dependentTest enabled="1">loopgain</dependentTest>
-							<dependentTest enabled="1">Af</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cds1
-						<value>14.95f</value>
-						<dependentTests>
-							<dependentTest enabled="1">loopgain</dependentTest>
-							<dependentTest enabled="1">Af</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cds2
-						<value>0.67f</value>
-						<dependentTests>
-							<dependentTest enabled="1">loopgain</dependentTest>
-							<dependentTest enabled="1">Af</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cgb1
-						<value>156.76f</value>
-						<dependentTests>
-							<dependentTest enabled="1">loopgain</dependentTest>
-							<dependentTest enabled="1">Af</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cgb2
-						<value>100.04f</value>
-						<dependentTests>
-							<dependentTest enabled="1">loopgain</dependentTest>
-							<dependentTest enabled="1">Af</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cgd1
-						<value>82.50f</value>
-						<dependentTests>
-							<dependentTest enabled="1">loopgain</dependentTest>
-							<dependentTest enabled="1">Af</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cgd2
-						<value>128.05f</value>
-						<dependentTests>
-							<dependentTest enabled="1">loopgain</dependentTest>
-							<dependentTest enabled="1">Af</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cgs1
-						<value>108.33f</value>
-						<dependentTests>
-							<dependentTest enabled="1">loopgain</dependentTest>
-							<dependentTest enabled="1">Af</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cgs2
-						<value>520.7f</value>
-						<dependentTests>
-							<dependentTest enabled="1">loopgain</dependentTest>
-							<dependentTest enabled="1">Af</dependentTest>
-						</dependentTests>
-					</var>
-					<var enabled="0">gm1
-						<value>4.1646</value>
-						<dependentTests>
-							<dependentTest enabled="1">loopgain</dependentTest>
-							<dependentTest enabled="1">Af</dependentTest>
-						</dependentTests>
-					</var>
-					<var>gm2
-						<value>13.4775m</value>
-						<dependentTests>
-							<dependentTest enabled="1">loopgain</dependentTest>
-							<dependentTest enabled="1">Af</dependentTest>
-						</dependentTests>
-					</var>
-					<var>IT
-						<value>1</value>
-						<dependentTests>
-							<dependentTest enabled="1">loopgain</dependentTest>
-							<dependentTest enabled="1">Af</dependentTest>
-						</dependentTests>
-					</var>
-					<var>rds1
-						<value>15750.09</value>
-						<dependentTests>
-							<dependentTest enabled="1">loopgain</dependentTest>
-							<dependentTest enabled="0">Af</dependentTest>
-						</dependentTests>
-					</var>
-					<var>rds2
-						<value>2474.31</value>
-						<dependentTests>
-							<dependentTest enabled="1">loopgain</dependentTest>
-							<dependentTest enabled="0">Af</dependentTest>
-						</dependentTests>
-					</var>
-					<var>VS
-						<value>0</value>
-						<dependentTests>
-							<dependentTest enabled="1">loopgain</dependentTest>
-							<dependentTest enabled="0">Af</dependentTest>
-						</dependentTests>
-					</var>
-					<var>gmn
-						<value>4.165m</value>
-						<dependentTests>
-							<dependentTest enabled="1">loopgain</dependentTest>
-							<dependentTest enabled="1">Af</dependentTest>
-						</dependentTests>
-					</var>
-					<var>gmp
-						<value>13.48m</value>
-						<dependentTests>
-							<dependentTest enabled="1">loopgain</dependentTest>
-							<dependentTest enabled="1">Af</dependentTest>
-						</dependentTests>
-					</var>
-				</vars>
-				<overwritehistoryname>Interactive.0</overwritehistoryname>
-				<plottingoptions>
-					<plottingoption>plottingmode
-						<value>Replace</value>
-					</plottingoption>
-					<plottingoption>plottype
-						<value>None</value>
-					</plottingoption>
-					<plottingoption>usewaveformtemplate
-						<value>no</value>
-					</plottingoption>
-					<plottingoption>useMaestroPlottingTemplate
-						<value>yes</value>
-					</plottingoption>
-					<plottingoption>waveformtemplate
-						<value></value>
-					</plottingoption>
-					<plottingoption>allplottingtemplates
-						<value></value>
-					</plottingoption>
-					<plottingoption>defaultplottingtemplate
-						<value></value>
-					</plottingoption>
-					<plottingoption>distributedplot_enabled
-						<value>no</value>
-					</plottingoption>
-				</plottingoptions>
-				<allvarsdisabled>1</allvarsdisabled>
-				<disabledtests>
-					<test>Af</test>
-				</disabledtests>
-				<sortVariableValues>0</sortVariableValues>
-			</checkpoint>
-			<timestamp>Dec 4 14:47:43 2026</timestamp>
-			<uuid>{55dc11b6-913c-414f-9444-549eb880f80d}</uuid>
-			<resultsname>/home/bmorth/Desktop/IL2242-project-ex2/Voltage_Amplifier/amp_input_stage_models/adexl/results/data/Interactive.16.rdb</resultsname>
-			<simresults>$AXL_SETUPDB_DIR/results/data/Interactive.16.rdb</simresults>
-			<rawdatadelstrategy>SaveAll
-				<simdatasavemode>All</simdatasavemode>
-			</rawdatadelstrategy>
-			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
-			<netlistdelstrategy>SaveAll</netlistdelstrategy>
-			<uselocalpsfdir>false</uselocalpsfdir>
-			<localpsfdir>/tmp/il2242ht26_bmorth_bmorth_144743828</localpsfdir>
-			<psfdir>/home/bmorth/Desktop/IL2242-project-ex2/Sim/Voltage_Amplifier/amp_input_stage_models/adexl/results/data/Interactive.16</psfdir>
-			<simdir>$AXL_PROJECT_DIR/Voltage_Amplifier/amp_input_stage_models/adexl/results/data/Interactive.16</simdir>
-			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
-			<runlog>/home/bmorth/Desktop/IL2242-project-ex2/Voltage_Amplifier/amp_input_stage_models/adexl/results/data/Interactive.16.log</runlog>
-			<runlogfile>$AXL_SETUPDB_DIR/results/data/Interactive.16.log</runlogfile>
-			<schematicpoint></schematicpoint>
-			<test>all</test>
-		</historyentry>
-		<historyentry assemblerOrExplorer="adexl" roOrView="view">Interactive.17
-			<checkpoint>
-				<corners>
-					<corner enabled="1">_default</corner>
-				</corners>
-				<extensions>
-					<extension>Parasitics
-						<callback>_parSetupDBExtensionCB</callback>
-						<iconvalue></iconvalue>
-						<icontype></icontype>
-					</extension>
-				</extensions>
-				<currentmode>Single Run, Sweeps and Corners</currentmode>
-				<overwritehistory>0</overwritehistory>
-				<tests>
-					<test enabled="1">Af
-						<tool>ADE</tool>
-						<outputs></outputs>
-						<tooloptions>
-							<option>cell
-								<value>amp_input_stage_models</value>
-							</option>
-							<option>lib
-								<value>Voltage_Amplifier</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>state
-								<value>Af_loopgain:1_state_Interactive.17</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-						</tooloptions>
-						<prerunscript>0</prerunscript>
-						<origoptions>
-							<option>cell
-								<value>amp_input_stage_models</value>
-							</option>
-							<option>lib
-								<value>Voltage_Amplifier</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>state
-								<value>loopgain:1_state</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-						</origoptions>
-					</test>
-					<test enabled="1">loopgain
-						<tool>ADE</tool>
-						<tooloptions>
-							<option>cell
-								<value>amp_input_stage_models</value>
-							</option>
-							<option>lib
-								<value>Voltage_Amplifier</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>state
-								<value>loopgain_none_Interactive.17</value>
-							</option>
-						</tooloptions>
-						<origoptions>
-							<option>cell
-								<value>amp_input_stage_models</value>
-							</option>
-							<option>lib
-								<value>Voltage_Amplifier</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-						</origoptions>
-						<outputs>
-							<output>((VF("/VG-") - VF("/VG+")) * 0.004165)
-								<evalType>point</evalType>
-							</output>
-							<output>(((VF("/VG-") - VF("/VG+")) / 2) * 0.004165)
-								<evalType>point</evalType>
-							</output>
-							<output>(((VF("/VG-") - VF("/VG+")) / 2) * 0.0033588)
-								<evalType>point</evalType>
-							</output>
-							<output>nil
-								<evalType>point</evalType>
-							</output>
-							<output>(((VF("/VG-") - VF("/VG+")) / 2) * 0.0025612)
-								<evalType>point</evalType>
-							</output>
-						</outputs>
-					</test>
-				</tests>
-				<vars>
-					<var>cdb1
-						<value>210.65f</value>
-						<dependentTests>
-							<dependentTest enabled="1">loopgain</dependentTest>
-							<dependentTest enabled="1">Af</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cdb2
-						<value>321.14f</value>
-						<dependentTests>
-							<dependentTest enabled="1">loopgain</dependentTest>
-							<dependentTest enabled="1">Af</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cds1
-						<value>14.95f</value>
-						<dependentTests>
-							<dependentTest enabled="1">loopgain</dependentTest>
-							<dependentTest enabled="1">Af</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cds2
-						<value>0.67f</value>
-						<dependentTests>
-							<dependentTest enabled="1">loopgain</dependentTest>
-							<dependentTest enabled="1">Af</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cgb1
-						<value>156.76f</value>
-						<dependentTests>
-							<dependentTest enabled="1">loopgain</dependentTest>
-							<dependentTest enabled="1">Af</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cgb2
-						<value>100.04f</value>
-						<dependentTests>
-							<dependentTest enabled="1">loopgain</dependentTest>
-							<dependentTest enabled="1">Af</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cgd1
-						<value>82.50f</value>
-						<dependentTests>
-							<dependentTest enabled="1">loopgain</dependentTest>
-							<dependentTest enabled="1">Af</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cgd2
-						<value>128.05f</value>
-						<dependentTests>
-							<dependentTest enabled="1">loopgain</dependentTest>
-							<dependentTest enabled="1">Af</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cgs1
-						<value>108.33f</value>
-						<dependentTests>
-							<dependentTest enabled="1">loopgain</dependentTest>
-							<dependentTest enabled="1">Af</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cgs2
-						<value>520.7f</value>
-						<dependentTests>
-							<dependentTest enabled="1">loopgain</dependentTest>
-							<dependentTest enabled="1">Af</dependentTest>
-						</dependentTests>
-					</var>
-					<var enabled="0">gm1
-						<value>4.1646</value>
-						<dependentTests>
-							<dependentTest enabled="1">loopgain</dependentTest>
-							<dependentTest enabled="1">Af</dependentTest>
-						</dependentTests>
-					</var>
-					<var>gm2
-						<value>13.4775m</value>
-						<dependentTests>
-							<dependentTest enabled="1">loopgain</dependentTest>
-							<dependentTest enabled="1">Af</dependentTest>
-						</dependentTests>
-					</var>
-					<var>IT
-						<value>1</value>
-						<dependentTests>
-							<dependentTest enabled="1">loopgain</dependentTest>
-							<dependentTest enabled="1">Af</dependentTest>
-						</dependentTests>
-					</var>
-					<var>rds1
-						<value>15750.09</value>
-						<dependentTests>
-							<dependentTest enabled="1">loopgain</dependentTest>
-							<dependentTest enabled="0">Af</dependentTest>
-						</dependentTests>
-					</var>
-					<var>rds2
-						<value>2474.31</value>
-						<dependentTests>
-							<dependentTest enabled="1">loopgain</dependentTest>
-							<dependentTest enabled="0">Af</dependentTest>
-						</dependentTests>
-					</var>
-					<var>VS
-						<value>0</value>
-						<dependentTests>
-							<dependentTest enabled="1">loopgain</dependentTest>
-							<dependentTest enabled="0">Af</dependentTest>
-						</dependentTests>
-					</var>
-					<var>gmn
-						<value>4.165m</value>
-						<dependentTests>
-							<dependentTest enabled="1">loopgain</dependentTest>
-							<dependentTest enabled="1">Af</dependentTest>
-						</dependentTests>
-					</var>
-					<var>gmp
-						<value>13.48m</value>
-						<dependentTests>
-							<dependentTest enabled="1">loopgain</dependentTest>
-							<dependentTest enabled="1">Af</dependentTest>
-						</dependentTests>
-					</var>
-				</vars>
-				<overwritehistoryname>Interactive.0</overwritehistoryname>
-				<plottingoptions>
-					<plottingoption>plottingmode
-						<value>Replace</value>
-					</plottingoption>
-					<plottingoption>plottype
-						<value>None</value>
-					</plottingoption>
-					<plottingoption>usewaveformtemplate
-						<value>no</value>
-					</plottingoption>
-					<plottingoption>useMaestroPlottingTemplate
-						<value>yes</value>
-					</plottingoption>
-					<plottingoption>waveformtemplate
-						<value></value>
-					</plottingoption>
-					<plottingoption>allplottingtemplates
-						<value></value>
-					</plottingoption>
-					<plottingoption>defaultplottingtemplate
-						<value></value>
-					</plottingoption>
-					<plottingoption>distributedplot_enabled
-						<value>no</value>
-					</plottingoption>
-				</plottingoptions>
-				<allvarsdisabled>1</allvarsdisabled>
-				<disabledtests>
-					<test>Af</test>
-				</disabledtests>
-				<sortVariableValues>0</sortVariableValues>
-			</checkpoint>
-			<timestamp>Dec 4 14:52:00 2026</timestamp>
-			<uuid>{391e86ff-1219-4fc7-8fc2-b1ea46e196e9}</uuid>
-			<resultsname>/home/bmorth/Desktop/IL2242-project-ex2/Voltage_Amplifier/amp_input_stage_models/adexl/results/data/Interactive.17.rdb</resultsname>
-			<simresults>$AXL_SETUPDB_DIR/results/data/Interactive.17.rdb</simresults>
-			<rawdatadelstrategy>SaveAll
-				<simdatasavemode>All</simdatasavemode>
-			</rawdatadelstrategy>
-			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
-			<netlistdelstrategy>SaveAll</netlistdelstrategy>
-			<uselocalpsfdir>false</uselocalpsfdir>
-			<localpsfdir>/tmp/il2242ht26_bmorth_bmorth_145200701</localpsfdir>
-			<psfdir>/home/bmorth/Desktop/IL2242-project-ex2/Sim/Voltage_Amplifier/amp_input_stage_models/adexl/results/data/Interactive.17</psfdir>
-			<simdir>$AXL_PROJECT_DIR/Voltage_Amplifier/amp_input_stage_models/adexl/results/data/Interactive.17</simdir>
-			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
-			<runlog>/home/bmorth/Desktop/IL2242-project-ex2/Voltage_Amplifier/amp_input_stage_models/adexl/results/data/Interactive.17.log</runlog>
-			<runlogfile>$AXL_SETUPDB_DIR/results/data/Interactive.17.log</runlogfile>
-			<schematicpoint></schematicpoint>
-			<test>all</test>
-		</historyentry>
-		<historyentry assemblerOrExplorer="adexl" roOrView="view">Interactive.18
-			<checkpoint>
-				<corners>
-					<corner enabled="1">_default</corner>
-				</corners>
-				<extensions>
-					<extension>Parasitics
-						<callback>_parSetupDBExtensionCB</callback>
-						<iconvalue></iconvalue>
-						<icontype></icontype>
-					</extension>
-				</extensions>
-				<currentmode>Single Run, Sweeps and Corners</currentmode>
-				<overwritehistory>0</overwritehistory>
-				<tests>
-					<test enabled="1">Af
-						<tool>ADE</tool>
-						<outputs></outputs>
-						<tooloptions>
-							<option>cell
-								<value>amp_input_stage_models</value>
-							</option>
-							<option>lib
-								<value>Voltage_Amplifier</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>state
-								<value>Af_loopgain:1_state_Interactive.18</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-						</tooloptions>
-						<prerunscript>0</prerunscript>
-						<origoptions>
-							<option>cell
-								<value>amp_input_stage_models</value>
-							</option>
-							<option>lib
-								<value>Voltage_Amplifier</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>state
-								<value>loopgain:1_state</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-						</origoptions>
-					</test>
-					<test enabled="1">loopgain
-						<tool>ADE</tool>
-						<tooloptions>
-							<option>cell
-								<value>amp_input_stage_models</value>
-							</option>
-							<option>lib
-								<value>Voltage_Amplifier</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>state
-								<value>loopgain_none_Interactive.18</value>
-							</option>
-						</tooloptions>
-						<origoptions>
-							<option>cell
-								<value>amp_input_stage_models</value>
-							</option>
-							<option>lib
-								<value>Voltage_Amplifier</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-						</origoptions>
-						<outputs>
-							<output>((VF("/VG-") - VF("/VG+")) * 0.004165)
-								<evalType>point</evalType>
-							</output>
-							<output>(((VF("/VG-") - VF("/VG+")) / 2) * 0.004165)
-								<evalType>point</evalType>
-							</output>
-							<output>(((VF("/VG-") - VF("/VG+")) / 2) * 0.0033588)
-								<evalType>point</evalType>
-							</output>
-							<output>nil
-								<evalType>point</evalType>
-							</output>
-							<output>(((VF("/VG-") - VF("/VG+")) / 2) * 0.0025612)
-								<evalType>point</evalType>
-							</output>
-							<output>(((VF("/VG-") - VF("/VG+")) / 2) * 0.0035426)
-								<evalType>point</evalType>
-							</output>
-						</outputs>
-					</test>
-				</tests>
-				<vars>
-					<var>cdb1
-						<value>210.65f</value>
-						<dependentTests>
-							<dependentTest enabled="1">loopgain</dependentTest>
-							<dependentTest enabled="1">Af</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cdb2
-						<value>321.14f</value>
-						<dependentTests>
-							<dependentTest enabled="1">loopgain</dependentTest>
-							<dependentTest enabled="1">Af</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cds1
-						<value>14.95f</value>
-						<dependentTests>
-							<dependentTest enabled="1">loopgain</dependentTest>
-							<dependentTest enabled="1">Af</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cds2
-						<value>0.67f</value>
-						<dependentTests>
-							<dependentTest enabled="1">loopgain</dependentTest>
-							<dependentTest enabled="1">Af</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cgb1
-						<value>156.76f</value>
-						<dependentTests>
-							<dependentTest enabled="1">loopgain</dependentTest>
-							<dependentTest enabled="1">Af</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cgb2
-						<value>100.04f</value>
-						<dependentTests>
-							<dependentTest enabled="1">loopgain</dependentTest>
-							<dependentTest enabled="1">Af</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cgd1
-						<value>82.50f</value>
-						<dependentTests>
-							<dependentTest enabled="1">loopgain</dependentTest>
-							<dependentTest enabled="1">Af</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cgd2
-						<value>128.05f</value>
-						<dependentTests>
-							<dependentTest enabled="1">loopgain</dependentTest>
-							<dependentTest enabled="1">Af</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cgs1
-						<value>108.33f</value>
-						<dependentTests>
-							<dependentTest enabled="1">loopgain</dependentTest>
-							<dependentTest enabled="1">Af</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cgs2
-						<value>520.7f</value>
-						<dependentTests>
-							<dependentTest enabled="1">loopgain</dependentTest>
-							<dependentTest enabled="1">Af</dependentTest>
-						</dependentTests>
-					</var>
-					<var enabled="0">gm1
-						<value>4.1646</value>
-						<dependentTests>
-							<dependentTest enabled="1">loopgain</dependentTest>
-							<dependentTest enabled="1">Af</dependentTest>
-						</dependentTests>
-					</var>
-					<var>gm2
-						<value>13.4775m</value>
-						<dependentTests>
-							<dependentTest enabled="1">loopgain</dependentTest>
-							<dependentTest enabled="1">Af</dependentTest>
-						</dependentTests>
-					</var>
-					<var>IT
-						<value>1</value>
-						<dependentTests>
-							<dependentTest enabled="1">loopgain</dependentTest>
-							<dependentTest enabled="1">Af</dependentTest>
-						</dependentTests>
-					</var>
-					<var>rds1
-						<value>15750.09</value>
-						<dependentTests>
-							<dependentTest enabled="1">loopgain</dependentTest>
-							<dependentTest enabled="0">Af</dependentTest>
-						</dependentTests>
-					</var>
-					<var>rds2
-						<value>2474.31</value>
-						<dependentTests>
-							<dependentTest enabled="1">loopgain</dependentTest>
-							<dependentTest enabled="0">Af</dependentTest>
-						</dependentTests>
-					</var>
-					<var>VS
-						<value>0</value>
-						<dependentTests>
-							<dependentTest enabled="1">loopgain</dependentTest>
-							<dependentTest enabled="0">Af</dependentTest>
-						</dependentTests>
-					</var>
-					<var>gmn
-						<value>4.165m</value>
-						<dependentTests>
-							<dependentTest enabled="1">loopgain</dependentTest>
-							<dependentTest enabled="1">Af</dependentTest>
-						</dependentTests>
-					</var>
-					<var>gmp
-						<value>13.48m</value>
-						<dependentTests>
-							<dependentTest enabled="1">loopgain</dependentTest>
-							<dependentTest enabled="1">Af</dependentTest>
-						</dependentTests>
-					</var>
-				</vars>
-				<overwritehistoryname>Interactive.0</overwritehistoryname>
-				<plottingoptions>
-					<plottingoption>plottingmode
-						<value>Replace</value>
-					</plottingoption>
-					<plottingoption>plottype
-						<value>None</value>
-					</plottingoption>
-					<plottingoption>usewaveformtemplate
-						<value>no</value>
-					</plottingoption>
-					<plottingoption>useMaestroPlottingTemplate
-						<value>yes</value>
-					</plottingoption>
-					<plottingoption>waveformtemplate
-						<value></value>
-					</plottingoption>
-					<plottingoption>allplottingtemplates
-						<value></value>
-					</plottingoption>
-					<plottingoption>defaultplottingtemplate
-						<value></value>
-					</plottingoption>
-					<plottingoption>distributedplot_enabled
-						<value>no</value>
-					</plottingoption>
-				</plottingoptions>
-				<allvarsdisabled>1</allvarsdisabled>
-				<disabledtests>
-					<test>Af</test>
-				</disabledtests>
-				<sortVariableValues>0</sortVariableValues>
-			</checkpoint>
-			<timestamp>Dec 4 14:54:13 2026</timestamp>
-			<uuid>{fbb77806-f827-4de1-996c-28e4c4e27c38}</uuid>
-			<resultsname>/home/bmorth/Desktop/IL2242-project-ex2/Voltage_Amplifier/amp_input_stage_models/adexl/results/data/Interactive.18.rdb</resultsname>
-			<simresults>$AXL_SETUPDB_DIR/results/data/Interactive.18.rdb</simresults>
-			<rawdatadelstrategy>SaveAll
-				<simdatasavemode>All</simdatasavemode>
-			</rawdatadelstrategy>
-			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
-			<netlistdelstrategy>SaveAll</netlistdelstrategy>
-			<uselocalpsfdir>false</uselocalpsfdir>
-			<localpsfdir>/tmp/il2242ht26_bmorth_bmorth_145413559</localpsfdir>
-			<psfdir>/home/bmorth/Desktop/IL2242-project-ex2/Sim/Voltage_Amplifier/amp_input_stage_models/adexl/results/data/Interactive.18</psfdir>
-			<simdir>$AXL_PROJECT_DIR/Voltage_Amplifier/amp_input_stage_models/adexl/results/data/Interactive.18</simdir>
-			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
-			<runlog>/home/bmorth/Desktop/IL2242-project-ex2/Voltage_Amplifier/amp_input_stage_models/adexl/results/data/Interactive.18.log</runlog>
-			<runlogfile>$AXL_SETUPDB_DIR/results/data/Interactive.18.log</runlogfile>
-			<schematicpoint></schematicpoint>
-			<test>all</test>
-		</historyentry>
-		<historyentry assemblerOrExplorer="adexl" roOrView="view">Interactive.19
-			<checkpoint>
-				<corners>
-					<corner enabled="1">_default</corner>
-				</corners>
-				<extensions>
-					<extension>Parasitics
-						<callback>_parSetupDBExtensionCB</callback>
-						<iconvalue></iconvalue>
-						<icontype></icontype>
-					</extension>
-				</extensions>
-				<currentmode>Single Run, Sweeps and Corners</currentmode>
-				<overwritehistory>0</overwritehistory>
-				<tests>
-					<test enabled="1">Af
-						<tool>ADE</tool>
-						<outputs></outputs>
-						<tooloptions>
-							<option>cell
-								<value>amp_input_stage_models</value>
-							</option>
-							<option>lib
-								<value>Voltage_Amplifier</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>state
-								<value>Af_loopgain:1_state_Interactive.19</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-						</tooloptions>
-						<prerunscript>0</prerunscript>
-						<origoptions>
-							<option>cell
-								<value>amp_input_stage_models</value>
-							</option>
-							<option>lib
-								<value>Voltage_Amplifier</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>state
-								<value>loopgain:1_state</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-						</origoptions>
-					</test>
-					<test enabled="1">loopgain
-						<tool>ADE</tool>
-						<tooloptions>
-							<option>cell
-								<value>amp_input_stage_models</value>
-							</option>
-							<option>lib
-								<value>Voltage_Amplifier</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>state
-								<value>loopgain_none_Interactive.19</value>
-							</option>
-						</tooloptions>
-						<origoptions>
-							<option>cell
-								<value>amp_input_stage_models</value>
-							</option>
-							<option>lib
-								<value>Voltage_Amplifier</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-						</origoptions>
-						<outputs>
-							<output>((VF("/VG-") - VF("/VG+")) * 0.004165)
-								<evalType>point</evalType>
-							</output>
-							<output>(((VF("/VG-") - VF("/VG+")) / 2) * 0.004165)
-								<evalType>point</evalType>
-							</output>
-							<output>(((VF("/VG-") - VF("/VG+")) / 2) * 0.0033588)
-								<evalType>point</evalType>
-							</output>
-							<output>nil
-								<evalType>point</evalType>
-							</output>
-							<output>(((VF("/VG-") - VF("/VG+")) / 2) * 0.0025612)
-								<evalType>point</evalType>
-							</output>
-							<output>(((VF("/VG-") - VF("/VG+")) / 2) * 0.0035426)
-								<evalType>point</evalType>
-							</output>
-						</outputs>
-					</test>
-				</tests>
-				<vars>
-					<var>cdb1
-						<value>210.65f</value>
-						<dependentTests>
-							<dependentTest enabled="1">loopgain</dependentTest>
-							<dependentTest enabled="1">Af</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cdb2
-						<value>321.14f</value>
-						<dependentTests>
-							<dependentTest enabled="1">loopgain</dependentTest>
-							<dependentTest enabled="1">Af</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cds1
-						<value>14.95f</value>
-						<dependentTests>
-							<dependentTest enabled="1">loopgain</dependentTest>
-							<dependentTest enabled="1">Af</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cds2
-						<value>0.67f</value>
-						<dependentTests>
-							<dependentTest enabled="1">loopgain</dependentTest>
-							<dependentTest enabled="1">Af</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cgb1
-						<value>156.76f</value>
-						<dependentTests>
-							<dependentTest enabled="1">loopgain</dependentTest>
-							<dependentTest enabled="1">Af</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cgb2
-						<value>100.04f</value>
-						<dependentTests>
-							<dependentTest enabled="1">loopgain</dependentTest>
-							<dependentTest enabled="1">Af</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cgd1
-						<value>82.50f</value>
-						<dependentTests>
-							<dependentTest enabled="1">loopgain</dependentTest>
-							<dependentTest enabled="1">Af</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cgd2
-						<value>128.05f</value>
-						<dependentTests>
-							<dependentTest enabled="1">loopgain</dependentTest>
-							<dependentTest enabled="1">Af</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cgs1
-						<value>108.33f</value>
-						<dependentTests>
-							<dependentTest enabled="1">loopgain</dependentTest>
-							<dependentTest enabled="1">Af</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cgs2
-						<value>520.7f</value>
-						<dependentTests>
-							<dependentTest enabled="1">loopgain</dependentTest>
-							<dependentTest enabled="1">Af</dependentTest>
-						</dependentTests>
-					</var>
-					<var enabled="0">gm1
-						<value>4.1646</value>
-						<dependentTests>
-							<dependentTest enabled="1">loopgain</dependentTest>
-							<dependentTest enabled="1">Af</dependentTest>
-						</dependentTests>
-					</var>
-					<var>gm2
-						<value>13.4775m</value>
-						<dependentTests>
-							<dependentTest enabled="1">loopgain</dependentTest>
-							<dependentTest enabled="1">Af</dependentTest>
-						</dependentTests>
-					</var>
-					<var>IT
-						<value>1</value>
-						<dependentTests>
-							<dependentTest enabled="1">loopgain</dependentTest>
-							<dependentTest enabled="1">Af</dependentTest>
-						</dependentTests>
-					</var>
-					<var>rds1
-						<value>15750.09</value>
-						<dependentTests>
-							<dependentTest enabled="1">loopgain</dependentTest>
-							<dependentTest enabled="0">Af</dependentTest>
-						</dependentTests>
-					</var>
-					<var>rds2
-						<value>2474.31</value>
-						<dependentTests>
-							<dependentTest enabled="1">loopgain</dependentTest>
-							<dependentTest enabled="0">Af</dependentTest>
-						</dependentTests>
-					</var>
-					<var>VS
-						<value>0</value>
-						<dependentTests>
-							<dependentTest enabled="1">loopgain</dependentTest>
-							<dependentTest enabled="0">Af</dependentTest>
-						</dependentTests>
-					</var>
-					<var>gmn
-						<value>4.165m</value>
-						<dependentTests>
-							<dependentTest enabled="1">loopgain</dependentTest>
-							<dependentTest enabled="1">Af</dependentTest>
-						</dependentTests>
-					</var>
-					<var>gmp
-						<value>13.48m</value>
-						<dependentTests>
-							<dependentTest enabled="1">loopgain</dependentTest>
-							<dependentTest enabled="1">Af</dependentTest>
-						</dependentTests>
-					</var>
-				</vars>
-				<overwritehistoryname>Interactive.0</overwritehistoryname>
-				<plottingoptions>
-					<plottingoption>plottingmode
-						<value>Replace</value>
-					</plottingoption>
-					<plottingoption>plottype
-						<value>None</value>
-					</plottingoption>
-					<plottingoption>usewaveformtemplate
-						<value>no</value>
-					</plottingoption>
-					<plottingoption>useMaestroPlottingTemplate
-						<value>yes</value>
-					</plottingoption>
-					<plottingoption>waveformtemplate
-						<value></value>
-					</plottingoption>
-					<plottingoption>allplottingtemplates
-						<value></value>
-					</plottingoption>
-					<plottingoption>defaultplottingtemplate
-						<value></value>
-					</plottingoption>
-					<plottingoption>distributedplot_enabled
-						<value>no</value>
-					</plottingoption>
-				</plottingoptions>
-				<allvarsdisabled>1</allvarsdisabled>
-				<disabledtests>
-					<test>loopgain</test>
-				</disabledtests>
-				<sortVariableValues>0</sortVariableValues>
-			</checkpoint>
-			<timestamp>Dec 4 14:55:06 2026</timestamp>
-			<uuid>{fe212528-b6ba-4f5d-b0db-97fe75eae6af}</uuid>
-			<resultsname>/home/bmorth/Desktop/IL2242-project-ex2/Voltage_Amplifier/amp_input_stage_models/adexl/results/data/Interactive.19.rdb</resultsname>
-			<simresults>$AXL_SETUPDB_DIR/results/data/Interactive.19.rdb</simresults>
-			<rawdatadelstrategy>SaveAll
-				<simdatasavemode>All</simdatasavemode>
-			</rawdatadelstrategy>
-			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
-			<netlistdelstrategy>SaveAll</netlistdelstrategy>
-			<uselocalpsfdir>false</uselocalpsfdir>
-			<localpsfdir>/tmp/il2242ht26_bmorth_bmorth_145506260</localpsfdir>
-			<psfdir>/home/bmorth/Desktop/IL2242-project-ex2/Sim/Voltage_Amplifier/amp_input_stage_models/adexl/results/data/Interactive.19</psfdir>
-			<simdir>$AXL_PROJECT_DIR/Voltage_Amplifier/amp_input_stage_models/adexl/results/data/Interactive.19</simdir>
-			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
-			<runlog>/home/bmorth/Desktop/IL2242-project-ex2/Voltage_Amplifier/amp_input_stage_models/adexl/results/data/Interactive.19.log</runlog>
-			<runlogfile>$AXL_SETUPDB_DIR/results/data/Interactive.19.log</runlogfile>
-			<schematicpoint></schematicpoint>
-			<test>all</test>
-		</historyentry>
-		<historyentry assemblerOrExplorer="adexl" roOrView="view">Interactive.20
-			<checkpoint>
-				<corners>
-					<corner enabled="1">_default</corner>
-				</corners>
-				<extensions>
-					<extension>Parasitics
-						<callback>_parSetupDBExtensionCB</callback>
-						<iconvalue></iconvalue>
-						<icontype></icontype>
-					</extension>
-				</extensions>
-				<currentmode>Single Run, Sweeps and Corners</currentmode>
-				<overwritehistory>0</overwritehistory>
-				<tests>
-					<test enabled="1">Af
-						<tool>ADE</tool>
-						<outputs></outputs>
-						<tooloptions>
-							<option>cell
-								<value>amp_input_stage_models</value>
-							</option>
-							<option>lib
-								<value>Voltage_Amplifier</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>state
-								<value>Af_loopgain:1_state_Interactive.20</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-						</tooloptions>
-						<prerunscript>0</prerunscript>
-						<origoptions>
-							<option>cell
-								<value>amp_input_stage_models</value>
-							</option>
-							<option>lib
-								<value>Voltage_Amplifier</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>state
-								<value>loopgain:1_state</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-						</origoptions>
-					</test>
-					<test enabled="1">loopgain
-						<tool>ADE</tool>
-						<tooloptions>
-							<option>cell
-								<value>amp_input_stage_models</value>
-							</option>
-							<option>lib
-								<value>Voltage_Amplifier</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>state
-								<value>loopgain_none_Interactive.20</value>
-							</option>
-						</tooloptions>
-						<origoptions>
-							<option>cell
-								<value>amp_input_stage_models</value>
-							</option>
-							<option>lib
-								<value>Voltage_Amplifier</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-						</origoptions>
-						<outputs>
-							<output>((VF("/VG-") - VF("/VG+")) * 0.004165)
-								<evalType>point</evalType>
-							</output>
-							<output>(((VF("/VG-") - VF("/VG+")) / 2) * 0.004165)
-								<evalType>point</evalType>
-							</output>
-							<output>(((VF("/VG-") - VF("/VG+")) / 2) * 0.0033588)
-								<evalType>point</evalType>
-							</output>
-							<output>nil
-								<evalType>point</evalType>
-							</output>
-							<output>(((VF("/VG-") - VF("/VG+")) / 2) * 0.0025612)
-								<evalType>point</evalType>
-							</output>
-							<output>(((VF("/VG-") - VF("/VG+")) / 2) * 0.0035426)
-								<evalType>point</evalType>
-							</output>
-						</outputs>
-					</test>
-				</tests>
-				<vars>
-					<var>cdb1
-						<value>210.65f</value>
-						<dependentTests>
-							<dependentTest enabled="1">loopgain</dependentTest>
-							<dependentTest enabled="1">Af</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cdb2
-						<value>321.14f</value>
-						<dependentTests>
-							<dependentTest enabled="1">loopgain</dependentTest>
-							<dependentTest enabled="1">Af</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cds1
-						<value>14.95f</value>
-						<dependentTests>
-							<dependentTest enabled="1">loopgain</dependentTest>
-							<dependentTest enabled="1">Af</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cds2
-						<value>0.67f</value>
-						<dependentTests>
-							<dependentTest enabled="1">loopgain</dependentTest>
-							<dependentTest enabled="1">Af</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cgb1
-						<value>156.76f</value>
-						<dependentTests>
-							<dependentTest enabled="1">loopgain</dependentTest>
-							<dependentTest enabled="1">Af</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cgb2
-						<value>100.04f</value>
-						<dependentTests>
-							<dependentTest enabled="1">loopgain</dependentTest>
-							<dependentTest enabled="1">Af</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cgd1
-						<value>82.50f</value>
-						<dependentTests>
-							<dependentTest enabled="1">loopgain</dependentTest>
-							<dependentTest enabled="1">Af</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cgd2
-						<value>128.05f</value>
-						<dependentTests>
-							<dependentTest enabled="1">loopgain</dependentTest>
-							<dependentTest enabled="1">Af</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cgs1
-						<value>108.33f</value>
-						<dependentTests>
-							<dependentTest enabled="1">loopgain</dependentTest>
-							<dependentTest enabled="1">Af</dependentTest>
-						</dependentTests>
-					</var>
-					<var>cgs2
-						<value>520.7f</value>
-						<dependentTests>
-							<dependentTest enabled="1">loopgain</dependentTest>
-							<dependentTest enabled="1">Af</dependentTest>
-						</dependentTests>
-					</var>
-					<var enabled="0">gm1
-						<value>4.1646</value>
-						<dependentTests>
-							<dependentTest enabled="1">loopgain</dependentTest>
-							<dependentTest enabled="1">Af</dependentTest>
-						</dependentTests>
-					</var>
-					<var>gm2
-						<value>13.4775m</value>
-						<dependentTests>
-							<dependentTest enabled="1">loopgain</dependentTest>
-							<dependentTest enabled="1">Af</dependentTest>
-						</dependentTests>
-					</var>
-					<var>IT
-						<value>1</value>
-						<dependentTests>
-							<dependentTest enabled="1">loopgain</dependentTest>
-							<dependentTest enabled="1">Af</dependentTest>
-						</dependentTests>
-					</var>
-					<var>rds1
-						<value>15750.09</value>
-						<dependentTests>
-							<dependentTest enabled="1">loopgain</dependentTest>
-							<dependentTest enabled="0">Af</dependentTest>
-						</dependentTests>
-					</var>
-					<var>rds2
-						<value>2474.31</value>
-						<dependentTests>
-							<dependentTest enabled="1">loopgain</dependentTest>
-							<dependentTest enabled="0">Af</dependentTest>
-						</dependentTests>
-					</var>
-					<var>VS
-						<value>0</value>
-						<dependentTests>
-							<dependentTest enabled="1">loopgain</dependentTest>
-							<dependentTest enabled="0">Af</dependentTest>
-						</dependentTests>
-					</var>
-					<var>gmn
-						<value>4.165m</value>
-						<dependentTests>
-							<dependentTest enabled="1">loopgain</dependentTest>
-							<dependentTest enabled="1">Af</dependentTest>
-						</dependentTests>
-					</var>
-					<var>gmp
-						<value>13.48m</value>
-						<dependentTests>
-							<dependentTest enabled="1">loopgain</dependentTest>
-							<dependentTest enabled="1">Af</dependentTest>
-						</dependentTests>
-					</var>
-				</vars>
-				<overwritehistoryname>Interactive.0</overwritehistoryname>
-				<plottingoptions>
-					<plottingoption>plottingmode
-						<value>Replace</value>
-					</plottingoption>
-					<plottingoption>plottype
-						<value>None</value>
-					</plottingoption>
-					<plottingoption>usewaveformtemplate
-						<value>no</value>
-					</plottingoption>
-					<plottingoption>useMaestroPlottingTemplate
-						<value>yes</value>
-					</plottingoption>
-					<plottingoption>waveformtemplate
-						<value></value>
-					</plottingoption>
-					<plottingoption>allplottingtemplates
-						<value></value>
-					</plottingoption>
-					<plottingoption>defaultplottingtemplate
-						<value></value>
-					</plottingoption>
-					<plottingoption>distributedplot_enabled
-						<value>no</value>
-					</plottingoption>
-				</plottingoptions>
-				<allvarsdisabled>1</allvarsdisabled>
-				<disabledtests>
-					<test>loopgain</test>
-				</disabledtests>
-				<sortVariableValues>0</sortVariableValues>
-			</checkpoint>
-			<timestamp>Dec 4 14:56:52 2026</timestamp>
-			<uuid>{eeff276a-da8b-4483-8324-5d4ecef516c8}</uuid>
-			<resultsname>/home/bmorth/Desktop/IL2242-project-ex2/Voltage_Amplifier/amp_input_stage_models/adexl/results/data/Interactive.20.rdb</resultsname>
-			<simresults>$AXL_SETUPDB_DIR/results/data/Interactive.20.rdb</simresults>
-			<rawdatadelstrategy>SaveAll
-				<simdatasavemode>All</simdatasavemode>
-			</rawdatadelstrategy>
-			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
-			<netlistdelstrategy>SaveAll</netlistdelstrategy>
-			<uselocalpsfdir>false</uselocalpsfdir>
-			<localpsfdir>/tmp/il2242ht26_bmorth_bmorth_145653057</localpsfdir>
-			<psfdir>/home/bmorth/Desktop/IL2242-project-ex2/Sim/Voltage_Amplifier/amp_input_stage_models/adexl/results/data/Interactive.20</psfdir>
-			<simdir>$AXL_PROJECT_DIR/Voltage_Amplifier/amp_input_stage_models/adexl/results/data/Interactive.20</simdir>
-			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
-			<runlog>/home/bmorth/Desktop/IL2242-project-ex2/Voltage_Amplifier/amp_input_stage_models/adexl/results/data/Interactive.20.log</runlog>
-			<runlogfile>$AXL_SETUPDB_DIR/results/data/Interactive.20.log</runlogfile>
-			<schematicpoint></schematicpoint>
-			<test>all</test>
-		</historyentry>
 		<historyentry assemblerOrExplorer="adexl" roOrView="view">Interactive.21
 			<checkpoint>
 				<corners>
@@ -3966,6 +2485,2152 @@
 			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
 			<runlog>/home/bmorth/Desktop/IL2242-project-ex2/Voltage_Amplifier/amp_input_stage_models/adexl/results/data/Interactive.25.log</runlog>
 			<runlogfile>$AXL_SETUPDB_DIR/results/data/Interactive.25.log</runlogfile>
+			<schematicpoint></schematicpoint>
+			<test>all</test>
+		</historyentry>
+		<historyentry assemblerOrExplorer="adexl" roOrView="view">Interactive.26
+			<checkpoint>
+				<corners>
+					<corner enabled="1">_default</corner>
+				</corners>
+				<extensions>
+					<extension>Parasitics
+						<callback>_parSetupDBExtensionCB</callback>
+						<iconvalue></iconvalue>
+						<icontype></icontype>
+					</extension>
+				</extensions>
+				<currentmode>Single Run, Sweeps and Corners</currentmode>
+				<overwritehistory>0</overwritehistory>
+				<tests>
+					<test enabled="1">Af
+						<tool>ADE</tool>
+						<outputs></outputs>
+						<tooloptions>
+							<option>cell
+								<value>amp_input_stage_models</value>
+							</option>
+							<option>lib
+								<value>Voltage_Amplifier</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>Af_loopgain:1_state_Interactive.26</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</tooloptions>
+						<prerunscript>0</prerunscript>
+						<origoptions>
+							<option>cell
+								<value>amp_input_stage_models</value>
+							</option>
+							<option>lib
+								<value>Voltage_Amplifier</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>loopgain:1_state</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+					</test>
+					<test enabled="1">AsymptoticGain
+						<tool>ADE</tool>
+						<outputs></outputs>
+						<tooloptions>
+							<option>cell
+								<value>amp_input_stage_models</value>
+							</option>
+							<option>lib
+								<value>Voltage_Amplifier</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>AsymptoticGain_Af:1_state_Interactive.26</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</tooloptions>
+						<prerunscript>0</prerunscript>
+						<origoptions>
+							<option>cell
+								<value>amp_input_stage_models</value>
+							</option>
+							<option>lib
+								<value>Voltage_Amplifier</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>Af:1_state</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+					</test>
+					<test enabled="1">LoopGain
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>amp_input_stage_models</value>
+							</option>
+							<option>lib
+								<value>Voltage_Amplifier</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>state
+								<value>LoopGain_none_Interactive.26</value>
+							</option>
+						</tooloptions>
+						<origoptions>
+							<option>cell
+								<value>amp_input_stage_models</value>
+							</option>
+							<option>lib
+								<value>Voltage_Amplifier</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+						<outputs>
+							<output>((VF("/VG-") - VF("/VG+")) * 0.004165)
+								<evalType>point</evalType>
+							</output>
+							<output>(((VF("/VG-") - VF("/VG+")) / 2) * 0.004165)
+								<evalType>point</evalType>
+							</output>
+							<output>(((VF("/VG-") - VF("/VG+")) / 2) * 0.0033588)
+								<evalType>point</evalType>
+							</output>
+							<output>nil
+								<evalType>point</evalType>
+							</output>
+							<output>(((VF("/VG-") - VF("/VG+")) / 2) * 0.0025612)
+								<evalType>point</evalType>
+							</output>
+							<output>AB
+								<evalType>point</evalType>
+							</output>
+							<output>Phase_AB
+								<evalType>point</evalType>
+							</output>
+						</outputs>
+					</test>
+					<test enabled="1">RootLocus
+						<tool>ADE</tool>
+						<outputs></outputs>
+						<tooloptions>
+							<option>cell
+								<value>amp_input_stage_models</value>
+							</option>
+							<option>lib
+								<value>Voltage_Amplifier</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>RootLocus_Af:1_state_Interactive.26</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</tooloptions>
+						<prerunscript>0</prerunscript>
+						<origoptions>
+							<option>cell
+								<value>amp_input_stage_models</value>
+							</option>
+							<option>lib
+								<value>Voltage_Amplifier</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>Af:1_state</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+					</test>
+				</tests>
+				<vars>
+					<var>cdb1
+						<value>210.65f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Af</dependentTest>
+							<dependentTest enabled="1">AsymptoticGain</dependentTest>
+							<dependentTest enabled="1">RootLocus</dependentTest>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cdb2
+						<value>321.14f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Af</dependentTest>
+							<dependentTest enabled="1">AsymptoticGain</dependentTest>
+							<dependentTest enabled="1">RootLocus</dependentTest>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cds1
+						<value>14.95f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Af</dependentTest>
+							<dependentTest enabled="1">AsymptoticGain</dependentTest>
+							<dependentTest enabled="1">RootLocus</dependentTest>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cds2
+						<value>0.67f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Af</dependentTest>
+							<dependentTest enabled="1">AsymptoticGain</dependentTest>
+							<dependentTest enabled="1">RootLocus</dependentTest>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cgb1
+						<value>156.76f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Af</dependentTest>
+							<dependentTest enabled="1">AsymptoticGain</dependentTest>
+							<dependentTest enabled="1">RootLocus</dependentTest>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cgb2
+						<value>100.04f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Af</dependentTest>
+							<dependentTest enabled="1">AsymptoticGain</dependentTest>
+							<dependentTest enabled="1">RootLocus</dependentTest>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cgd1
+						<value>82.50f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Af</dependentTest>
+							<dependentTest enabled="1">AsymptoticGain</dependentTest>
+							<dependentTest enabled="1">RootLocus</dependentTest>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cgd2
+						<value>128.05f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Af</dependentTest>
+							<dependentTest enabled="1">AsymptoticGain</dependentTest>
+							<dependentTest enabled="1">RootLocus</dependentTest>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cgs1
+						<value>108.33f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Af</dependentTest>
+							<dependentTest enabled="1">AsymptoticGain</dependentTest>
+							<dependentTest enabled="1">RootLocus</dependentTest>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cgs2
+						<value>520.7f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Af</dependentTest>
+							<dependentTest enabled="1">AsymptoticGain</dependentTest>
+							<dependentTest enabled="1">RootLocus</dependentTest>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">gm1
+						<value>4.1646</value>
+						<dependentTests>
+							<dependentTest enabled="1">Af</dependentTest>
+							<dependentTest enabled="1">AsymptoticGain</dependentTest>
+							<dependentTest enabled="1">RootLocus</dependentTest>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+						</dependentTests>
+					</var>
+					<var>gm2
+						<value>13.4775m</value>
+						<dependentTests>
+							<dependentTest enabled="1">Af</dependentTest>
+							<dependentTest enabled="1">AsymptoticGain</dependentTest>
+							<dependentTest enabled="1">RootLocus</dependentTest>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+						</dependentTests>
+					</var>
+					<var>IT
+						<value>1</value>
+						<dependentTests>
+							<dependentTest enabled="1">Af</dependentTest>
+							<dependentTest enabled="1">AsymptoticGain</dependentTest>
+							<dependentTest enabled="1">RootLocus</dependentTest>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+						</dependentTests>
+					</var>
+					<var>rds1
+						<value>15750.09</value>
+						<dependentTests>
+							<dependentTest enabled="0">Af</dependentTest>
+							<dependentTest enabled="0">AsymptoticGain</dependentTest>
+							<dependentTest enabled="0">RootLocus</dependentTest>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+						</dependentTests>
+					</var>
+					<var>rds2
+						<value>2474.31</value>
+						<dependentTests>
+							<dependentTest enabled="0">Af</dependentTest>
+							<dependentTest enabled="0">AsymptoticGain</dependentTest>
+							<dependentTest enabled="0">RootLocus</dependentTest>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+						</dependentTests>
+					</var>
+					<var>VS
+						<value>0</value>
+						<dependentTests>
+							<dependentTest enabled="0">Af</dependentTest>
+							<dependentTest enabled="0">AsymptoticGain</dependentTest>
+							<dependentTest enabled="0">RootLocus</dependentTest>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+						</dependentTests>
+					</var>
+					<var>gmn
+						<value>4.165m</value>
+						<dependentTests>
+							<dependentTest enabled="1">Af</dependentTest>
+							<dependentTest enabled="1">AsymptoticGain</dependentTest>
+							<dependentTest enabled="1">RootLocus</dependentTest>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+						</dependentTests>
+					</var>
+					<var>gmp
+						<value>13.48m</value>
+						<dependentTests>
+							<dependentTest enabled="1">Af</dependentTest>
+							<dependentTest enabled="1">AsymptoticGain</dependentTest>
+							<dependentTest enabled="1">RootLocus</dependentTest>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+						</dependentTests>
+					</var>
+				</vars>
+				<overwritehistoryname>Interactive.0</overwritehistoryname>
+				<plottingoptions>
+					<plottingoption>plottingmode
+						<value>Replace</value>
+					</plottingoption>
+					<plottingoption>plottype
+						<value>None</value>
+					</plottingoption>
+					<plottingoption>usewaveformtemplate
+						<value>no</value>
+					</plottingoption>
+					<plottingoption>useMaestroPlottingTemplate
+						<value>yes</value>
+					</plottingoption>
+					<plottingoption>waveformtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>allplottingtemplates
+						<value></value>
+					</plottingoption>
+					<plottingoption>defaultplottingtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>distributedplot_enabled
+						<value>no</value>
+					</plottingoption>
+				</plottingoptions>
+				<allvarsdisabled>1</allvarsdisabled>
+				<disabledtests>
+					<test>loopgain</test>
+					<test>RootLocus</test>
+				</disabledtests>
+				<sortVariableValues>0</sortVariableValues>
+			</checkpoint>
+			<timestamp>Dec 9 13:20:21 2026</timestamp>
+			<uuid>{e618c08d-9c6d-4265-9560-3f912ead9366}</uuid>
+			<resultsname>/home/bmorth/Desktop/IL2242-project-ex2/Voltage_Amplifier/amp_input_stage_models/adexl/results/data/Interactive.26.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/data/Interactive.26.rdb</simresults>
+			<rawdatadelstrategy>SaveAll
+				<simdatasavemode>All</simdatasavemode>
+			</rawdatadelstrategy>
+			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
+			<netlistdelstrategy>SaveAll</netlistdelstrategy>
+			<uselocalpsfdir>false</uselocalpsfdir>
+			<localpsfdir>/tmp/il2242ht26_bmorth_bmorth_132021920</localpsfdir>
+			<psfdir>/home/bmorth/Desktop/IL2242-project-ex2/Sim/Voltage_Amplifier/amp_input_stage_models/adexl/results/data/Interactive.26</psfdir>
+			<simdir>$AXL_PROJECT_DIR/Voltage_Amplifier/amp_input_stage_models/adexl/results/data/Interactive.26</simdir>
+			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
+			<runlog>/home/bmorth/Desktop/IL2242-project-ex2/Voltage_Amplifier/amp_input_stage_models/adexl/results/data/Interactive.26.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/data/Interactive.26.log</runlogfile>
+			<schematicpoint></schematicpoint>
+			<test>all</test>
+		</historyentry>
+		<historyentry assemblerOrExplorer="adexl" roOrView="view">Interactive.27
+			<checkpoint>
+				<corners>
+					<corner enabled="1">_default</corner>
+				</corners>
+				<extensions>
+					<extension>Parasitics
+						<callback>_parSetupDBExtensionCB</callback>
+						<iconvalue></iconvalue>
+						<icontype></icontype>
+					</extension>
+				</extensions>
+				<currentmode>Single Run, Sweeps and Corners</currentmode>
+				<overwritehistory>0</overwritehistory>
+				<tests>
+					<test enabled="1">Af
+						<tool>ADE</tool>
+						<outputs></outputs>
+						<tooloptions>
+							<option>cell
+								<value>amp_input_stage_models</value>
+							</option>
+							<option>lib
+								<value>Voltage_Amplifier</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>Af_loopgain:1_state_Interactive.27</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</tooloptions>
+						<prerunscript>0</prerunscript>
+						<origoptions>
+							<option>cell
+								<value>amp_input_stage_models</value>
+							</option>
+							<option>lib
+								<value>Voltage_Amplifier</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>loopgain:1_state</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+					</test>
+					<test enabled="1">AsymptoticGain
+						<tool>ADE</tool>
+						<outputs></outputs>
+						<tooloptions>
+							<option>cell
+								<value>amp_input_stage_models</value>
+							</option>
+							<option>lib
+								<value>Voltage_Amplifier</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>AsymptoticGain_Af:1_state_Interactive.27</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</tooloptions>
+						<prerunscript>0</prerunscript>
+						<origoptions>
+							<option>cell
+								<value>amp_input_stage_models</value>
+							</option>
+							<option>lib
+								<value>Voltage_Amplifier</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>Af:1_state</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+					</test>
+					<test enabled="1">LoopGain
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>amp_input_stage_models</value>
+							</option>
+							<option>lib
+								<value>Voltage_Amplifier</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>state
+								<value>LoopGain_none_Interactive.27</value>
+							</option>
+						</tooloptions>
+						<origoptions>
+							<option>cell
+								<value>amp_input_stage_models</value>
+							</option>
+							<option>lib
+								<value>Voltage_Amplifier</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+						<outputs>
+							<output>((VF("/VG-") - VF("/VG+")) * 0.004165)
+								<evalType>point</evalType>
+							</output>
+							<output>(((VF("/VG-") - VF("/VG+")) / 2) * 0.004165)
+								<evalType>point</evalType>
+							</output>
+							<output>(((VF("/VG-") - VF("/VG+")) / 2) * 0.0033588)
+								<evalType>point</evalType>
+							</output>
+							<output>nil
+								<evalType>point</evalType>
+							</output>
+							<output>(((VF("/VG-") - VF("/VG+")) / 2) * 0.0025612)
+								<evalType>point</evalType>
+							</output>
+							<output>AB
+								<evalType>point</evalType>
+							</output>
+							<output>Phase_AB
+								<evalType>point</evalType>
+							</output>
+						</outputs>
+					</test>
+					<test enabled="1">RootLocus
+						<tool>ADE</tool>
+						<outputs></outputs>
+						<tooloptions>
+							<option>cell
+								<value>amp_input_stage_models</value>
+							</option>
+							<option>lib
+								<value>Voltage_Amplifier</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>RootLocus_Af:1_state_Interactive.27</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</tooloptions>
+						<prerunscript>0</prerunscript>
+						<origoptions>
+							<option>cell
+								<value>amp_input_stage_models</value>
+							</option>
+							<option>lib
+								<value>Voltage_Amplifier</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>Af:1_state</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+					</test>
+				</tests>
+				<vars>
+					<var>cdb1
+						<value>313.02f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Af</dependentTest>
+							<dependentTest enabled="1">AsymptoticGain</dependentTest>
+							<dependentTest enabled="1">RootLocus</dependentTest>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cdb2
+						<value>148.86f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Af</dependentTest>
+							<dependentTest enabled="1">AsymptoticGain</dependentTest>
+							<dependentTest enabled="1">RootLocus</dependentTest>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cds1
+						<value>405.43f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Af</dependentTest>
+							<dependentTest enabled="1">AsymptoticGain</dependentTest>
+							<dependentTest enabled="1">RootLocus</dependentTest>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cds2
+						<value>0.46f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Af</dependentTest>
+							<dependentTest enabled="1">AsymptoticGain</dependentTest>
+							<dependentTest enabled="1">RootLocus</dependentTest>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cgb1
+						<value>127.86f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Af</dependentTest>
+							<dependentTest enabled="1">AsymptoticGain</dependentTest>
+							<dependentTest enabled="1">RootLocus</dependentTest>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cgb2
+						<value>63.76f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Af</dependentTest>
+							<dependentTest enabled="1">AsymptoticGain</dependentTest>
+							<dependentTest enabled="1">RootLocus</dependentTest>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cgd1
+						<value>82.67f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Af</dependentTest>
+							<dependentTest enabled="1">AsymptoticGain</dependentTest>
+							<dependentTest enabled="1">RootLocus</dependentTest>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cgd2
+						<value>64.09f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Af</dependentTest>
+							<dependentTest enabled="1">AsymptoticGain</dependentTest>
+							<dependentTest enabled="1">RootLocus</dependentTest>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cgs1
+						<value>894.53f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Af</dependentTest>
+							<dependentTest enabled="1">AsymptoticGain</dependentTest>
+							<dependentTest enabled="1">RootLocus</dependentTest>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cgs2
+						<value>573.80f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Af</dependentTest>
+							<dependentTest enabled="1">AsymptoticGain</dependentTest>
+							<dependentTest enabled="1">RootLocus</dependentTest>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="1">gm1
+						<value>21.9438m</value>
+						<dependentTests>
+							<dependentTest enabled="1">Af</dependentTest>
+							<dependentTest enabled="1">AsymptoticGain</dependentTest>
+							<dependentTest enabled="1">RootLocus</dependentTest>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+						</dependentTests>
+					</var>
+					<var>gm2
+						<value>7.1947m</value>
+						<dependentTests>
+							<dependentTest enabled="1">Af</dependentTest>
+							<dependentTest enabled="1">AsymptoticGain</dependentTest>
+							<dependentTest enabled="1">RootLocus</dependentTest>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">IT
+						<value>1</value>
+						<dependentTests>
+							<dependentTest enabled="1">Af</dependentTest>
+							<dependentTest enabled="1">AsymptoticGain</dependentTest>
+							<dependentTest enabled="1">RootLocus</dependentTest>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+						</dependentTests>
+					</var>
+					<var>rds1
+						<value>25345.28</value>
+						<dependentTests>
+							<dependentTest enabled="0">Af</dependentTest>
+							<dependentTest enabled="0">AsymptoticGain</dependentTest>
+							<dependentTest enabled="0">RootLocus</dependentTest>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+						</dependentTests>
+					</var>
+					<var>rds2
+						<value>10600.63</value>
+						<dependentTests>
+							<dependentTest enabled="0">Af</dependentTest>
+							<dependentTest enabled="0">AsymptoticGain</dependentTest>
+							<dependentTest enabled="0">RootLocus</dependentTest>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">VS
+						<value>0</value>
+						<dependentTests>
+							<dependentTest enabled="0">Af</dependentTest>
+							<dependentTest enabled="0">AsymptoticGain</dependentTest>
+							<dependentTest enabled="0">RootLocus</dependentTest>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+						</dependentTests>
+					</var>
+					<var>gmn
+						<value>4.165m</value>
+						<dependentTests>
+							<dependentTest enabled="1">Af</dependentTest>
+							<dependentTest enabled="1">AsymptoticGain</dependentTest>
+							<dependentTest enabled="1">RootLocus</dependentTest>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+						</dependentTests>
+					</var>
+					<var>gmp
+						<value>13.48m</value>
+						<dependentTests>
+							<dependentTest enabled="1">Af</dependentTest>
+							<dependentTest enabled="1">AsymptoticGain</dependentTest>
+							<dependentTest enabled="1">RootLocus</dependentTest>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+						</dependentTests>
+					</var>
+				</vars>
+				<overwritehistoryname>Interactive.0</overwritehistoryname>
+				<plottingoptions>
+					<plottingoption>plottingmode
+						<value>Replace</value>
+					</plottingoption>
+					<plottingoption>plottype
+						<value>None</value>
+					</plottingoption>
+					<plottingoption>usewaveformtemplate
+						<value>no</value>
+					</plottingoption>
+					<plottingoption>useMaestroPlottingTemplate
+						<value>yes</value>
+					</plottingoption>
+					<plottingoption>waveformtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>allplottingtemplates
+						<value></value>
+					</plottingoption>
+					<plottingoption>defaultplottingtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>distributedplot_enabled
+						<value>no</value>
+					</plottingoption>
+				</plottingoptions>
+				<allvarsdisabled>0</allvarsdisabled>
+				<disabledtests>
+					<test>loopgain</test>
+					<test>RootLocus</test>
+				</disabledtests>
+				<sortVariableValues>0</sortVariableValues>
+			</checkpoint>
+			<timestamp>Dec 9 13:34:10 2026</timestamp>
+			<uuid>{32f6f123-8f2a-45a6-b6ae-235cafb4e7f7}</uuid>
+			<resultsname>/home/bmorth/Desktop/IL2242-project-ex2/Voltage_Amplifier/amp_input_stage_models/adexl/results/data/Interactive.27.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/data/Interactive.27.rdb</simresults>
+			<rawdatadelstrategy>SaveAll
+				<simdatasavemode>All</simdatasavemode>
+			</rawdatadelstrategy>
+			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
+			<netlistdelstrategy>SaveAll</netlistdelstrategy>
+			<uselocalpsfdir>false</uselocalpsfdir>
+			<localpsfdir>/tmp/il2242ht26_bmorth_bmorth_133410999</localpsfdir>
+			<psfdir>/home/bmorth/Desktop/IL2242-project-ex2/Sim/Voltage_Amplifier/amp_input_stage_models/adexl/results/data/Interactive.27</psfdir>
+			<simdir>$AXL_PROJECT_DIR/Voltage_Amplifier/amp_input_stage_models/adexl/results/data/Interactive.27</simdir>
+			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
+			<runlog>/home/bmorth/Desktop/IL2242-project-ex2/Voltage_Amplifier/amp_input_stage_models/adexl/results/data/Interactive.27.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/data/Interactive.27.log</runlogfile>
+			<schematicpoint></schematicpoint>
+			<test>all</test>
+		</historyentry>
+		<historyentry assemblerOrExplorer="adexl" roOrView="view">Interactive.28
+			<checkpoint>
+				<corners>
+					<corner enabled="1">_default</corner>
+				</corners>
+				<extensions>
+					<extension>Parasitics
+						<callback>_parSetupDBExtensionCB</callback>
+						<iconvalue></iconvalue>
+						<icontype></icontype>
+					</extension>
+				</extensions>
+				<currentmode>Single Run, Sweeps and Corners</currentmode>
+				<overwritehistory>0</overwritehistory>
+				<tests>
+					<test enabled="1">Af
+						<tool>ADE</tool>
+						<outputs></outputs>
+						<tooloptions>
+							<option>cell
+								<value>amp_input_stage_models</value>
+							</option>
+							<option>lib
+								<value>Voltage_Amplifier</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>Af_loopgain:1_state_Interactive.28</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</tooloptions>
+						<prerunscript>0</prerunscript>
+						<origoptions>
+							<option>cell
+								<value>amp_input_stage_models</value>
+							</option>
+							<option>lib
+								<value>Voltage_Amplifier</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>loopgain:1_state</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+					</test>
+					<test enabled="1">AsymptoticGain
+						<tool>ADE</tool>
+						<outputs></outputs>
+						<tooloptions>
+							<option>cell
+								<value>amp_input_stage_models</value>
+							</option>
+							<option>lib
+								<value>Voltage_Amplifier</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>AsymptoticGain_Af:1_state_Interactive.28</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</tooloptions>
+						<prerunscript>0</prerunscript>
+						<origoptions>
+							<option>cell
+								<value>amp_input_stage_models</value>
+							</option>
+							<option>lib
+								<value>Voltage_Amplifier</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>Af:1_state</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+					</test>
+					<test enabled="1">LoopGain
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>amp_input_stage_models</value>
+							</option>
+							<option>lib
+								<value>Voltage_Amplifier</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>state
+								<value>LoopGain_none_Interactive.28</value>
+							</option>
+						</tooloptions>
+						<origoptions>
+							<option>cell
+								<value>amp_input_stage_models</value>
+							</option>
+							<option>lib
+								<value>Voltage_Amplifier</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+						<outputs>
+							<output>((VF("/VG-") - VF("/VG+")) * 0.004165)
+								<evalType>point</evalType>
+							</output>
+							<output>(((VF("/VG-") - VF("/VG+")) / 2) * 0.004165)
+								<evalType>point</evalType>
+							</output>
+							<output>(((VF("/VG-") - VF("/VG+")) / 2) * 0.0033588)
+								<evalType>point</evalType>
+							</output>
+							<output>nil
+								<evalType>point</evalType>
+							</output>
+							<output>(((VF("/VG-") - VF("/VG+")) / 2) * 0.0025612)
+								<evalType>point</evalType>
+							</output>
+							<output>AB
+								<evalType>point</evalType>
+							</output>
+							<output>Phase_AB
+								<evalType>point</evalType>
+							</output>
+						</outputs>
+					</test>
+					<test enabled="1">RootLocus
+						<tool>ADE</tool>
+						<outputs></outputs>
+						<tooloptions>
+							<option>cell
+								<value>amp_input_stage_models</value>
+							</option>
+							<option>lib
+								<value>Voltage_Amplifier</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>RootLocus_Af:1_state_Interactive.28</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</tooloptions>
+						<prerunscript>0</prerunscript>
+						<origoptions>
+							<option>cell
+								<value>amp_input_stage_models</value>
+							</option>
+							<option>lib
+								<value>Voltage_Amplifier</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>Af:1_state</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+					</test>
+				</tests>
+				<vars>
+					<var>cdb1
+						<value>313.02f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Af</dependentTest>
+							<dependentTest enabled="1">AsymptoticGain</dependentTest>
+							<dependentTest enabled="1">RootLocus</dependentTest>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cdb2
+						<value>148.86f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Af</dependentTest>
+							<dependentTest enabled="1">AsymptoticGain</dependentTest>
+							<dependentTest enabled="1">RootLocus</dependentTest>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cds1
+						<value>405.43f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Af</dependentTest>
+							<dependentTest enabled="1">AsymptoticGain</dependentTest>
+							<dependentTest enabled="1">RootLocus</dependentTest>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cds2
+						<value>0.46f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Af</dependentTest>
+							<dependentTest enabled="1">AsymptoticGain</dependentTest>
+							<dependentTest enabled="1">RootLocus</dependentTest>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cgb1
+						<value>127.86f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Af</dependentTest>
+							<dependentTest enabled="1">AsymptoticGain</dependentTest>
+							<dependentTest enabled="1">RootLocus</dependentTest>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cgb2
+						<value>63.76f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Af</dependentTest>
+							<dependentTest enabled="1">AsymptoticGain</dependentTest>
+							<dependentTest enabled="1">RootLocus</dependentTest>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cgd1
+						<value>82.67f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Af</dependentTest>
+							<dependentTest enabled="1">AsymptoticGain</dependentTest>
+							<dependentTest enabled="1">RootLocus</dependentTest>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cgd2
+						<value>64.09f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Af</dependentTest>
+							<dependentTest enabled="1">AsymptoticGain</dependentTest>
+							<dependentTest enabled="1">RootLocus</dependentTest>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cgs1
+						<value>894.53f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Af</dependentTest>
+							<dependentTest enabled="1">AsymptoticGain</dependentTest>
+							<dependentTest enabled="1">RootLocus</dependentTest>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cgs2
+						<value>573.80f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Af</dependentTest>
+							<dependentTest enabled="1">AsymptoticGain</dependentTest>
+							<dependentTest enabled="1">RootLocus</dependentTest>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="1">gm1
+						<value>21.9438m</value>
+						<dependentTests>
+							<dependentTest enabled="1">Af</dependentTest>
+							<dependentTest enabled="1">AsymptoticGain</dependentTest>
+							<dependentTest enabled="1">RootLocus</dependentTest>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+						</dependentTests>
+					</var>
+					<var>gm2
+						<value>7.1947m</value>
+						<dependentTests>
+							<dependentTest enabled="1">Af</dependentTest>
+							<dependentTest enabled="1">AsymptoticGain</dependentTest>
+							<dependentTest enabled="1">RootLocus</dependentTest>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">IT
+						<value>1</value>
+						<dependentTests>
+							<dependentTest enabled="1">Af</dependentTest>
+							<dependentTest enabled="1">AsymptoticGain</dependentTest>
+							<dependentTest enabled="1">RootLocus</dependentTest>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+						</dependentTests>
+					</var>
+					<var>rds1
+						<value>25345.28</value>
+						<dependentTests>
+							<dependentTest enabled="0">Af</dependentTest>
+							<dependentTest enabled="0">AsymptoticGain</dependentTest>
+							<dependentTest enabled="0">RootLocus</dependentTest>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+						</dependentTests>
+					</var>
+					<var>rds2
+						<value>10600.63</value>
+						<dependentTests>
+							<dependentTest enabled="0">Af</dependentTest>
+							<dependentTest enabled="0">AsymptoticGain</dependentTest>
+							<dependentTest enabled="0">RootLocus</dependentTest>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">VS
+						<value>0</value>
+						<dependentTests>
+							<dependentTest enabled="0">Af</dependentTest>
+							<dependentTest enabled="0">AsymptoticGain</dependentTest>
+							<dependentTest enabled="0">RootLocus</dependentTest>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">gmn
+						<value>4.165m</value>
+						<dependentTests>
+							<dependentTest enabled="1">Af</dependentTest>
+							<dependentTest enabled="1">AsymptoticGain</dependentTest>
+							<dependentTest enabled="1">RootLocus</dependentTest>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">gmp
+						<value>13.48m</value>
+						<dependentTests>
+							<dependentTest enabled="1">Af</dependentTest>
+							<dependentTest enabled="1">AsymptoticGain</dependentTest>
+							<dependentTest enabled="1">RootLocus</dependentTest>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+						</dependentTests>
+					</var>
+				</vars>
+				<overwritehistoryname>Interactive.0</overwritehistoryname>
+				<plottingoptions>
+					<plottingoption>plottingmode
+						<value>Replace</value>
+					</plottingoption>
+					<plottingoption>plottype
+						<value>None</value>
+					</plottingoption>
+					<plottingoption>usewaveformtemplate
+						<value>no</value>
+					</plottingoption>
+					<plottingoption>useMaestroPlottingTemplate
+						<value>yes</value>
+					</plottingoption>
+					<plottingoption>waveformtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>allplottingtemplates
+						<value></value>
+					</plottingoption>
+					<plottingoption>defaultplottingtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>distributedplot_enabled
+						<value>no</value>
+					</plottingoption>
+				</plottingoptions>
+				<allvarsdisabled>0</allvarsdisabled>
+				<disabledtests>
+					<test>loopgain</test>
+					<test>RootLocus</test>
+					<test>AsymptoticGain</test>
+					<test>LoopGain</test>
+				</disabledtests>
+				<sortVariableValues>0</sortVariableValues>
+			</checkpoint>
+			<timestamp>Dec 9 13:38:50 2026</timestamp>
+			<uuid>{c7b93931-3aa9-49ff-b1c5-bf108a3cb3fe}</uuid>
+			<resultsname>/home/bmorth/Desktop/IL2242-project-ex2/Voltage_Amplifier/amp_input_stage_models/adexl/results/data/Interactive.28.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/data/Interactive.28.rdb</simresults>
+			<rawdatadelstrategy>SaveAll
+				<simdatasavemode>All</simdatasavemode>
+			</rawdatadelstrategy>
+			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
+			<netlistdelstrategy>SaveAll</netlistdelstrategy>
+			<uselocalpsfdir>false</uselocalpsfdir>
+			<localpsfdir>/tmp/il2242ht26_bmorth_bmorth_133850788</localpsfdir>
+			<psfdir>/home/bmorth/Desktop/IL2242-project-ex2/Sim/Voltage_Amplifier/amp_input_stage_models/adexl/results/data/Interactive.28</psfdir>
+			<simdir>$AXL_PROJECT_DIR/Voltage_Amplifier/amp_input_stage_models/adexl/results/data/Interactive.28</simdir>
+			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
+			<runlog>/home/bmorth/Desktop/IL2242-project-ex2/Voltage_Amplifier/amp_input_stage_models/adexl/results/data/Interactive.28.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/data/Interactive.28.log</runlogfile>
+			<schematicpoint></schematicpoint>
+			<test>all</test>
+		</historyentry>
+		<historyentry assemblerOrExplorer="adexl" roOrView="view">Interactive.29
+			<checkpoint>
+				<corners>
+					<corner enabled="1">_default</corner>
+				</corners>
+				<extensions>
+					<extension>Parasitics
+						<callback>_parSetupDBExtensionCB</callback>
+						<iconvalue></iconvalue>
+						<icontype></icontype>
+					</extension>
+				</extensions>
+				<currentmode>Single Run, Sweeps and Corners</currentmode>
+				<overwritehistory>0</overwritehistory>
+				<tests>
+					<test enabled="1">Af
+						<tool>ADE</tool>
+						<outputs></outputs>
+						<tooloptions>
+							<option>cell
+								<value>amp_input_stage_models</value>
+							</option>
+							<option>lib
+								<value>Voltage_Amplifier</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>Af_loopgain:1_state_Interactive.29</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</tooloptions>
+						<prerunscript>0</prerunscript>
+						<origoptions>
+							<option>cell
+								<value>amp_input_stage_models</value>
+							</option>
+							<option>lib
+								<value>Voltage_Amplifier</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>loopgain:1_state</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+					</test>
+					<test enabled="1">AsymptoticGain
+						<tool>ADE</tool>
+						<outputs></outputs>
+						<tooloptions>
+							<option>cell
+								<value>amp_input_stage_models</value>
+							</option>
+							<option>lib
+								<value>Voltage_Amplifier</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>AsymptoticGain_Af:1_state_Interactive.29</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</tooloptions>
+						<prerunscript>0</prerunscript>
+						<origoptions>
+							<option>cell
+								<value>amp_input_stage_models</value>
+							</option>
+							<option>lib
+								<value>Voltage_Amplifier</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>Af:1_state</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+					</test>
+					<test enabled="1">LoopGain
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>amp_input_stage_models</value>
+							</option>
+							<option>lib
+								<value>Voltage_Amplifier</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>state
+								<value>LoopGain_none_Interactive.29</value>
+							</option>
+						</tooloptions>
+						<origoptions>
+							<option>cell
+								<value>amp_input_stage_models</value>
+							</option>
+							<option>lib
+								<value>Voltage_Amplifier</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+						<outputs>
+							<output>((VF("/VG-") - VF("/VG+")) * 0.004165)
+								<evalType>point</evalType>
+							</output>
+							<output>(((VF("/VG-") - VF("/VG+")) / 2) * 0.004165)
+								<evalType>point</evalType>
+							</output>
+							<output>(((VF("/VG-") - VF("/VG+")) / 2) * 0.0033588)
+								<evalType>point</evalType>
+							</output>
+							<output>nil
+								<evalType>point</evalType>
+							</output>
+							<output>(((VF("/VG-") - VF("/VG+")) / 2) * 0.0025612)
+								<evalType>point</evalType>
+							</output>
+							<output>AB
+								<evalType>point</evalType>
+							</output>
+							<output>Phase_AB
+								<evalType>point</evalType>
+							</output>
+						</outputs>
+					</test>
+					<test enabled="1">RootLocus
+						<tool>ADE</tool>
+						<outputs></outputs>
+						<tooloptions>
+							<option>cell
+								<value>amp_input_stage_models</value>
+							</option>
+							<option>lib
+								<value>Voltage_Amplifier</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>RootLocus_Af:1_state_Interactive.29</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</tooloptions>
+						<prerunscript>0</prerunscript>
+						<origoptions>
+							<option>cell
+								<value>amp_input_stage_models</value>
+							</option>
+							<option>lib
+								<value>Voltage_Amplifier</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>Af:1_state</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+					</test>
+				</tests>
+				<vars>
+					<var>cdb1
+						<value>313.02f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Af</dependentTest>
+							<dependentTest enabled="1">AsymptoticGain</dependentTest>
+							<dependentTest enabled="1">RootLocus</dependentTest>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cdb2
+						<value>148.86f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Af</dependentTest>
+							<dependentTest enabled="1">AsymptoticGain</dependentTest>
+							<dependentTest enabled="1">RootLocus</dependentTest>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cds1
+						<value>405.43f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Af</dependentTest>
+							<dependentTest enabled="1">AsymptoticGain</dependentTest>
+							<dependentTest enabled="1">RootLocus</dependentTest>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cds2
+						<value>0.46f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Af</dependentTest>
+							<dependentTest enabled="1">AsymptoticGain</dependentTest>
+							<dependentTest enabled="1">RootLocus</dependentTest>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cgb1
+						<value>127.86f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Af</dependentTest>
+							<dependentTest enabled="1">AsymptoticGain</dependentTest>
+							<dependentTest enabled="1">RootLocus</dependentTest>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cgb2
+						<value>63.76f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Af</dependentTest>
+							<dependentTest enabled="1">AsymptoticGain</dependentTest>
+							<dependentTest enabled="1">RootLocus</dependentTest>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cgd1
+						<value>82.67f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Af</dependentTest>
+							<dependentTest enabled="1">AsymptoticGain</dependentTest>
+							<dependentTest enabled="1">RootLocus</dependentTest>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cgd2
+						<value>64.09f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Af</dependentTest>
+							<dependentTest enabled="1">AsymptoticGain</dependentTest>
+							<dependentTest enabled="1">RootLocus</dependentTest>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cgs1
+						<value>894.53f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Af</dependentTest>
+							<dependentTest enabled="1">AsymptoticGain</dependentTest>
+							<dependentTest enabled="1">RootLocus</dependentTest>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cgs2
+						<value>573.80f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Af</dependentTest>
+							<dependentTest enabled="1">AsymptoticGain</dependentTest>
+							<dependentTest enabled="1">RootLocus</dependentTest>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="1">gm1
+						<value>21.9438m</value>
+						<dependentTests>
+							<dependentTest enabled="1">Af</dependentTest>
+							<dependentTest enabled="1">AsymptoticGain</dependentTest>
+							<dependentTest enabled="1">RootLocus</dependentTest>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+						</dependentTests>
+					</var>
+					<var>gm2
+						<value>7.1947m</value>
+						<dependentTests>
+							<dependentTest enabled="1">Af</dependentTest>
+							<dependentTest enabled="1">AsymptoticGain</dependentTest>
+							<dependentTest enabled="1">RootLocus</dependentTest>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">IT
+						<value>1</value>
+						<dependentTests>
+							<dependentTest enabled="1">Af</dependentTest>
+							<dependentTest enabled="1">AsymptoticGain</dependentTest>
+							<dependentTest enabled="1">RootLocus</dependentTest>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+						</dependentTests>
+					</var>
+					<var>rds1
+						<value>25345.28</value>
+						<dependentTests>
+							<dependentTest enabled="1">Af</dependentTest>
+							<dependentTest enabled="0">AsymptoticGain</dependentTest>
+							<dependentTest enabled="0">RootLocus</dependentTest>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="1">rds2
+						<value>10600.63</value>
+						<dependentTests>
+							<dependentTest enabled="1">Af</dependentTest>
+							<dependentTest enabled="0">AsymptoticGain</dependentTest>
+							<dependentTest enabled="0">RootLocus</dependentTest>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">VS
+						<value>0</value>
+						<dependentTests>
+							<dependentTest enabled="0">Af</dependentTest>
+							<dependentTest enabled="0">AsymptoticGain</dependentTest>
+							<dependentTest enabled="0">RootLocus</dependentTest>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">gmn
+						<value>4.165m</value>
+						<dependentTests>
+							<dependentTest enabled="1">Af</dependentTest>
+							<dependentTest enabled="1">AsymptoticGain</dependentTest>
+							<dependentTest enabled="1">RootLocus</dependentTest>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">gmp
+						<value>13.48m</value>
+						<dependentTests>
+							<dependentTest enabled="1">Af</dependentTest>
+							<dependentTest enabled="1">AsymptoticGain</dependentTest>
+							<dependentTest enabled="1">RootLocus</dependentTest>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+						</dependentTests>
+					</var>
+				</vars>
+				<overwritehistoryname>Interactive.0</overwritehistoryname>
+				<plottingoptions>
+					<plottingoption>plottingmode
+						<value>Replace</value>
+					</plottingoption>
+					<plottingoption>plottype
+						<value>None</value>
+					</plottingoption>
+					<plottingoption>usewaveformtemplate
+						<value>no</value>
+					</plottingoption>
+					<plottingoption>useMaestroPlottingTemplate
+						<value>yes</value>
+					</plottingoption>
+					<plottingoption>waveformtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>allplottingtemplates
+						<value></value>
+					</plottingoption>
+					<plottingoption>defaultplottingtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>distributedplot_enabled
+						<value>no</value>
+					</plottingoption>
+				</plottingoptions>
+				<allvarsdisabled>0</allvarsdisabled>
+				<disabledtests>
+					<test>loopgain</test>
+					<test>RootLocus</test>
+					<test>AsymptoticGain</test>
+					<test>LoopGain</test>
+				</disabledtests>
+				<sortVariableValues>0</sortVariableValues>
+			</checkpoint>
+			<timestamp>Dec 9 13:42:59 2026</timestamp>
+			<uuid>{b27c2aa6-6502-47fb-93d9-df7449d4142c}</uuid>
+			<resultsname>/home/bmorth/Desktop/IL2242-project-ex2/Voltage_Amplifier/amp_input_stage_models/adexl/results/data/Interactive.29.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/data/Interactive.29.rdb</simresults>
+			<rawdatadelstrategy>SaveAll
+				<simdatasavemode>All</simdatasavemode>
+			</rawdatadelstrategy>
+			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
+			<netlistdelstrategy>SaveAll</netlistdelstrategy>
+			<uselocalpsfdir>false</uselocalpsfdir>
+			<localpsfdir>/tmp/il2242ht26_bmorth_bmorth_134259164</localpsfdir>
+			<psfdir>/home/bmorth/Desktop/IL2242-project-ex2/Sim/Voltage_Amplifier/amp_input_stage_models/adexl/results/data/Interactive.29</psfdir>
+			<simdir>$AXL_PROJECT_DIR/Voltage_Amplifier/amp_input_stage_models/adexl/results/data/Interactive.29</simdir>
+			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
+			<runlog>/home/bmorth/Desktop/IL2242-project-ex2/Voltage_Amplifier/amp_input_stage_models/adexl/results/data/Interactive.29.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/data/Interactive.29.log</runlogfile>
+			<schematicpoint></schematicpoint>
+			<test>all</test>
+		</historyentry>
+		<historyentry assemblerOrExplorer="adexl" roOrView="view">Interactive.30
+			<checkpoint>
+				<corners>
+					<corner enabled="1">_default</corner>
+				</corners>
+				<extensions>
+					<extension>Parasitics
+						<callback>_parSetupDBExtensionCB</callback>
+						<iconvalue></iconvalue>
+						<icontype></icontype>
+					</extension>
+				</extensions>
+				<currentmode>Single Run, Sweeps and Corners</currentmode>
+				<overwritehistory>0</overwritehistory>
+				<tests>
+					<test enabled="1">Af
+						<tool>ADE</tool>
+						<outputs></outputs>
+						<tooloptions>
+							<option>cell
+								<value>amp_input_stage_models</value>
+							</option>
+							<option>lib
+								<value>Voltage_Amplifier</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>Af_loopgain:1_state_Interactive.30</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</tooloptions>
+						<prerunscript>0</prerunscript>
+						<origoptions>
+							<option>cell
+								<value>amp_input_stage_models</value>
+							</option>
+							<option>lib
+								<value>Voltage_Amplifier</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>loopgain:1_state</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+					</test>
+					<test enabled="1">AsymptoticGain
+						<tool>ADE</tool>
+						<outputs></outputs>
+						<tooloptions>
+							<option>cell
+								<value>amp_input_stage_models</value>
+							</option>
+							<option>lib
+								<value>Voltage_Amplifier</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>AsymptoticGain_Af:1_state_Interactive.30</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</tooloptions>
+						<prerunscript>0</prerunscript>
+						<origoptions>
+							<option>cell
+								<value>amp_input_stage_models</value>
+							</option>
+							<option>lib
+								<value>Voltage_Amplifier</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>Af:1_state</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+					</test>
+					<test enabled="1">LoopGain
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>amp_input_stage_models</value>
+							</option>
+							<option>lib
+								<value>Voltage_Amplifier</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>state
+								<value>LoopGain_none_Interactive.30</value>
+							</option>
+						</tooloptions>
+						<origoptions>
+							<option>cell
+								<value>amp_input_stage_models</value>
+							</option>
+							<option>lib
+								<value>Voltage_Amplifier</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+						<outputs>
+							<output>((VF("/VG-") - VF("/VG+")) * 0.004165)
+								<evalType>point</evalType>
+							</output>
+							<output>(((VF("/VG-") - VF("/VG+")) / 2) * 0.004165)
+								<evalType>point</evalType>
+							</output>
+							<output>(((VF("/VG-") - VF("/VG+")) / 2) * 0.0033588)
+								<evalType>point</evalType>
+							</output>
+							<output>nil
+								<evalType>point</evalType>
+							</output>
+							<output>(((VF("/VG-") - VF("/VG+")) / 2) * 0.0025612)
+								<evalType>point</evalType>
+							</output>
+							<output>AB
+								<evalType>point</evalType>
+							</output>
+							<output>Phase_AB
+								<evalType>point</evalType>
+							</output>
+						</outputs>
+					</test>
+					<test enabled="1">RootLocus
+						<tool>ADE</tool>
+						<outputs></outputs>
+						<tooloptions>
+							<option>cell
+								<value>amp_input_stage_models</value>
+							</option>
+							<option>lib
+								<value>Voltage_Amplifier</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>RootLocus_Af:1_state_Interactive.30</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</tooloptions>
+						<prerunscript>0</prerunscript>
+						<origoptions>
+							<option>cell
+								<value>amp_input_stage_models</value>
+							</option>
+							<option>lib
+								<value>Voltage_Amplifier</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>Af:1_state</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+					</test>
+				</tests>
+				<vars>
+					<var>cdb1
+						<value>313.02f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Af</dependentTest>
+							<dependentTest enabled="1">AsymptoticGain</dependentTest>
+							<dependentTest enabled="1">RootLocus</dependentTest>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cdb2
+						<value>148.86f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Af</dependentTest>
+							<dependentTest enabled="1">AsymptoticGain</dependentTest>
+							<dependentTest enabled="1">RootLocus</dependentTest>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cds1
+						<value>405.43f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Af</dependentTest>
+							<dependentTest enabled="1">AsymptoticGain</dependentTest>
+							<dependentTest enabled="1">RootLocus</dependentTest>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cds2
+						<value>0.46f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Af</dependentTest>
+							<dependentTest enabled="1">AsymptoticGain</dependentTest>
+							<dependentTest enabled="1">RootLocus</dependentTest>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cgb1
+						<value>127.86f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Af</dependentTest>
+							<dependentTest enabled="1">AsymptoticGain</dependentTest>
+							<dependentTest enabled="1">RootLocus</dependentTest>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cgb2
+						<value>63.76f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Af</dependentTest>
+							<dependentTest enabled="1">AsymptoticGain</dependentTest>
+							<dependentTest enabled="1">RootLocus</dependentTest>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cgd1
+						<value>82.67f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Af</dependentTest>
+							<dependentTest enabled="1">AsymptoticGain</dependentTest>
+							<dependentTest enabled="1">RootLocus</dependentTest>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cgd2
+						<value>64.09f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Af</dependentTest>
+							<dependentTest enabled="1">AsymptoticGain</dependentTest>
+							<dependentTest enabled="1">RootLocus</dependentTest>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cgs1
+						<value>894.53f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Af</dependentTest>
+							<dependentTest enabled="1">AsymptoticGain</dependentTest>
+							<dependentTest enabled="1">RootLocus</dependentTest>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+						</dependentTests>
+					</var>
+					<var>cgs2
+						<value>573.80f</value>
+						<dependentTests>
+							<dependentTest enabled="1">Af</dependentTest>
+							<dependentTest enabled="1">AsymptoticGain</dependentTest>
+							<dependentTest enabled="1">RootLocus</dependentTest>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="1">gm1
+						<value>21.9438m</value>
+						<dependentTests>
+							<dependentTest enabled="1">Af</dependentTest>
+							<dependentTest enabled="1">AsymptoticGain</dependentTest>
+							<dependentTest enabled="1">RootLocus</dependentTest>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+						</dependentTests>
+					</var>
+					<var>gm2
+						<value>7.1947m</value>
+						<dependentTests>
+							<dependentTest enabled="1">Af</dependentTest>
+							<dependentTest enabled="1">AsymptoticGain</dependentTest>
+							<dependentTest enabled="1">RootLocus</dependentTest>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">IT
+						<value>1</value>
+						<dependentTests>
+							<dependentTest enabled="1">Af</dependentTest>
+							<dependentTest enabled="1">AsymptoticGain</dependentTest>
+							<dependentTest enabled="1">RootLocus</dependentTest>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+						</dependentTests>
+					</var>
+					<var>rds1
+						<value>25345.28</value>
+						<dependentTests>
+							<dependentTest enabled="1">Af</dependentTest>
+							<dependentTest enabled="0">AsymptoticGain</dependentTest>
+							<dependentTest enabled="0">RootLocus</dependentTest>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="1">rds2
+						<value>10600.63</value>
+						<dependentTests>
+							<dependentTest enabled="1">Af</dependentTest>
+							<dependentTest enabled="0">AsymptoticGain</dependentTest>
+							<dependentTest enabled="0">RootLocus</dependentTest>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">VS
+						<value>0</value>
+						<dependentTests>
+							<dependentTest enabled="0">Af</dependentTest>
+							<dependentTest enabled="0">AsymptoticGain</dependentTest>
+							<dependentTest enabled="0">RootLocus</dependentTest>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">gmn
+						<value>4.165m</value>
+						<dependentTests>
+							<dependentTest enabled="1">Af</dependentTest>
+							<dependentTest enabled="1">AsymptoticGain</dependentTest>
+							<dependentTest enabled="1">RootLocus</dependentTest>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">gmp
+						<value>13.48m</value>
+						<dependentTests>
+							<dependentTest enabled="1">Af</dependentTest>
+							<dependentTest enabled="1">AsymptoticGain</dependentTest>
+							<dependentTest enabled="1">RootLocus</dependentTest>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+						</dependentTests>
+					</var>
+				</vars>
+				<overwritehistoryname>Interactive.0</overwritehistoryname>
+				<plottingoptions>
+					<plottingoption>plottingmode
+						<value>Replace</value>
+					</plottingoption>
+					<plottingoption>plottype
+						<value>None</value>
+					</plottingoption>
+					<plottingoption>usewaveformtemplate
+						<value>no</value>
+					</plottingoption>
+					<plottingoption>useMaestroPlottingTemplate
+						<value>yes</value>
+					</plottingoption>
+					<plottingoption>waveformtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>allplottingtemplates
+						<value></value>
+					</plottingoption>
+					<plottingoption>defaultplottingtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>distributedplot_enabled
+						<value>no</value>
+					</plottingoption>
+				</plottingoptions>
+				<allvarsdisabled>0</allvarsdisabled>
+				<disabledtests>
+					<test>loopgain</test>
+					<test>RootLocus</test>
+					<test>AsymptoticGain</test>
+					<test>LoopGain</test>
+				</disabledtests>
+				<sortVariableValues>0</sortVariableValues>
+			</checkpoint>
+			<timestamp>Dec 9 13:49:36 2026</timestamp>
+			<uuid>{808cecb2-b8de-40ba-92d5-6ce5c2faa2b2}</uuid>
+			<resultsname>/home/bmorth/Desktop/IL2242-project-ex2/Voltage_Amplifier/amp_input_stage_models/adexl/results/data/Interactive.30.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/data/Interactive.30.rdb</simresults>
+			<rawdatadelstrategy>SaveAll
+				<simdatasavemode>All</simdatasavemode>
+			</rawdatadelstrategy>
+			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
+			<netlistdelstrategy>SaveAll</netlistdelstrategy>
+			<uselocalpsfdir>false</uselocalpsfdir>
+			<localpsfdir>/tmp/il2242ht26_bmorth_bmorth_134936972</localpsfdir>
+			<psfdir>/home/bmorth/Desktop/IL2242-project-ex2/Sim/Voltage_Amplifier/amp_input_stage_models/adexl/results/data/Interactive.30</psfdir>
+			<simdir>$AXL_PROJECT_DIR/Voltage_Amplifier/amp_input_stage_models/adexl/results/data/Interactive.30</simdir>
+			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
+			<runlog>/home/bmorth/Desktop/IL2242-project-ex2/Voltage_Amplifier/amp_input_stage_models/adexl/results/data/Interactive.30.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/data/Interactive.30.log</runlogfile>
 			<schematicpoint></schematicpoint>
 			<test>all</test>
 		</historyentry>
