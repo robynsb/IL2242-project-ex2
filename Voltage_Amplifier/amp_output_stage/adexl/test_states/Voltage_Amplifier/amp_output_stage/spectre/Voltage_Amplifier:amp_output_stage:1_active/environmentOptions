@@ -1,4 +1,4 @@
-(envOpts analysisOrder) ("stb" "ac" "pz" "dc")
+(envOpts analysisOrder) ("stb" "ac" "pz" "dc" "dcmatch" "tran" "envlp" "lf" "noise" "xf" "sp" "pss" "pac" "pstb" "pnoise" "pxf" "psp" "qpss" "qpac" "qpnoise" "qpxf" "qpsp" "hb" "hbac" "hbstb" "hbnoise" "hbxf" "sens" "acmatch")
 (envOpts autoDisplay) t
 (envOpts bus_delimiter) ""
 (envOpts case_sensitive) "false"

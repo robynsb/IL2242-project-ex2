@@ -1,0 +1,28 @@
+Starting Single Run, Sweeps and Corners...
+
+Current time: Thu Dec 10 17:45:11 2026 
+Best design point: 2
+Design specs: 
+	Voltage_Amplifier:amp_output_stage:1	corner	Nominal - 
+	bandwidth(mag(getData("loopGain" ?result "stb")) 3 "low")		Error	No
+Design parameters: 
+	IDS		500u
+	LF		600n
+	NF		25
+	VDS		900m
+	VGS		499m
+	WF		10u
+	LFP		1u
+	NFP		25
+	VGSP		873m
+	WFP		10u
+	IDSP		-2m
+	VDSP		900m
+	vin		0
+	Cc		0
+
+Interactive.84
+Number of points completed: 36
+Number of simulation errors: 0
+Interactive.84 completed. 
+Current time: Thu Dec 10 17:45:32 2026 
